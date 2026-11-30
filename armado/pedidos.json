@@ -4004,5 +4004,14 @@
   "lineas": 2,
   "botellas": 630,
   "creado": "2026-11-30T19:18:15.373175+00:00"
+ },
+ {
+  "id": "A5563-VLpQwyVJ",
+  "titulo": "Factura A5563",
+  "cliente": "PROMEDICO S.A.",
+  "entrega": "BARAO FREE SHOP",
+  "lineas": 1,
+  "botellas": 3000,
+  "creado": "2026-11-30T19:22:32.984747+00:00"
  }
 ]
