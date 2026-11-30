@@ -3995,5 +3995,14 @@
   "lineas": 5,
   "botellas": 2406,
   "creado": "2026-11-30T19:18:00.437632+00:00"
+ },
+ {
+  "id": "A5598-w3RxOdMU",
+  "titulo": "Factura A5598",
+  "cliente": "MARIO H VIDALES Y CIA SC",
+  "entrega": "MARIO FREE SHOP",
+  "lineas": 2,
+  "botellas": 630,
+  "creado": "2026-11-30T19:18:15.373175+00:00"
  }
 ]
