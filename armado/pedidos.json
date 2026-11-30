@@ -3643,7 +3643,268 @@
   "entrega": "BARAO FREE SHOP",
   "lineas": 40,
   "botellas": 4152,
-  "creado": "2026-11-24T14:40:19.555654+00:00"
+  "creado": "2026-11-24T14:40:19.555654+00:00",
+  "listo": {
+   "carpeta": "PROMEDICO-A5591-A5575-A5566-A5594-A5596-27NOV26",
+   "armo": "Denis Pecora",
+   "fecha": "2026-11-30T00:17:42.775Z",
+   "ok": 40,
+   "n": 40,
+   "bot": 4152,
+   "lin": [
+    [
+     "90",
+     "LICOR BOTTEGA MELONCINO 500 ML",
+     30,
+     30
+    ],
+    [
+     "3417",
+     "VINO ROQUETTE & CAZES DOURO 2022 750 ML",
+     120,
+     120
+    ],
+    [
+     "595",
+     "LICOR BOTTEGA NEGRONI  700 ML",
+     30,
+     30
+    ],
+    [
+     "428",
+     "ESPUMANTE ANDRE DELORME TERROIRS MINERAUX BRUT CREMANT DE BOURGOGNE 750 ML",
+     252,
+     252
+    ],
+    [
+     "34",
+     "LICOR BOTTEGA CARAMEL 500 ML",
+     60,
+     60
+    ],
+    [
+     "1533",
+     "LICOR BOTTEGA LIMONCINO 0.0 500 ML",
+     60,
+     60
+    ],
+    [
+     "32",
+     "LICOR BOTTEGA RASPBERRY 500 ML",
+     120,
+     120
+    ],
+    [
+     "91",
+     "LICOR BOTTEGA BOCCA DI ROSA ROSOLIO 500 ML",
+     18,
+     18
+    ],
+    [
+     "2361",
+     "LICOR BOTTEGA CREMA DI MELONCINO 500 ML",
+     30,
+     30
+    ],
+    [
+     "96",
+     "LICOR BOTTEGA CREMA DE LIMONCINO 500 ML",
+     60,
+     60
+    ],
+    [
+     "2",
+     "MOSCATO BOTTEGA PETALO AMORE 750 ML",
+     300,
+     300
+    ],
+    [
+     "1030",
+     "LICOR BOTTEGA FIOR DI LATTE 500 ML",
+     60,
+     60
+    ],
+    [
+     "1018",
+     "LICOR BOTTEGA NERO 500 ML",
+     30,
+     30
+    ],
+    [
+     "327",
+     "ESPUMANTE BOTTEGA 0 WHITE  750 ML",
+     120,
+     120
+    ],
+    [
+     "219",
+     "ESPUMANTE BOTTEGA 0 ROSE  750 ML",
+     120,
+     120
+    ],
+    [
+     "579",
+     "LICOR BOTTEGA POMEGRANATE 500 ML",
+     30,
+     30
+    ],
+    [
+     "3475",
+     "VINO SILVER OAK NAPA VALLEY CABERNET SAUVIGNON 2021 750 ML ",
+     42,
+     42
+    ],
+    [
+     "3478",
+     "VINO PAUL HOBBS CROSSBARN SONOMA COAST CHARDONNAY 2024 750 ML ",
+     84,
+     84
+    ],
+    [
+     "1991",
+     "VINO VIÑA BOSCONIA RESERVA TINTO 2014 750 ML",
+     60,
+     60
+    ],
+    [
+     "2547",
+     "VINO ANTINORI VILLA ANTINORI ROSSO 2023 750 ML",
+     162,
+     162
+    ],
+    [
+     "1273",
+     "VINO PAUL HOBBS CROSSBARN NAPA VALLEY CABERNET SAUVIGNON 2021 750 ML",
+     120,
+     120
+    ],
+    [
+     "3479",
+     "VINO PAUL HOBBS RUSSIAN RIVER VALLEY  SONOMA COUNTY PINOT NOIR  2023 750 ML ",
+     60,
+     60
+    ],
+    [
+     "3477",
+     "VINO PAUL HOBBS COOMBSVILLE NAPA VALLEY CABERNET SAUVIGNON 2022 750 ML ",
+     24,
+     24
+    ],
+    [
+     "3480",
+     "VINO BELLE GLOS DAIRYMAN PINOT NOIR 2024 750 ML ",
+     60,
+     60
+    ],
+    [
+     "3472",
+     "VINO BELLE GLOS LAS ALTURAS PINOT NOIR 2024 750 ML",
+     60,
+     60
+    ],
+    [
+     "2097",
+     "VINO BELLE GLOS CLARK & TELEPHONE PINOT NOIR  2024 750 ML",
+     60,
+     60
+    ],
+    [
+     "3474",
+     "VINO SILVER OAK ALEXANDER VALLEY CABERNET SAUVIGNON 2021 750 ML ",
+     90,
+     90
+    ],
+    [
+     "2931",
+     "VINO CHATEAU MONTELENA NAPA VALLEY CHARDONNAY 2023 750 ML",
+     60,
+     60
+    ],
+    [
+     "1245",
+     "VINO CHATEAU MONTELENA NAPA VALLEY CHARDONNAY 2022 750 ML",
+     60,
+     60
+    ],
+    [
+     "2932",
+     "VINO CHATEAU MONTELENA NAPA VALLEY CABERNET SAUVIGNON 2022 750 ML",
+     54,
+     54
+    ],
+    [
+     "2895",
+     "VINO ANTINORI GUADO AL TASSO 2023 750 ML",
+     96,
+     96
+    ],
+    [
+     "2870",
+     "VINO VIÑA CUBILLO CRIANZA TINTO 2018 750 ML",
+     60,
+     60
+    ],
+    [
+     "2755",
+     "VINO LA VITE LUCENTE 2023 750 ML",
+     60,
+     60
+    ],
+    [
+     "3378",
+     "VINO ANTINORI VILLA ANTINORI ROSSO 2024 750 ML",
+     48,
+     48
+    ],
+    [
+     "3350",
+     "VINO LOUIS JADOT CHABLIS 2025 750 ML",
+     1200,
+     1200
+    ],
+    [
+     "2091",
+     "VINO HILLICK & HOBBS ESTATE DRY RIESLING SENECA LAKES 2021 750 ML",
+     42,
+     42
+    ],
+    [
+     "2768",
+     "VINO QUILT CABERNET SAUVIGNON 2023 750 ML",
+     48,
+     48
+    ],
+    [
+     "2726",
+     "VINO PAPALE ORO PRIMITIVO MANDURIA DOP 2021 750 ML",
+     90,
+     90
+    ],
+    [
+     "1247",
+     "VINO CHATEAU MONTELENA ESTATE CABERNET SAUVIGNON 2019 750 ML",
+     12,
+     12
+    ],
+    [
+     "3531",
+     "VINO PRIMITIVO DEL SALENTO IGP 12 E MEZZO 2024 750 ML",
+     60,
+     60
+    ]
+   ],
+   "pal": 7,
+   "inicio": 1795733713158,
+   "fin": 1795996271324,
+   "activo_min": 0.0,
+   "lab_min": 540.0,
+   "lineas": 40,
+   "min_linea": 0.0,
+   "seg_bot": 0.0,
+   "inicio_txt": "26/11 19:55",
+   "fin_txt": "29/11 20:51",
+   "activo_txt": "0 min"
+  }
  },
  {
   "id": "A5600-ieBLi8qc",
@@ -3661,6 +3922,69 @@
   "entrega": "YURYS FREE SHOP",
   "lineas": 7,
   "botellas": 60,
-  "creado": "2026-11-30T11:25:05.213731+00:00"
+  "creado": "2026-11-30T11:25:05.213731+00:00",
+  "listo": {
+   "carpeta": "LUMIEN-A5602-30NOV26",
+   "armo": "Natalia",
+   "fecha": "2026-11-30T14:22:54.809Z",
+   "ok": 6,
+   "n": 7,
+   "bot": 57,
+   "lin": [
+    [
+     "2422",
+     "WHISKY OCTOMORE 16.3 5 AÑOS 700 ML",
+     6,
+     6
+    ],
+    [
+     "2421",
+     "WHISKY OCTOMORE 16.2 5 AÑOS 700 ML",
+     6,
+     6
+    ],
+    [
+     "38",
+     "WHISKY GLENMORANGIE NECTAR D'OR 16 AÑOS 700 ML",
+     12,
+     12
+    ],
+    [
+     "40",
+     "WHISKY GLENMORANGIE QUINTA RUBAN 14 AÑOS 700 ML",
+     12,
+     12
+    ],
+    [
+     "1427",
+     "WHISKY PORT CHARLOTTE 10 YO 700 ML",
+     12,
+     12
+    ],
+    [
+     "2963",
+     "WHISKY OCTOMORE 15 10 AÑOS 700 ML",
+     6,
+     3
+    ],
+    [
+     "2420",
+     "WHISKY OCTOMORE 16.1 5 AÑOS 700 ML",
+     6,
+     6
+    ]
+   ],
+   "pal": 1,
+   "inicio": 1796039674038,
+   "fin": 1796047991723,
+   "activo_min": 32.5,
+   "lab_min": 138.6,
+   "lineas": 7,
+   "min_linea": 4.6,
+   "seg_bot": 34.2,
+   "inicio_txt": "30/11 08:54",
+   "fin_txt": "30/11 11:13",
+   "activo_txt": "32 min"
+  }
  }
 ]
