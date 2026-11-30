@@ -3628,15 +3628,6 @@
   }
  },
  {
-  "id": "S00428-QzzTbiM9",
-  "titulo": "Pedido S00428",
-  "cliente": "BOREMIX TRADE S.A.",
-  "entrega": "DFA",
-  "lineas": 36,
-  "botellas": 2707,
-  "creado": "2026-11-27T14:48:32.353927+00:00"
- },
- {
   "id": "A5566-hmNj0Io6",
   "titulo": "Facturas A5591 · A5575 · A5566 · A5594 · A5596",
   "cliente": "PROMEDICO S.A.",
@@ -3986,6 +3977,78 @@
    "fin_txt": "30/11 11:13",
    "activo_txt": "32 min"
   },
-  "reabierto": "2026-11-30T14:22:54.809Z"
+  "reabierto": "2026-11-30T14:22:54.809Z",
+  "listo": {
+   "carpeta": "LUMIEN-A5602-30NOV26",
+   "armo": "Natalia",
+   "fecha": "2026-11-30T17:50:42.010Z",
+   "ok": 7,
+   "n": 7,
+   "bot": 60,
+   "lin": [
+    [
+     "2422",
+     "WHISKY OCTOMORE 16.3 5 AÑOS 700 ML",
+     6,
+     6
+    ],
+    [
+     "2421",
+     "WHISKY OCTOMORE 16.2 5 AÑOS 700 ML",
+     6,
+     6
+    ],
+    [
+     "38",
+     "WHISKY GLENMORANGIE NECTAR D'OR 16 AÑOS 700 ML",
+     12,
+     12
+    ],
+    [
+     "40",
+     "WHISKY GLENMORANGIE QUINTA RUBAN 14 AÑOS 700 ML",
+     12,
+     12
+    ],
+    [
+     "1427",
+     "WHISKY PORT CHARLOTTE 10 YO 700 ML",
+     12,
+     12
+    ],
+    [
+     "2963",
+     "WHISKY OCTOMORE 15 10 AÑOS 700 ML",
+     6,
+     6
+    ],
+    [
+     "2420",
+     "WHISKY OCTOMORE 16.1 5 AÑOS 700 ML",
+     6,
+     6
+    ]
+   ],
+   "pal": 1,
+   "inicio": 1796039674038,
+   "fin": 1796060842334,
+   "activo_min": 18.0,
+   "lab_min": 292.8,
+   "lineas": 7,
+   "min_linea": 2.6,
+   "seg_bot": 18.0,
+   "inicio_txt": "30/11 08:54",
+   "fin_txt": "30/11 14:47",
+   "activo_txt": "18 min"
+  }
+ },
+ {
+  "id": "S00428-QzzTbiM9",
+  "titulo": "Pedido S00428",
+  "cliente": "BOREMIX TRADE S.A.",
+  "entrega": "DFA",
+  "lineas": 36,
+  "botellas": 2707,
+  "creado": "2026-11-27T14:48:32.353927+00:00"
  }
 ]
