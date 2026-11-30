@@ -3923,7 +3923,7 @@
   "lineas": 7,
   "botellas": 60,
   "creado": "2026-11-30T11:25:05.213731+00:00",
-  "listo": {
+  "listo_anterior": {
    "carpeta": "LUMIEN-A5602-30NOV26",
    "armo": "Natalia",
    "fecha": "2026-11-30T14:22:54.809Z",
@@ -3985,6 +3985,7 @@
    "inicio_txt": "30/11 08:54",
    "fin_txt": "30/11 11:13",
    "activo_txt": "32 min"
-  }
+  },
+  "reabierto": "2026-11-30T14:22:54.809Z"
  }
 ]
