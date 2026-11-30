@@ -3644,5 +3644,14 @@
   "lineas": 40,
   "botellas": 4152,
   "creado": "2026-11-24T14:40:19.555654+00:00"
+ },
+ {
+  "id": "A5600-ieBLi8qc",
+  "titulo": "Factura A5600",
+  "cliente": "LUMIEN LTDA",
+  "entrega": "YURYS FREE SHOP",
+  "lineas": 47,
+  "botellas": 2973,
+  "creado": "2026-11-30T11:15:11.288541+00:00"
  }
 ]
