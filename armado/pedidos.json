@@ -3653,5 +3653,14 @@
   "lineas": 40,
   "botellas": 2913,
   "creado": "2026-11-30T11:15:11.288541+00:00"
+ },
+ {
+  "id": "A5602-lSfOPMyy",
+  "titulo": "Factura A5602",
+  "cliente": "LUMIEN LTDA",
+  "entrega": "YURYS FREE SHOP",
+  "lineas": 7,
+  "botellas": 60,
+  "creado": "2026-11-30T11:25:05.213731+00:00"
  }
 ]
