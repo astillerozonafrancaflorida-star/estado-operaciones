@@ -133,7 +133,7 @@ const CAT=window.CAT||{map:{},hermanos:{}};
 const FPR=window.FP||{};  // fotos del producto: botella, código de barras y caja (Mario 25/11)
 const TIPF=[['botella','🍾 Botella','la botella de frente, que se lea la etiqueta'],['codigo','▥ Código de barras','de cerca, el código de barras de la botella'],['caja','📦 Caja','la caja, con su etiqueta y código']];
 const sinCajaF=l=>(D.sinFotoCaja||[]).includes(l.code);  // producto sin caja: no pide foto ni código de caja (Mario 30/11)
-const sinCodF=l=>(D.sinCodigo||[]).includes(l.code);  // sin código de barras en Odoo (x_sin_barcode): no pide foto ni escaneo del código (Mario 30/11)
+const sinCodF=l=>(D.sinCodigo||[]).includes(l.code)||(()=>{try{return !!((S&&S.sinc)||{})[l.code]}catch(e){return false}})();  // sin código de barras en Odoo (x_sin_barcode): no pide foto ni escaneo del código (Mario 30/11)
 const tiposP=l=>TIPF.filter(t=>(t[0]!=='caja'||((l.upc||1)>1&&!sinCajaF(l)))&&(t[0]!=='codigo'||!sinCodF(l)));
 const tieneTipo=(c,t)=>!!(((FPR[c]||{})[t]||[]).length)||!!((S.fpOk||{})[c+'|'+t]);
 const fotosFaltan=l=>tiposP(l).filter(t=>!tieneTipo(l.code,t[0]));
@@ -348,6 +348,7 @@ function showQ(){
   <button class="btn ${F.foto?'':'pri'}" data-a="foto" style="${F.foto?'':'padding:14px'}">${F.foto?'✔ Foto tomada (cambiar)':'📷 Foto de lo que cargás (obligatoria)'}</button>
   ${D.fotoLote?`<button class="btn ${((S.lotes||{})[F.code])?'':'pri'}" data-a="lote">${((S.lotes||{})[F.code])?'✔ Foto del LOTE tomada (cambiar)':'🏷️ Sacar foto del código de LOTE'}</button>${((S.lotes||{})[F.code])?`<img data-k="${(S.lotes||{})[F.code]}" alt="Lote" style="max-height:120px;object-fit:contain;border-radius:8px">`:''}`:''}
   ${tieneBot(l)?'':`<button class="btn" data-a="botcod">🍾 Escanear código de la BOTELLA</button>`}
+  ${tieneBot(l)||(D.sinCodigo||[]).includes(l.code)?'':((S.sinc||{})[l.code]?`<div class="mu">🚫 Marcado: <b>no tiene código de barras</b> (no se pide la foto del código). <button class="btn" data-a="sincno" style="padding:6px 10px;font-size:13px">Deshacer</button></div>`:`<button class="btn" data-a="sincsi">🚫 No tiene código de barras</button>`)}
   ${l.upc>1?`<button class="btn" data-a="cajacod">📦 ${tieneCaja(l)?'Escanear otro código de caja':'Escanear código de la CAJA'}</button>${tieneCaja(l)?`<div class="alert ok">📦 Código de caja: <b class="mono">${codsCaja(l).map(esc).join(' · ')}</b></div>`:''}`:''}
   ${REC?`<div class="eb" style="margin:6px 0">⏭️ ¿No está o no alcanza? Pasá al siguiente (este queda pendiente)</div><div class="chips"><button class="chip" data-salt="No llegó" data-code="${esc(l.code)}">No llegó</button><button class="chip" data-salt="En el otro depósito" data-code="${esc(l.code)}">Está en el otro depósito</button><button class="chip" data-salt="No alcanza" data-code="${esc(l.code)}">No alcanza / falta parte</button></div>`:''}
   <button class="btn ok" id="bSave" data-a="save" style="padding:14px" ${tot&&F.foto&&tieneFotoP(l.code)?'':'disabled'}>${!tieneFotoP(l.code)?'📸 Faltan fotos del producto':!F.foto?'📷 Sacá la foto para guardar':REC?'✔ Saqué '+fmt(tot):'Guardar '+fmt(tot)+' en '+esc(F.pallet)}</button>
@@ -657,6 +658,7 @@ document.addEventListener('click',async e=>{
     case 'zsave':palSave();break;
     case 'newpal':{F.pallet=nuevoNom('P');showQ();break}
     case 'foto':camFor='line';$('cam').value='';tomarFoto('cam');break;
+    case 'sincsi':case 'sincno':{const cc=F.code;S.sinc=S.sinc||{};if(b.dataset.a==='sincsi'){S.sinc[cc]=Date.now();(async()=>{try{await api('/foto',{carpeta:'SIN-CODIGO',nombre:cc+'_'+Date.now()+'.txt',b64:await b64txt('SIN CODIGO '+cc+' · armado '+D.id+' · '+(S.op||''))})}catch(e){}})()}else delete S.sinc[cc];save();showQ();render();break}  // botón "No tiene código" (Mario 30/11)
     case 'fprod':camFor='fprod:'+(b.dataset.tipo||'botella');$('cam').value='';tomarFoto('cam');break;
     case 'lote':camFor='lote';$('cam').value='';tomarFoto('cam');break;
     case 'verif':case 'verifbot':{const c=(document.querySelector('.sheet .card .mono')||{}).textContent;MODO={verif:c,bot:b.dataset.a==='verifbot'};close();startScan();setTimeout(()=>{const m=$('smsg');if(m)m.textContent=MODO&&MODO.bot?'Apuntá al código de la BOTELLA':'Apuntá al código de barras de la CAJA'},300);break}
