@@ -4040,5 +4040,14 @@
   "lineas": 8,
   "botellas": 2262,
   "creado": "2026-11-30T19:42:24.843024+00:00"
+ },
+ {
+  "id": "A5568-2WfmFK0c",
+  "titulo": "Factura A5568",
+  "cliente": "HIPER T Y N SRL",
+  "entrega": "HIPER FREE SHOP",
+  "lineas": 7,
+  "botellas": 1092,
+  "creado": "2026-11-30T19:42:39.964337+00:00"
  }
 ]
