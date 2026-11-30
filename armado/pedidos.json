@@ -4013,5 +4013,14 @@
   "lineas": 1,
   "botellas": 3000,
   "creado": "2026-11-30T19:22:32.984747+00:00"
+ },
+ {
+  "id": "A5554-iMZ7we40",
+  "titulo": "Factura A5554",
+  "cliente": "MARIO H VIDALES Y CIA SC",
+  "entrega": "MARIO FREE SHOP",
+  "lineas": 6,
+  "botellas": 2844,
+  "creado": "2026-11-30T19:41:54.024121+00:00"
  }
 ]
