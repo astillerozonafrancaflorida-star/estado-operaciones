@@ -3986,5 +3986,14 @@
    "fin_txt": "30/11 14:47",
    "activo_txt": "18 min"
   }
+ },
+ {
+  "id": "A5603-x9XYAgqh",
+  "titulo": "Factura A5603",
+  "cliente": "NEUTAX S.R.L.",
+  "entrega": "NEUTRAL FREE SHOP",
+  "lineas": 5,
+  "botellas": 2406,
+  "creado": "2026-11-30T19:18:00.437632+00:00"
  }
 ]
