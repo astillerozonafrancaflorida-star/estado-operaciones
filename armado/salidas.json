@@ -224,5 +224,1455 @@
     "manual": true
    }
   ]
+ },
+ {
+  "id": "SAL-CASA-AMERICA-SHOPPING-CH-0112-d422",
+  "titulo": "CASA AMERICA / SHOPPING CHINA RIVERA · A5538 · 2 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "01/12",
+  "creado": "2026-12-01T14:43-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5538",
+    "alias": [
+     "A5538"
+    ],
+    "nombre": "SHOPPING CHINA RIVERA · A5538",
+    "cliente": "CASA AMERICA S.A.",
+    "entrega": "SHOPPING CHINA RIVERA",
+    "carpeta": "CASA-17NOV26",
+    "armo": "Natalia",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 588,
+      "items": [
+       [
+        "75",
+        "LICOR BOTTEGA LIMONCELLO 500 ML",
+        360
+       ],
+       [
+        "96",
+        "LICOR BOTTEGA CREMA DE LIMONCINO 500 ML",
+        36
+       ],
+       [
+        "1029",
+        "LICOR BOTTEGA LATTE MACCHIATO 500 ML",
+        36
+       ],
+       [
+        "394",
+        "LICOR BOTTEGA PANNA COTTA 500 ML",
+        30
+       ],
+       [
+        "1581",
+        "LICOR BOTTEGA LIMONCELLO DI SORRENTO 500 ML",
+        24
+       ],
+       [
+        "92",
+        "LICOR BOTTEGA GIANDUIA 500 ML",
+        24
+       ],
+       [
+        "577",
+        "LICOR BOTTEGA GIANDUIA FONDENTE 500 ML",
+        24
+       ],
+       [
+        "90",
+        "LICOR BOTTEGA MELONCINO 500 ML",
+        18
+       ],
+       [
+        "2361",
+        "LICOR BOTTEGA CREMA DI MELONCINO 500 ML",
+        18
+       ],
+       [
+        "49",
+        "LICOR BOTTEGA CANNELLA 500 ML",
+        18
+       ]
+      ]
+     },
+     {
+      "p": "P2",
+      "bot": 204,
+      "items": [
+       [
+        "2696",
+        "LICOR BOTTEGA LIMONCELLO 1000 ML",
+        60
+       ],
+       [
+        "595",
+        "LICOR BOTTEGA NEGRONI  700 ML",
+        36
+       ],
+       [
+        "1018",
+        "LICOR BOTTEGA NERO 500 ML",
+        24
+       ],
+       [
+        "133",
+        "LICOR BOTTEGA PESCA 500 ML",
+        18
+       ],
+       [
+        "393",
+        "LICOR BOTTEGA SAMBUCA 700 ML",
+        18
+       ],
+       [
+        "327",
+        "ESPUMANTE BOTTEGA 0 WHITE  750 ML",
+        18
+       ],
+       [
+        "219",
+        "ESPUMANTE BOTTEGA 0 ROSE  750 ML",
+        18
+       ],
+       [
+        "43",
+        "LICOR BOTTEGA ESPRESSO 500 ML",
+        12
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
+ },
+ {
+  "id": "SAL-FM-RADIO-INTEGRACION-101-0112-0145",
+  "titulo": "FM RADIO INTEGRACION 101.5 MHZ / 447 · A5520 · 1 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "01/12",
+  "creado": "2026-12-01T14:43-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5520",
+    "alias": [
+     "A5520"
+    ],
+    "nombre": "447 FREE SHOP · A5520",
+    "cliente": "FM RADIO INTEGRACION 101.5 MHZ S.R.L.",
+    "entrega": "447 FREE SHOP",
+    "carpeta": "FM-RADIO-A5520-19NOV26",
+    "armo": "Natalia",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 192,
+      "items": [
+       [
+        "622",
+        "CHAMPAGNE VEUVE CLICQUOT BRUT CON ESTUCHE 750 ML",
+        48
+       ],
+       [
+        "2234",
+        "CHAMPAGNE VEUVE CLICQUOT RICH ON ICE 750 ML",
+        36
+       ],
+       [
+        "3174",
+        "CHAMPAGNE VEUVE CLICQUOT BRUT COFFRET ARROW SAO PAULO 750 ML",
+        36
+       ],
+       [
+        "75",
+        "LICOR BOTTEGA LIMONCELLO 500 ML",
+        24
+       ],
+       [
+        "2398",
+        "VINO ERRAZURIZ ESTATE CARMENERE 2024 750 ML",
+        18
+       ],
+       [
+        "966",
+        "LICOR COINTREAU 700 ML",
+        18
+       ],
+       [
+        "3132",
+        "VINO ERRAZURIZ ESTATE SAUVIGNON BLANC 2025 750 ML",
+        12
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
+ },
+ {
+  "id": "SAL-BAH-A2695-5-PLT-0112-9da8",
+  "titulo": "BAH · A2695 · 5 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "01/12",
+  "creado": "2026-12-01T14:43-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A2695",
+    "alias": [
+     "A2695"
+    ],
+    "nombre": "BAH FREE SHOP · A2695",
+    "cliente": "BAH FREE SHOP LTDA",
+    "entrega": "BAH FREE SHOP",
+    "carpeta": "BAH-FREE-A2695-24NOV26",
+    "armo": "Natalia y Denis Pecora",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 1166,
+      "items": [
+       [
+        "2525",
+        "ACEITE DE OLIVA EXTRA VIRGEN AIRES DE JAEN OLEO MARTOS 500 ML",
+        480
+       ],
+       [
+        "2516",
+        "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO TRUFA BLANCA MARASCA 250 ML",
+        164
+       ],
+       [
+        "2518",
+        "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO ALBAHACA MARASCA 250 ML",
+        144
+       ],
+       [
+        "2522",
+        "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO LIMON MARASCA 250 ML",
+        138
+       ],
+       [
+        "2520",
+        "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO CHILE MARASCA 250 ML",
+        120
+       ],
+       [
+        "2521",
+        "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO ROMERO MARASCA 250 ML",
+        120
+       ]
+      ]
+     },
+     {
+      "p": "P2",
+      "bot": 756,
+      "items": [
+       [
+        "3241",
+        "VODKA EXCLUSIV 4 PEACH 35% 0.200",
+        120
+       ],
+       [
+        "3239",
+        "VODKA EXCLUSIV 3 RASPBERRY 37% 0.200",
+        120
+       ],
+       [
+        "1022",
+        "LICOR BOTTEGA PISTACHO 500 ML",
+        96
+       ],
+       [
+        "1",
+        "CHAMPAGNE VEUVE CLICQUOT BRUT SIN ESTUCHE 750 ML",
+        60
+       ],
+       [
+        "622",
+        "CHAMPAGNE VEUVE CLICQUOT BRUT CON ESTUCHE 750 ML",
+        60
+       ],
+       [
+        "1018",
+        "LICOR BOTTEGA NERO 500 ML",
+        48
+       ],
+       [
+        "1581",
+        "LICOR BOTTEGA LIMONCELLO DI SORRENTO 500 ML",
+        36
+       ],
+       [
+        "133",
+        "LICOR BOTTEGA PESCA 500 ML",
+        36
+       ],
+       [
+        "1434",
+        "VODKA BELVEDERE BLANCA 200 ML",
+        24
+       ],
+       [
+        "327",
+        "ESPUMANTE BOTTEGA 0 WHITE  750 ML",
+        24
+       ],
+       [
+        "577",
+        "LICOR BOTTEGA GIANDUIA FONDENTE 500 ML",
+        24
+       ],
+       [
+        "219",
+        "ESPUMANTE BOTTEGA 0 ROSE  750 ML",
+        24
+       ],
+       [
+        "90",
+        "LICOR BOTTEGA MELONCINO 500 ML",
+        24
+       ],
+       [
+        "1388",
+        "VINO OPORTO TAYLOR`S FINE RUBY 750 ML",
+        24
+       ],
+       [
+        "394",
+        "LICOR BOTTEGA PANNA COTTA 500 ML",
+        12
+       ],
+       [
+        "49",
+        "LICOR BOTTEGA CANNELLA 500 ML",
+        12
+       ],
+       [
+        "1722",
+        "CHAMPAGNE VEUVE CLICQUOT BRUT 1500 ML",
+        6
+       ],
+       [
+        "453",
+        "CHAMPAGNE MOET CHANDON BRUT IMPERIAL 1500 ML",
+        6
+       ]
+      ]
+     },
+     {
+      "p": "P3",
+      "bot": 1092,
+      "items": [
+       [
+        "3234",
+        "VODKA EXCLUSIV 1 40% 0.75",
+        600
+       ],
+       [
+        "3237",
+        "VODKA EXCLUSIV 2 CITRON 40% 0.200",
+        240
+       ],
+       [
+        "3235",
+        "VODKA EXCLUSIV 1 40% 0.200",
+        120
+       ],
+       [
+        "92",
+        "LICOR BOTTEGA GIANDUIA 500 ML",
+        36
+       ],
+       [
+        "580",
+        "LICOR BOTTEGA CAPPUCCINO 500 ML",
+        24
+       ],
+       [
+        "96",
+        "LICOR BOTTEGA CREMA DE LIMONCINO 500 ML",
+        24
+       ],
+       [
+        "1389",
+        "VINO OPORTO TAYLOR`S FINE TAWNY 750ML",
+        24
+       ],
+       [
+        "1811",
+        "BOTTEGA SPRITZ LEMON 750 ML",
+        24
+       ]
+      ]
+     },
+     {
+      "p": "P4",
+      "bot": 1464,
+      "items": [
+       [
+        "188",
+        "DULCE DE LECHE LOS NIETITOS TRADICIONAL 400 GRAMOS",
+        480
+       ],
+       [
+        "944",
+        "DULCE DE LECHE LOS NIETITOS FLOR DE SAL 400 GRAMOS",
+        240
+       ],
+       [
+        "941",
+        "DULCE DE LECHE LOS NIETITOS TRADICIONAL 780 GRAMOS",
+        240
+       ],
+       [
+        "942",
+        "DULCE DE LECHE LOS NIETITOS CON COCO 400 GRAMOS",
+        144
+       ],
+       [
+        "943",
+        "DULCE DE LECHE LOS NIETITOS CON AVELLANAS Y CHOCOLATE 400 GRAMOS",
+        120
+       ],
+       [
+        "945",
+        "DULCE DE LECHE LOS NIETITOS CON CAFE 400 GRAMOS",
+        120
+       ],
+       [
+        "2224",
+        "DULCE DE LECHE LOS NIETITOS CON AVELLANAS 400 GRAMOS",
+        84
+       ],
+       [
+        "1104",
+        "DULCE DE LECHE LOS NIETITOS CHOCOLATE 400 GRAMOS",
+        36
+       ]
+      ]
+     },
+     {
+      "p": "P5",
+      "bot": 414,
+      "items": [
+       [
+        "202",
+        "VINO VALDIVIESO CABALLO LOCO APALTA ETIQUETA AZUL 2023 750 ML",
+        60
+       ],
+       [
+        "3067",
+        "VINO PIATTELLI RESERVA MALBEC SALTA 2024 750 ML",
+        60
+       ],
+       [
+        "2901",
+        "VINO ANTINORI VILLA ANTINORI BLANCO 2025 750 ML",
+        36
+       ],
+       [
+        "2052",
+        "VINO VALDIVIESO CABALLO LOCO EXPERIMENTAL GRANITICO 2018 750 ML",
+        24
+       ],
+       [
+        "3400",
+        "VINO VALDIVIESO CABALLO LOCO GRAND CRU NORTE VERDE 750 ML",
+        24
+       ],
+       [
+        "3131",
+        "VINO VALDIVIESO CABALLO LOCO PIRQUE 2024 750 ML",
+        24
+       ],
+       [
+        "2765",
+        "VINO VALDIVIESO CABALLO LOCO MAIPO ROJO 2023 750 ML",
+        24
+       ],
+       [
+        "3180",
+        "VINO ANTINORI CHIANTI CLASSICO VILLA ANTINORI RISERVA 2023 750 ML",
+        24
+       ],
+       [
+        "2764",
+        "VINO VALDIVIESO CABALLO LOCO LIMARI AMARILLO 2023 750 ML",
+        24
+       ],
+       [
+        "2898",
+        "VINO ANTINORI PIAN DELLE VIGNE ROSSO DI MONTALCINO 2024 750 ML",
+        24
+       ],
+       [
+        "2766",
+        "VINO VALDIVIESO CABALLO LOCO SAGRADA FAMILIA ETIQUETA VERDE 2023 750 ML",
+        24
+       ],
+       [
+        "1390",
+        "VINO OPORTO TAYLOR`S FINE WHITE 750 ML",
+        24
+       ],
+       [
+        "332",
+        "GIN PUERTO DE INDIAS CLASSIC 700 ML + COPA",
+        24
+       ],
+       [
+        "2902",
+        "VINO MARCHESE ANTINORI RESERVA 2023 750 ML",
+        12
+       ],
+       [
+        "3173",
+        "CHAMPAGNE DOM PERIGNON BLANC 2017 CON ESTUCHE 750 ML",
+        6
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
+ },
+ {
+  "id": "SAL-BRASIL-SAO-JOAO-BRASIL-S-0112-a58e",
+  "titulo": "BRASIL SAO JOAO / BRASIL SAO JOAO (URUGUAIANA) · A2702 · 1 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "01/12",
+  "creado": "2026-12-01T14:43-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "S00359-URUGUAIANA",
+    "alias": [
+     "A2702",
+     "S00359-URUGUAIANA"
+    ],
+    "nombre": "BRASIL FREE SHOP SAO JOAO (URUGUAIANA) · S00359-URUGUAIANA",
+    "cliente": "BRASIL FREE SHOP SAO JOAO",
+    "entrega": "BRASIL FREE SHOP SAO JOAO (URUGUAIANA)",
+    "carpeta": "BRASIL-S00359-URUGUAIANA-25NOV26",
+    "armo": "Sebastian",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 708,
+      "items": [
+       [
+        "188",
+        "DULCE DE LECHE LOS NIETITOS TRADICIONAL 400 GRAMOS",
+        120
+       ],
+       [
+        "1104",
+        "DULCE DE LECHE LOS NIETITOS CHOCOLATE 400 GRAMOS",
+        96
+       ],
+       [
+        "2224",
+        "DULCE DE LECHE LOS NIETITOS CON AVELLANAS 400 GRAMOS",
+        96
+       ],
+       [
+        "942",
+        "DULCE DE LECHE LOS NIETITOS CON COCO 400 GRAMOS",
+        96
+       ],
+       [
+        "2516",
+        "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO TRUFA BLANCA MARASCA 250 ML",
+        48
+       ],
+       [
+        "2522",
+        "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO LIMON MARASCA 250 ML",
+        48
+       ],
+       [
+        "2520",
+        "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO CHILE MARASCA 250 ML",
+        48
+       ],
+       [
+        "2518",
+        "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO ALBAHACA MARASCA 250 ML",
+        48
+       ],
+       [
+        "2519",
+        "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO AJO MARASCA 250 ML",
+        48
+       ],
+       [
+        "941",
+        "DULCE DE LECHE LOS NIETITOS TRADICIONAL 780 GRAMOS",
+        48
+       ],
+       [
+        "3174",
+        "CHAMPAGNE VEUVE CLICQUOT BRUT COFFRET ARROW SAO PAULO 750 ML",
+        12
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
+ },
+ {
+  "id": "SAL-BRASIL-SAO-BORJA-A2703-1-0112-2b9c",
+  "titulo": "BRASIL SAO BORJA · A2703 · 1 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "01/12",
+  "creado": "2026-12-01T14:43-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "S00359-SAO-BORJA",
+    "alias": [
+     "A2703",
+     "S00359-SAO-BORJA"
+    ],
+    "nombre": "BRASIL FREE SHOP SAO BORJA · S00359-SAO-BORJA",
+    "cliente": "BRASIL FREE SHOP SAO BORJA",
+    "entrega": "BRASIL FREE SHOP SAO BORJA",
+    "carpeta": "BRASIL-S00359-SAO-BORJA-25NOV26",
+    "armo": "Brian",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 1218,
+      "items": [
+       [
+        "188",
+        "DULCE DE LECHE LOS NIETITOS TRADICIONAL 400 GRAMOS",
+        240
+       ],
+       [
+        "75",
+        "LICOR BOTTEGA LIMONCELLO 500 ML",
+        216
+       ],
+       [
+        "1104",
+        "DULCE DE LECHE LOS NIETITOS CHOCOLATE 400 GRAMOS",
+        120
+       ],
+       [
+        "2224",
+        "DULCE DE LECHE LOS NIETITOS CON AVELLANAS 400 GRAMOS",
+        120
+       ],
+       [
+        "942",
+        "DULCE DE LECHE LOS NIETITOS CON COCO 400 GRAMOS",
+        120
+       ],
+       [
+        "2522",
+        "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO LIMON MARASCA 250 ML",
+        60
+       ],
+       [
+        "2518",
+        "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO ALBAHACA MARASCA 250 ML",
+        60
+       ],
+       [
+        "2519",
+        "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO AJO MARASCA 250 ML",
+        60
+       ],
+       [
+        "2520",
+        "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO CHILE MARASCA 250 ML",
+        60
+       ],
+       [
+        "2516",
+        "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO TRUFA BLANCA MARASCA 250 ML",
+        60
+       ],
+       [
+        "941",
+        "DULCE DE LECHE LOS NIETITOS TRADICIONAL 780 GRAMOS",
+        60
+       ],
+       [
+        "3174",
+        "CHAMPAGNE VEUVE CLICQUOT BRUT COFFRET ARROW SAO PAULO 750 ML",
+        24
+       ],
+       [
+        "622",
+        "CHAMPAGNE VEUVE CLICQUOT BRUT CON ESTUCHE 750 ML",
+        18
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
+ },
+ {
+  "id": "SAL-BRASIL-QUARAI-A2705-1-PL-0112-dc1b",
+  "titulo": "BRASIL QUARAI · A2705 · 1 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "01/12",
+  "creado": "2026-12-01T14:43-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "S00359-QUARAI",
+    "alias": [
+     "A2705",
+     "S00359-QUARAI"
+    ],
+    "nombre": "BRASIL FREE SHOP QUARAI · S00359-QUARAI",
+    "cliente": "BRASIL FREE SHOP QUARAI",
+    "entrega": "BRASIL FREE SHOP QUARAI",
+    "carpeta": "BRASIL-S00359-QUARAI-25NOV26",
+    "armo": "Gaston",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 456,
+      "items": [
+       [
+        "188",
+        "DULCE DE LECHE LOS NIETITOS TRADICIONAL 400 GRAMOS",
+        120
+       ],
+       [
+        "1104",
+        "DULCE DE LECHE LOS NIETITOS CHOCOLATE 400 GRAMOS",
+        60
+       ],
+       [
+        "2224",
+        "DULCE DE LECHE LOS NIETITOS CON AVELLANAS 400 GRAMOS",
+        60
+       ],
+       [
+        "942",
+        "DULCE DE LECHE LOS NIETITOS CON COCO 400 GRAMOS",
+        60
+       ],
+       [
+        "941",
+        "DULCE DE LECHE LOS NIETITOS TRADICIONAL 780 GRAMOS",
+        36
+       ],
+       [
+        "2522",
+        "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO LIMON MARASCA 250 ML",
+        24
+       ],
+       [
+        "2518",
+        "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO ALBAHACA MARASCA 250 ML",
+        24
+       ],
+       [
+        "2516",
+        "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO TRUFA BLANCA MARASCA 250 ML",
+        24
+       ],
+       [
+        "2519",
+        "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO AJO MARASCA 250 ML",
+        24
+       ],
+       [
+        "2520",
+        "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO CHILE MARASCA 250 ML",
+        24
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
+ },
+ {
+  "id": "SAL-BRASIL-ITAQUI-A2707-1-PL-0112-8e7d",
+  "titulo": "BRASIL ITAQUI · A2707 · 1 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "01/12",
+  "creado": "2026-12-01T14:43-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "S00359-ITAQUI",
+    "alias": [
+     "A2707",
+     "S00359-ITAQUI"
+    ],
+    "nombre": "BRASIL FREE SHOP ITAQUI · S00359-ITAQUI",
+    "cliente": "BRASIL FREE SHOP ITAQUI",
+    "entrega": "BRASIL FREE SHOP ITAQUI",
+    "carpeta": "BRASIL-S00359-ITAQUI-25NOV26",
+    "armo": "Sebastian",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 480,
+      "items": [
+       [
+        "188",
+        "DULCE DE LECHE LOS NIETITOS TRADICIONAL 400 GRAMOS",
+        120
+       ],
+       [
+        "942",
+        "DULCE DE LECHE LOS NIETITOS CON COCO 400 GRAMOS",
+        60
+       ],
+       [
+        "2224",
+        "DULCE DE LECHE LOS NIETITOS CON AVELLANAS 400 GRAMOS",
+        60
+       ],
+       [
+        "1104",
+        "DULCE DE LECHE LOS NIETITOS CHOCOLATE 400 GRAMOS",
+        60
+       ],
+       [
+        "941",
+        "DULCE DE LECHE LOS NIETITOS TRADICIONAL 780 GRAMOS",
+        48
+       ],
+       [
+        "2520",
+        "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO CHILE MARASCA 250 ML",
+        36
+       ],
+       [
+        "2522",
+        "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO LIMON MARASCA 250 ML",
+        36
+       ],
+       [
+        "2518",
+        "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO ALBAHACA MARASCA 250 ML",
+        24
+       ],
+       [
+        "2516",
+        "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO TRUFA BLANCA MARASCA 250 ML",
+        24
+       ],
+       [
+        "3174",
+        "CHAMPAGNE VEUVE CLICQUOT BRUT COFFRET ARROW SAO PAULO 750 ML",
+        6
+       ],
+       [
+        "622",
+        "CHAMPAGNE VEUVE CLICQUOT BRUT CON ESTUCHE 750 ML",
+        6
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
+ },
+ {
+  "id": "SAL-BRASIL-LIVRAMENTO-A2708--0112-df43",
+  "titulo": "BRASIL LIVRAMENTO · A2708 · 1 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "01/12",
+  "creado": "2026-12-01T14:43-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "S00359-LIVRAMENTO",
+    "alias": [
+     "A2708",
+     "S00359-LIVRAMENTO"
+    ],
+    "nombre": "BRASIL FREE SHOP LIVRAMENTO · S00359-LIVRAMENTO",
+    "cliente": "BRASIL FREE SHOP LIVRAMENTO",
+    "entrega": "BRASIL FREE SHOP LIVRAMENTO",
+    "carpeta": "BRASIL-S00359-LIVRAMENTO-25NOV26",
+    "armo": "Gaston",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 1175,
+      "items": [
+       [
+        "188",
+        "DULCE DE LECHE LOS NIETITOS TRADICIONAL 400 GRAMOS",
+        240
+       ],
+       [
+        "75",
+        "LICOR BOTTEGA LIMONCELLO 500 ML",
+        215
+       ],
+       [
+        "942",
+        "DULCE DE LECHE LOS NIETITOS CON COCO 400 GRAMOS",
+        120
+       ],
+       [
+        "2224",
+        "DULCE DE LECHE LOS NIETITOS CON AVELLANAS 400 GRAMOS",
+        120
+       ],
+       [
+        "1104",
+        "DULCE DE LECHE LOS NIETITOS CHOCOLATE 400 GRAMOS",
+        120
+       ],
+       [
+        "2516",
+        "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO TRUFA BLANCA MARASCA 250 ML",
+        60
+       ],
+       [
+        "2520",
+        "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO CHILE MARASCA 250 ML",
+        60
+       ],
+       [
+        "2522",
+        "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO LIMON MARASCA 250 ML",
+        60
+       ],
+       [
+        "2518",
+        "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO ALBAHACA MARASCA 250 ML",
+        60
+       ],
+       [
+        "941",
+        "DULCE DE LECHE LOS NIETITOS TRADICIONAL 780 GRAMOS",
+        48
+       ],
+       [
+        "3174",
+        "CHAMPAGNE VEUVE CLICQUOT BRUT COFFRET ARROW SAO PAULO 750 ML",
+        24
+       ],
+       [
+        "622",
+        "CHAMPAGNE VEUVE CLICQUOT BRUT CON ESTUCHE 750 ML",
+        24
+       ],
+       [
+        "2519",
+        "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO AJO MARASCA 250 ML",
+        24
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
+ },
+ {
+  "id": "SAL-VESPA-BERTONE-Y-AGUINSKY-0112-e4d6",
+  "titulo": "VESPA BERTONE Y AGUINSKY FERNANDEZ / LE CARROUSSEL · A5543 · A5588 · A5573 · 1 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "01/12",
+  "creado": "2026-12-01T14:43-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5543-A5588-A5573",
+    "alias": [
+     "A5543",
+     "A5543-A5588-A5573",
+     "A5573",
+     "A5588"
+    ],
+    "nombre": "LE CARROUSSEL FREE SHOP · A5543 · A5588 · A5573",
+    "cliente": "VESPA BERTONE Y AGUINSKY FERNANDEZ",
+    "entrega": "LE CARROUSSEL FREE SHOP",
+    "carpeta": "VESPA-A5543-A5588-A5573-26NOV26",
+    "armo": "Denis Pecora",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 112,
+      "items": [
+       [
+        "2833",
+        "VINO VEGA SICILIA UNICO 2016 750 ML",
+        60
+       ],
+       [
+        "2976",
+        "VINO ALION 2022 1500 ML",
+        30
+       ],
+       [
+        "3171",
+        "VINO VEGA SICILIA UNICO 2014 1500 ML",
+        14
+       ],
+       [
+        "684",
+        "VINO CASANOVA DI NERI BRUNELLO DI MONTALCINO 2019 1500 ML",
+        5
+       ],
+       [
+        "2335",
+        "VINO CASANOVA DI NERI BRUNELLO DI MONTALCINO 2020 1500 ML",
+        3
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
+ },
+ {
+  "id": "SAL-MARIO-H-VIDALES-A5579-A5-0112-9129",
+  "titulo": "MARIO H VIDALES · A5579 · A5553 · 1 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "01/12",
+  "creado": "2026-12-01T14:43-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5579",
+    "alias": [
+     "A5553",
+     "A5579"
+    ],
+    "nombre": "MARIO FREE SHOP · A5579 · A5553",
+    "cliente": "MARIO H VIDALES Y CIA SC",
+    "entrega": "MARIO FREE SHOP",
+    "carpeta": "MARIO-A5579-A5553-26NOV26",
+    "armo": "Brian",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 462,
+      "items": [
+       [
+        "3472",
+        "VINO BELLE GLOS LAS ALTURAS PINOT NOIR 2024 750 ML",
+        120
+       ],
+       [
+        "3480",
+        "VINO BELLE GLOS DAIRYMAN PINOT NOIR 2024 750 ML ",
+        120
+       ],
+       [
+        "2783",
+        "CHAMPAGNE DOM PERIGNON BLANC 2015 LUMINOSA 750 ML",
+        114
+       ],
+       [
+        "3173",
+        "CHAMPAGNE DOM PERIGNON BLANC 2017 CON ESTUCHE 750 ML",
+        72
+       ],
+       [
+        "3474",
+        "VINO SILVER OAK ALEXANDER VALLEY CABERNET SAUVIGNON 2021 750 ML ",
+        30
+       ],
+       [
+        "3475",
+        "VINO SILVER OAK NAPA VALLEY CABERNET SAUVIGNON 2021 750 ML ",
+        6
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
+ },
+ {
+  "id": "SAL-VESPA-BERTONE-Y-AGUINSKY-0112-c151",
+  "titulo": "VESPA BERTONE Y AGUINSKY FERNANDEZ / LE CARROUSSEL · A5597 · 1 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "01/12",
+  "creado": "2026-12-01T14:43-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5597",
+    "alias": [
+     "A5597"
+    ],
+    "nombre": "LE CARROUSSEL FREE SHOP · A5597",
+    "cliente": "VESPA BERTONE Y AGUINSKY FERNANDEZ",
+    "entrega": "LE CARROUSSEL FREE SHOP",
+    "carpeta": "VESPA-A5597-27NOV26",
+    "armo": "Denis Pecora",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 156,
+      "items": [
+       [
+        "2553",
+        "VINO VIÑA GRAVONIA CRIANZA  BLANCO 2017 750 ML",
+        132
+       ],
+       [
+        "3022",
+        "VINO SOLDERA CASE BASSE 2021 750 ML",
+        24
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
+ },
+ {
+  "id": "SAL-LUMIEN-YURYS-A5601-6-PLT-0112-f8ab",
+  "titulo": "LUMIEN / YURYS · A5601 · 6 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "01/12",
+  "creado": "2026-12-01T14:43-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5600",
+    "alias": [
+     "A5600",
+     "A5601"
+    ],
+    "nombre": "YURYS FREE SHOP · A5601",
+    "cliente": "LUMIEN LTDA",
+    "entrega": "YURYS FREE SHOP",
+    "carpeta": "LUMIEN-A5601-30NOV26",
+    "armo": "Sebastian",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 288,
+      "items": [
+       [
+        "2772",
+        "VINO PRINCIPAL GRANDE RESERVA TINTO 2013 750ML",
+        120
+       ],
+       [
+        "645",
+        "VINO MATEUS ORIGINAL ROSE 750 ML",
+        60
+       ],
+       [
+        "1742",
+        "GIN PUERTO DE INDIAS LEMONBERRY 700 ML + COPA",
+        36
+       ],
+       [
+        "406",
+        "GIN PUERTO DE INDIAS PEACH & ORANGE 700 ML + COPA",
+        36
+       ],
+       [
+        "333",
+        "GIN PUERTO DE INDIAS STRAWBERRY 700 ML + COPA",
+        36
+       ]
+      ]
+     },
+     {
+      "p": "P2",
+      "bot": 516,
+      "items": [
+       [
+        "14",
+        "CHAMPAGNE MOET CHANDON ICE IMPERIAL 750 ML",
+        120
+       ],
+       [
+        "332",
+        "GIN PUERTO DE INDIAS CLASSIC 700 ML + COPA",
+        60
+       ],
+       [
+        "2936",
+        "VINO ESPUMOSO DECOY SPARKLING BRUT CUVEE 750 ML",
+        60
+       ],
+       [
+        "1442",
+        "PONCHE KUBA 700 ML",
+        60
+       ],
+       [
+        "22",
+        "CHAMPAGNE MOET CHANDON ICE IMPERIAL ROSE 750 ML",
+        60
+       ],
+       [
+        "2525",
+        "ACEITE DE OLIVA EXTRA VIRGEN AIRES DE JAEN OLEO MARTOS 500 ML",
+        60
+       ],
+       [
+        "2590",
+        "CHAMPAGNE POMMERY ROSE CON ESTUCHE 750 ML",
+        42
+       ],
+       [
+        "2527",
+        "ACEITE DE OLIVA E.V. AIRES DE JAEN OLEO MARTOS LATA 5000 ML",
+        12
+       ],
+       [
+        "725",
+        "CHAMPAGNE POMMERY BLUE SKY CON ESTUCHE 750 ML",
+        12
+       ],
+       [
+        "2591",
+        "CHAMPAGNE POMMERY APANAGE BLANC DE BLANC 1874 CON ESTUCHE 750 ML",
+        12
+       ],
+       [
+        "2811",
+        "CHAMPAGNE POL ROGER BRUT VINTAGE CON ESTUCHE 2018 750 ML",
+        12
+       ],
+       [
+        "2574",
+        "CHAMPAGNE POL ROGER ROSE CON ESTUCHE 2019 750 ML",
+        6
+       ]
+      ]
+     },
+     {
+      "p": "P3",
+      "bot": 516,
+      "items": [
+       [
+        "2897",
+        "VINO ANTINORI PIAN DELLE VIGNE BRUNELLO DI MONTALCINO 2021 750 ML",
+        240
+       ],
+       [
+        "3180",
+        "VINO ANTINORI CHIANTI CLASSICO VILLA ANTINORI RISERVA 2023 750 ML",
+        240
+       ],
+       [
+        "2192",
+        "VINO JOSEPH DROUHIN BOURGOGNE BLANC 2022 750 ML",
+        36
+       ]
+      ]
+     },
+     {
+      "p": "P4",
+      "bot": 429,
+      "items": [
+       [
+        "2895",
+        "VINO ANTINORI GUADO AL TASSO 2023 750 ML",
+        117
+       ],
+       [
+        "3469",
+        "VINO DUCKHORN NAPA VALLEY CABERNET SAUVIGNON 2023 750 ML",
+        60
+       ],
+       [
+        "3470",
+        "VINO DUCKHORN NAPA VALLEY MERLOT 2022 750 ML",
+        60
+       ],
+       [
+        "2354",
+        "VINO GARCES SILVA AMAYNA SAUVIGNON BLANC 2025 750 ML",
+        60
+       ],
+       [
+        "3164",
+        "VINO MATEUS DRY ROSE 750 ML",
+        36
+       ],
+       [
+        "1991",
+        "VINO VIÑA BOSCONIA RESERVA TINTO 2014 750 ML",
+        36
+       ],
+       [
+        "2570",
+        "VINO OPUS ONE 2012 750 ML",
+        30
+       ],
+       [
+        "2446",
+        "VINO VALDUERO RESERVA 6 AÑOS 2016 750 ML",
+        12
+       ],
+       [
+        "1694",
+        "VINO MARQUES DE MURRIETA TINTO CON ESTUCHE 2020 1500 ML",
+        12
+       ],
+       [
+        "2703",
+        "VINO EL PRINCIPAL 2022 1500 ML",
+        6
+       ]
+      ]
+     },
+     {
+      "p": "P5",
+      "bot": 480,
+      "items": [
+       [
+        "2849",
+        "VINO OPUS ONE 2022 750 ML",
+        480
+       ]
+      ]
+     },
+     {
+      "p": "P6",
+      "bot": 684,
+      "items": [
+       [
+        "2974",
+        "VINO MARQUES DE MURRIETA TINTO 2022 750 ML",
+        240
+       ],
+       [
+        "2355",
+        "VINO GARCES SILVA AMAYNA PINOT NOIR 2023 750 ML",
+        150
+       ],
+       [
+        "1245",
+        "VINO CHATEAU MONTELENA NAPA VALLEY CHARDONNAY 2022 750 ML",
+        120
+       ],
+       [
+        "3279",
+        "VINO CASANOVA DI NERI BRUNELLO DI MONTALCINO 2020 750 ML",
+        48
+       ],
+       [
+        "2334",
+        "VINO CASANOVA DI NERI ROSSO DI MONTALCINO 2023 750 ML",
+        36
+       ],
+       [
+        "2736",
+        "VINO JOSEPH DROUHIN BOURGOGNE ROUGE 2023 750 ML",
+        36
+       ],
+       [
+        "1394",
+        "VINO OPORTO TAYLOR`S 10 YEAR OLD TAWNY 750 ML",
+        24
+       ],
+       [
+        "2577",
+        "VINO CASA FERREIRINHA VINHA GRANDE BLANCO 2024 750 ML",
+        18
+       ],
+       [
+        "2850",
+        "VINO OPUS ONE 2022 1500 ML",
+        12
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
+ },
+ {
+  "id": "SAL-LUMIEN-YURYS-A5602-1-PLT-0112-0026",
+  "titulo": "LUMIEN / YURYS · A5602 · 1 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "01/12",
+  "creado": "2026-12-01T14:43-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5602",
+    "alias": [
+     "A5602"
+    ],
+    "nombre": "YURYS FREE SHOP · A5602",
+    "cliente": "LUMIEN LTDA",
+    "entrega": "YURYS FREE SHOP",
+    "carpeta": "LUMIEN-A5602-30NOV26",
+    "armo": "Natalia",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 60,
+      "items": [
+       [
+        "1427",
+        "WHISKY PORT CHARLOTTE 10 YO 700 ML",
+        12
+       ],
+       [
+        "40",
+        "WHISKY GLENMORANGIE QUINTA RUBAN 14 AÑOS 700 ML",
+        12
+       ],
+       [
+        "38",
+        "WHISKY GLENMORANGIE NECTAR D'OR 16 AÑOS 700 ML",
+        12
+       ],
+       [
+        "2420",
+        "WHISKY OCTOMORE 16.1 5 AÑOS 700 ML",
+        6
+       ],
+       [
+        "2422",
+        "WHISKY OCTOMORE 16.3 5 AÑOS 700 ML",
+        6
+       ],
+       [
+        "2421",
+        "WHISKY OCTOMORE 16.2 5 AÑOS 700 ML",
+        6
+       ],
+       [
+        "2963",
+        "WHISKY OCTOMORE 15 10 AÑOS 700 ML",
+        6
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
  }
 ]
