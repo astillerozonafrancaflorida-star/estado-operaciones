@@ -4361,5 +4361,14 @@
   "lineas": 21,
   "botellas": 2071,
   "creado": "2026-11-24T20:40:47.161321+00:00"
+ },
+ {
+  "id": "A5604-BHTpwtWx",
+  "titulo": "Factura A5604",
+  "cliente": "CASA AMERICA S.A.",
+  "entrega": "SHOPPING CHINA RIVERA",
+  "lineas": 1,
+  "botellas": 180,
+  "creado": "2026-12-01T19:51:52.649270+00:00"
  }
 ]
