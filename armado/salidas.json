@@ -1674,5 +1674,280 @@
     "sueltos": 0
    }
   ]
+ },
+ {
+  "id": "SAL-PROMEDICO-BARAO-A5591-A5-0112-689b",
+  "titulo": "PROMEDICO / BARAO · A5591 · A5575 · A5566 · A5594 · A5596 · 7 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "01/12",
+  "creado": "2026-12-01T15:01-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5566",
+    "alias": [
+     "A5566",
+     "A5575",
+     "A5591",
+     "A5594",
+     "A5596"
+    ],
+    "nombre": "BARAO FREE SHOP · A5591 · A5575 · A5566 · A5594 · A5596",
+    "cliente": "PROMEDICO S.A.",
+    "entrega": "BARAO FREE SHOP",
+    "carpeta": "PROMEDICO-A5591-A5575-A5566-A5594-A5596-27NOV26",
+    "armo": "Denis Pecora",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 600,
+      "items": [
+       [
+        "1273",
+        "VINO PAUL HOBBS CROSSBARN NAPA VALLEY CABERNET SAUVIGNON 2021 750 ML",
+        120
+       ],
+       [
+        "3472",
+        "VINO BELLE GLOS LAS ALTURAS PINOT NOIR 2024 750 ML",
+        60
+       ],
+       [
+        "2097",
+        "VINO BELLE GLOS CLARK & TELEPHONE PINOT NOIR  2024 750 ML",
+        60
+       ],
+       [
+        "3480",
+        "VINO BELLE GLOS DAIRYMAN PINOT NOIR 2024 750 ML ",
+        60
+       ],
+       [
+        "2931",
+        "VINO CHATEAU MONTELENA NAPA VALLEY CHARDONNAY 2023 750 ML",
+        60
+       ],
+       [
+        "1245",
+        "VINO CHATEAU MONTELENA NAPA VALLEY CHARDONNAY 2022 750 ML",
+        60
+       ],
+       [
+        "2870",
+        "VINO VIÑA CUBILLO CRIANZA TINTO 2018 750 ML",
+        60
+       ],
+       [
+        "1991",
+        "VINO VIÑA BOSCONIA RESERVA TINTO 2014 750 ML",
+        60
+       ],
+       [
+        "2755",
+        "VINO LA VITE LUCENTE 2023 750 ML",
+        60
+       ]
+      ]
+     },
+     {
+      "p": "P2",
+      "bot": 720,
+      "items": [
+       [
+        "3350",
+        "VINO LOUIS JADOT CHABLIS 2025 750 ML",
+        720
+       ]
+      ]
+     },
+     {
+      "p": "P3",
+      "bot": 786,
+      "items": [
+       [
+        "3350",
+        "VINO LOUIS JADOT CHABLIS 2025 750 ML",
+        480
+       ],
+       [
+        "2547",
+        "VINO ANTINORI VILLA ANTINORI ROSSO 2023 750 ML",
+        162
+       ],
+       [
+        "2726",
+        "VINO PAPALE ORO PRIMITIVO MANDURIA DOP 2021 750 ML",
+        90
+       ],
+       [
+        "2932",
+        "VINO CHATEAU MONTELENA NAPA VALLEY CABERNET SAUVIGNON 2022 750 ML",
+        54
+       ]
+      ]
+     },
+     {
+      "p": "P4",
+      "bot": 606,
+      "items": [
+       [
+        "2895",
+        "VINO ANTINORI GUADO AL TASSO 2023 750 ML",
+        96
+       ],
+       [
+        "3474",
+        "VINO SILVER OAK ALEXANDER VALLEY CABERNET SAUVIGNON 2021 750 ML ",
+        90
+       ],
+       [
+        "3478",
+        "VINO PAUL HOBBS CROSSBARN SONOMA COAST CHARDONNAY 2024 750 ML ",
+        84
+       ],
+       [
+        "3531",
+        "VINO PRIMITIVO DEL SALENTO IGP 12 E MEZZO 2024 750 ML",
+        60
+       ],
+       [
+        "3479",
+        "VINO PAUL HOBBS RUSSIAN RIVER VALLEY  SONOMA COUNTY PINOT NOIR  2023 750 ML ",
+        60
+       ],
+       [
+        "2768",
+        "VINO QUILT CABERNET SAUVIGNON 2023 750 ML",
+        48
+       ],
+       [
+        "3378",
+        "VINO ANTINORI VILLA ANTINORI ROSSO 2024 750 ML",
+        48
+       ],
+       [
+        "3475",
+        "VINO SILVER OAK NAPA VALLEY CABERNET SAUVIGNON 2021 750 ML ",
+        42
+       ],
+       [
+        "2091",
+        "VINO HILLICK & HOBBS ESTATE DRY RIESLING SENECA LAKES 2021 750 ML",
+        42
+       ],
+       [
+        "3477",
+        "VINO PAUL HOBBS COOMBSVILLE NAPA VALLEY CABERNET SAUVIGNON 2022 750 ML ",
+        24
+       ],
+       [
+        "1247",
+        "VINO CHATEAU MONTELENA ESTATE CABERNET SAUVIGNON 2019 750 ML",
+        12
+       ]
+      ]
+     },
+     {
+      "p": "P5",
+      "bot": 708,
+      "items": [
+       [
+        "327",
+        "ESPUMANTE BOTTEGA 0 WHITE  750 ML",
+        120
+       ],
+       [
+        "219",
+        "ESPUMANTE BOTTEGA 0 ROSE  750 ML",
+        120
+       ],
+       [
+        "32",
+        "LICOR BOTTEGA RASPBERRY 500 ML",
+        120
+       ],
+       [
+        "3417",
+        "VINO ROQUETTE & CAZES DOURO 2022 750 ML",
+        120
+       ],
+       [
+        "1030",
+        "LICOR BOTTEGA FIOR DI LATTE 500 ML",
+        60
+       ],
+       [
+        "34",
+        "LICOR BOTTEGA CARAMEL 500 ML",
+        60
+       ],
+       [
+        "1018",
+        "LICOR BOTTEGA NERO 500 ML",
+        30
+       ],
+       [
+        "579",
+        "LICOR BOTTEGA POMEGRANATE 500 ML",
+        30
+       ],
+       [
+        "90",
+        "LICOR BOTTEGA MELONCINO 500 ML",
+        30
+       ],
+       [
+        "91",
+        "LICOR BOTTEGA BOCCA DI ROSA ROSOLIO 500 ML",
+        18
+       ]
+      ]
+     },
+     {
+      "p": "P6",
+      "bot": 390,
+      "items": [
+       [
+        "2",
+        "MOSCATO BOTTEGA PETALO AMORE 750 ML",
+        300
+       ],
+       [
+        "96",
+        "LICOR BOTTEGA CREMA DE LIMONCINO 500 ML",
+        60
+       ],
+       [
+        "2361",
+        "LICOR BOTTEGA CREMA DI MELONCINO 500 ML",
+        30
+       ]
+      ]
+     },
+     {
+      "p": "P7",
+      "bot": 342,
+      "items": [
+       [
+        "428",
+        "ESPUMANTE ANDRE DELORME TERROIRS MINERAUX BRUT CREMANT DE BOURGOGNE 750 ML",
+        252
+       ],
+       [
+        "1533",
+        "LICOR BOTTEGA LIMONCINO 0.0 500 ML",
+        60
+       ],
+       [
+        "595",
+        "LICOR BOTTEGA NEGRONI  700 ML",
+        30
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
  }
 ]
