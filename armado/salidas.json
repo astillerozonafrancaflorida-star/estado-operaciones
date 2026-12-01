@@ -1254,7 +1254,7 @@
   "nota": "Automática al terminar el armado",
   "fecha": "01/12",
   "creado": "2026-12-01T14:43-03:00",
-  "estado": "abierta",
+  "estado": "cerrada",
   "grupos": [
    {
     "clave": "A5579",
@@ -1307,7 +1307,28 @@
     ],
     "sueltos": 0
    }
-  ]
+  ],
+  "cerrada": "2026-12-01T18:37:56.552Z",
+  "resultado": {
+   "matricula": "OTP4006",
+   "chofer": "De Maria",
+   "op": "Natalia",
+   "ok": 1,
+   "total": 1,
+   "faltan": [],
+   "motivo": "",
+   "fotos": [
+    "camion_1.jpg"
+   ],
+   "m": {
+    "A5579|P1": {
+     "on": true,
+     "at": 1796149717393,
+     "op": "Natalia",
+     "via": "qr"
+    }
+   }
+  }
  },
  {
   "id": "SAL-VESPA-BERTONE-Y-AGUINSKY-0112-c151",
