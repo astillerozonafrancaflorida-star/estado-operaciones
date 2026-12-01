@@ -35,7 +35,12 @@ async function listo(){try{const pj=await (await fetch('pedidos.json',{cache:'no
 async function tick(){
   if(LISTO)return;
   try{const r=await fetch(API+'/progreso/'+encodeURIComponent(id),{cache:'no-store'});const d=await r.json();
-    if(!d){document.getElementById('s').textContent='Todavía no hay avance de este pedido (el celular tiene que tener el PIN puesto).';return}
+    if(!d){try{const pl=await (await fetch('plan/'+encodeURIComponent(id)+'.json',{cache:'no-store'})).json();const L=pl.lineas||[];
+      let pj=[];try{pj=await (await fetch('pedidos.json',{cache:'no-store'})).json()}catch(e){}const e=pj.find(x=>x.id===id)||{};
+      document.getElementById('t').textContent=e.titulo||id;document.getElementById('s').innerHTML=`${esc(pl.cliente)}${pl.entrega&&pl.entrega!==pl.cliente?' · '+esc(pl.entrega):''} · <b>todavía no lo tomó nadie</b>`;
+      const tq=L.reduce((a,l)=>a+l[2],0);
+      document.getElementById('m').innerHTML=`<section class="card prog"><div><div class="n">${L.length}</div><div class="l">productos</div></div><div><div class="n">${fmt(tq)}</div><div class="l">botellas</div></div><div></div></section><section class="card"><b>📋 Qué pide</b><table><thead><tr><th>Producto</th><th>Ubic.</th><th class="r">Pide</th><th class="r">Cajas</th></tr></thead><tbody>`+L.map(l=>{const u=l[4]||1,c=Math.floor(l[2]/u),r=l[2]%u;return `<tr class="pen"><td><b>${esc(l[0])}</b> ${esc(l[1])}</td><td><span class="loc">${esc(l[3])}</span></td><td class="r">${fmt(l[2])}</td><td class="r">${u>1?(c?c+' x '+u:'')+(r?(c?' + ':'')+r+' sueltas':''):'—'}</td></tr>`}).join('')+`</tbody></table></section>`}
+      catch(e){document.getElementById('s').textContent='Todavía no hay avance de este pedido (el celular tiene que tener el PIN puesto).'}return}
     const L=d.lineas||[],cnt={ok:0,par:0,exc:0,pen:0};L.forEach(l=>cnt[l.st]++);const tot=L.reduce((a,l)=>a+l.q,0),ctl=L.reduce((a,l)=>a+l.s,0);
     const ago=Math.round((Date.now()-d.recibido)/60000);
     document.getElementById('t').textContent=d.titulo||id;
