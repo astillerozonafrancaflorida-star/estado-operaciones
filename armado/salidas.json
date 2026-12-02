@@ -1970,5 +1970,40 @@
     "sueltos": 0
    }
   ]
+ },
+ {
+  "id": "SAL-CASA-AMERICA-SHOPPING-CH-0212-cd58",
+  "titulo": "CASA AMERICA / SHOPPING CHINA RIVERA · A5604 · 1 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "02/12",
+  "creado": "2026-12-02T11:12-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5604",
+    "alias": [
+     "A5604"
+    ],
+    "nombre": "SHOPPING CHINA RIVERA · A5604",
+    "cliente": "CASA AMERICA S.A.",
+    "entrega": "SHOPPING CHINA RIVERA",
+    "carpeta": "CASA-A5604-02DIC26",
+    "armo": "Gaston",
+    "pallets": [
+     {
+      "p": "P3",
+      "bot": 180,
+      "items": [
+       [
+        "966",
+        "LICOR COINTREAU 700 ML",
+        180
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
  }
 ]
