@@ -94,7 +94,7 @@ function push(){if(!esMio()&&!CER)return;clearTimeout(_pv);_pv=setTimeout(async(
   if(!getPin()){if(!_pinAsk){_pinAsk=true;await pedirPin();_pinAsk=false}else return}
   try{const r=await getJ('/progreso/'+encodeURIComponent(SAL.id));if(r){M=mergeM(M,r.m);if(r.cerrada&&!CER)CER=r.cerrada}
     await api('/progreso/'+encodeURIComponent(SAL.id),{estado:estadoVivo()});guardar();syncTxt='☁️ Sincronizado '+new Date().toTimeString().slice(0,5);render(true)}
-  catch(e){syncTxt=e.message==='PIN'?'⚠️ PIN incorrecto':'⏳ Sin conexión: queda guardado en el celular y se sube solo';if(e.message==='PIN')toast('PIN incorrecto: volvé a ponerlo',4000);render(true)}},700)}
+  catch(e){syncTxt=e.message==='PIN'?'⚠️ PIN incorrecto':/limit/i.test(e.message)?'⏳ Servidor sin cupo hasta las 21:00: queda guardado en el celular. Se puede cargar y cerrar igual':'⏳ Sin conexión: queda guardado en el celular y se sube solo';if(e.message==='PIN')toast('PIN incorrecto: volvé a ponerlo',4000);render(true)}},700)}
 async function verTomado(){try{const r=await getJ('/tablero?ids='+encodeURIComponent(SAL.id));const lt=lsGet(KEY+'_ltom');const t=(r[SAL.id]||{}).tomado||(lt?{quien:lt,at:0,local:1}:null);const era=esMio();TOM=t;if(era&&!esMio()){toast('Otro celular tomó esta salida: quedaste solo mirando',5000);if(scanOn)stopScan()}}catch(e){}}
 async function tomar(forzar){if(!OP){toast('Poné tu nombre arriba');$('op').focus();return}if(!getPin())await pedirPin();
   try{await api('/tomar/'+encodeURIComponent(SAL.id),{quien:yo(),forzar:!!forzar});await verTomado();render(true);toast('Listo, la salida es tuya')}
