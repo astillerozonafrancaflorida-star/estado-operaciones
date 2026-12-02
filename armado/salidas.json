@@ -231,7 +231,7 @@
   "nota": "Automática al terminar el armado · Unida con A5604 (Mario 02/12)",
   "fecha": "01/12",
   "creado": "2026-12-01T14:43-03:00",
-  "estado": "abierta",
+  "estado": "cerrada",
   "grupos": [
    {
     "clave": "A5538",
@@ -374,7 +374,40 @@
     ],
     "sueltos": 0
    }
-  ]
+  ],
+  "cerrada": "2026-12-02T14:36:35.904Z",
+  "resultado": {
+   "matricula": "FTP3338",
+   "chofer": "Chelo",
+   "op": "Natalia",
+   "ok": 3,
+   "total": 3,
+   "faltan": [],
+   "motivo": "",
+   "fotos": [
+    "camion_1.jpg"
+   ],
+   "m": {
+    "A5538|P1": {
+     "on": true,
+     "at": 1796221686525,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5538|P2": {
+     "on": true,
+     "at": 1796221753952,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5604|P3": {
+     "on": true,
+     "at": 1796222050642,
+     "op": "Natalia",
+     "via": "foto"
+    }
+   }
+  }
  },
  {
   "id": "SAL-FM-RADIO-INTEGRACION-101-0112-0145",
