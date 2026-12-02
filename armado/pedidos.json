@@ -4554,5 +4554,14 @@
    "activo_txt": "1 h 34 min"
   },
   "reabierto": "2026-12-02T17:45:57.505Z"
+ },
+ {
+  "id": "A5606-AiboDZVt",
+  "titulo": "Factura A5606",
+  "cliente": "MARIO H VIDALES Y CIA SC",
+  "entrega": "MARIO FREE SHOP",
+  "lineas": 1,
+  "botellas": 600,
+  "creado": "2026-12-02T18:49:07.313333+00:00"
  }
 ]
