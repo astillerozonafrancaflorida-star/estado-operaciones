@@ -55,7 +55,7 @@ async function enviar(){let pin=ls('arm_pin');if(!pin){pin=(prompt('PIN del dep�
 async function seguir(tid){const t0=Date.now();const paso=async()=>{try{const r=await (await fetch(API+'/impresion/'+tid,{cache:'no-store'})).json(),t=r.trabajo||{},nx=r.nexo;
   if(t.estado==='impresa'){$('est').textContent='✅ Impresa '+new Date(t.fin).toTimeString().slice(0,5);return}
   if(t.estado==='error'){$('est').textContent='⚠️ La impresora dio error: '+(t.err||'');return}
-  const off=!nx||Date.now()-nx.visto>120000;$('est').textContent=off?'⏳ En cola · la PC de impresión no está conectada ahora; se imprime cuando vuelva':'⏳ En cola · imprimiendo en el depósito…';
+  const off=!nx||Date.now()-nx.visto>45*60000;$('est').textContent=off?'⏳ En cola · la PC de impresión no está conectada ahora; se imprime cuando vuelva':'⏳ En cola · imprimiendo en el depósito…';
   if(Date.now()-t0<600000)setTimeout(paso,4000)}catch(e){setTimeout(paso,6000)}};paso()}
 $('env').onclick=enviar;
 </script></body></html>
