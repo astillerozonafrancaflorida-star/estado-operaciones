@@ -4406,7 +4406,7 @@
   "lineas": 21,
   "botellas": 2071,
   "creado": "2026-11-24T20:40:47.161321+00:00",
-  "listo": {
+  "listo_anterior": {
    "carpeta": "LETRA-S00364-25NOV26",
    "armo": "Natalia",
    "fecha": "2026-12-02T17:45:57.505Z",
@@ -4552,6 +4552,7 @@
    "inicio_txt": "18/11 12:27",
    "fin_txt": "02/12 14:39",
    "activo_txt": "1 h 34 min"
-  }
+  },
+  "reabierto": "2026-12-02T17:45:57.505Z"
  }
 ]
