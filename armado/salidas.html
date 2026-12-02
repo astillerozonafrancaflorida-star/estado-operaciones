@@ -95,10 +95,10 @@ function push(){if(!esMio()&&!CER)return;clearTimeout(_pv);_pv=setTimeout(async(
   try{const r=await getJ('/progreso/'+encodeURIComponent(SAL.id));if(r){M=mergeM(M,r.m);if(r.cerrada&&!CER)CER=r.cerrada}
     await api('/progreso/'+encodeURIComponent(SAL.id),{estado:estadoVivo()});guardar();syncTxt='☁️ Sincronizado '+new Date().toTimeString().slice(0,5);render(true)}
   catch(e){syncTxt=e.message==='PIN'?'⚠️ PIN incorrecto':'⏳ Sin conexión: queda guardado en el celular y se sube solo';if(e.message==='PIN')toast('PIN incorrecto: volvé a ponerlo',4000);render(true)}},700)}
-async function verTomado(){try{const r=await getJ('/tablero?ids='+encodeURIComponent(SAL.id));const t=(r[SAL.id]||{}).tomado||null;const era=esMio();TOM=t;if(era&&!esMio()){toast('Otro celular tomó esta salida: quedaste solo mirando',5000);if(scanOn)stopScan()}}catch(e){}}
+async function verTomado(){try{const r=await getJ('/tablero?ids='+encodeURIComponent(SAL.id));const lt=lsGet(KEY+'_ltom');const t=(r[SAL.id]||{}).tomado||(lt?{quien:lt,at:0,local:1}:null);const era=esMio();TOM=t;if(era&&!esMio()){toast('Otro celular tomó esta salida: quedaste solo mirando',5000);if(scanOn)stopScan()}}catch(e){}}
 async function tomar(forzar){if(!OP){toast('Poné tu nombre arriba');$('op').focus();return}if(!getPin())await pedirPin();
   try{await api('/tomar/'+encodeURIComponent(SAL.id),{quien:yo(),forzar:!!forzar});await verTomado();render(true);toast('Listo, la salida es tuya')}
-  catch(e){if(e.message==='tomado'){await verTomado();render(true);toast('La tomó '+nomT(TOM&&TOM.quien),4000)}else toast(e.message==='PIN'?'PIN incorrecto':'No se pudo: '+e.message,4000)}}
+  catch(e){if(e.message==='tomado'){await verTomado();render(true);toast('La tomó '+nomT(TOM&&TOM.quien),4000)}else if(/limit|HTTP 5/i.test(e.message)){lsSet(KEY+'_ltom',yo());TOM={quien:yo(),at:Date.now(),local:1};render(true);toast('Servidor sin cupo: la tomaste en este celular. Podés cargar y cerrar normal.',5000)}else toast(e.message==='PIN'?'PIN incorrecto':'No se pudo: '+e.message,4000)}}
 async function traer(){if(!SAL)return;if(!CER)await verTomado();try{const r=await getJ('/progreso/'+encodeURIComponent(SAL.id));if(!r)return;const antes=JSON.stringify(M);M=mergeM(M,r.m);if(r.cerrada&&!CER)CER=r.cerrada;
   const pend=Object.entries(M).some(([k,v])=>!r.m||!r.m[k]||(r.m[k].at||0)<(v.at||0));guardar();if(pend)push();if(JSON.stringify(M)!==antes&&!scanOn)render(true)}catch(e){}}
 
