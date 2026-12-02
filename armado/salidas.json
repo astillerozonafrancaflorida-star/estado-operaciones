@@ -227,8 +227,8 @@
  },
  {
   "id": "SAL-CASA-AMERICA-SHOPPING-CH-0112-d422",
-  "titulo": "CASA AMERICA / SHOPPING CHINA RIVERA · A5538 · 2 PLT",
-  "nota": "Automática al terminar el armado",
+  "titulo": "CASA AMERICA / SHOPPING CHINA RIVERA · A5538 · A5604 · 3 PLT",
+  "nota": "Automática al terminar el armado · Unida con A5604 (Mario 02/12)",
   "fecha": "01/12",
   "creado": "2026-12-01T14:43-03:00",
   "estado": "abierta",
@@ -343,6 +343,31 @@
         "43",
         "LICOR BOTTEGA ESPRESSO 500 ML",
         12
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   },
+   {
+    "clave": "A5604",
+    "alias": [
+     "A5604"
+    ],
+    "nombre": "SHOPPING CHINA RIVERA · A5604",
+    "cliente": "CASA AMERICA S.A.",
+    "entrega": "SHOPPING CHINA RIVERA",
+    "carpeta": "CASA-A5604-02DIC26",
+    "armo": "Gaston",
+    "pallets": [
+     {
+      "p": "P3",
+      "bot": 180,
+      "items": [
+       [
+        "966",
+        "LICOR COINTREAU 700 ML",
+        180
        ]
       ]
      }
@@ -1963,41 +1988,6 @@
         "595",
         "LICOR BOTTEGA NEGRONI  700 ML",
         30
-       ]
-      ]
-     }
-    ],
-    "sueltos": 0
-   }
-  ]
- },
- {
-  "id": "SAL-CASA-AMERICA-SHOPPING-CH-0212-cd58",
-  "titulo": "CASA AMERICA / SHOPPING CHINA RIVERA · A5604 · 1 PLT",
-  "nota": "Automática al terminar el armado",
-  "fecha": "02/12",
-  "creado": "2026-12-02T11:12-03:00",
-  "estado": "abierta",
-  "grupos": [
-   {
-    "clave": "A5604",
-    "alias": [
-     "A5604"
-    ],
-    "nombre": "SHOPPING CHINA RIVERA · A5604",
-    "cliente": "CASA AMERICA S.A.",
-    "entrega": "SHOPPING CHINA RIVERA",
-    "carpeta": "CASA-A5604-02DIC26",
-    "armo": "Gaston",
-    "pallets": [
-     {
-      "p": "P3",
-      "bot": 180,
-      "items": [
-       [
-        "966",
-        "LICOR COINTREAU 700 ML",
-        180
        ]
       ]
      }
