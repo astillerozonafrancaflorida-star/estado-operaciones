@@ -1254,7 +1254,7 @@
   "nota": "Automática al terminar el armado",
   "fecha": "01/12",
   "creado": "2026-12-01T14:43-03:00",
-  "estado": "abierta",
+  "estado": "cerrada",
   "grupos": [
    {
     "clave": "A5543-A5588-A5573",
@@ -1304,7 +1304,28 @@
     ],
     "sueltos": 0
    }
-  ]
+  ],
+  "cerrada": "2026-12-02T19:38:44.900Z",
+  "resultado": {
+   "matricula": "HTP2400",
+   "chofer": "V. Guia",
+   "op": "Natalia",
+   "ok": 1,
+   "total": 1,
+   "faltan": [],
+   "motivo": "",
+   "fotos": [
+    "camion_1.jpg"
+   ],
+   "m": {
+    "A5543-A5588-A5573|P1": {
+     "on": true,
+     "at": 1796240283159,
+     "op": "Natalia",
+     "via": "qr"
+    }
+   }
+  }
  },
  {
   "id": "SAL-MARIO-H-VIDALES-A5579-A5-0112-9129",
@@ -1434,7 +1455,7 @@
   "nota": "Automática al terminar el armado",
   "fecha": "01/12",
   "creado": "2026-12-01T14:43-03:00",
-  "estado": "abierta",
+  "estado": "cerrada",
   "grupos": [
    {
     "clave": "A5600",
@@ -1687,7 +1708,58 @@
     ],
     "sueltos": 0
    }
-  ]
+  ],
+  "cerrada": "2026-12-02T19:28:57.378Z",
+  "resultado": {
+   "matricula": "HTP2400",
+   "chofer": "V. Guia",
+   "op": "Natalia",
+   "ok": 6,
+   "total": 6,
+   "faltan": [],
+   "motivo": "",
+   "fotos": [
+    "camion_1.jpg"
+   ],
+   "m": {
+    "A5600|P1": {
+     "on": true,
+     "at": 1796239537530,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5600|P2": {
+     "on": true,
+     "at": 1796239113094,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5600|P3": {
+     "on": true,
+     "at": 1796238933662,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5600|P4": {
+     "on": true,
+     "at": 1796239053412,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5600|P5": {
+     "on": true,
+     "at": 1796239014895,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5600|P6": {
+     "on": true,
+     "at": 1796238946687,
+     "op": "Natalia",
+     "via": "qr"
+    }
+   }
+  }
  },
  {
   "id": "SAL-LUMIEN-YURYS-A5602-1-PLT-0112-0026",
@@ -1695,7 +1767,7 @@
   "nota": "Automática al terminar el armado",
   "fecha": "01/12",
   "creado": "2026-12-01T14:43-03:00",
-  "estado": "abierta",
+  "estado": "cerrada",
   "grupos": [
    {
     "clave": "A5602",
@@ -1752,7 +1824,28 @@
     ],
     "sueltos": 0
    }
-  ]
+  ],
+  "cerrada": "2026-12-02T19:35:14.024Z",
+  "resultado": {
+   "matricula": "HTP2400",
+   "chofer": "V. Guía",
+   "op": "Natalia",
+   "ok": 1,
+   "total": 1,
+   "faltan": [],
+   "motivo": "",
+   "fotos": [
+    "camion_1.jpg"
+   ],
+   "m": {
+    "A5602|P1": {
+     "on": true,
+     "at": 1796239799904,
+     "op": "Natalia",
+     "via": "qr"
+    }
+   }
+  }
  },
  {
   "id": "SAL-PROMEDICO-BARAO-A5591-A5-0112-689b",
