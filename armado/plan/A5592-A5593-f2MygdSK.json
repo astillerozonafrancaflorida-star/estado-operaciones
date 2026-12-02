@@ -1,1 +1,1 @@
-{"cliente": "RECAHO SAS", "entrega": "RECAHO SAS", "lineas": [["966", "LICOR COINTREAU 700 ML", 600, "P11 106-2/106-3/107-2/107-3/108-2/108-3/109-2/110-2", 12], ["75", "LICOR BOTTEGA LIMONCELLO 500 ML", 96, "P11 104-1 (96)", 6]]}
+{"etq": {"cli": "RECAHO SAS", "clave": "A5592-A5593", "npal": 1, "desde": 1}, "cliente": "RECAHO SAS", "entrega": "RECAHO SAS", "lineas": [["966", "LICOR COINTREAU 700 ML", 600, "P11 106-2/106-3/107-2/107-3/108-2/108-3/109-2/110-2", 12], ["75", "LICOR BOTTEGA LIMONCELLO 500 ML", 96, "P11 104-1 (96)", 6]]}
