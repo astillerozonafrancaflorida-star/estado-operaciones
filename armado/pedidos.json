@@ -4369,7 +4369,34 @@
   "entrega": "SHOPPING CHINA RIVERA",
   "lineas": 1,
   "botellas": 180,
-  "creado": "2026-12-01T19:51:52.649270+00:00"
+  "creado": "2026-12-01T19:51:52.649270+00:00",
+  "listo": {
+   "carpeta": "CASA-A5604-02DIC26",
+   "armo": "Gaston",
+   "fecha": "2026-12-02T14:04:09.213Z",
+   "ok": 1,
+   "n": 1,
+   "bot": 180,
+   "lin": [
+    [
+     "966",
+     "LICOR COINTREAU 700 ML",
+     180,
+     180
+    ]
+   ],
+   "pal": 1,
+   "inicio": 1796219866965,
+   "fin": 1796219890054,
+   "activo_min": 0.4,
+   "lab_min": 0.4,
+   "lineas": 1,
+   "min_linea": 0.4,
+   "seg_bot": 0.1,
+   "inicio_txt": "02/12 10:57",
+   "fin_txt": "02/12 10:58",
+   "activo_txt": "0 min"
+  }
  },
  {
   "id": "A5565-A5599-A5605-BZ0mfXqa",
