@@ -212,8 +212,24 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)r
     if(!marcado(x.k)){marcar(x,'mano');senal('ok');render(true);return}
     if(b.classList.contains('sure')){desmarcar(x);render(true);toast('Desmarcado '+g.nombre+' '+p.p);return}
     b.classList.add('sure');b.querySelector('.r').innerHTML='<b style="color:var(--bad)">¿Desmarcar?<br>tocá de nuevo</b>';setTimeout(()=>{if(b.isConnected&&b.classList.contains('sure'))render(true)},3000)}});
+// Salidas provisorias (Mario 02/12): un armado recién terminado aparece al instante, sin esperar la actualización de la hora.
+// Mismo id (SAL-AUTO-<pedido>) que la salida definitiva, así el avance de carga se conserva.
+async function provisorias(){try{
+  const P=await (await fetch('pedidos.json?t='+Date.now(),{cache:'no-store'})).json(),cand=P.filter(p=>p.tipo!=='ubicar'&&!p.listo);if(!cand.length)return;
+  const T=await (await fetch(API+'/tablero?ids='+cand.map(p=>encodeURIComponent(p.id)).join(','),{cache:'no-store'})).json();
+  const usadas=new Set(LIST.flatMap(s=>(s.grupos||[]).flatMap(g=>(g.alias||[g.clave]).map(a=>String(a).toUpperCase())))),ids=new Set(LIST.map(s=>s.id));
+  for(const p of cand){const t=T[p.id];if(!t||!t.prog||!t.prog.subido)continue;const id='SAL-AUTO-'+p.id;if(ids.has(id))continue;
+    const base=p.id.replace(/-[A-Za-z0-9]{8}$/,''),nums=base.split('-'),clave=p.clave||base;if([clave,base,...nums].some(a=>usadas.has(String(a).toUpperCase())))continue;
+    let e=null;try{e=await (await fetch(API+'/progreso/'+encodeURIComponent(p.id),{cache:'no-store'})).json()}catch(x){}
+    const pz=(e&&e.pallets)||{},nom={};((e&&e.lineas)||[]).forEach(l=>nom[l.c]=l.n);
+    const pal=Object.keys(pz).filter(k=>k&&k!=='SUELTO'&&k!=='ÁREA DE ARMADO').sort((a,b)=>a.localeCompare(b,'es',{numeric:true}));
+    const cli=String(p.cliente||'').split(', ')[0],ent=String(p.entrega||'').split(', ').slice(-1)[0];
+    LIST.push({id,provisoria:true,titulo:(cli+(ent&&ent!==cli?' / '+ent:'')+' · '+nums.join(' · ')+' · '+pal.length+' PLT').toUpperCase(),nota:'Recién terminado · se confirma en la próxima actualización',fecha:new Date().toLocaleDateString('es-UY',{day:'2-digit',month:'2-digit'}),estado:'abierta',
+      grupos:[{clave,alias:[...new Set([clave,base,...nums])],nombre:(ent||cli)+' · '+base,cliente:p.cliente,entrega:p.entrega,armo:t.prog.op,pallets:pal.map(k=>({p:k,bot:pz[k].u,items:Object.entries(pz[k].c||{}).map(([c,q])=>[c,nom[c]||c,q])})),sueltos:0}]})}
+}catch(e){}}
 (async()=>{
   try{const r=await fetch('salidas.json?t='+Date.now(),{cache:'no-store'});LIST=r.ok?await r.json():[]}catch(e){LIST=[]}
+  await provisorias();
   if(sid){SAL=LIST.find(s=>s.id===sid);if(!SAL){$('root').innerHTML='<a href="salidas.html">← Salidas</a><div class="alert bad">No encontré esa salida.</div>';return}
     KEY='sal_'+SAL.id;try{const s=JSON.parse(lsGet(KEY)||'null');if(s){M=s.M||{};CER=s.CER||null}}catch(e){}
     await verTomado();if(SAL.estado==='cerrada'&&!CER&&SAL.resultado){const r=SAL.resultado;CER={at:Date.parse(SAL.cerrada)||Date.now(),op:r.op,matricula:r.matricula,faltan:(r.faltan||[]).length}}
