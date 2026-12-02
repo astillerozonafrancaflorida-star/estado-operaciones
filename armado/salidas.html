@@ -49,6 +49,7 @@ h1{font-size:23px;margin:0}h2{font-size:17px;margin:0}.eb{font-size:11px;letter-
 <div class="wrap" id="root"></div>
 <div id="flash"></div><div id="toast" hidden></div>
 <input type="file" id="cam" accept="image/*" capture="environment" hidden>
+<input type="file" id="camqr" accept="image/*" capture="environment" hidden>
 <script>
 const API='https://astillero-armado.astillerozonafrancaflorida.workers.dev';
 const FB='https://raw.githubusercontent.com/astillerozonafrancaflorida-star/armados-fotos/main/';
@@ -102,7 +103,7 @@ async function traer(){if(!SAL)return;if(!CER)await verTomado();try{const r=awai
   const pend=Object.entries(M).some(([k,v])=>!r.m||!r.m[k]||(r.m[k].at||0)<(v.at||0));guardar();if(pend)push();if(JSON.stringify(M)!==antes&&!scanOn)render(true)}catch(e){}}
 
 /* ---- marcar ---- */
-function marcar(x,via){if(!esMio())return;M[x.k]={on:true,at:Date.now(),op:OP,via};guardar();push()}
+function marcar(x,via,extra){if(!esMio())return;M[x.k]={on:true,at:Date.now(),op:OP,via,...(extra||{})};guardar();push()}
 function desmarcar(x){if(!esMio())return;M[x.k]={on:false,at:Date.now(),op:OP,via:'desmarcado'};guardar();push()}
 function buscar(txt){const t=String(txt||'').trim();const m=t.match(/^AST\|(.+)\|P(\d+)$/i);if(!m)return{err:'no'};
   const k=m[1].toUpperCase(),p='P'+parseInt(m[2]);const g=SAL.grupos.find(g=>(g.alias||[g.clave]).map(a=>String(a).toUpperCase()).includes(k));
@@ -134,6 +135,21 @@ async function startScan(){scanOn=true;
   }catch(e){resScan('wa','No se pudo abrir la cámara','Permití la cámara o marcá los pallets a mano')}}
 function loadZX(){return window.ZXingBrowser?Promise.resolve():new Promise((ok,ko)=>{const s=document.createElement('script');s.src='zxing-browser.min.js';s.onload=ok;s.onerror=ko;document.head.appendChild(s)})}
 function stopScan(){if(scan){try{scan.stop()}catch(e){}scan=null}scanOn=false;const d=$('scan');if(d)d.remove();render()}
+
+/* ---- QR ilegible: marcar con 1 foto de respaldo (Mario 02/12) ---- */
+let QRX=null;
+function hojaMano(x){QRX=x;sheet(hdr('Marcar '+x.g.nombre+' · '+x.p.p)+`<div class="mu">Si el QR de la etiqueta no se puede leer, sacá <b>1 foto</b> de la etiqueta o del pallet como respaldo.</div>
+  <button class="btn pri" id="bqrfoto" style="padding:14px">📷 QR ilegible: marcar con foto</button>
+  <button class="btn" id="bqrmano">Marcar a mano sin foto</button>`);
+  $('bqrfoto').onclick=()=>{$('camqr').value='';$('camqr').click()};
+  $('bqrmano').onclick=()=>{close();marcar(x,'mano');senal('ok');render(true)}}
+$('camqr').onchange=async e=>{const f=e.target.files[0],x=QRX;if(!f||!x)return;
+  const b=$('bqrfoto');if(b){b.disabled=true;b.textContent='Subiendo foto…'}
+  try{const d=await achicar(f);if(!getPin())await pedirPin();
+    const nom='qr_'+String(x.g.clave).replace(/[^A-Za-z0-9-]/g,'')+'_'+x.p.p+'_'+Date.now().toString(36)+'.jpg';
+    await api('/foto',{carpeta:'SALIDA-'+SAL.id,nombre:nom,b64:d.split(',')[1]});
+    close();marcar(x,'foto',{foto:nom});senal('ok');render(true);toast('✅ '+x.p.p+' marcado con foto')}
+  catch(er){if(b){b.disabled=false;b.textContent='📷 QR ilegible: marcar con foto'}toast(er&&er.message==='PIN'?'PIN incorrecto':'No se pudo subir la foto: '+(er&&er.message||er),5000)}};
 
 /* ---- fotos y cierre ---- */
 let FOTOS=[];
@@ -192,9 +208,10 @@ function render(soft){
     ${g.cliente?`<div class="mu" style="margin-top:-6px">${esc(g.cliente)}</div>`:''}
     ${g.pallets.map((p,pi)=>{const k=g.clave+'|'+p.p,m=M[k],on=marcado(k);return `<button class="pal${on?' on':''}" data-g="${gi}" data-p="${pi}"><div class="ck">${on?'✓':''}</div>
       <div><div class="pn">${esc(p.p)}</div><div class="mu">${p.bot?fmt(p.bot)+' bot · ':''}${(p.items||[]).length} artículo${(p.items||[]).length===1?'':'s'}${p.desc?' · '+esc(p.desc):''}</div></div>
-      <div class="r">${on?`${new Date(m.at).toTimeString().slice(0,5)}<br>${esc(m.op||'')}${m.via==='mano'?'<br>a mano':''}`:'falta'}</div></button>
+      <div class="r">${on?`${new Date(m.at).toTimeString().slice(0,5)}<br>${esc(m.op||'')}${m.via==='mano'?'<br>a mano':''}${m.via==='foto'?'<br>📷 con foto':''}`:'falta'}</div></button>
+      ${m&&m.foto?`<div class="items"><a class="ver" href="${FB}SALIDA-${SAL.id.toUpperCase()}/${m.foto}" target="_blank">ver foto de respaldo</a></div>`:''}
       ${(p.items||[]).length?`<div class="items"><button class="ver" data-ver="${gi}-${pi}">ver contenido</button><div id="v${gi}-${pi}" hidden>${p.items.map(i=>`${esc(i[0])} · ${esc(i[1])} · <b>${fmt(i[2])}</b>`).join('<br>')}</div></div>`:''}`}).join('')}</div>`}).join('')}
-  ${esMio()&&!CER?'<div class="mu">Para marcar a mano, tocá el pallet. Para desmarcarlo, tocalo dos veces.</div>':''}`;
+  ${esMio()&&!CER?'<div class="mu">Si el QR no se lee, tocá el pallet: podés marcarlo con una foto de respaldo o a mano. Para desmarcarlo, tocalo dos veces.</div>':''}`;
   if(!CER){const mio=esMio();
     $('root').querySelector('.card').insertAdjacentHTML('beforebegin',mio?`<div class="alert ok">📱 Esta salida la cargás vos desde este celular. Nadie más puede escanearla.</div>`
       :TOM?`<div class="alert wa">👀 La está cargando <b>${esc(nomT(TOM.quien))}</b> desde otro celular (${new Date(TOM.at).toTimeString().slice(0,5)}). Acá solo se mira.<br><button class="btn" id="bforzar" style="margin-top:8px">Tomarla yo (si el otro celular no sigue)</button></div>`
@@ -209,7 +226,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)r
   if(b.dataset.ver){const d=$('v'+b.dataset.ver);d.hidden=!d.hidden;b.textContent=d.hidden?'ver contenido':'ocultar';return}
   if(b.dataset.g!==undefined){if(CER){toast('La salida ya está cerrada');return}if(!esMio()){toast(TOM?'La está cargando '+nomT(TOM.quien)+' desde otro celular':'Primero tocá "Empezar a cargar este camión"',3500);return}if(!OP){toast('Poné tu nombre arriba');$('op').focus();return}
     const g=SAL.grupos[+b.dataset.g],p=g.pallets[+b.dataset.p],x={g,p,k:g.clave+'|'+p.p};
-    if(!marcado(x.k)){marcar(x,'mano');senal('ok');render(true);return}
+    if(!marcado(x.k)){hojaMano(x);return}
     if(b.classList.contains('sure')){desmarcar(x);render(true);toast('Desmarcado '+g.nombre+' '+p.p);return}
     b.classList.add('sure');b.querySelector('.r').innerHTML='<b style="color:var(--bad)">¿Desmarcar?<br>tocá de nuevo</b>';setTimeout(()=>{if(b.isConnected&&b.classList.contains('sure'))render(true)},3000)}});
 // Salidas provisorias (Mario 02/12): un armado recién terminado aparece al instante, sin esperar la actualización de la hora.
