@@ -4354,15 +4354,6 @@
   "creado": "2026-11-30T19:42:39.964337+00:00"
  },
  {
-  "id": "S00364-utx8zsrp",
-  "titulo": "Pedido S00364",
-  "cliente": "LETRA L SRL, LETRA L SRL",
-  "entrega": "LETRA L SRL",
-  "lineas": 21,
-  "botellas": 2071,
-  "creado": "2026-11-24T20:40:47.161321+00:00"
- },
- {
   "id": "A5604-BHTpwtWx",
   "titulo": "Factura A5604",
   "cliente": "CASA AMERICA S.A.",
@@ -4406,5 +4397,14 @@
   "lineas": 10,
   "botellas": 2256,
   "creado": "2026-12-02T12:44:53.223569+00:00"
+ },
+ {
+  "id": "S00364-utx8zsrp",
+  "titulo": "Pedido S00364",
+  "cliente": "LETRA L SRL, LETRA L SRL",
+  "entrega": "LETRA L SRL",
+  "lineas": 21,
+  "botellas": 2071,
+  "creado": "2026-11-24T20:40:47.161321+00:00"
  }
 ]
