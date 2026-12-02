@@ -26,20 +26,34 @@
   <label>Cliente<input id="cli" class="c"></label>
   <label>Pallets<input id="n" class="n" type="number" min="1" max="60"></label>
   <label>Desde el n°<input id="d" class="n" type="number" min="1" max="99"></label>
-  <button class="btn" id="imp">🖨 Imprimir</button>
+  <button class="btn" id="env">🖨 Enviar a la impresora del depósito</button>
+  <button class="btn" id="imp" style="background:#6b7280">Imprimir en este equipo</button>
+  <div class="mu" id="est" style="font-weight:700;color:#1f3864"></div>
   <div class="mu" id="info"></div>
 </div>
 <div id="hojas"></div>
 <script>
 const $=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const id=new URLSearchParams(location.search).get('p')||'';let CLAVE='';
+const Q=new URLSearchParams(location.search),id=Q.get('p')||'',AUTO=Q.get('auto')==='1',API='https://astillero-armado.astillerozonafrancaflorida.workers.dev';let CLAVE='';
+const ls=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}};
 function qr(t){const q=qrcode(0,'M');q.addData(t);q.make();return q.createSvgTag({cellSize:4,margin:2,scalable:true})}
 function dibujar(){const cli=$('cli').value.trim(),n=Math.max(1,Math.min(60,+$('n').value||1)),d=Math.max(1,+$('d').value||1);let h='',et=[];
   for(let k=0;k<n;k++){const p=d+k;et.push(`<div class="et"><div class="cli">${esc(cli)}</div><div class="num">${p}</div><div class="pie"><div class="t">${esc(CLAVE)} · P${p}</div>${qr('AST|'+CLAVE+'|P'+p)}</div></div>`)}
   for(let i=0;i<et.length;i+=2)h+=`<div class="hoja">${et[i]}${et[i+1]||''}</div>`;$('hojas').innerHTML=h}
 (async()=>{try{const d=await (await fetch('plan/'+encodeURIComponent(id)+'.json?t='+Date.now(),{cache:'no-store'})).json();const e=d.etq||{};
-  CLAVE=e.clave||id.replace(/-[A-Za-z0-9]{8}$/,'');$('cli').value=e.cli||String(d.cliente||'').split(', ')[0].toUpperCase();$('n').value=e.npal||1;$('d').value=e.desde||1;
-  $('info').textContent=`${CLAVE} · ${String(d.entrega||d.cliente||'').split(', ').slice(-1)[0]} · cantidad de pallets estimada: ${e.npal||1} (podés cambiarla antes de imprimir)`;dibujar()}
+  CLAVE=e.clave||id.replace(/-[A-Za-z0-9]{8}$/,'');$('cli').value=e.cli||String(d.cliente||'').split(', ')[0].toUpperCase();$('n').value=Q.get('n')||e.npal||1;$('d').value=Q.get('d')||e.desde||1;if(Q.get('cli'))$('cli').value=Q.get('cli');if(Q.get('clave'))CLAVE=Q.get('clave');
+  $('info').textContent=`${CLAVE} · ${String(d.entrega||d.cliente||'').split(', ').slice(-1)[0]} · cantidad de pallets estimada: ${e.npal||1} (podés cambiarla antes de imprimir)`;dibujar();if(AUTO){window.onafterprint=()=>setTimeout(()=>window.close(),500);setTimeout(()=>window.print(),800)}}
  catch(err){$('info').textContent='No encontré el pedido '+id}})();
 ['cli','n','d'].forEach(k=>$(k).addEventListener('input',dibujar));$('imp').onclick=()=>window.print();
+async function enviar(){let pin=ls('arm_pin');if(!pin){pin=(prompt('PIN del depósito:')||'').trim();if(!pin)return;ls('arm_pin',pin)}
+  $('est').textContent='Enviando…';
+  try{const r=await fetch(API+'/imprimir',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({pin,pedido:id,cli:$('cli').value.trim(),clave:CLAVE,n:$('n').value,d:$('d').value,quien:ls('arm_op')||''})});const j=await r.json().catch(()=>({}));
+    if(r.status===403){ls('arm_pin','');$('est').textContent='PIN incorrecto: tocá de nuevo';return}if(!r.ok){$('est').textContent='Error: '+(j.error||r.status);return}
+    seguir(j.id)}catch(e){$('est').textContent='Sin conexión con el servidor'}}
+async function seguir(tid){const t0=Date.now();const paso=async()=>{try{const r=await (await fetch(API+'/impresion/'+tid,{cache:'no-store'})).json(),t=r.trabajo||{},nx=r.nexo;
+  if(t.estado==='impresa'){$('est').textContent='✅ Impresa '+new Date(t.fin).toTimeString().slice(0,5);return}
+  if(t.estado==='error'){$('est').textContent='⚠️ La impresora dio error: '+(t.err||'');return}
+  const off=!nx||Date.now()-nx.visto>120000;$('est').textContent=off?'⏳ En cola · la PC de impresión no está conectada ahora; se imprime cuando vuelva':'⏳ En cola · imprimiendo en el depósito…';
+  if(Date.now()-t0<600000)setTimeout(paso,4000)}catch(e){setTimeout(paso,6000)}};paso()}
+$('env').onclick=enviar;
 </script></body></html>
