@@ -4613,15 +4613,6 @@
   }
  },
  {
-  "id": "A5554-iMZ7we40",
-  "titulo": "Factura A5554",
-  "cliente": "MARIO H VIDALES Y CIA SC",
-  "entrega": "MARIO FREE SHOP",
-  "lineas": 6,
-  "botellas": 2844,
-  "creado": "2026-11-30T19:41:54.024121+00:00"
- },
- {
   "id": "S00428-QzzTbiM9",
   "titulo": "Pedido S00428",
   "cliente": "BOREMIX TRADE S.A.",
@@ -4878,5 +4869,14 @@
    "fin_txt": "03/12 08:57",
    "activo_txt": "2 h 57 min"
   }
+ },
+ {
+  "id": "A5554-iMZ7we40",
+  "titulo": "Factura A5554",
+  "cliente": "MARIO H VIDALES Y CIA SC",
+  "entrega": "MARIO FREE SHOP",
+  "lineas": 6,
+  "botellas": 2844,
+  "creado": "2026-11-30T19:41:54.024121+00:00"
  }
 ]
