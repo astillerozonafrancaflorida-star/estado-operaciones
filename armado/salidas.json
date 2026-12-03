@@ -2492,5 +2492,127 @@
     "sueltos": 0
    }
   ]
+ },
+ {
+  "id": "SAL-AUTO-A5565-A5599-A5605-BZ0mfXqa",
+  "titulo": "PROMEDICO / BARAO · A5565 · A5599 · A5605 · 5 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "03/12",
+  "creado": "2026-12-03T16:24-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5565-A5599-A5605",
+    "alias": [
+     "A5565",
+     "A5565-A5599-A5605",
+     "A5599",
+     "A5605"
+    ],
+    "nombre": "BARAO FREE SHOP · A5565 · A5599 · A5605",
+    "cliente": "PROMEDICO S.A.",
+    "entrega": "BARAO FREE SHOP",
+    "carpeta": "PROMEDICO-A5565-A5599-A5605-03DIC26",
+    "armo": "Brian",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 480,
+      "items": [
+       [
+        "721",
+        "CHAMPAGNE POMMERY BRUT ROYAL CON ESTUCHE 750 ML",
+        480
+       ]
+      ]
+     },
+     {
+      "p": "P2",
+      "bot": 480,
+      "items": [
+       [
+        "721",
+        "CHAMPAGNE POMMERY BRUT ROYAL CON ESTUCHE 750 ML",
+        480
+       ]
+      ]
+     },
+     {
+      "p": "P3",
+      "bot": 480,
+      "items": [
+       [
+        "721",
+        "CHAMPAGNE POMMERY BRUT ROYAL CON ESTUCHE 750 ML",
+        480
+       ]
+      ]
+     },
+     {
+      "p": "P4",
+      "bot": 462,
+      "items": [
+       [
+        "721",
+        "CHAMPAGNE POMMERY BRUT ROYAL CON ESTUCHE 750 ML",
+        360
+       ],
+       [
+        "3262",
+        "VINO CASTELLO DI AMA IGT HAIKU 2021 750 ML",
+        36
+       ],
+       [
+        "3261",
+        "VINO CASTELLO DI AMA SAN LORENZO 2020 750 ML",
+        36
+       ],
+       [
+        "1245",
+        "VINO CHATEAU MONTELENA NAPA VALLEY CHARDONNAY 2022 750 ML",
+        30
+       ]
+      ]
+     },
+     {
+      "p": "P5",
+      "bot": 354,
+      "items": [
+       [
+        "3474",
+        "VINO SILVER OAK ALEXANDER VALLEY CABERNET SAUVIGNON 2021 750 ML ",
+        120
+       ],
+       [
+        "3475",
+        "VINO SILVER OAK NAPA VALLEY CABERNET SAUVIGNON 2021 750 ML ",
+        60
+       ],
+       [
+        "1273",
+        "VINO PAUL HOBBS CROSSBARN NAPA VALLEY CABERNET SAUVIGNON 2021 750 ML",
+        60
+       ],
+       [
+        "3186",
+        "VINO QUINTARELLI VALPOLICELLA CLASSICO SUPERIORE 2018 750 ML",
+        60
+       ],
+       [
+        "3477",
+        "VINO PAUL HOBBS COOMBSVILLE NAPA VALLEY CABERNET SAUVIGNON 2022 750 ML ",
+        42
+       ],
+       [
+        "3479",
+        "VINO PAUL HOBBS RUSSIAN RIVER VALLEY  SONOMA COUNTY PINOT NOIR  2023 750 ML ",
+        12
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
  }
 ]

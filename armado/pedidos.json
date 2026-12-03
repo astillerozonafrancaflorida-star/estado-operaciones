@@ -4337,7 +4337,88 @@
   "entrega": "BARAO FREE SHOP",
   "lineas": 10,
   "botellas": 2256,
-  "creado": "2026-12-02T12:44:53.223569+00:00"
+  "creado": "2026-12-02T12:44:53.223569+00:00",
+  "listo": {
+   "carpeta": "PROMEDICO-A5565-A5599-A5605-03DIC26",
+   "armo": "Brian",
+   "fecha": "2026-12-03T19:05:31.373Z",
+   "ok": 10,
+   "n": 10,
+   "bot": 2256,
+   "lin": [
+    [
+     "721",
+     "CHAMPAGNE POMMERY BRUT ROYAL CON ESTUCHE 750 ML",
+     1800,
+     1800
+    ],
+    [
+     "3475",
+     "VINO SILVER OAK NAPA VALLEY CABERNET SAUVIGNON 2021 750 ML ",
+     60,
+     60
+    ],
+    [
+     "3186",
+     "VINO QUINTARELLI VALPOLICELLA CLASSICO SUPERIORE 2018 750 ML",
+     60,
+     60
+    ],
+    [
+     "1273",
+     "VINO PAUL HOBBS CROSSBARN NAPA VALLEY CABERNET SAUVIGNON 2021 750 ML",
+     60,
+     60
+    ],
+    [
+     "3477",
+     "VINO PAUL HOBBS COOMBSVILLE NAPA VALLEY CABERNET SAUVIGNON 2022 750 ML ",
+     42,
+     42
+    ],
+    [
+     "3479",
+     "VINO PAUL HOBBS RUSSIAN RIVER VALLEY  SONOMA COUNTY PINOT NOIR  2023 750 ML ",
+     12,
+     12
+    ],
+    [
+     "3262",
+     "VINO CASTELLO DI AMA IGT HAIKU 2021 750 ML",
+     36,
+     36
+    ],
+    [
+     "3474",
+     "VINO SILVER OAK ALEXANDER VALLEY CABERNET SAUVIGNON 2021 750 ML ",
+     120,
+     120
+    ],
+    [
+     "1245",
+     "VINO CHATEAU MONTELENA NAPA VALLEY CHARDONNAY 2022 750 ML",
+     30,
+     30
+    ],
+    [
+     "3261",
+     "VINO CASTELLO DI AMA SAN LORENZO 2020 750 ML",
+     36,
+     36
+    ]
+   ],
+   "pal": 5,
+   "inicio": 1796311215178,
+   "fin": 1796324022768,
+   "activo_min": 48.4,
+   "lab_min": 153.5,
+   "lineas": 10,
+   "min_linea": 4.8,
+   "seg_bot": 1.3,
+   "inicio_txt": "03/12 12:20",
+   "fin_txt": "03/12 15:53",
+   "activo_txt": "48 min"
+  }
  },
  {
   "id": "S00364-utx8zsrp",
@@ -5421,5 +5502,14 @@
   "lineas": 9,
   "botellas": 546,
   "creado": "2026-12-03T18:55:08.948592+00:00"
+ },
+ {
+  "id": "A5609-eSorRrep",
+  "titulo": "Factura A5609",
+  "cliente": "MARIO H VIDALES Y CIA SC",
+  "entrega": "MARIO FREE SHOP",
+  "lineas": 1,
+  "botellas": 300,
+  "creado": "2026-12-03T19:24:03.471914+00:00"
  }
 ]
