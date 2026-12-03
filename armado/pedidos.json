@@ -4232,13 +4232,13 @@
  },
  {
   "id": "A5603-x9XYAgqh",
-  "titulo": "Factura A5603",
+  "titulo": "Facturas A5603 · A5608",
   "cliente": "NEUTAX S.R.L.",
   "entrega": "NEUTRAL FREE SHOP",
   "lineas": 5,
   "botellas": 2406,
   "creado": "2026-11-30T19:18:00.437632+00:00",
-  "listo": {
+  "listo_anterior": {
    "carpeta": "NEUTAX-A5603-01DIC26",
    "armo": "Denis Pecora",
    "fecha": "2026-12-01T00:49:54.728Z",
@@ -4288,7 +4288,8 @@
    "inicio_txt": "30/11 20:36",
    "fin_txt": "30/11 21:47",
    "activo_txt": "0 min"
-  }
+  },
+  "reabierto": "2026-12-01T00:49:54.728Z"
  },
  {
   "id": "A5563-VLpQwyVJ",
@@ -4641,14 +4642,24 @@
   }
  },
  {
+  "id": "A5554-iMZ7we40",
+  "titulo": "Factura A5554",
+  "cliente": "MARIO H VIDALES Y CIA SC",
+  "entrega": "MARIO FREE SHOP",
+  "lineas": 6,
+  "botellas": 2844,
+  "creado": "2026-11-30T19:41:54.024121+00:00"
+ },
+ {
   "id": "S00428-QzzTbiM9",
   "titulo": "Pedido S00428",
   "cliente": "BOREMIX TRADE S.A.",
   "entrega": "DFA",
-  "lineas": 38,
-  "botellas": 2737,
+  "lineas": 36,
+  "botellas": 2713,
   "creado": "2026-11-27T14:48:32.353927+00:00",
-  "listo": {
+  "reabierto": "2026-12-03T12:05:27.249Z",
+  "listo_anterior": {
    "carpeta": "BOREMIX-S00428-30NOV26",
    "armo": "Gaston",
    "fecha": "2026-12-03T12:05:27.249Z",
@@ -4897,14 +4908,5 @@
    "fin_txt": "03/12 08:57",
    "activo_txt": "2 h 57 min"
   }
- },
- {
-  "id": "A5554-iMZ7we40",
-  "titulo": "Factura A5554",
-  "cliente": "MARIO H VIDALES Y CIA SC",
-  "entrega": "MARIO FREE SHOP",
-  "lineas": 6,
-  "botellas": 2844,
-  "creado": "2026-11-30T19:41:54.024121+00:00"
  }
 ]
