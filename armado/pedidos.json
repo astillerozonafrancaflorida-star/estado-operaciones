@@ -4494,7 +4494,154 @@
    "fin_txt": "02/12 14:39",
    "activo_txt": "1 h 34 min"
   },
-  "reabierto": "2026-12-02T17:45:57.505Z"
+  "reabierto": "2026-12-02T17:45:57.505Z",
+  "listo": {
+   "carpeta": "LETRA-S00364-25NOV26",
+   "armo": "Natalia",
+   "fecha": "2026-12-03T18:00:02.032Z",
+   "ok": 21,
+   "n": 21,
+   "bot": 2071,
+   "lin": [
+    [
+     "2810",
+     "CHAMPAGNE LOUISE POMMERY 2006 PARCELLE 750 ML",
+     18,
+     18
+    ],
+    [
+     "731",
+     "CHAMPAGNE POMMERY BRUT ROYAL 1500 ML",
+     13,
+     13
+    ],
+    [
+     "732",
+     "CHAMPAGNE POMMERY BRUT ROYAL 3000 ML",
+     2,
+     2
+    ],
+    [
+     "2590",
+     "CHAMPAGNE POMMERY ROSE CON ESTUCHE 750 ML",
+     48,
+     48
+    ],
+    [
+     "721",
+     "CHAMPAGNE POMMERY BRUT ROYAL CON ESTUCHE 750 ML",
+     1200,
+     1200
+    ],
+    [
+     "745",
+     "CHAMPAGNE DELAMOTTE BRUT 750 ML",
+     48,
+     48
+    ],
+    [
+     "3446",
+     "CHAMPAGNE DELAMOTTE BLANC DE BLANCS 750 ML",
+     24,
+     24
+    ],
+    [
+     "725",
+     "CHAMPAGNE POMMERY BLUE SKY CON ESTUCHE 750 ML",
+     36,
+     36
+    ],
+    [
+     "2320",
+     "VINO TENUTA SAN GUIDO GUIDALBERTO 2023 3000 ML",
+     1,
+     1
+    ],
+    [
+     "3386",
+     "VINO TENUTA SAN GUIDO GUIDALBERTO 2024 1500 ML",
+     3,
+     3
+    ],
+    [
+     "696",
+     "VINO LA RIOJA ALTA GRAN RESERVA 890 2011 750 ML",
+     18,
+     18
+    ],
+    [
+     "2897",
+     "VINO ANTINORI PIAN DELLE VIGNE BRUNELLO DI MONTALCINO 2021 750 ML",
+     24,
+     24
+    ],
+    [
+     "3430",
+     "VINO GERARD BERTRAND COTE DES ROSES ROSE 2025 750 ML",
+     240,
+     240
+    ],
+    [
+     "1345",
+     "VINO CHATEAU RIEUSSEC 2016 750 ML",
+     12,
+     12
+    ],
+    [
+     "2995",
+     "VINO BOUZA ALBARIÑO 2025 750 ML",
+     24,
+     24
+    ],
+    [
+     "2259",
+     "VINO ARGIANO BRUNELLO DI MONTALCINO DOCG 2020 750 ML",
+     24,
+     24
+    ],
+    [
+     "2602",
+     "VINO GERARD BERTRAND COTE DES ROSES BLANCO 2024 750 ML",
+     108,
+     108
+    ],
+    [
+     "3145",
+     "VINO CLARENDELLE MEDOC ROUGE 2022 750 ML",
+     24,
+     24
+    ],
+    [
+     "3143",
+     "VINO CLARENDELLE ROUGE 2018 750 ML",
+     60,
+     60
+    ],
+    [
+     "3144",
+     "VINO CLARENDELLE PESSAC LEOGNAN ROUGE 2023 750 ML",
+     24,
+     24
+    ],
+    [
+     "3486",
+     "VINO LA RIOJA ALTA FINCA SAN MARTIN 2022 750 ML ",
+     120,
+     120
+    ]
+   ],
+   "pal": 4,
+   "inicio": 1795015622679,
+   "fin": 1796241686260,
+   "activo_min": 93.7,
+   "lab_min": 5614.4,
+   "lineas": 21,
+   "min_linea": 4.5,
+   "seg_bot": 2.7,
+   "inicio_txt": "18/11 12:27",
+   "fin_txt": "02/12 17:01",
+   "activo_txt": "1 h 34 min"
+  }
  },
  {
   "id": "A5607-Jlajtn2J",
@@ -4846,6 +4993,243 @@
    "inicio_txt": "30/11 08:26",
    "fin_txt": "03/12 08:57",
    "activo_txt": "2 h 57 min"
+  },
+  "listo": {
+   "carpeta": "BOREMIX-S00428-30NOV26",
+   "armo": "Gaston",
+   "fecha": "2026-12-03T17:45:05.362Z",
+   "ok": 36,
+   "n": 36,
+   "bot": 2737,
+   "lin": [
+    [
+     "133",
+     "LICOR BOTTEGA PESCA 500 ML",
+     60,
+     60
+    ],
+    [
+     "49",
+     "LICOR BOTTEGA CANNELLA 500 ML",
+     30,
+     30
+    ],
+    [
+     "1388",
+     "VINO OPORTO TAYLOR`S FINE RUBY 750 ML",
+     36,
+     36
+    ],
+    [
+     "1581",
+     "LICOR BOTTEGA LIMONCELLO DI SORRENTO 500 ML",
+     30,
+     30
+    ],
+    [
+     "2525",
+     "ACEITE DE OLIVA EXTRA VIRGEN AIRES DE JAEN OLEO MARTOS 500 ML",
+     480,
+     480
+    ],
+    [
+     "2527",
+     "ACEITE DE OLIVA E.V. AIRES DE JAEN OLEO MARTOS LATA 5000 ML",
+     260,
+     260
+    ],
+    [
+     "2556",
+     "CHAMPAGNE BILLECART SALMON LE RESERVE 750 ML",
+     120,
+     120
+    ],
+    [
+     "1022",
+     "LICOR BOTTEGA PISTACHO 500 ML",
+     300,
+     300
+    ],
+    [
+     "90",
+     "LICOR BOTTEGA MELONCINO 500 ML",
+     30,
+     30
+    ],
+    [
+     "820",
+     "VERMUT YZAGUIRRE BLANCO 1 LITRO",
+     36,
+     36
+    ],
+    [
+     "818",
+     "VERMUT YZAGUIRRE ROJO 1 LITRO",
+     30,
+     30
+    ],
+    [
+     "393",
+     "LICOR BOTTEGA SAMBUCA 700 ML",
+     120,
+     120
+    ],
+    [
+     "595",
+     "LICOR BOTTEGA NEGRONI  700 ML",
+     60,
+     60
+    ],
+    [
+     "1522",
+     "VERMOUTH QUITAPENAS 750 ML",
+     30,
+     30
+    ],
+    [
+     "966",
+     "LICOR COINTREAU 700 ML",
+     120,
+     120
+    ],
+    [
+     "721",
+     "CHAMPAGNE POMMERY BRUT ROYAL CON ESTUCHE 750 ML",
+     60,
+     60
+    ],
+    [
+     "332",
+     "GIN PUERTO DE INDIAS CLASSIC 700 ML + COPA",
+     30,
+     30
+    ],
+    [
+     "1442",
+     "PONCHE KUBA 700 ML",
+     30,
+     30
+    ],
+    [
+     "967",
+     "LICOR COINTREAU NOIR 700 ML",
+     60,
+     60
+    ],
+    [
+     "2557",
+     "CHAMPAGNE BILLECART SALMON LE RESERVE 1500 ML",
+     4,
+     4
+    ],
+    [
+     "2558",
+     "CHAMPAGNE BILLECART SALMON LE RESERVE 3000 ML",
+     1,
+     1
+    ],
+    [
+     "2560",
+     "CHAMPAGNE BILLECART SALMON LE ROSE 750 ML",
+     18,
+     18
+    ],
+    [
+     "15",
+     "CHAMPAGNE MOET CHANDON BRUT IMPERIAL SIN ESTUCHE 750 ML",
+     66,
+     66
+    ],
+    [
+     "971",
+     "WHISKY BRUICHLADDICH CLASSIC LADDIE 5 AÑOS 700 ML",
+     30,
+     30
+    ],
+    [
+     "92",
+     "LICOR BOTTEGA GIANDUIA 500 ML",
+     60,
+     60
+    ],
+    [
+     "580",
+     "LICOR BOTTEGA CAPPUCCINO 500 ML",
+     66,
+     66
+    ],
+    [
+     "34",
+     "LICOR BOTTEGA CARAMEL 500 ML",
+     66,
+     66
+    ],
+    [
+     "32",
+     "LICOR BOTTEGA RASPBERRY 500 ML",
+     30,
+     30
+    ],
+    [
+     "578",
+     "LICOR BOTTEGA TIRAMISU 500 ML",
+     30,
+     30
+    ],
+    [
+     "1029",
+     "LICOR BOTTEGA LATTE MACCHIATO 500 ML",
+     30,
+     30
+    ],
+    [
+     "96",
+     "LICOR BOTTEGA CREMA DE LIMONCINO 500 ML",
+     120,
+     120
+    ],
+    [
+     "1018",
+     "LICOR BOTTEGA NERO 500 ML",
+     120,
+     120
+    ],
+    [
+     "394",
+     "LICOR BOTTEGA PANNA COTTA 500 ML",
+     60,
+     60
+    ],
+    [
+     "1030",
+     "LICOR BOTTEGA FIOR DI LATTE 500 ML",
+     30,
+     30
+    ],
+    [
+     "577",
+     "LICOR BOTTEGA GIANDUIA FONDENTE 500 ML",
+     30,
+     30
+    ],
+    [
+     "579",
+     "LICOR BOTTEGA POMEGRANATE 500 ML",
+     30,
+     30
+    ]
+   ],
+   "pal": 5,
+   "inicio": 1796037969366,
+   "fin": 1796299077648,
+   "activo_min": 177.3,
+   "lab_min": 1651.8,
+   "lineas": 36,
+   "min_linea": 4.9,
+   "seg_bot": 3.9,
+   "inicio_txt": "30/11 08:26",
+   "fin_txt": "03/12 08:57",
+   "activo_txt": "2 h 57 min"
   }
  },
  {
@@ -4906,6 +5290,69 @@
    "seg_bot": 0.0,
    "inicio_txt": "30/11 20:36",
    "fin_txt": "30/11 21:47",
+   "activo_txt": "0 min"
+  },
+  "listo": {
+   "carpeta": "NEUTAX-A5603-01DIC26",
+   "armo": "Denis Pecora",
+   "fecha": "2026-12-03T03:44:44.469Z",
+   "ok": 7,
+   "n": 7,
+   "bot": 2430,
+   "lin": [
+    [
+     "623",
+     "CHAMPAGNE MOET CHANDON BRUT IMPERIAL CON ESTUCHE 750 ML",
+     300,
+     300
+    ],
+    [
+     "1",
+     "CHAMPAGNE VEUVE CLICQUOT BRUT SIN ESTUCHE 750 ML",
+     900,
+     900
+    ],
+    [
+     "2782",
+     "CHAMPAGNE DOM PERIGNON BLANC 2013 SIN ESTUCHE 1500 ML",
+     6,
+     6
+    ],
+    [
+     "15",
+     "CHAMPAGNE MOET CHANDON BRUT IMPERIAL SIN ESTUCHE 750 ML",
+     900,
+     900
+    ],
+    [
+     "622",
+     "CHAMPAGNE VEUVE CLICQUOT BRUT CON ESTUCHE 750 ML",
+     300,
+     300
+    ],
+    [
+     "724",
+     "CHAMPAGNE POMMERY BLUE SKY SIN ESTUCHE 750 ML",
+     6,
+     6
+    ],
+    [
+     "725",
+     "CHAMPAGNE POMMERY BLUE SKY CON ESTUCHE 750 ML",
+     18,
+     18
+    ]
+   ],
+   "pal": 4,
+   "inicio": 1796081774999,
+   "fin": 1796269166758,
+   "activo_min": 0.0,
+   "lab_min": 1080.0,
+   "lineas": 7,
+   "min_linea": 0.0,
+   "seg_bot": 0.0,
+   "inicio_txt": "30/11 20:36",
+   "fin_txt": "03/12 00:39",
    "activo_txt": "0 min"
   }
  }
