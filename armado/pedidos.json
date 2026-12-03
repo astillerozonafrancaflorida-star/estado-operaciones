@@ -5412,5 +5412,14 @@
    "fin_txt": "03/12 00:39",
    "activo_txt": "0 min"
   }
+ },
+ {
+  "id": "A5514-kUmAeQ5X",
+  "titulo": "Factura A5514",
+  "cliente": "MARIO H VIDALES Y CIA SC",
+  "entrega": "MARIO FREE SHOP",
+  "lineas": 9,
+  "botellas": 546,
+  "creado": "2026-12-03T18:55:08.948592+00:00"
  }
 ]
