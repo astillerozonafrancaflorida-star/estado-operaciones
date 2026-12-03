@@ -2185,7 +2185,7 @@
   "nota": "Automática al terminar el armado",
   "fecha": "03/12",
   "creado": "2026-12-03T12:07-03:00",
-  "estado": "abierta",
+  "estado": "cerrada",
   "grupos": [
    {
     "clave": "A5563",
@@ -2267,7 +2267,56 @@
     ],
     "sueltos": 0
    }
-  ]
+  ],
+  "cerrada": "2026-12-03T14:17:11.098Z",
+  "resultado": {
+   "matricula": "NTP2755",
+   "chofer": "Chelo",
+   "op": "Mario (manual)",
+   "ok": 6,
+   "total": 6,
+   "faltan": [],
+   "motivo": "",
+   "fotos": null,
+   "m": {
+    "A5563|P1": {
+     "on": true,
+     "at": 1796307431098,
+     "op": "Mario (manual)",
+     "via": "foto"
+    },
+    "A5563|P2": {
+     "on": true,
+     "at": 1796307431098,
+     "op": "Mario (manual)",
+     "via": "foto"
+    },
+    "A5563|P3": {
+     "on": true,
+     "at": 1796307431098,
+     "op": "Mario (manual)",
+     "via": "foto"
+    },
+    "A5563|P4": {
+     "on": true,
+     "at": 1796307431098,
+     "op": "Mario (manual)",
+     "via": "foto"
+    },
+    "A5563|P5": {
+     "on": true,
+     "at": 1796307431098,
+     "op": "Mario (manual)",
+     "via": "foto"
+    },
+    "A5563|P6": {
+     "on": true,
+     "at": 1796307431098,
+     "op": "Mario (manual)",
+     "via": "foto"
+    }
+   }
+  }
  },
  {
   "id": "SAL-AUTO-A5607-Jlajtn2J",
