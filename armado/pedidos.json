@@ -4159,15 +4159,6 @@
   }
  },
  {
-  "id": "S00428-QzzTbiM9",
-  "titulo": "Pedido S00428",
-  "cliente": "BOREMIX TRADE S.A.",
-  "entrega": "DFA",
-  "lineas": 36,
-  "botellas": 2707,
-  "creado": "2026-11-27T14:48:32.353927+00:00"
- },
- {
   "id": "A5602-lSfOPMyy",
   "titulo": "Factura A5602",
   "cliente": "LUMIEN LTDA",
@@ -4544,7 +4535,40 @@
   "entrega": "MARIO FREE SHOP",
   "lineas": 2,
   "botellas": 900,
-  "creado": "2026-12-02T21:02:14.686945+00:00"
+  "creado": "2026-12-02T21:02:14.686945+00:00",
+  "listo": {
+   "carpeta": "MARIO-A5607-03DIC26",
+   "armo": "Sebastian",
+   "fecha": "2026-12-03T11:48:32.306Z",
+   "ok": 2,
+   "n": 2,
+   "bot": 900,
+   "lin": [
+    [
+     "2389",
+     "VINO HARAS DE PIRQUE HUSSONET CABERNET SAUVIGNON 2021 750 ML",
+     300,
+     300
+    ],
+    [
+     "3189",
+     "VINO ANTINORI TIGNANELLO 2023 750 ML",
+     600,
+     600
+    ]
+   ],
+   "pal": 2,
+   "inicio": 1796296556246,
+   "fin": 1796298268034,
+   "activo_min": 0.6,
+   "lab_min": 28.5,
+   "lineas": 2,
+   "min_linea": 0.3,
+   "seg_bot": 0.0,
+   "inicio_txt": "03/12 08:15",
+   "fin_txt": "03/12 08:44",
+   "activo_txt": "1 min"
+  }
  },
  {
   "id": "A5598-w3RxOdMU",
@@ -4563,5 +4587,251 @@
   "lineas": 6,
   "botellas": 2844,
   "creado": "2026-11-30T19:41:54.024121+00:00"
+ },
+ {
+  "id": "S00428-QzzTbiM9",
+  "titulo": "Pedido S00428",
+  "cliente": "BOREMIX TRADE S.A.",
+  "entrega": "DFA",
+  "lineas": 38,
+  "botellas": 2737,
+  "creado": "2026-11-27T14:48:32.353927+00:00",
+  "listo": {
+   "carpeta": "BOREMIX-S00428-30NOV26",
+   "armo": "Gaston",
+   "fecha": "2026-12-03T11:39:31.694Z",
+   "ok": 35,
+   "n": 36,
+   "bot": 2713,
+   "lin": [
+    [
+     "133",
+     "LICOR BOTTEGA PESCA 500 ML",
+     60,
+     60
+    ],
+    [
+     "49",
+     "LICOR BOTTEGA CANNELLA 500 ML",
+     30,
+     30
+    ],
+    [
+     "1388",
+     "VINO OPORTO TAYLOR`S FINE RUBY 750 ML",
+     36,
+     36
+    ],
+    [
+     "1581",
+     "LICOR BOTTEGA LIMONCELLO DI SORRENTO 500 ML",
+     30,
+     30
+    ],
+    [
+     "2525",
+     "ACEITE DE OLIVA EXTRA VIRGEN AIRES DE JAEN OLEO MARTOS 500 ML",
+     480,
+     480
+    ],
+    [
+     "2527",
+     "ACEITE DE OLIVA E.V. AIRES DE JAEN OLEO MARTOS LATA 5000 ML",
+     260,
+     260
+    ],
+    [
+     "2556",
+     "CHAMPAGNE BILLECART SALMON LE RESERVE 750 ML",
+     120,
+     120
+    ],
+    [
+     "1022",
+     "LICOR BOTTEGA PISTACHO 500 ML",
+     300,
+     300
+    ],
+    [
+     "90",
+     "LICOR BOTTEGA MELONCINO 500 ML",
+     30,
+     30
+    ],
+    [
+     "818",
+     "⚠️ SI HAY MÁS, SUMARLO (pidieron 132; también Rojo Reserva 819 hasta 30) · VERMUT YZAGUIRRE ROJO 1 LITRO",
+     30,
+     30
+    ],
+    [
+     "820",
+     "⚠️ SI HAY MÁS, SUMARLO (pidieron 120) · VERMUT YZAGUIRRE BLANCO 1 LITRO",
+     30,
+     36
+    ],
+    [
+     "393",
+     "LICOR BOTTEGA SAMBUCA 700 ML",
+     120,
+     120
+    ],
+    [
+     "595",
+     "LICOR BOTTEGA NEGRONI  700 ML",
+     60,
+     60
+    ],
+    [
+     "1522",
+     "VERMOUTH QUITAPENAS 750 ML",
+     30,
+     30
+    ],
+    [
+     "966",
+     "LICOR COINTREAU 700 ML",
+     120,
+     120
+    ],
+    [
+     "721",
+     "CHAMPAGNE POMMERY BRUT ROYAL CON ESTUCHE 750 ML",
+     60,
+     60
+    ],
+    [
+     "332",
+     "GIN PUERTO DE INDIAS CLASSIC 700 ML + COPA",
+     30,
+     30
+    ],
+    [
+     "1442",
+     "PONCHE KUBA 700 ML",
+     30,
+     30
+    ],
+    [
+     "967",
+     "LICOR COINTREAU NOIR 700 ML",
+     60,
+     60
+    ],
+    [
+     "2558",
+     "CHAMPAGNE BILLECART SALMON LE RESERVE 3000 ML",
+     1,
+     1
+    ],
+    [
+     "2557",
+     "CHAMPAGNE BILLECART SALMON LE RESERVE 1500 ML",
+     4,
+     4
+    ],
+    [
+     "2560",
+     "CHAMPAGNE BILLECART SALMON LE ROSE 750 ML",
+     18,
+     18
+    ],
+    [
+     "15",
+     "CHAMPAGNE MOET CHANDON BRUT IMPERIAL SIN ESTUCHE 750 ML",
+     66,
+     66
+    ],
+    [
+     "971",
+     "WHISKY BRUICHLADDICH CLASSIC LADDIE 5 AÑOS 700 ML",
+     30,
+     30
+    ],
+    [
+     "92",
+     "LICOR BOTTEGA GIANDUIA 500 ML",
+     60,
+     60
+    ],
+    [
+     "580",
+     "LICOR BOTTEGA CAPPUCCINO 500 ML",
+     66,
+     66
+    ],
+    [
+     "34",
+     "LICOR BOTTEGA CARAMEL 500 ML",
+     66,
+     66
+    ],
+    [
+     "32",
+     "LICOR BOTTEGA RASPBERRY 500 ML",
+     30,
+     30
+    ],
+    [
+     "578",
+     "LICOR BOTTEGA TIRAMISU 500 ML",
+     30,
+     30
+    ],
+    [
+     "1029",
+     "LICOR BOTTEGA LATTE MACCHIATO 500 ML",
+     30,
+     30
+    ],
+    [
+     "96",
+     "LICOR BOTTEGA CREMA DE LIMONCINO 500 ML",
+     120,
+     120
+    ],
+    [
+     "1018",
+     "LICOR BOTTEGA NERO 500 ML",
+     120,
+     120
+    ],
+    [
+     "394",
+     "LICOR BOTTEGA PANNA COTTA 500 ML",
+     60,
+     60
+    ],
+    [
+     "1030",
+     "LICOR BOTTEGA FIOR DI LATTE 500 ML",
+     30,
+     30
+    ],
+    [
+     "579",
+     "LICOR BOTTEGA POMEGRANATE 500 ML",
+     30,
+     30
+    ],
+    [
+     "577",
+     "LICOR BOTTEGA GIANDUIA FONDENTE 500 ML",
+     30,
+     30
+    ]
+   ],
+   "pal": 5,
+   "inicio": 1796037969366,
+   "fin": 1796297410084,
+   "activo_min": 176.6,
+   "lab_min": 1624.0,
+   "lineas": 36,
+   "min_linea": 4.9,
+   "seg_bot": 3.9,
+   "inicio_txt": "30/11 08:26",
+   "fin_txt": "03/12 08:30",
+   "activo_txt": "2 h 57 min"
+  }
  }
 ]
