@@ -69,10 +69,11 @@ function render(){
 }
 async function cargar(){
   try{P=await (await fetch('pedidos.json?t='+Date.now(),{cache:'no-store'})).json();P=P.filter(p=>p.tipo!=='ubicar');P.sort((a,b)=>(b.creado||'').localeCompare(a.creado||''))}catch(e){P=[]}  // las órdenes de ubicar van en Movimientos (24/11)
-  if(P.length){try{E=await (await fetch(API+'/tablero?ids='+P.map(p=>encodeURIComponent(p.id)).join(','),{cache:'no-store'})).json();$('upd').textContent='Se actualiza solo cada 10 segundos · '+new Date().toTimeString().slice(0,5)}catch(e){$('upd').textContent='Sin conexión con el intermediario. Reintentando…'}}
+  const PV=P.filter(p=>!p.listo||p.reabierto);  // 03/12: ahorrar lecturas del servidor (cupo diario): los terminados no se consultan
+  if(P.length){try{E=PV.length?await (await fetch(API+'/tablero?ids='+PV.map(p=>encodeURIComponent(p.id)).join(','),{cache:'no-store'})).json():{};$('upd').textContent='Se actualiza solo cada 20 segundos · '+new Date().toTimeString().slice(0,5)}catch(e){$('upd').textContent='Sin conexión con el intermediario. Reintentando…'}}
   else $('upd').textContent='No hay pedidos cargados.';
   try{SL=await (await fetch('salidas.json?t='+Date.now(),{cache:'no-store'})).json()}catch(e){SL=SL||[]}
-  try{const ids=[...new Set(P.filter(p=>estado(p)===2&&!(salDe(p)||{}).cerrada).map(sidDe))].slice(0,60);if(ids.length)ES=await (await fetch(API+'/tablero?ids='+ids.map(encodeURIComponent).join(','),{cache:'no-store'})).json()}catch(e){}
+  try{const ids=[...new Set(P.filter(p=>estado(p)===2&&!(salDe(p)||{}).cerrada&&Date.now()-Date.parse((p.listo||{}).fecha||0)<7*86400000).map(sidDe))].slice(0,30);if(ids.length&&Date.now()-(cargar.es||0)>60000){cargar.es=Date.now();ES=await (await fetch(API+'/tablero?ids='+ids.map(encodeURIComponent).join(','),{cache:'no-store'})).json()}}catch(e){}
   render();
 }
 document.addEventListener('click',async ev=>{const b=ev.target.closest('button');if(!b)return;
@@ -85,7 +86,7 @@ document.addEventListener('click',async ev=>{const b=ev.target.closest('button')
       location.href=b.dataset.tomar+'.html?v='+Date.now()}catch(e){toast(e.message)}}
   if(b.dataset.soltar){if(!confirm('¿Soltar este pedido para que lo tome otro?'))return;try{await post('/soltar/'+encodeURIComponent(b.dataset.soltar),{});await cargar()}catch(e){toast(e.message)}}
 });
-cargar();setInterval(cargar,10000);
+cargar();setInterval(()=>{if(!document.hidden)cargar()},20000);
 </script><script>/* 26/11: si volvés a la app después de un rato, recarga para ver lo último */
 (function(){const t0=Date.now();const go=()=>{if(Date.now()-t0>60000)location.replace(location.pathname+'?v='+Date.now())};
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)go()});addEventListener('pageshow',e=>{if(e.persisted)go()})})();</script></body></html>
