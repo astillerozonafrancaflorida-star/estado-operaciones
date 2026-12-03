@@ -88,7 +88,7 @@ const marcado=k=>!!(M[k]&&M[k].on);
 const nOk=()=>pals().filter(x=>marcado(x.k)).length;
 function guardar(){lsSet(KEY,JSON.stringify({M,CER}))}
 function mergeM(a,b){const o={...a};for(const [k,v] of Object.entries(b||{})){if(!o[k]||(v.at||0)>(o[k].at||0))o[k]=v}return o}
-function estadoVivo(){return{tipo:'salida',titulo:SAL.titulo,op:OP,m:M,cerrada:CER,lineas:pals().map(x=>({st:marcado(x.k)?'ok':'pend',q:1,s:marcado(x.k)?1:0}))}}
+function estadoVivo(){return{tipo:'salida',titulo:SAL.titulo,op:OP,m:M,cerrada:CER,extra:SAL.extra||[],lineas:pals().map(x=>({st:marcado(x.k)?'ok':'pend',q:1,s:marcado(x.k)?1:0}))}}
 let _pv=null,_pinAsk=false;
 function push(){if(!esMio()&&!CER)return;clearTimeout(_pv);_pv=setTimeout(async()=>{
   if(!getPin()){if(!_pinAsk){_pinAsk=true;await pedirPin();_pinAsk=false}else return}
@@ -175,7 +175,7 @@ async function cerrar(falt){const mat=$('mat').value.trim().toUpperCase(),cho=$(
   try{
     for(let i=0;i<FOTOS.length;i++)await api('/foto',{carpeta:car,nombre:'camion_'+(i+1)+'.jpg',b64:FOTOS[i].split(',')[1]});
     const datos={salida:SAL.id,titulo:SAL.titulo,nota:SAL.nota||'',matricula:mat,chofer:cho,op:OP,cerrada:new Date(at).toISOString(),motivo:mot,
-      total:pals().length,ok:nOk(),faltan:falt.map(x=>x.k),pallets:pals().map(x=>({k:x.k,grupo:x.g.nombre,p:x.p.p,bot:x.p.bot||0,...(M[x.k]||{on:false})})),fotos:FOTOS.map((f,i)=>'camion_'+(i+1)+'.jpg')};
+      total:pals().length,ok:nOk(),faltan:falt.map(x=>x.k),pallets:pals().map(x=>({k:x.k,grupo:x.g.nombre,p:x.p.p,bot:x.p.bot||0,...(M[x.k]||{on:false})})),fotos:FOTOS.map((f,i)=>'camion_'+(i+1)+'.jpg'),grupos:SAL.grupos.map(g=>({clave:g.clave,alias:g.alias||[g.clave],nombre:g.nombre,cliente:g.cliente||'',entrega:g.entrega||'',carpeta:g.carpeta||'',armo:g.armo||'',pallets:g.pallets,pedido:g.pedido||''})),extra:SAL.extra||[]};
     const b64=btoa(unescape(encodeURIComponent(JSON.stringify(datos,null,1))));
     await api('/foto',{carpeta:car,nombre:'datos.json',b64});await api('/listo',{carpeta:car});
     CER={at,op:OP,matricula:mat,faltan:falt.length};guardar();try{await api('/progreso/'+encodeURIComponent(SAL.id),{estado:estadoVivo()})}catch(e){}try{await api('/soltar/'+encodeURIComponent(SAL.id),{})}catch(e){}TOM=null;FOTOS=[];close();toast('✅ Salida cerrada y enviada',4000);render()
@@ -199,7 +199,7 @@ async function lista(){
 function render(soft){
   if(!SAL){lista();return}
   const y=window.scrollY,P=pals(),ok=nOk(),tot=P.length;
-  $('root').innerHTML=`<a href="salidas.html" class="mu">← Salidas</a><div class="eb">Salida de mercadería</div><h1>🚚 ${esc(SAL.titulo)}</h1>
+  $('root').innerHTML=`<a href="./?v=0" class="mu">← Tablero de armado</a><div class="eb">Salida de mercadería</div><h1>🚚 ${esc(SAL.titulo)}</h1>
   ${SAL.nota?`<div class="mu">${esc(SAL.nota)}</div>`:''}${quien()}
   ${CER?`<div class="alert ok">✅ Salida cerrada ${new Date(CER.at).toLocaleString('es-UY',{dateStyle:'short',timeStyle:'short'})}${CER.op?' por '+esc(CER.op):''}${CER.matricula?' · camión '+esc(CER.matricula):''}${CER.faltan?' · faltaron '+CER.faltan:''}</div>`:''}
   ${CER&&SAL.resultado&&(SAL.resultado.fotos||[]).length?`<div class="card"><div class="mu" style="margin-bottom:6px">Foto${SAL.resultado.fotos.length>1?'s':''} del camión${SAL.resultado.chofer?' · chofer '+esc(SAL.resultado.chofer):''}${SAL.resultado.motivo?' · motivo: '+esc(SAL.resultado.motivo):''}</div>${SAL.resultado.fotos.map(f=>`<a href="${FB}SALIDA-${SAL.id.toUpperCase()}/${f}" target="_blank"><img src="${FB}SALIDA-${SAL.id.toUpperCase()}/${f}" style="width:100%;border-radius:10px;margin-bottom:6px" alt="camión"></a>`).join('')}</div>`:''}
@@ -216,10 +216,11 @@ function render(soft){
     $('root').querySelector('.card').insertAdjacentHTML('beforebegin',mio?`<div class="alert ok">📱 Esta salida la cargás vos desde este celular. Nadie más puede escanearla.</div>`
       :TOM?`<div class="alert wa">👀 La está cargando <b>${esc(nomT(TOM.quien))}</b> desde otro celular (${new Date(TOM.at).toTimeString().slice(0,5)}). Acá solo se mira.<br><button class="btn" id="bforzar" style="margin-top:8px">Tomarla yo (si el otro celular no sigue)</button></div>`
       :`<div class="alert wa">Nadie la está cargando todavía. Una sola persona, desde un solo celular, escanea y cierra la salida.</div>`);
-    $('root').insertAdjacentHTML('beforeend',mio?`<div class="dock"><button class="big" id="bscan">📷 Escanear pallets</button><button class="big sec" id="bcer">Cerrar salida</button></div>`
+    $('root').insertAdjacentHTML('beforeend',mio?`<div class="dock"><button class="big" id="bscan">📷 Escanear pallets</button><button class="big sec" id="bcer">Cerrar salida</button></div><div style="height:8px"></div><button class="btn" id="bsumar" style="width:100%;padding:12px">➕ Sumar otro pedido terminado a este camión</button>`
       :TOM?'':`<div class="dock"><button class="big" id="btomar">🙋 Empezar a cargar este camión</button></div>`)}
   if($('btomar'))$('btomar').onclick=()=>tomar(false);
   if($('bforzar'))$('bforzar').onclick=e=>{const b=e.target;if(b.dataset.sure){tomar(true);return}b.dataset.sure=1;b.textContent='¿Seguro? El otro celular deja de poder cargar. Tocá de nuevo';b.classList.add('bad')};
+  if($('bsumar'))$('bsumar').onclick=hojaSumar;
   bindQuien();if($('bscan')){$('bscan').onclick=()=>{if(!OP){toast('Poné tu nombre arriba');$('op').focus();return}startScan()};$('bcer').onclick=()=>{if(!OP){toast('Poné tu nombre arriba');$('op').focus();return}hojaCerrar()}}
   if(soft)window.scrollTo(0,y)}
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
@@ -245,10 +246,39 @@ async function provisorias(){try{
     LIST.push({id,provisoria:true,titulo:(cli+(ent&&ent!==cli?' / '+ent:'')+' · '+nums.join(' · ')+' · '+pal.length+' PLT').toUpperCase(),nota:curso?'Armado en curso · recargá la página para ver los pallets nuevos':'Recién terminado · se confirma en la próxima actualización',fecha:new Date().toLocaleDateString('es-UY',{day:'2-digit',month:'2-digit'}),estado:'abierta',
       grupos:[{clave,alias:[...new Set([clave,base,...nums])],nombre:(ent||cli)+' · '+base,cliente:p.cliente,entrega:p.entrega,armo:t.prog.op,pallets:pal.map(k=>({p:k,bot:pz[k].u,items:Object.entries(pz[k].c||{}).map(([c,q])=>[c,nom[c]||c,q])})),sueltos:0}]})}
 }catch(e){}}
+
+// Salida desde el tablero (Mario 03/12): cada pedido TERMINADO se carga con "🚚 Cargar al camión".
+// Si la salida todavía no existe (se crea en la actualización de la hora), se arma acá con el respaldo del armado.
+let PED=null;
+async function pedidos(){if(!PED){try{PED=await (await fetch('pedidos.json?t='+Date.now(),{cache:'no-store'})).json()}catch(e){PED=[]}}return PED}
+async function grupoDe(p){
+  const base=p.id.replace(/-[A-Za-z0-9]{8}$/,''),nums=(String(p.titulo||'').match(/\b[AS]\d{3,}\b/g))||base.split('-'),clave=p.clave||base;
+  const cli=String(p.cliente||'').split(', ')[0],ent=String(p.entrega||'').split(', ').slice(-1)[0];let pal=[],armo='',car=(p.listo||{}).carpeta||'';
+  if(car){try{const d=await (await fetch(FB+car+'/datos.json?t='+Date.now(),{cache:'no-store'})).json(),nm={},P={};(d.lineas||[]).forEach(l=>nm[String(l.code)]=l.name||'');armo=d.armo||'';
+    (d.ents||[]).forEach(en=>{const k=String(en.pallet||'').toUpperCase();if(!/^P\d+$/.test(k))return;P[k]=P[k]||{};P[k][en.code]=(P[k][en.code]||0)+(en.total||0)});
+    pal=Object.keys(P).sort((a,b)=>a.localeCompare(b,'es',{numeric:true})).map(k=>({p:k,bot:Object.values(P[k]).reduce((a,b)=>a+b,0),items:Object.entries(P[k]).map(([c,q])=>[c,nm[c]||c,q])}))}catch(e){}}
+  if(!pal.length){let e=null;try{e=await (await fetch(API+'/progreso/'+encodeURIComponent(p.id),{cache:'no-store'})).json()}catch(x){}
+    const pz=(e&&e.pallets)||{},nom={};((e&&e.lineas)||[]).forEach(l=>nom[l.c]=l.n);armo=(e&&e.op)||armo;
+    pal=Object.keys(pz).filter(k=>/^P\d+$/i.test(k)).sort((a,b)=>a.localeCompare(b,'es',{numeric:true})).map(k=>({p:k,bot:pz[k].u,items:Object.entries(pz[k].c||{}).map(([c,q])=>[c,nom[c]||c,q])}))}
+  return {clave,alias:[...new Set([clave,base,...nums,...base.split('-')])],nombre:(ent||cli)+' · '+nums.join(' · '),cliente:p.cliente,entrega:p.entrega,carpeta:car,armo,pallets:pal,sueltos:0,pedido:p.id,_cli:cli,_nums:nums}}
+async function salidaDePedido(sid){const pid=sid.replace(/^SAL-AUTO-/,'');const p=(await pedidos()).find(x=>x.id===pid);if(!p)return null;
+  const g=await grupoDe(p);if(!g.pallets.length)return null;
+  return {id:sid,provisoria:true,titulo:(g._cli+(g.entrega&&String(g.entrega).split(', ').slice(-1)[0]!==g._cli?' / '+String(g.entrega).split(', ').slice(-1)[0]:'')+' · '+g._nums.join(' · ')+' · '+g.pallets.length+' PLT').toUpperCase(),nota:'',fecha:new Date().toLocaleDateString('es-UY',{day:'2-digit',month:'2-digit'}),estado:'abierta',grupos:[g]}}
+const enSal=p=>{const base=p.id.replace(/-[A-Za-z0-9]{8}$/,''),ks=[p.clave||base,base,...base.split('-'),...((String(p.titulo||'').match(/\b[AS]\d{3,}\b/g))||[])].map(x=>String(x).toUpperCase());
+  return g=>(g.alias||[g.clave]).some(a=>ks.includes(String(a).toUpperCase()))};
+async function sumarPedido(pid,silencio){const p=(await pedidos()).find(x=>x.id===pid);if(!p||SAL.grupos.some(enSal(p)))return false;
+  const g=await grupoDe(p);if(!g.pallets.length){if(!silencio)toast('Ese pedido no tiene pallets en el respaldo');return false}
+  SAL.grupos.push(g);SAL.extra=[...new Set([...(SAL.extra||[]),pid])];return true}
+async function hojaSumar(){const P=await pedidos(),cerr=LIST.filter(s=>s.estado==='cerrada'),cli=String((SAL.grupos[0]||{}).cliente||'').split(', ')[0];
+  const cand=P.filter(p=>p.tipo!=='ubicar'&&p.listo&&!p.reabierto&&!SAL.grupos.some(enSal(p))&&!cerr.some(s=>s.grupos.some(enSal(p)))&&(Date.now()-Date.parse(p.listo.fecha||0)<10*86400000))
+    .sort((a,b)=>((String(b.cliente||'').split(', ')[0]===cli)-(String(a.cliente||'').split(', ')[0]===cli))||String(b.listo.fecha||'').localeCompare(String(a.listo.fecha||'')));
+  sheet(hdr('Sumar pedido a este camión')+(cand.length?`<div class="mu">Pedidos terminados que todavía no salieron (primero los del mismo cliente):</div>`+cand.map(p=>`<button class="btn" data-sumar="${esc(p.id)}" style="text-align:left"><b>${esc(p.titulo)}</b><br><span class="mu">${esc(String(p.cliente||'').split(', ')[0])}${p.listo.pal?' · '+p.listo.pal+' pallets':''} · ${fmt(p.listo.bot)} bot.</span></button>`).join(''):'<div class="mu">No hay otros pedidos terminados pendientes de salir.</div>'));
+  document.querySelectorAll('[data-sumar]').forEach(b=>b.onclick=async()=>{b.disabled=true;b.textContent='Agregando…';if(await sumarPedido(b.dataset.sumar)){close();push();render(true);toast('✅ Pedido sumado a este camión')}else{b.disabled=false;close()}})}
 (async()=>{
   try{const r=await fetch('salidas.json?t='+Date.now(),{cache:'no-store'});LIST=r.ok?await r.json():[]}catch(e){LIST=[]}
   await provisorias();
-  if(sid){SAL=LIST.find(s=>s.id===sid);if(!SAL){$('root').innerHTML='<a href="salidas.html">← Salidas</a><div class="alert bad">No encontré esa salida.</div>';return}
+  if(sid){SAL=LIST.find(s=>s.id===sid);if(!SAL&&/^SAL-AUTO-/.test(sid)){SAL=await salidaDePedido(sid);if(SAL)LIST.push(SAL)}if(!SAL){$('root').innerHTML='<a href="./">← Tablero de armado</a><div class="alert bad">No encontré esa salida. Puede que el armado todavía no tenga el respaldo subido.</div>';return}
+    try{const r=await getJ('/progreso/'+encodeURIComponent(SAL.id));for(const x of ((r&&r.extra)||[]))await sumarPedido(x,true)}catch(e){}  // pedidos sumados desde otro celular
     KEY='sal_'+SAL.id;try{const s=JSON.parse(lsGet(KEY)||'null');if(s){M=s.M||{};CER=s.CER||null}}catch(e){}
     await verTomado();if(SAL.estado==='cerrada'&&!CER&&SAL.resultado){const r=SAL.resultado;CER={at:Date.parse(SAL.cerrada)||Date.now(),op:r.op,matricula:r.matricula,faltan:(r.faltan||[]).length}}
     if(SAL.estado==='cerrada'&&SAL.resultado&&SAL.resultado.m&&!Object.keys(M).length)M=SAL.resultado.m;

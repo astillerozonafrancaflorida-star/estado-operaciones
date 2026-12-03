@@ -2403,5 +2403,94 @@
     "sueltos": 0
    }
   ]
+ },
+ {
+  "id": "SAL-AUTO-A5554-iMZ7we40",
+  "titulo": "MARIO H VIDALES · A5554 · 5 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "03/12",
+  "creado": "2026-12-03T15:52-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5554",
+    "alias": [
+     "A5554"
+    ],
+    "nombre": "MARIO FREE SHOP · A5554",
+    "cliente": "MARIO H VIDALES Y CIA SC",
+    "entrega": "MARIO FREE SHOP",
+    "carpeta": "MARIO-A5554-03DIC26",
+    "armo": "Sebastian",
+    "pallets": [
+     {
+      "p": "P4",
+      "bot": 720,
+      "items": [
+       [
+        "3104",
+        "VINO LA RIOJA ALTA VIÑA ARDANZA RESERVA 2020 750 ML",
+        720
+       ]
+      ]
+     },
+     {
+      "p": "P5",
+      "bot": 804,
+      "items": [
+       [
+        "2555",
+        "VINO LA RIOJA ALTA VIÑA ARANA GRAN RESERVA 2017 750 ML",
+        720
+       ],
+       [
+        "3105",
+        "VINO LA RIOJA ALTA  ASTER RESERVA 2022 750 ML",
+        84
+       ]
+      ]
+     },
+     {
+      "p": "P6",
+      "bot": 480,
+      "items": [
+       [
+        "3485",
+        "VINO LA RIOJA ALTA FINCA MARTELO 2021 750 ML ",
+        480
+       ]
+      ]
+     },
+     {
+      "p": "P7",
+      "bot": 336,
+      "items": [
+       [
+        "2789",
+        "VINO LA RIOJA ALTA GRAN RESERVA 904 2016 750 ML",
+        216
+       ],
+       [
+        "696",
+        "VINO LA RIOJA ALTA GRAN RESERVA 890 2011 750 ML",
+        120
+       ]
+      ]
+     },
+     {
+      "p": "P8",
+      "bot": 504,
+      "items": [
+       [
+        "2789",
+        "VINO LA RIOJA ALTA GRAN RESERVA 904 2016 750 ML",
+        504
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
  }
 ]

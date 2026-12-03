@@ -4734,7 +4734,64 @@
   "entrega": "MARIO FREE SHOP",
   "lineas": 6,
   "botellas": 2844,
-  "creado": "2026-11-30T19:41:54.024121+00:00"
+  "creado": "2026-11-30T19:41:54.024121+00:00",
+  "listo": {
+   "carpeta": "MARIO-A5554-03DIC26",
+   "armo": "Sebastian",
+   "fecha": "2026-12-03T18:38:46.677Z",
+   "ok": 6,
+   "n": 6,
+   "bot": 2844,
+   "lin": [
+    [
+     "696",
+     "VINO LA RIOJA ALTA GRAN RESERVA 890 2011 750 ML",
+     120,
+     120
+    ],
+    [
+     "2555",
+     "VINO LA RIOJA ALTA VIÑA ARANA GRAN RESERVA 2017 750 ML",
+     720,
+     720
+    ],
+    [
+     "3104",
+     "VINO LA RIOJA ALTA VIÑA ARDANZA RESERVA 2020 750 ML",
+     720,
+     720
+    ],
+    [
+     "3485",
+     "VINO LA RIOJA ALTA FINCA MARTELO 2021 750 ML ",
+     480,
+     480
+    ],
+    [
+     "2789",
+     "VINO LA RIOJA ALTA GRAN RESERVA 904 2016 750 ML",
+     720,
+     720
+    ],
+    [
+     "3105",
+     "VINO LA RIOJA ALTA  ASTER RESERVA 2022 750 ML",
+     84,
+     84
+    ]
+   ],
+   "pal": 5,
+   "inicio": 1796308621646,
+   "fin": 1796322563408,
+   "activo_min": 38.8,
+   "lab_min": 172.4,
+   "lineas": 6,
+   "min_linea": 6.5,
+   "seg_bot": 0.8,
+   "inicio_txt": "03/12 11:37",
+   "fin_txt": "03/12 15:29",
+   "activo_txt": "39 min"
+  }
  },
  {
   "id": "S00428-QzzTbiM9",
