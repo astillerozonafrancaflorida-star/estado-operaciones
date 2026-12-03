@@ -4297,7 +4297,8 @@
   "entrega": "BARAO FREE SHOP",
   "lineas": 1,
   "botellas": 3000,
-  "creado": "2026-11-30T19:22:32.984747+00:00"
+  "creado": "2026-11-30T19:22:32.984747+00:00",
+  "egreso_ya": true
  },
  {
   "id": "A5570-xMaDmxQw",

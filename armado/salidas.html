@@ -235,13 +235,14 @@ async function provisorias(){try{
   const P=await (await fetch('pedidos.json?t='+Date.now(),{cache:'no-store'})).json(),cand=P.filter(p=>p.tipo!=='ubicar'&&!p.listo);if(!cand.length)return;
   const T=await (await fetch(API+'/tablero?ids='+cand.map(p=>encodeURIComponent(p.id)).join(','),{cache:'no-store'})).json();
   const usadas=new Set(LIST.flatMap(s=>(s.grupos||[]).flatMap(g=>(g.alias||[g.clave]).map(a=>String(a).toUpperCase())))),ids=new Set(LIST.map(s=>s.id));
-  for(const p of cand){const t=T[p.id];if(!t||!t.prog||!t.prog.subido)continue;const id='SAL-AUTO-'+p.id;if(ids.has(id))continue;
+  for(const p of cand){const t=T[p.id];if(!t||!t.prog||!(t.prog.subido||p.egreso_ya))continue;  // egreso_ya (Mario 03/12): se carga mientras se termina el armado
+    const curso=!t.prog.subido;const id='SAL-AUTO-'+p.id;if(ids.has(id))continue;
     const base=p.id.replace(/-[A-Za-z0-9]{8}$/,''),nums=base.split('-'),clave=p.clave||base;if([clave,base,...nums].some(a=>usadas.has(String(a).toUpperCase())))continue;
     let e=null;try{e=await (await fetch(API+'/progreso/'+encodeURIComponent(p.id),{cache:'no-store'})).json()}catch(x){}
     const pz=(e&&e.pallets)||{},nom={};((e&&e.lineas)||[]).forEach(l=>nom[l.c]=l.n);
     const pal=Object.keys(pz).filter(k=>k&&k!=='SUELTO'&&k!=='ÁREA DE ARMADO').sort((a,b)=>a.localeCompare(b,'es',{numeric:true}));
     const cli=String(p.cliente||'').split(', ')[0],ent=String(p.entrega||'').split(', ').slice(-1)[0];
-    LIST.push({id,provisoria:true,titulo:(cli+(ent&&ent!==cli?' / '+ent:'')+' · '+nums.join(' · ')+' · '+pal.length+' PLT').toUpperCase(),nota:'Recién terminado · se confirma en la próxima actualización',fecha:new Date().toLocaleDateString('es-UY',{day:'2-digit',month:'2-digit'}),estado:'abierta',
+    LIST.push({id,provisoria:true,titulo:(cli+(ent&&ent!==cli?' / '+ent:'')+' · '+nums.join(' · ')+' · '+pal.length+' PLT').toUpperCase(),nota:curso?'Armado en curso · recargá la página para ver los pallets nuevos':'Recién terminado · se confirma en la próxima actualización',fecha:new Date().toLocaleDateString('es-UY',{day:'2-digit',month:'2-digit'}),estado:'abierta',
       grupos:[{clave,alias:[...new Set([clave,base,...nums])],nombre:(ent||cli)+' · '+base,cliente:p.cliente,entrega:p.entrega,armo:t.prog.op,pallets:pal.map(k=>({p:k,bot:pz[k].u,items:Object.entries(pz[k].c||{}).map(([c,q])=>[c,nom[c]||c,q])})),sueltos:0}]})}
 }catch(e){}}
 (async()=>{
