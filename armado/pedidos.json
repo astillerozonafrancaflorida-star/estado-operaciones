@@ -4298,7 +4298,34 @@
   "lineas": 1,
   "botellas": 3000,
   "creado": "2026-11-30T19:22:32.984747+00:00",
-  "egreso_ya": true
+  "egreso_ya": true,
+  "listo": {
+   "carpeta": "PROMEDICO-A5563-03DIC26",
+   "armo": "Brian",
+   "fecha": "2026-12-03T14:12:25.758Z",
+   "ok": 1,
+   "n": 1,
+   "bot": 3000,
+   "lin": [
+    [
+     "3273",
+     "LICOR SHERIDANS 700 ML",
+     3000,
+     3000
+    ]
+   ],
+   "pal": 6,
+   "inicio": 1796302686920,
+   "fin": 1796305100137,
+   "activo_min": 40.2,
+   "lab_min": 40.2,
+   "lineas": 1,
+   "min_linea": 40.2,
+   "seg_bot": 0.8,
+   "inicio_txt": "03/12 09:58",
+   "fin_txt": "03/12 10:38",
+   "activo_txt": "40 min"
+  }
  },
  {
   "id": "A5570-xMaDmxQw",
