@@ -3207,5 +3207,41 @@
     "sueltos": 0
    }
   ]
+ },
+ {
+  "id": "SAL-AUTO-A5517-uBcbObxU",
+  "titulo": "BRANDARG / LUMIEN · A5517 · A169 · 1 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "04/12",
+  "creado": "2026-12-04T15:37-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5517",
+    "alias": [
+     "A169",
+     "A5517"
+    ],
+    "nombre": "LUMIEN · A5517",
+    "cliente": "BRANDARG SAS",
+    "entrega": "LUMIEN",
+    "carpeta": "BRANDARG-LUMIEN-A5517-A169",
+    "armo": "Manual",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 12,
+      "items": [
+       [
+        "2563",
+        "CHAMPAGNE BILLECART SALMON LE BLANC DE BLANCS 750 ML",
+        12
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
  }
 ]

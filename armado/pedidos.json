@@ -5343,11 +5343,25 @@
  },
  {
   "id": "A5517-uBcbObxU",
-  "titulo": "Factura A5517",
+  "titulo": "Factura A5517 · A169 BRANDARG-LUMIEN",
   "cliente": "BRANDARG SAS",
-  "entrega": "BRANDARG SAS",
+  "entrega": "LUMIEN",
   "lineas": 1,
   "botellas": 12,
-  "creado": "2026-12-04T18:37:14.989684+00:00"
+  "creado": "2026-12-04T18:37:14.989684+00:00",
+  "clave": "A5517",
+  "listo": {
+   "carpeta": "BRANDARG-LUMIEN-A5517-A169",
+   "armo": "Manual",
+   "fecha": "2026-11-24T15:14:00.000Z",
+   "ok": 1,
+   "n": 1,
+   "bot": 12,
+   "pal": 1,
+   "lineas": 1,
+   "inicio_txt": "24/11",
+   "fin_txt": "24/11",
+   "activo_txt": "(armado a mano)"
+  }
  }
 ]
