@@ -5511,5 +5511,15 @@
   "lineas": 1,
   "botellas": 300,
   "creado": "2026-12-03T19:24:03.471914+00:00"
+ },
+ {
+  "id": "ubicar-francia-26-00822-u0681aiC",
+  "tipo": "ubicar",
+  "titulo": "📥 Ubicar · Ingreso contenedor Francia 26/00822",
+  "cliente": "NEGOCIANT · ROLET · CVBG · CLARENCE DILLON · ALIAS (sin Pommery)",
+  "entrega": "",
+  "lineas": 54,
+  "botellas": 4830,
+  "creado": "2026-12-04T11:05:16.373285+00:00"
  }
 ]
