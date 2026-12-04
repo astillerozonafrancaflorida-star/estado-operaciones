@@ -5292,15 +5292,6 @@
   }
  },
  {
-  "id": "A5613-A5614-A5615-ijcZrpsd",
-  "titulo": "Facturas A5613 · A5614 · A5615",
-  "cliente": "HIPER T Y N SRL",
-  "entrega": "HIPER FREE SHOP",
-  "lineas": 6,
-  "botellas": 1035,
-  "creado": "2026-12-04T19:44:30.758434+00:00"
- },
- {
   "id": "A5610-HQPFqUbO",
   "titulo": "Factura A5610 · NEUTAX SHERIDANS",
   "cliente": "NEUTAX S.R.L.",
@@ -5382,5 +5373,15 @@
    "fin_txt": "03/12 00:39",
    "activo_txt": "0 min"
   }
+ },
+ {
+  "id": "A5613-A5614-A5615-ijcZrpsd",
+  "titulo": "Facturas A5613 · A5614 · A5615 · A5616 · A5617",
+  "cliente": "HIPER T Y N SRL",
+  "entrega": "HIPER FREE SHOP",
+  "lineas": 8,
+  "botellas": 1287,
+  "creado": "2026-12-04T19:44:30.758434+00:00",
+  "clave": "A5613-A5614-A5615"
  }
 ]
