@@ -16,7 +16,7 @@ const fmt=n=>Number(n||0).toLocaleString('es-UY');
 const ST={pen:'Pendiente',ok:'OK',par:'Falta',exc:'Sobra'};
 const RAW='https://raw.githubusercontent.com/astillerozonafrancaflorida-star/armados-fotos/main/';
 const IMGT={};  // nombre → marca de tiempo para reintentar si todavía no está publicada
-function furl(c,n){return RAW+encodeURIComponent(c)+'/'+encodeURIComponent(n)+(IMGT[n]?'?t='+IMGT[n]:'')}
+function furl(c,n){c=String(c||'').trim().replace(/\s+/g,'-');return RAW+encodeURIComponent(c)+'/'+encodeURIComponent(n)+(IMGT[n]?'?t='+IMGT[n]:'')}
 function freint(im){const n=im.dataset.n;if((+im.dataset.r||0)>12)return;im.dataset.r=(+im.dataset.r||0)+1;setTimeout(()=>{IMGT[n]=Date.now();im.src=furl(im.dataset.c,n)},15000)}
 function fzoom(im){const z=document.getElementById('zoom');z.querySelector('img').src=im.src;z.style.display='flex'}
 function fotosHTML(d){const F=(d.fotos||[]).slice().sort((a,b)=>b.at-a.at);if(!F.length&&!d.fpend)return '';
