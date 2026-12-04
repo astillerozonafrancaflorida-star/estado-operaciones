@@ -23,7 +23,7 @@ main{padding:12px 12px 40px;max-width:none;margin:0}
 .toast{position:fixed;left:50%;transform:translateX(-50%);bottom:24px;background:#1A211D;color:#fff;padding:10px 16px;border-radius:10px;font-weight:700;z-index:20;max-width:90vw;text-align:center}
 @media (max-width:760px){.kan{grid-template-columns:1fr}}
 </style></head><body>
-<header><div><a href="../app/" style="color:#fff;font-weight:700;font-size:13px;text-decoration:none;display:inline-block;margin-bottom:4px">🏠 ← Inicio</a><h1>Tablero de armado</h1><div class="sub" id="upd">Cargando…</div><a href="movimientos.html" style="color:#fff;font-weight:700;font-size:13px">↔️ Movimientos de mercadería →</a><div style="margin-top:8px"><input id="q" type="search" placeholder="🔎 Buscar factura, SO o cliente" style="border:0;border-radius:8px;padding:8px 10px;width:260px;max-width:100%;font:inherit"></div></div>
+<header><div><a href="../app/" style="color:#fff;font-weight:700;font-size:13px;text-decoration:none;display:inline-block;margin-bottom:4px">🏠 ← Inicio</a><h1>Tablero de armado</h1><div class="sub" id="upd">Cargando…</div><a href="movimientos.html" style="color:#fff;font-weight:700;font-size:13px">↔️ Movimientos de mercadería →</a> &nbsp; <a href="dua.html" style="color:#fff;font-weight:700;font-size:13px">📄 Órdenes de salida (DUA) →</a><div style="margin-top:8px"><input id="q" type="search" placeholder="🔎 Buscar factura, SO o cliente" style="border:0;border-radius:8px;padding:8px 10px;width:260px;max-width:100%;font:inherit"></div></div>
 <div class="who"><label for="op">Soy:</label><input id="op" placeholder="Tu nombre"></div></header>
 <main><div class="kan">
 <section class="col"><div class="colh" style="background:#F28C38">PENDIENTE <small id="n0"></small></div><div id="c0"></div></section>
@@ -38,12 +38,15 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const fmt=n=>Number(n||0).toLocaleString('es-UY');
 const ls=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}};
 function toast(t,ms){const e=$('toast');e.textContent=t;e.hidden=false;clearTimeout(toast.t);toast.t=setTimeout(()=>e.hidden=true,ms||3000)}
-let P=[],E={},SL=[],ES={};
+let P=[],E={},SL=[],ES={},DU=[];
+const FB='https://raw.githubusercontent.com/astillerozonafrancaflorida-star/armados-fotos/main/';
+// Órdenes de salida con DUA (Mario 04/12): solo se carga al camión lo que está en una orden con DUA creada por la oficina.
+function duaDe(p){return DU.filter(d=>(d.pedidos||[]).includes(p.id)).sort((a,b)=>(b.at||0)-(a.at||0))[0]||null}
 // Salida desde el tablero (Mario 03/12): TERMINADO → 🚚 Cargar al camión → ENVIADO (últimos 7 días)
 const bse=id=>id.replace(/-[A-Za-z0-9]{8}$/,'');
 function keys(p){const b=bse(p.id);return [p.clave||b,b,...b.split('-'),...((String(p.titulo||'').match(/\b[AS]\d{3,}\b/g))||[])].map(x=>String(x).toUpperCase())}
 function salDe(p){const k=keys(p),m=SL.filter(s=>(s.grupos||[]).some(g=>(g.alias||[g.clave]).some(a=>k.includes(String(a).toUpperCase()))));return m.find(s=>s.estado==='cerrada')||m.find(s=>s.id==='SAL-AUTO-'+p.id)||m[0]||null}
-function sidDe(p){const s=salDe(p);return s?s.id:'SAL-AUTO-'+p.id}
+function sidDe(p){const s=salDe(p);if(s&&s.estado==='cerrada')return s.id;const d=duaDe(p);if(d)return 'SAL-DUA-'+d.n;return s?s.id:'SAL-AUTO-'+p.id}
 function enviado(p){const s=salDe(p);if(s&&s.estado==='cerrada')return {s,at:Date.parse(s.cerrada)||0};const x=ES[sidDe(p)];if(x&&x.prog&&!x.tomado&&x.prog.ok>0)return {vivo:1,at:x.prog.recibido||Date.now()};return null}
 $('q').addEventListener('input',()=>render());$('op').value=ls('arm_op')||'';$('op').addEventListener('input',e=>ls('arm_op',e.target.value.trim()));
 async function pin(){let p=ls('arm_pin');if(!p){p=(prompt('PIN del depósito (se pide una sola vez en este celular):')||'').trim();if(p)ls('arm_pin',p)}return p}
@@ -63,7 +66,7 @@ function render(){
     ${t&&i<2?`<div class="mu">${t.auto?'Lo está armando':'Tomado por'} <b style="display:inline">${esc(t.quien)}</b>${mio?'<span class="yo">vos</span>':''} · ${ago(t.at)}</div>`:''}
     ${p.listo&&p.listo.n?`<div class="mu">${p.listo.ok}/${p.listo.n} líneas OK${p.listo.pal?' · <b style="display:inline;font-size:12px">'+p.listo.pal+' pallet'+(p.listo.pal>1?'s':'')+'</b>':''}</div>`:g?`<div class="bar"><i style="width:${pct}%"></i></div><div class="mu">${g.ok}/${g.n} líneas OK · ${fmt(g.s)}/${fmt(g.q)} bot. · ${ago(g.recibido)}${g.subido?' · ☁️ respaldo subido':''}</div>${!g.subido&&g.n&&g.ok===g.n?'<div class="mu" style="color:#B26A00;font-weight:700">✔ Completo · falta subir el respaldo (fotos)</div>':''}`:''}${p.listo?`<div class="mu">✅ ${esc(p.listo.armo||'Respaldado')}${p.listo.fin_txt?' · 🕒 '+esc(p.listo.fin_txt):''}${p.listo.activo_txt?' · '+esc(p.listo.activo_txt):''}</div>`:''}
     ${i===2&&xs.tomado?`<div class="mu" style="color:#1F3864;font-weight:700">🚚 Cargando ${esc(String(xs.tomado.quien).replace(/ -[a-z0-9]{4}$/,''))}${xs.prog?' · '+xs.prog.ok+'/'+xs.prog.n+' pallets':''}</div>`:''}${i===3?`<div class="mu" style="color:#1F3864"><b style="display:inline">🚚 ${sv.s?'Salió '+new Date(sv.at).toLocaleString('es-UY',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}):'Recién cerrada'}</b>${rs.matricula?' · camión '+esc(rs.matricula):''}${rs.chofer?' · '+esc(rs.chofer):''}${rs.op?' · cargó '+esc(rs.op):''}${rs.faltan&&rs.faltan.length?' · ⚠️ faltaron '+rs.faltan.length:''}</div>`:''}
-    <div class="btns">${i===2?`<a class="btn pri" href="salidas.html?s=${encodeURIComponent(sid)}">🚚 Cargar al camión</a>`:i===3?`<a class="btn sm" href="salidas.html?s=${encodeURIComponent(sid)}">Ver salida</a>`:''}${i===0?`<button class="btn pri" data-tomar="${esc(p.id)}">Tomar</button>`:i===1&&(!t||mio)?`<a class="btn pri" href="${esc(p.id)}.html?v=${Date.now()}">Continuar</a>`:''}
+    <div class="btns">${i===2?(duaDe(p)?`<a class="btn pri" href="salidas.html?s=${encodeURIComponent(sid)}">🚚 Cargar al camión · DUA ${esc(duaDe(p).n)}</a>`:`<span class="mu" style="color:#B3261E;font-weight:700">⛔ Sin DUA</span><a class="btn sm" href="dua.html?p=${encodeURIComponent(p.id)}">📄 Orden de salida</a>`):i===3?`<a class="btn sm" href="salidas.html?s=${encodeURIComponent(sid)}">Ver salida</a>`:''}${i===0?`<button class="btn pri" data-tomar="${esc(p.id)}">Tomar</button>`:i===1&&(!t||mio)?`<a class="btn pri" href="${esc(p.id)}.html?v=${Date.now()}">Continuar</a>`:''}
     ${i===1&&t&&!mio?`<button class="btn sm" data-tomar="${esc(p.id)}" data-forzar="1">Tomar igual</button>`:''}
     ${p.tipo==="ubicar"?`<a class="btn sm" href="${esc(p.id)}.html?v=${Date.now()}">Ver</a>`:`<a class="btn sm" href="vivo.html?p=${encodeURIComponent(p.id)}&t=${Date.now()}">${p.listo?"Ver detalle":"Ver en vivo"}</a>`}${p.tipo!=="ubicar"?`<a class="btn sm" href="etiquetas.html?p=${encodeURIComponent(p.id)}">🖨 Etiquetas</a>`:""}${i===1&&mio&&!t.auto?`<button class="btn sm" data-soltar="${esc(p.id)}">Soltar</button>`:''}</div></div>`}).join(''):'<div class="empty">—</div>'});
 }
@@ -73,6 +76,7 @@ async function cargar(){
   if(P.length){try{E=PV.length?await (await fetch(API+'/tablero?ids='+PV.map(p=>encodeURIComponent(p.id)).join(','),{cache:'no-store'})).json():{};$('upd').textContent='Se actualiza solo cada 30 segundos · '+new Date().toTimeString().slice(0,5)}catch(e){$('upd').textContent='Sin conexión con el intermediario. Reintentando…'}}
   else $('upd').textContent='No hay pedidos cargados.';
   try{SL=await (await fetch('salidas.json?t='+Date.now(),{cache:'no-store'})).json()}catch(e){SL=SL||[]}
+  if(Date.now()-(cargar.du||0)>120000){cargar.du=Date.now();try{let r=await (await fetch(API+'/progreso/DUA-INDEX',{cache:'no-store'})).json();if(!r)r=await (await fetch(FB+'DUA/index.json?t='+Date.now(),{cache:'no-store'})).json();DU=((r&&r.lista)||[]).filter(d=>!d.anulada)}catch(e){}}  // cada 2 min (cupo de lecturas)
   try{const ids=[...new Set(P.filter(p=>estado(p)===2&&!(salDe(p)||{}).cerrada&&Date.now()-Date.parse((p.listo||{}).fecha||0)<7*86400000).map(sidDe))].slice(0,30);if(ids.length&&Date.now()-(cargar.es||0)>60000){cargar.es=Date.now();ES=await (await fetch(API+'/tablero?ids='+ids.map(encodeURIComponent).join(','),{cache:'no-store'})).json()}}catch(e){}
   render();
 }

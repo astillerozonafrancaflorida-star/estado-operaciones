@@ -88,7 +88,7 @@ const marcado=k=>!!(M[k]&&M[k].on);
 const nOk=()=>pals().filter(x=>marcado(x.k)).length;
 function guardar(){lsSet(KEY,JSON.stringify({M,CER}))}
 function mergeM(a,b){const o={...a};for(const [k,v] of Object.entries(b||{})){if(!o[k]||(v.at||0)>(o[k].at||0))o[k]=v}return o}
-function estadoVivo(){return{tipo:'salida',titulo:SAL.titulo,op:OP,m:M,cerrada:CER,extra:SAL.extra||[],lineas:pals().map(x=>({st:marcado(x.k)?'ok':'pend',q:1,s:marcado(x.k)?1:0}))}}
+function estadoVivo(){return{tipo:'salida',dua:SAL.dua||'',titulo:SAL.titulo,op:OP,m:M,cerrada:CER,extra:SAL.extra||[],lineas:pals().map(x=>({st:marcado(x.k)?'ok':'pend',q:1,s:marcado(x.k)?1:0}))}}
 let _pv=null,_pinAsk=false;
 function push(){if(!esMio()&&!CER)return;clearTimeout(_pv);_pv=setTimeout(async()=>{
   if(!getPin()){if(!_pinAsk){_pinAsk=true;await pedirPin();_pinAsk=false}else return}
@@ -96,7 +96,7 @@ function push(){if(!esMio()&&!CER)return;clearTimeout(_pv);_pv=setTimeout(async(
     await api('/progreso/'+encodeURIComponent(SAL.id),{estado:estadoVivo()});guardar();syncTxt='☁️ Sincronizado '+new Date().toTimeString().slice(0,5);render(true)}
   catch(e){syncTxt=e.message==='PIN'?'⚠️ PIN incorrecto':/limit/i.test(e.message)?'⏳ Servidor sin cupo hasta las 21:00: queda guardado en el celular. Se puede cargar y cerrar igual':'⏳ Sin conexión: queda guardado en el celular y se sube solo';if(e.message==='PIN')toast('PIN incorrecto: volvé a ponerlo',4000);render(true)}},700)}
 async function verTomado(){try{const r=await getJ('/tablero?ids='+encodeURIComponent(SAL.id));const lt=lsGet(KEY+'_ltom');const t=(r[SAL.id]||{}).tomado||(lt?{quien:lt,at:0,local:1}:null);const era=esMio();TOM=t;if(era&&!esMio()){toast('Otro celular tomó esta salida: quedaste solo mirando',5000);if(scanOn)stopScan()}}catch(e){}}
-async function tomar(forzar){if(!OP){toast('Poné tu nombre arriba');$('op').focus();return}if(!getPin())await pedirPin();
+async function tomar(forzar){if(!SAL.dua){toast('Sin orden de salida con DUA no se puede cargar',4000);return}if(!OP){toast('Poné tu nombre arriba');$('op').focus();return}if(!getPin())await pedirPin();
   try{await api('/tomar/'+encodeURIComponent(SAL.id),{quien:yo(),forzar:!!forzar});await verTomado();render(true);toast('Listo, la salida es tuya')}
   catch(e){if(e.message==='tomado'){await verTomado();render(true);toast('La tomó '+nomT(TOM&&TOM.quien),4000)}else if(/limit|HTTP 5/i.test(e.message)){lsSet(KEY+'_ltom',yo());TOM={quien:yo(),at:Date.now(),local:1};render(true);toast('Servidor sin cupo: la tomaste en este celular. Podés cargar y cerrar normal.',5000)}else toast(e.message==='PIN'?'PIN incorrecto':'No se pudo: '+e.message,4000)}}
 async function traer(){if(!SAL)return;if(!CER)await verTomado();try{const r=await getJ('/progreso/'+encodeURIComponent(SAL.id));if(!r)return;const antes=JSON.stringify(M);M=mergeM(M,r.m);if(r.cerrada&&!CER)CER=r.cerrada;
@@ -114,10 +114,11 @@ let scan=null,scanOn=false,ultimo={t:'',at:0};
 function resScan(cls,txt,sub){const r=$('sres');if(!r)return;r.className='res '+cls;r.innerHTML=esc(txt)+(sub?`<small>${esc(sub)}</small>`:'');$('scnt').textContent=nOk()+' de '+pals().length+' pallets'}
 function leido(txt){const now=Date.now();if(txt===ultimo.t&&now-ultimo.at<3000)return;ultimo={t:txt,at:now};
   if(CER){resScan('wa','Esta salida ya está cerrada');senal('wa');return}
+  if(!SAL.dua){resScan('bad','⛔ Sin orden de salida con DUA','La oficina tiene que crearla en el tablero');senal('bad');stopScan();return}
   if(!esMio()){resScan('bad','Esta salida la tiene otro celular');senal('bad');stopScan();return}
   const r=buscar(txt);
   if(r.err==='no'){resScan('wa','Eso no es una etiqueta de pallet','Apuntá al QR de la etiqueta grande');senal('wa');return}
-  if(r.err){resScan('bad','❌ NO VA EN ESTE CAMIÓN',r.k+' · '+r.p);senal('bad');return}
+  if(r.err){resScan('bad','⛔ NO ESTÁ EN EL DUA '+(SAL.dua||'')+' · NO CARGAR',r.k+' · '+r.p+(r.err==='otropal'?' (ese pallet no figura en el armado)':' (esa factura no está en esta orden de salida)'));senal('bad');return}
   const x=r.x;if(marcado(x.k)){resScan('wa','Ya estaba marcado',x.g.nombre+' · '+x.p.p);senal('wa');return}
   marcar(x,'qr');const n=nOk(),t=pals().length;resScan('ok','✅ '+x.g.nombre+' · '+x.p.p,n===t?'¡Están todos! ('+t+')':'Van '+n+' de '+t);senal('ok')}
 async function startScan(){scanOn=true;
@@ -174,7 +175,7 @@ async function cerrar(falt){const mat=$('mat').value.trim().toUpperCase(),cho=$(
   const car='SALIDA-'+SAL.id,at=Date.now();
   try{
     for(let i=0;i<FOTOS.length;i++)await api('/foto',{carpeta:car,nombre:'camion_'+(i+1)+'.jpg',b64:FOTOS[i].split(',')[1]});
-    const datos={salida:SAL.id,titulo:SAL.titulo,nota:SAL.nota||'',matricula:mat,chofer:cho,op:OP,cerrada:new Date(at).toISOString(),motivo:mot,
+    const datos={salida:SAL.id,dua:SAL.dua||'',titulo:SAL.titulo,nota:SAL.nota||'',matricula:mat,chofer:cho,op:OP,cerrada:new Date(at).toISOString(),motivo:mot,
       total:pals().length,ok:nOk(),faltan:falt.map(x=>x.k),pallets:pals().map(x=>({k:x.k,grupo:x.g.nombre,p:x.p.p,bot:x.p.bot||0,...(M[x.k]||{on:false})})),fotos:FOTOS.map((f,i)=>'camion_'+(i+1)+'.jpg'),grupos:SAL.grupos.map(g=>({clave:g.clave,alias:g.alias||[g.clave],nombre:g.nombre,cliente:g.cliente||'',entrega:g.entrega||'',carpeta:g.carpeta||'',armo:g.armo||'',pallets:g.pallets,pedido:g.pedido||''})),extra:SAL.extra||[]};
     const b64=btoa(unescape(encodeURIComponent(JSON.stringify(datos,null,1))));
     await api('/foto',{carpeta:car,nombre:'datos.json',b64});await api('/listo',{carpeta:car});
@@ -185,7 +186,10 @@ async function cerrar(falt){const mat=$('mat').value.trim().toUpperCase(),cho=$(
 const quien=()=>`<div class="who"><span class="mu">Quién carga:</span><input id="op" value="${esc(OP)}" placeholder="tu nombre"></div>`;
 function bindQuien(){const i=$('op');if(i)i.oninput=()=>{OP=i.value.trim();lsSet('arm_op',OP)}}
 async function lista(){
-  const ab=LIST.filter(s=>s.estado!=='cerrada');let prog={};
+  // 04/12: solo se muestran las órdenes de salida con DUA abiertas (las salidas sin DUA no se pueden cargar)
+  const D=await duas(),cerr=new Set(LIST.filter(s=>s.estado==='cerrada').map(s=>String(s.id).toUpperCase()));
+  for(const d of D){const id='SAL-DUA-'+d.n;if(cerr.has(id.toUpperCase())||LIST.some(s=>s.id===id))continue;const s=await salidaDeDua(id);if(s)LIST.push(s)}
+  const ab=LIST.filter(s=>s.estado!=='cerrada'&&/^SAL-DUA-/i.test(s.id));let prog={};
   $('root').innerHTML=`<a href="../app/" class="mu">← Inicio</a><div class="eb">Astillero · Depósito</div><h1>🚚 Salida de mercadería</h1>${quien()}<div id="ls" class="grp"><div class="mu">Cargando…</div></div>`;bindQuien();
   if(ab.length){try{prog=await getJ('/tablero?ids='+ab.map(s=>encodeURIComponent(s.id)).join(','))}catch(e){}}
   const card=s=>{const tot=s.grupos.reduce((a,g)=>a+g.pallets.length,0),pr=(prog[s.id]||{}).prog,ok=pr?pr.ok:0;
@@ -194,7 +198,7 @@ async function lista(){
   const ce=LIST.filter(s=>s.estado==='cerrada').sort((a,b)=>String(b.cerrada||'').localeCompare(String(a.cerrada||''))).slice(0,30);
   const cardC=s=>{const r=s.resultado||{},tot=s.grupos.reduce((a,g)=>a+g.pallets.length,0);return `<a class="card sal" href="?s=${encodeURIComponent(s.id)}"><div style="display:flex;justify-content:space-between;gap:8px"><b>${r.faltan&&r.faltan.length?'⚠️':'✅'} ${esc(s.titulo)}</b><span class="mu">${s.cerrada?new Date(s.cerrada).toLocaleString('es-UY',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}):esc(s.fecha||'')}</span></div>
     <div class="mu">${r.ok??'?'}/${tot} pallets · camión ${esc(r.matricula||'')}${r.chofer?' · '+esc(r.chofer):''} · cargó ${esc(r.op||'')}</div></a>`};
-  $('ls').innerHTML=(ab.length?ab.map(card).join(''):`<div class="card mu">No hay salidas abiertas. Mario las crea desde el chat cuando sale un camión.</div>`)
+  $('ls').innerHTML=(ab.length?ab.map(card).join(''):`<div class="card mu">No hay órdenes de salida abiertas. La oficina las crea en el tablero → 📄 Órdenes de salida (DUA).</div>`)
     +(ce.length?`<h2 style="margin-top:14px">Salidas cerradas</h2>`+ce.map(cardC).join(''):'')}
 function render(soft){
   if(!SAL){lista();return}
@@ -212,11 +216,14 @@ function render(soft){
       ${m&&m.foto?`<div class="items"><a class="ver" href="${FB}SALIDA-${SAL.id.toUpperCase()}/${m.foto}" target="_blank">ver foto de respaldo</a></div>`:''}
       ${(p.items||[]).length?`<div class="items"><button class="ver" data-ver="${gi}-${pi}">ver contenido</button><div id="v${gi}-${pi}" hidden>${p.items.map(i=>`${esc(i[0])} · ${esc(i[1])} · <b>${fmt(i[2])}</b>`).join('<br>')}</div></div>`:''}`}).join('')}</div>`}).join('')}
   ${esMio()&&!CER?'<div class="mu">Si el QR no se lee, tocá el pallet: podés marcarlo con una foto de respaldo o a mano. Para desmarcarlo, tocalo dos veces.</div>':''}`;
-  if(!CER){const mio=esMio();
+  // Órdenes de salida con DUA (Mario 04/12): sin DUA no se carga nada; con DUA solo los pallets de las facturas de la orden.
+  if(!CER&&!SAL.dua){$('root').querySelector('.card').insertAdjacentHTML('beforebegin',`<div class="alert bad">⛔ Esta salida no tiene orden de salida con DUA. No se puede cargar.<br><span style="font-weight:500">La oficina (Mario, Emilia o Analía) tiene que crear la orden en el tablero → 📄 Órdenes de salida (DUA), con las facturas autorizadas.</span></div>`)}
+  else if(!CER){const mio=esMio();
+    $('root').querySelector('.card').insertAdjacentHTML('beforebegin',`<div class="alert ok" style="background:#E3ECF5;color:#1F3864">📄 <b>DUA ${esc(SAL.dua)}</b> · solo se pueden cargar los pallets de: ${SAL.grupos.map(g=>esc(g._nums?g._nums.join(' · '):g.nombre)).join(' / ')}. Cualquier otro pallet da error.</div>`);
     $('root').querySelector('.card').insertAdjacentHTML('beforebegin',mio?`<div class="alert ok">📱 Esta salida la cargás vos desde este celular. Nadie más puede escanearla.</div>`
       :TOM?`<div class="alert wa">👀 La está cargando <b>${esc(nomT(TOM.quien))}</b> desde otro celular (${new Date(TOM.at).toTimeString().slice(0,5)}). Acá solo se mira.<br><button class="btn" id="bforzar" style="margin-top:8px">Tomarla yo (si el otro celular no sigue)</button></div>`
       :`<div class="alert wa">Nadie la está cargando todavía. Una sola persona, desde un solo celular, escanea y cierra la salida.</div>`);
-    $('root').insertAdjacentHTML('beforeend',mio?`<div class="dock"><button class="big" id="bscan">📷 Escanear pallets</button><button class="big sec" id="bcer">Cerrar salida</button></div><div style="height:8px"></div><button class="btn" id="bsumar" style="width:100%;padding:12px">➕ Sumar otro pedido terminado a este camión</button>`
+    $('root').insertAdjacentHTML('beforeend',mio?`<div class="dock"><button class="big" id="bscan">📷 Escanear pallets</button><button class="big sec" id="bcer">Cerrar salida</button></div>`
       :TOM?'':`<div class="dock"><button class="big" id="btomar">🙋 Empezar a cargar este camión</button></div>`)}
   if($('btomar'))$('btomar').onclick=()=>tomar(false);
   if($('bforzar'))$('bforzar').onclick=e=>{const b=e.target;if(b.dataset.sure){tomar(true);return}b.dataset.sure=1;b.textContent='¿Seguro? El otro celular deja de poder cargar. Tocá de nuevo';b.classList.add('bad')};
@@ -264,6 +271,16 @@ async function grupoDe(p){
 async function salidaDePedido(sid){const pid=sid.replace(/^SAL-AUTO-/,'');const p=(await pedidos()).find(x=>x.id===pid);if(!p)return null;
   const g=await grupoDe(p);if(!g.pallets.length)return null;
   return {id:sid,provisoria:true,titulo:(g._cli+(g.entrega&&String(g.entrega).split(', ').slice(-1)[0]!==g._cli?' / '+String(g.entrega).split(', ').slice(-1)[0]:'')+' · '+g._nums.join(' · ')+' · '+g.pallets.length+' PLT').toUpperCase(),nota:'',fecha:new Date().toLocaleDateString('es-UY',{day:'2-digit',month:'2-digit'}),estado:'abierta',grupos:[g]}}
+// Órdenes de salida con DUA (Mario 04/12): las crea la oficina en dua.html (KV DUA-INDEX + copia en armados-fotos/DUA/index.json).
+let DUAS=null;
+async function duas(){if(DUAS)return DUAS;let r=null;try{r=await getJ('/progreso/DUA-INDEX')}catch(e){}
+  if(!r){try{r=await (await fetch(FB+'DUA/index.json?t='+Date.now(),{cache:'no-store'})).json()}catch(e){}}DUAS=((r&&r.lista)||[]).filter(d=>!d.anulada);return DUAS}
+async function salidaDeDua(sid){const n=sid.replace(/^SAL-DUA-/,'');const d=(await duas()).find(x=>String(x.n).toUpperCase()===n.toUpperCase());if(!d)return null;
+  const P=await pedidos(),G=[];for(const pid of d.pedidos||[]){const p=P.find(x=>x.id===pid);if(p)G.push(await grupoDe(p))}if(!G.length)return null;
+  const tot=G.reduce((a,g)=>a+g.pallets.length,0),cli=[...new Set(G.map(g=>g._cli))].join(' / ');
+  return {id:sid,dua:d.n,titulo:('DUA '+d.n+' · '+cli+' · '+G.flatMap(g=>g._nums).join(' · ')+' · '+tot+' PLT').toUpperCase(),
+    nota:(d.nota?d.nota+' · ':'')+'Orden de salida de '+(d.por||'la oficina')+(G.some(g=>!g.pallets.length)?' · ⚠️ hay facturas sin respaldo de armado (sin pallets)':''),
+    fecha:new Date(d.at).toLocaleDateString('es-UY',{day:'2-digit',month:'2-digit'}),estado:'abierta',grupos:G}}
 const enSal=p=>{const base=p.id.replace(/-[A-Za-z0-9]{8}$/,''),ks=[p.clave||base,base,...base.split('-'),...((String(p.titulo||'').match(/\b[AS]\d{3,}\b/g))||[])].map(x=>String(x).toUpperCase());
   return g=>(g.alias||[g.clave]).some(a=>ks.includes(String(a).toUpperCase()))};
 async function sumarPedido(pid,silencio){const p=(await pedidos()).find(x=>x.id===pid);if(!p||SAL.grupos.some(enSal(p)))return false;
@@ -277,8 +294,10 @@ async function hojaSumar(){const P=await pedidos(),cerr=LIST.filter(s=>s.estado=
 (async()=>{
   try{const r=await fetch('salidas.json?t='+Date.now(),{cache:'no-store'});LIST=r.ok?await r.json():[]}catch(e){LIST=[]}
   await provisorias();
-  if(sid){SAL=LIST.find(s=>s.id===sid);if(!SAL&&/^SAL-AUTO-/.test(sid)){SAL=await salidaDePedido(sid);if(SAL)LIST.push(SAL)}if(!SAL){$('root').innerHTML='<a href="./">← Tablero de armado</a><div class="alert bad">No encontré esa salida. Puede que el armado todavía no tenga el respaldo subido.</div>';return}
-    try{const r=await getJ('/progreso/'+encodeURIComponent(SAL.id));for(const x of ((r&&r.extra)||[]))await sumarPedido(x,true)}catch(e){}  // pedidos sumados desde otro celular
+  if(sid){SAL=LIST.find(s=>s.id===sid);if(SAL&&/^SAL-DUA-/i.test(sid)&&!SAL.dua)SAL.dua=sid.replace(/^SAL-DUA-/i,'');
+    if(!SAL&&/^SAL-DUA-/i.test(sid)){SAL=await salidaDeDua(sid);if(SAL)LIST.push(SAL)}
+    if(!SAL&&/^SAL-AUTO-/.test(sid)){SAL=await salidaDePedido(sid);if(SAL)LIST.push(SAL)}if(!SAL){$('root').innerHTML='<a href="./">← Tablero de armado</a><div class="alert bad">No encontré esa salida. Si es una orden con DUA, puede que la hayan anulado.</div>';return}
+    if(!SAL.dua){try{const r=await getJ('/progreso/'+encodeURIComponent(SAL.id));for(const x of ((r&&r.extra)||[]))await sumarPedido(x,true)}catch(e){}}  // pedidos sumados desde otro celular (salidas viejas)
     KEY='sal_'+SAL.id;try{const s=JSON.parse(lsGet(KEY)||'null');if(s){M=s.M||{};CER=s.CER||null}}catch(e){}
     await verTomado();if(SAL.estado==='cerrada'&&!CER&&SAL.resultado){const r=SAL.resultado;CER={at:Date.parse(SAL.cerrada)||Date.now(),op:r.op,matricula:r.matricula,faltan:(r.faltan||[]).length}}
     if(SAL.estado==='cerrada'&&SAL.resultado&&SAL.resultado.m&&!Object.keys(M).length)M=SAL.resultado.m;

@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow">
+<title>Órdenes de salida (DUA)</title>
+<style>
+:root{--bg:#F2F3EF;--sf:#fff;--fg:#1A211D;--mu:#5E6862;--ln:#D9DDD6;--ac:#1F5F8B;--ok:#2F7A3F;--oks:#E1F0E3;--wa:#9A6400;--was:#FBEFD6;--bad:#B3261E;--bads:#F9E0DE;--nv:#1F3864}
+*{box-sizing:border-box}[hidden]{display:none!important}html,body{margin:0}
+body{background:var(--bg);color:var(--fg);font:15px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+button,input{font:inherit;color:inherit}a{color:var(--ac)}
+.wrap{max-width:820px;margin:0 auto;padding:14px 14px 80px;display:flex;flex-direction:column;gap:12px}
+h1{font-size:23px;margin:0}h2{font-size:17px;margin:6px 0 0}.eb{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mu);font-weight:700}
+.mu{color:var(--mu);font-size:13px}
+.card{background:var(--sf);border:1px solid var(--ln);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:8px}
+.inp{border:1px solid var(--ln);border-radius:10px;padding:10px 12px;font-size:17px;background:var(--sf);width:100%}
+.row{display:flex;gap:10px;flex-wrap:wrap}.row>div{flex:1;min-width:200px;display:flex;flex-direction:column;gap:4px}
+.btn{border:1px solid var(--ln);background:var(--sf);border-radius:10px;padding:10px 14px;font-weight:700;cursor:pointer;text-decoration:none;color:inherit;display:inline-block}
+.btn.pri{background:var(--nv);color:#fff;border-color:var(--nv)}.btn.bad{background:var(--bad);color:#fff;border-color:var(--bad)}.btn.sm{padding:6px 10px;font-size:13px}
+.ped{display:grid;grid-template-columns:28px 1fr auto;gap:10px;align-items:center;border:1px solid var(--ln);border-radius:10px;padding:10px;background:var(--sf);cursor:pointer}
+.ped.on{border-color:var(--nv);background:#E8EEF7}.ped input{width:22px;height:22px}
+.alert{border-radius:10px;padding:10px 12px;font-weight:600}.alert.bad{background:var(--bads);color:var(--bad)}.alert.ok{background:var(--oks);color:var(--ok)}.alert.wa{background:var(--was);color:var(--wa)}
+.dua{border-left:6px solid var(--nv)}.tag{font-size:12px;font-weight:700;border-radius:99px;padding:2px 8px;background:#E3ECF5;color:var(--nv)}
+#toast{position:fixed;left:50%;bottom:30px;transform:translateX(-50%);background:var(--fg);color:#fff;padding:10px 16px;border-radius:10px;font-weight:700;z-index:50;max-width:90vw;text-align:center}
+</style></head><body>
+<div class="wrap" id="root"><div class="mu">Cargando…</div></div><div id="toast" hidden></div>
+<script>
+// Órdenes de salida con DUA (Mario 04/12): la oficina (Mario, Emilia, Analía) crea la orden con el N° de DUA y las facturas
+// autorizadas (factura completa). En la carga al camión solo se pueden marcar los pallets de esas facturas; cualquier otro da error.
+// Guardado: KV del intermediario (progreso/DUA-INDEX) + copia en armados-fotos/DUA/index.json.
+const API='https://astillero-armado.astillerozonafrancaflorida.workers.dev';
+const FB='https://raw.githubusercontent.com/astillerozonafrancaflorida-star/armados-fotos/main/';
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fmt=n=>Number(n||0).toLocaleString('es-UY');
+function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
+function toast(t,ms){const e=$('toast');e.textContent=t;e.hidden=false;clearTimeout(toast.t);toast.t=setTimeout(()=>e.hidden=true,ms||3000)}
+function pin(){let p=ls('arm_pin');if(!p){p=(prompt('PIN (el mismo del armado):')||'').trim();if(p)ls('arm_pin',p)}return p}
+async function post(path,body){const r=await fetch(API+path,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({pin:pin(),...body})});let j={};try{j=await r.json()}catch(e){}if(r.status===403){ls('arm_pin','');throw new Error('PIN incorrecto')}if(!r.ok)throw new Error(j.error||('HTTP '+r.status));return j}
+async function leerIndice(){let r=null;try{r=await (await fetch(API+'/progreso/DUA-INDEX',{cache:'no-store'})).json()}catch(e){}
+  if(!r){try{r=await (await fetch(FB+'DUA/index.json?t='+Date.now(),{cache:'no-store'})).json()}catch(e){}}return (r&&r.lista)||[]}
+async function guardarIndice(lista){const estado={tipo:'dua-index',lista};await post('/progreso/DUA-INDEX',{estado});
+  try{await post('/foto',{carpeta:'DUA',nombre:'index.json',b64:btoa(unescape(encodeURIComponent(JSON.stringify(estado,null,1))))})}catch(e){toast('Guardada. (No se pudo hacer la copia de respaldo: '+e.message+')',4000)}}
+const bse=id=>id.replace(/-[A-Za-z0-9]{8}$/,'');
+function keys(p){const b=bse(p.id);return [p.clave||b,b,...b.split('-'),...((String(p.titulo||'').match(/\b[AS]\d{3,}\b/g))||[])].map(x=>String(x).toUpperCase())}
+const cli=p=>String(p.cliente||p.entrega||'').split(', ')[0];
+
+let P=[],SL=[],DU=[],SEL=new Set((new URLSearchParams(location.search).get('p')||'').split(',').filter(Boolean)),PROG={};
+const cerradaDe=p=>SL.find(s=>s.estado==='cerrada'&&(s.grupos||[]).some(g=>(g.alias||[g.clave]).some(a=>keys(p).includes(String(a).toUpperCase()))));
+const cerradaDua=d=>SL.some(s=>s.estado==='cerrada'&&String(s.id).toUpperCase()==='SAL-DUA-'+String(d.n).toUpperCase())||((PROG['SAL-DUA-'+d.n]||{}).cerrada);
+async function cargar(){
+  try{P=(await (await fetch('pedidos.json?t='+Date.now(),{cache:'no-store'})).json()).filter(p=>p.tipo!=='ubicar')}catch(e){P=[]}
+  try{SL=await (await fetch('salidas.json?t='+Date.now(),{cache:'no-store'})).json()}catch(e){SL=[]}
+  DU=await leerIndice();
+  const ab=DU.filter(d=>!d.anulada);PROG={};
+  await Promise.all(ab.slice(-15).map(async d=>{try{PROG['SAL-DUA-'+d.n]=await (await fetch(API+'/progreso/SAL-DUA-'+encodeURIComponent(d.n),{cache:'no-store'})).json()||{}}catch(e){}}));
+  render()}
+function candidatos(){const enDua=new Set(DU.filter(d=>!d.anulada&&!cerradaDua(d)).flatMap(d=>d.pedidos||[]));
+  return P.filter(p=>p.listo&&!p.reabierto&&!cerradaDe(p)&&!enDua.has(p.id)&&Date.now()-Date.parse(p.listo.fecha||0)<30*86400000)
+    .sort((a,b)=>cli(a).localeCompare(cli(b))||String(b.listo.fecha||'').localeCompare(String(a.listo.fecha||'')))}
+function render(){
+  const C=candidatos(),ab=DU.filter(d=>!d.anulada&&!cerradaDua(d)).sort((a,b)=>(b.at||0)-(a.at||0)),ce=DU.filter(d=>!d.anulada&&cerradaDua(d)).sort((a,b)=>(b.at||0)-(a.at||0)).slice(0,15);
+  const pt=id=>P.find(p=>p.id===id);
+  const nPal=ids=>ids.reduce((a,id)=>a+(+((pt(id)||{}).listo||{}).pal||0),0);
+  $('root').innerHTML=`<a href="./?v=0" class="mu">← Tablero de armado</a><div class="eb">Astillero · Oficina</div><h1>📄 Órdenes de salida (DUA)</h1>
+  <div class="mu">Solo se puede cargar al camión lo que figura en una orden de salida. Si en el depósito escanean un pallet de otra factura, la app da error y no lo deja cargar.</div>
+  <div class="card"><h2>Nueva orden de salida</h2>
+    <div class="row"><div><label class="mu">N° de DUA / orden de salida (obligatorio)</label><input id="n" class="inp" placeholder="ej. 237862" autocomplete="off"></div>
+    <div><label class="mu">Quién la crea</label><input id="por" class="inp" value="${esc(ls('arm_op')||'')}" placeholder="Mario / Emilia / Analía"></div></div>
+    <div><label class="mu">Nota (opcional: destino, transportista…)</label><input id="nota" class="inp"></div>
+    <label class="mu" style="margin-top:4px">Facturas autorizadas (pedidos TERMINADOS que todavía no salieron). Se autoriza la factura completa: todos sus pallets.</label>
+    <input id="q" class="inp" placeholder="🔎 Filtrar por cliente o factura" style="font-size:15px">
+    <div id="cand" style="display:flex;flex-direction:column;gap:6px">${C.length?C.map(p=>`<label class="ped${SEL.has(p.id)?' on':''}" data-t="${esc((p.titulo+' '+p.cliente+' '+p.entrega+' '+p.id).toLowerCase())}"><input type="checkbox" data-p="${esc(p.id)}" ${SEL.has(p.id)?'checked':''}>
+      <div><b>${esc(p.titulo)}</b><div class="mu">${esc(cli(p))}${p.entrega&&String(p.entrega).split(', ').slice(-1)[0]!==cli(p)?' · '+esc(String(p.entrega).split(', ').slice(-1)[0]):''} · terminado ${esc((p.listo.fecha||'').slice(8,10)+'/'+(p.listo.fecha||'').slice(5,7))}</div></div>
+      <div style="text-align:right"><b>${p.listo.pal||'?'} plt</b><div class="mu">${fmt(p.listo.bot)} bot.</div></div></label>`).join(''):'<div class="mu">No hay pedidos terminados pendientes de salir.</div>'}</div>
+    <div id="res" class="mu"></div>
+    <button class="btn pri" id="crear" style="padding:14px">Crear orden de salida</button></div>
+  <h2>Abiertas (${ab.length})</h2>
+  ${ab.length?ab.map(d=>{const pr=PROG['SAL-DUA-'+d.n]||{},m=pr.m||{},ok=Object.values(m).filter(x=>x&&x.on).length;return `<div class="card dua"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap"><b style="font-size:17px">DUA ${esc(d.n)}</b><span class="tag">${nPal(d.pedidos||[])} pallets · ${ok} cargados</span></div>
+    <div>${(d.pedidos||[]).map(id=>{const p=pt(id);return p?`${esc(p.titulo)} <span class="mu">(${esc(cli(p))}${p.listo&&p.listo.pal?' · '+p.listo.pal+' plt':''})</span>`:esc(id)}).join('<br>')}</div>
+    <div class="mu">Creada por ${esc(d.por||'?')} · ${new Date(d.at).toLocaleString('es-UY',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})}${d.nota?' · '+esc(d.nota):''}${pr.op?' · cargando '+esc(pr.op):''}</div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn sm" href="salidas.html?s=${encodeURIComponent('SAL-DUA-'+d.n)}">🚚 Ver carga</a>${ok?'':`<button class="btn sm" data-anular="${esc(d.n)}">Anular</button>`}</div></div>`}).join(''):'<div class="mu">No hay órdenes abiertas.</div>'}
+  ${ce.length?`<h2>Cerradas</h2>`+ce.map(d=>`<div class="card"><b>✅ DUA ${esc(d.n)}</b><div class="mu">${(d.pedidos||[]).map(id=>esc((pt(id)||{}).titulo||id)).join(' · ')}</div><a class="btn sm" href="salidas.html?s=${encodeURIComponent('SAL-DUA-'+d.n)}">Ver salida</a></div>`).join(''):''}`;
+  const sum=()=>{const ids=[...SEL];$('res').innerHTML=ids.length?`<b>${ids.length} factura${ids.length>1?'s':''} · ${nPal(ids)} pallets</b>`:'Marcá las facturas que autoriza el DUA.'};sum();
+  document.querySelectorAll('[data-p]').forEach(c=>c.onchange=()=>{c.checked?SEL.add(c.dataset.p):SEL.delete(c.dataset.p);c.closest('.ped').classList.toggle('on',c.checked);sum()});
+  $('q').oninput=()=>{const q=$('q').value.trim().toLowerCase().replace(/^a(?=\d)/,'');document.querySelectorAll('.ped').forEach(l=>l.hidden=q&&!l.dataset.t.includes(q))};
+  $('crear').onclick=crear;
+  document.querySelectorAll('[data-anular]').forEach(b=>b.onclick=()=>anular(b.dataset.anular,b))}
+async function crear(){const n=$('n').value.trim().toUpperCase().replace(/[^A-Z0-9\-]/g,''),por=$('por').value.trim(),nota=$('nota').value.trim(),ids=[...SEL].filter(id=>P.some(p=>p.id===id));
+  if(!n){toast('Falta el N° de DUA');$('n').focus();return}if(!por){toast('Poné quién crea la orden');$('por').focus();return}if(!ids.length){toast('Marcá al menos una factura');return}
+  ls('arm_op',por);const b=$('crear');b.disabled=true;b.textContent='Guardando…';
+  try{const L=await leerIndice();if(L.some(d=>!d.anulada&&String(d.n)===n)){toast('Ya existe una orden abierta con el DUA '+n,4000);b.disabled=false;b.textContent='Crear orden de salida';return}
+    const usados=new Set(L.filter(d=>!d.anulada&&!cerradaDua(d)).flatMap(d=>d.pedidos||[]));const rep=ids.filter(id=>usados.has(id));
+    if(rep.length){toast('Alguna factura ya está en otra orden abierta',4000);b.disabled=false;b.textContent='Crear orden de salida';return}
+    L.push({n,at:Date.now(),por,nota,pedidos:ids});await guardarIndice(L);SEL=new Set();toast('✅ Orden de salida DUA '+n+' creada',3500);await cargar()}
+  catch(e){toast('No se pudo guardar: '+e.message,5000);b.disabled=false;b.textContent='Crear orden de salida'}}
+async function anular(n,b){if(!b.dataset.sure){b.dataset.sure=1;b.textContent='¿Seguro? Tocá de nuevo';b.classList.add('bad');return}
+  const por=($('por')||{}).value||ls('arm_op')||'';
+  try{const L=await leerIndice();const d=L.find(x=>!x.anulada&&String(x.n)===String(n));if(!d)return;d.anulada=true;d.anulada_por=por;d.anulada_at=Date.now();await guardarIndice(L);toast('Orden anulada');await cargar()}catch(e){toast('No se pudo: '+e.message,4000)}}
+cargar();
+</script></body></html>
