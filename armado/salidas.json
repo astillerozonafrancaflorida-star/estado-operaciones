@@ -3172,5 +3172,40 @@
     "pallets": []
    }
   ]
+ },
+ {
+  "id": "SAL-AUTO-A5609-eSorRrep",
+  "titulo": "MARIO H VIDALES · A5609 · 1 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "04/12",
+  "creado": "2026-12-04T13:01-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5609",
+    "alias": [
+     "A5609"
+    ],
+    "nombre": "MARIO FREE SHOP · A5609",
+    "cliente": "MARIO H VIDALES Y CIA SC",
+    "entrega": "MARIO FREE SHOP",
+    "carpeta": "MARIO-A5609-04DIC26",
+    "armo": "Denis Pecora",
+    "pallets": [
+     {
+      "p": "P10",
+      "bot": 300,
+      "items": [
+       [
+        "2969",
+        "VINO MACAN CLASICO 2022 750 ML",
+        300
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
  }
 ]

@@ -5420,7 +5420,34 @@
   "entrega": "MARIO FREE SHOP",
   "lineas": 1,
   "botellas": 300,
-  "creado": "2026-12-03T19:24:03.471914+00:00"
+  "creado": "2026-12-03T19:24:03.471914+00:00",
+  "listo": {
+   "carpeta": "MARIO-A5609-04DIC26",
+   "armo": "Denis Pecora",
+   "fecha": "2026-12-04T01:40:32.869Z",
+   "ok": 1,
+   "n": 1,
+   "bot": 300,
+   "lin": [
+    [
+     "2969",
+     "VINO MACAN CLASICO 2022 750 ML",
+     300,
+     300
+    ]
+   ],
+   "pal": 1,
+   "inicio": 1796347693641,
+   "fin": 1796347821690,
+   "activo_min": 0.0,
+   "lab_min": 0.0,
+   "lineas": 1,
+   "min_linea": 0.0,
+   "seg_bot": 0.0,
+   "inicio_txt": "03/12 22:28",
+   "fin_txt": "03/12 22:30",
+   "activo_txt": "0 min"
+  }
  },
  {
   "id": "A5572-1KAf6euo",
