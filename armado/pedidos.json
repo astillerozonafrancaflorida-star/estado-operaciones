@@ -5521,5 +5521,14 @@
   "lineas": 54,
   "botellas": 4830,
   "creado": "2026-12-04T11:05:16.373285+00:00"
+ },
+ {
+  "id": "A5572-1KAf6euo",
+  "titulo": "Factura A5572",
+  "cliente": "IBERPARK SA",
+  "entrega": "IBERPARK SA",
+  "lineas": 3,
+  "botellas": 1188,
+  "creado": "2026-12-04T12:13:59.370464+00:00"
  }
 ]
