@@ -28,7 +28,7 @@ document.addEventListener('keydown',e=>{if(document.getElementById('zoom').style
 (()=>{let x0=null;const z=document.getElementById('zoom');z.addEventListener('touchstart',e=>{x0=e.touches[0].clientX},{passive:true});z.addEventListener('touchend',e=>{if(x0==null)return;const dx=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(dx)>40)zmover(dx<0?1:-1)})})();
 function fotosHTML(d){const F=(d.fotos||[]).slice().sort((a,b)=>b.at-a.at);if(!F.length&&!d.fpend)return '';
   const et=f=>f.t==='pallet'?'📦 '+f.n.replace(/\.jpg$/,'').replace('_cara',' · cara '):f.t==='lote'?'🏷️ lote '+f.r:'🍾 '+f.r;
-  return `<section class="card"><b>📷 Fotos (${F.length})</b>${d.fpend?` <span class="mu">· ${d.fpend} subiendo desde el celular…</span>`:''}<div class="mu">Las más nuevas primero. Pueden tardar 1-2 minutos en aparecer. Tocá una para agrandarla.</div><div class="fts">`+
+  return `<section class="card"><b>📷 Fotos (${F.length})</b>${d.fpend?` <span class="mu">· ${d.fpend} subiendo desde el celular…</span>`:''}<div class="mu">${d.respaldo?'Fotos del respaldo final. Tocá una para agrandarla.':'Las más nuevas primero. Pueden tardar 1-2 minutos en aparecer. Tocá una para agrandarla.'}</div><div class="fts">`+
    F.map(f=>`<div class="ft"><img loading="lazy" data-c="${esc(d.viv)}" data-n="${esc(f.n)}" src="${furl(d.viv,f.n)}" onerror="freint(this)" onclick="fzoom(this)" alt=""><div>${esc(et(f))}</div><div>${new Date(f.at).toTimeString().slice(0,5)}</div></div>`).join('')+`</div></section>`}
 let LISTO=null;
 async function listo(){try{const pj=await (await fetch('pedidos.json',{cache:'no-store'})).json();const e=pj.find(x=>x.id===id);if(!e||!e.listo||!e.listo.lin)return false;LISTO=e;const t=e.listo,L=t.lin;
@@ -38,7 +38,18 @@ async function listo(){try{const pj=await (await fetch('pedidos.json',{cache:'no
  let h=`<section class="card" style="background:#CFEBD4;border-color:#2F7A3F"><b>✅ Terminado y respaldado</b><div class="mu">Datos del respaldo final (${esc(t.carpeta)}). El avance en vivo del celular ya no se muestra.</div></section>`;
  h+=`<section class="card prog"><div><div class="n">${t.ok}/${t.n}</div><div class="l">líneas OK</div></div><div><div class="n">${fmt(ta)}/${fmt(tq)}</div><div class="l">botellas</div></div><div></div><div class="bar"><i style="width:${t.n?t.ok/t.n*100:0}%;background:#2F7A3F"></i></div></section>`;
  h+=`<section class="card"><table><thead><tr><th>Producto</th><th class="r">Armado</th><th class="r">Estado</th></tr></thead><tbody>`+L.map(l=>{const st=l[3]===l[2]?'ok':l[3]<l[2]?'par':'exc';return `<tr class="${st}"><td><b>${esc(l[0])}</b> ${esc(l[1])}</td><td class="r">${fmt(l[3])}/${fmt(l[2])}</td><td class="r">${ST[st]}${st==='par'?' '+fmt(l[2]-l[3]):st==='exc'?' '+fmt(l[3]-l[2]):''}</td></tr>`}).join('')+`</tbody></table></section>`;
- document.getElementById('m').innerHTML=h;return true}catch(e){return false}}
+ document.getElementById('m').innerHTML=h;respaldoDet(t,L);return true}catch(e){return false}}
+// 04/12 (Mario): en TERMINADO y ENVIADO también se ven los pallets (cajas por producto) y las fotos, desde el respaldo en armados-fotos
+async function respaldoDet(t,L){try{const car=String(t.carpeta||'').trim().replace(/\s+/g,'-');if(!car)return;
+  const d=await (await fetch(RAW+encodeURIComponent(car)+'/datos.json?t='+Date.now(),{cache:'no-store'})).json();
+  const nm={},up={};(d.lineas||[]).forEach(l=>{nm[l.code]=l.name;up[l.code]=l.upc||0});L.forEach(l=>{nm[l[0]]=nm[l[0]]||l[1]});
+  const P={};(d.ents||[]).forEach(e=>{const k=String(e.pallet||'SUELTO');P[k]=P[k]||{};P[k][e.code]=(P[k][e.code]||0)+(e.total||0)});
+  const cj=(c,q)=>up[c]?(Math.floor(q/up[c])+' cj'+(q%up[c]?' + '+(q%up[c]):'')):'';
+  let h=`<section class="card"><b>Pallets</b>`+Object.keys(P).sort((a,b)=>a.localeCompare(b,'es',{numeric:true})).map(k=>{const tot=Object.values(P[k]).reduce((a,b)=>a+b,0);
+    return `<div style="margin-top:8px"><b>${esc(k)}</b> · ${fmt(tot)} unid.<div class="mu">`+Object.entries(P[k]).map(([c,q])=>`<b>${esc(c)}</b> ${esc((nm[c]||'').slice(0,48))} · ${fmt(q)}${cj(c,q)?' ('+cj(c,q)+')':''}`).join('<br>')+`</div></div>`}).join('')+`</section>`;
+  const F=(d.fotos||[]).map((n,i)=>{const m=n.match(/^producto_([^_]+)_/),l=n.match(/^lote_([^_]+)_/);return {n,t:m?'producto':l?'lote':'pallet',r:m?m[1]:l?l[1]:'',at:i}});
+  const sec=document.createElement('div');sec.innerHTML=h+(F.length?fotosHTML({respaldo:1,viv:car,fotos:F.map((f,i)=>({...f,at:F.length-i}))}).replace(/<div>\d\d:\d\d<\/div>/g,''):'');
+  document.getElementById('m').appendChild(sec)}catch(e){}}
 async function tick(){
   if(LISTO)return;
   try{const r=await fetch(API+'/progreso/'+encodeURIComponent(id),{cache:'no-store'});const d=await r.json();
