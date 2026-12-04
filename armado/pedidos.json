@@ -4244,7 +4244,70 @@
   "entrega": "BARAO FREE SHOP",
   "lineas": 7,
   "botellas": 3084,
-  "creado": "2026-11-30T19:42:10.032183+00:00"
+  "creado": "2026-11-30T19:42:10.032183+00:00",
+  "listo": {
+   "carpeta": "PROMEDICO-A5570-04DIC26",
+   "armo": "Brian",
+   "fecha": "2026-12-04T13:39:54.215Z",
+   "ok": 7,
+   "n": 7,
+   "bot": 3084,
+   "lin": [
+    [
+     "2555",
+     "VINO LA RIOJA ALTA VIÑA ARANA GRAN RESERVA 2017 750 ML",
+     240,
+     240
+    ],
+    [
+     "3336",
+     "VINO LA RIOJA ALTA VIÑA ALBERDI RESERVA 2021 750 ML",
+     1800,
+     1800
+    ],
+    [
+     "2791",
+     "VINO LA RIOJA ALTA ASTER EL ESPINO 2021 750 ML",
+     24,
+     24
+    ],
+    [
+     "3104",
+     "VINO LA RIOJA ALTA VIÑA ARDANZA RESERVA 2020 750 ML",
+     900,
+     900
+    ],
+    [
+     "3484",
+     "VINO LA RIOJA ALTA EL CAMINO 2023 750 ML ",
+     24,
+     24
+    ],
+    [
+     "2426",
+     "VINO LINDEIROS ALBARIÑO 2022 750 ML",
+     36,
+     36
+    ],
+    [
+     "2789",
+     "VINO LA RIOJA ALTA GRAN RESERVA 904 2016 750 ML",
+     60,
+     60
+    ]
+   ],
+   "pal": 5,
+   "inicio": 1796385027885,
+   "fin": 1796390997260,
+   "activo_min": 52.7,
+   "lab_min": 99.5,
+   "lineas": 7,
+   "min_linea": 7.5,
+   "seg_bot": 1.0,
+   "inicio_txt": "04/12 08:50",
+   "fin_txt": "04/12 10:29",
+   "activo_txt": "53 min"
+  }
  },
  {
   "id": "A5571-LQRLxS0M",
@@ -5479,5 +5542,14 @@
    "fin_txt": "03/12 00:39",
    "activo_txt": "0 min"
   }
+ },
+ {
+  "id": "S00445-QsnRs2Qv",
+  "titulo": "Pedido S00445",
+  "cliente": "IBERPARK SA",
+  "entrega": "IBERPARK SA",
+  "lineas": 7,
+  "botellas": 360,
+  "creado": "2026-12-04T14:02:39.267981+00:00"
  }
 ]
