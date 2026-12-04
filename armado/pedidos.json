@@ -5340,5 +5340,14 @@
   "lineas": 12,
   "botellas": 430,
   "creado": "2026-12-04T14:02:39.267981+00:00"
+ },
+ {
+  "id": "A5517-uBcbObxU",
+  "titulo": "Factura A5517",
+  "cliente": "BRANDARG SAS",
+  "entrega": "BRANDARG SAS",
+  "lineas": 1,
+  "botellas": 12,
+  "creado": "2026-12-04T18:37:14.989684+00:00"
  }
 ]
