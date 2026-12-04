@@ -2718,5 +2718,459 @@
     "sueltos": 0
    }
   ]
+ },
+ {
+  "id": "SAL-HIST-A5535-A5539-sMfUODlO",
+  "titulo": "PROMEDICO S.A. · A5535 · A5539",
+  "nota": "Ya había salido según la pizarra (PROMEDICO 4) — marcado a pedido de Mario 04/12",
+  "fecha": "2026-11-20",
+  "creado": "2026-11-20T21:00:00.000Z",
+  "estado": "cerrada",
+  "cerrada": "2026-11-20T21:00:00.000Z",
+  "resultado": {
+   "op": "(según pizarra)",
+   "matricula": "",
+   "chofer": ""
+  },
+  "grupos": [
+   {
+    "clave": "A5535-A5539",
+    "alias": [
+     "A5535",
+     "A5535-A5539",
+     "A5539"
+    ],
+    "nombre": "Facturas A5535 · A5539",
+    "cliente": "PROMEDICO S.A.",
+    "entrega": "BARAO FREE SHOP",
+    "carpeta": "PROMEDICO-16NOV26",
+    "pallets": []
+   }
+  ]
+ },
+ {
+  "id": "SAL-HIST-A5540-A5508-A5507-A5506-A5503-A5521-A5542-cbwyvUcM",
+  "titulo": "HIPER T Y N SRL · A5540 · A5546 · A5507 · A5506 · A5545 · A5521 · A5542",
+  "nota": "Ya había salido según la pizarra (HIPER) — marcado a pedido de Mario 04/12",
+  "fecha": "2026-11-20",
+  "creado": "2026-11-20T21:00:00.000Z",
+  "estado": "cerrada",
+  "cerrada": "2026-11-20T21:00:00.000Z",
+  "resultado": {
+   "op": "(según pizarra)",
+   "matricula": "",
+   "chofer": ""
+  },
+  "grupos": [
+   {
+    "clave": "A5540-A5508-A5507-A5506-A5503-A5521-A5542",
+    "alias": [
+     "A5503",
+     "A5506",
+     "A5507",
+     "A5508",
+     "A5521",
+     "A5540",
+     "A5540-A5508-A5507-A5506-A5503-A5521-A5542",
+     "A5542",
+     "A5545",
+     "A5546"
+    ],
+    "nombre": "Facturas A5540 · A5546 · A5507 · A5506 · A5545 · A5521 · A5542",
+    "cliente": "HIPER T Y N SRL",
+    "entrega": "HIPER FREE SHOP",
+    "carpeta": "HIPER-17NOV26",
+    "pallets": []
+   }
+  ]
+ },
+ {
+  "id": "SAL-HIST-A5505-yw3lxKxa",
+  "titulo": "BRANDARG SAS · A5505",
+  "nota": "Ya había salido según la pizarra (HIPER) — marcado a pedido de Mario 04/12",
+  "fecha": "2026-11-20",
+  "creado": "2026-11-20T21:00:00.000Z",
+  "estado": "cerrada",
+  "cerrada": "2026-11-20T21:00:00.000Z",
+  "resultado": {
+   "op": "(según pizarra)",
+   "matricula": "",
+   "chofer": ""
+  },
+  "grupos": [
+   {
+    "clave": "A5505",
+    "alias": [
+     "A5505"
+    ],
+    "nombre": "Factura A5505",
+    "cliente": "BRANDARG SAS",
+    "entrega": "BRANDARG SAS",
+    "carpeta": "BRANDARG-17NOV26",
+    "pallets": []
+   }
+  ]
+ },
+ {
+  "id": "SAL-HIST-A5544-Qc47g5JF",
+  "titulo": "LUMIEN LTDA · A5544",
+  "nota": "Ya había salido según la pizarra (LUMIEN 2) — marcado a pedido de Mario 04/12",
+  "fecha": "2026-11-20",
+  "creado": "2026-11-20T21:00:00.000Z",
+  "estado": "cerrada",
+  "cerrada": "2026-11-20T21:00:00.000Z",
+  "resultado": {
+   "op": "(según pizarra)",
+   "matricula": "",
+   "chofer": ""
+  },
+  "grupos": [
+   {
+    "clave": "A5544",
+    "alias": [
+     "A5544"
+    ],
+    "nombre": "Factura A5544",
+    "cliente": "LUMIEN LTDA",
+    "entrega": "YURYS FREE SHOP",
+    "carpeta": "LUMIEN-18NOV26",
+    "pallets": []
+   }
+  ]
+ },
+ {
+  "id": "SAL-HIST-A5547-z8Q0IdyT",
+  "titulo": "HIPER T Y N SRL · A5547",
+  "nota": "Ya había salido según la pizarra (HIPER) — marcado a pedido de Mario 04/12",
+  "fecha": "2026-11-20",
+  "creado": "2026-11-20T21:00:00.000Z",
+  "estado": "cerrada",
+  "cerrada": "2026-11-20T21:00:00.000Z",
+  "resultado": {
+   "op": "(según pizarra)",
+   "matricula": "",
+   "chofer": ""
+  },
+  "grupos": [
+   {
+    "clave": "A5547",
+    "alias": [
+     "A5547"
+    ],
+    "nombre": "Factura A5547",
+    "cliente": "HIPER T Y N SRL",
+    "entrega": "HIPER FREE SHOP",
+    "carpeta": "HIPER-18NOV26",
+    "pallets": []
+   }
+  ]
+ },
+ {
+  "id": "SAL-HIST-A5500-A5502-oXUefXqy",
+  "titulo": "RAGAMAR SA · A5500 · A5502",
+  "nota": "Ya había salido según la pizarra (RAGAMAR 1) — marcado a pedido de Mario 04/12",
+  "fecha": "2026-11-27",
+  "creado": "2026-11-27T21:00:00.000Z",
+  "estado": "cerrada",
+  "cerrada": "2026-11-27T21:00:00.000Z",
+  "resultado": {
+   "op": "(según pizarra)",
+   "matricula": "",
+   "chofer": ""
+  },
+  "grupos": [
+   {
+    "clave": "A5500-A5502",
+    "alias": [
+     "A5500",
+     "A5500-A5502",
+     "A5502"
+    ],
+    "nombre": "Facturas A5500 · A5502",
+    "cliente": "RAGAMAR SA",
+    "entrega": "MARIO FREE SHOP",
+    "carpeta": "RAGAMAR-19NOV26",
+    "pallets": []
+   }
+  ]
+ },
+ {
+  "id": "SAL-HIST-A5548-VMA6Va9q",
+  "titulo": "IBERPARK SA · A5548",
+  "nota": "Ya había salido según la pizarra (IBER DUA 237862) — marcado a pedido de Mario 04/12",
+  "fecha": "2026-11-30",
+  "creado": "2026-11-30T13:13:31.959000Z",
+  "estado": "cerrada",
+  "cerrada": "2026-11-30T13:13:31.959000Z",
+  "resultado": {
+   "op": "(según pizarra)",
+   "matricula": "",
+   "chofer": ""
+  },
+  "grupos": [
+   {
+    "clave": "A5548",
+    "alias": [
+     "A5548"
+    ],
+    "nombre": "Factura A5548",
+    "cliente": "IBERPARK SA",
+    "entrega": "IBERPARK SA",
+    "carpeta": "IBERPARK-A5548-19NOV26",
+    "pallets": []
+   }
+  ]
+ },
+ {
+  "id": "SAL-HIST-A5549-HyNdArMZ",
+  "titulo": "IBERPARK SA · A5549",
+  "nota": "Ya había salido según la pizarra (IBER DUA 237862) — marcado a pedido de Mario 04/12",
+  "fecha": "2026-11-30",
+  "creado": "2026-11-30T13:13:31.959000Z",
+  "estado": "cerrada",
+  "cerrada": "2026-11-30T13:13:31.959000Z",
+  "resultado": {
+   "op": "(según pizarra)",
+   "matricula": "",
+   "chofer": ""
+  },
+  "grupos": [
+   {
+    "clave": "A5549",
+    "alias": [
+     "A5549"
+    ],
+    "nombre": "Factura A5549",
+    "cliente": "IBERPARK SA",
+    "entrega": "IBERPARK SA",
+    "carpeta": "IBERPARK-A5549-19NOV26",
+    "pallets": []
+   }
+  ]
+ },
+ {
+  "id": "SAL-HIST-A5541-ofTmdbXc",
+  "titulo": "IBERPARK SA · A5541",
+  "nota": "Ya había salido según la pizarra (IBER DUA 237862) — marcado a pedido de Mario 04/12",
+  "fecha": "2026-11-30",
+  "creado": "2026-11-30T13:13:31.959000Z",
+  "estado": "cerrada",
+  "cerrada": "2026-11-30T13:13:31.959000Z",
+  "resultado": {
+   "op": "(según pizarra)",
+   "matricula": "",
+   "chofer": ""
+  },
+  "grupos": [
+   {
+    "clave": "A5541",
+    "alias": [
+     "A5541"
+    ],
+    "nombre": "Factura A5541",
+    "cliente": "IBERPARK SA",
+    "entrega": "IBERPARK SA",
+    "carpeta": "IBERPARK-19NOV26",
+    "pallets": []
+   }
+  ]
+ },
+ {
+  "id": "SAL-HIST-A5557-9fXvPW1h",
+  "titulo": "ALFACOR INTERNATIONAL SA · A5557",
+  "nota": "Ya había salido según la pizarra (ALFACOR 4PLT) — marcado a pedido de Mario 04/12",
+  "fecha": "2026-11-27",
+  "creado": "2026-11-27T21:00:00.000Z",
+  "estado": "cerrada",
+  "cerrada": "2026-11-27T21:00:00.000Z",
+  "resultado": {
+   "op": "(según pizarra)",
+   "matricula": "",
+   "chofer": ""
+  },
+  "grupos": [
+   {
+    "clave": "A5557",
+    "alias": [
+     "A5557"
+    ],
+    "nombre": "Factura A5557",
+    "cliente": "ALFACOR INTERNATIONAL SA",
+    "entrega": "LIBERTY BARRACÃO",
+    "carpeta": "ALFACOR-A5557-24NOV26",
+    "pallets": []
+   }
+  ]
+ },
+ {
+  "id": "SAL-HIST-A5558-eZom626O",
+  "titulo": "ALFACOR INTERNATIONAL SA · A5558",
+  "nota": "Ya había salido según la pizarra (ALFACOR 4PLT) — marcado a pedido de Mario 04/12",
+  "fecha": "2026-11-27",
+  "creado": "2026-11-27T21:00:00.000Z",
+  "estado": "cerrada",
+  "cerrada": "2026-11-27T21:00:00.000Z",
+  "resultado": {
+   "op": "(según pizarra)",
+   "matricula": "",
+   "chofer": ""
+  },
+  "grupos": [
+   {
+    "clave": "A5558",
+    "alias": [
+     "A5558"
+    ],
+    "nombre": "Factura A5558",
+    "cliente": "ALFACOR INTERNATIONAL SA",
+    "entrega": "LIBERTY FOZ",
+    "carpeta": "ALFACOR-A5558-24NOV26",
+    "pallets": []
+   }
+  ]
+ },
+ {
+  "id": "SAL-HIST-A5561-AsgNRTsN",
+  "titulo": "ALFACOR INTERNATIONAL SA · A5561",
+  "nota": "Ya había salido según la pizarra (ALFACOR 4PLT) — marcado a pedido de Mario 04/12",
+  "fecha": "2026-11-27",
+  "creado": "2026-11-27T21:00:00.000Z",
+  "estado": "cerrada",
+  "cerrada": "2026-11-27T21:00:00.000Z",
+  "resultado": {
+   "op": "(según pizarra)",
+   "matricula": "",
+   "chofer": ""
+  },
+  "grupos": [
+   {
+    "clave": "A5561",
+    "alias": [
+     "A5561"
+    ],
+    "nombre": "Factura A5561",
+    "cliente": "ALFACOR INTERNATIONAL SA",
+    "entrega": "LIBERTY DUTY FREE",
+    "carpeta": "ALFACOR-A5561-24NOV26",
+    "pallets": []
+   }
+  ]
+ },
+ {
+  "id": "SAL-HIST-A5559-KBIkYaVk",
+  "titulo": "ALFACOR INTERNATIONAL SA · A5559",
+  "nota": "Ya había salido según la pizarra (ALFACOR 4PLT) — marcado a pedido de Mario 04/12",
+  "fecha": "2026-11-27",
+  "creado": "2026-11-27T21:00:00.000Z",
+  "estado": "cerrada",
+  "cerrada": "2026-11-27T21:00:00.000Z",
+  "resultado": {
+   "op": "(según pizarra)",
+   "matricula": "",
+   "chofer": ""
+  },
+  "grupos": [
+   {
+    "clave": "A5559",
+    "alias": [
+     "A5559"
+    ],
+    "nombre": "Factura A5559",
+    "cliente": "ALFACOR INTERNATIONAL SA",
+    "entrega": "LIBERTY GUAIRA",
+    "carpeta": "ALFACOR-A5559-24NOV26",
+    "pallets": []
+   }
+  ]
+ },
+ {
+  "id": "SAL-HIST-A5564-MCeq2lZL",
+  "titulo": "GEMISTER S.A · A5564",
+  "nota": "Ya había salido según la pizarra (GEMISTER) — marcado a pedido de Mario 04/12",
+  "fecha": "2026-11-27",
+  "creado": "2026-11-27T21:00:00.000Z",
+  "estado": "cerrada",
+  "cerrada": "2026-11-27T21:00:00.000Z",
+  "resultado": {
+   "op": "(según pizarra)",
+   "matricula": "",
+   "chofer": ""
+  },
+  "grupos": [
+   {
+    "clave": "A5564",
+    "alias": [
+     "A5564"
+    ],
+    "nombre": "Factura A5564",
+    "cliente": "GEMISTER S.A",
+    "entrega": "BRASIL FREE SHOP",
+    "carpeta": "GEMISTER-A5564-24NOV26",
+    "pallets": []
+   }
+  ]
+ },
+ {
+  "id": "SAL-HIST-S00161-Mah5vi4J",
+  "titulo": "BONNO FREE SHOP LTDA · A2701",
+  "nota": "Ya había salido según la pizarra (BONNO 5 PLT) — marcado a pedido de Mario 04/12",
+  "fecha": "2026-11-27",
+  "creado": "2026-11-27T21:00:00.000Z",
+  "estado": "cerrada",
+  "cerrada": "2026-11-27T21:00:00.000Z",
+  "resultado": {
+   "op": "(según pizarra)",
+   "matricula": "",
+   "chofer": ""
+  },
+  "grupos": [
+   {
+    "clave": "S00161",
+    "alias": [
+     "A2701",
+     "S00161"
+    ],
+    "nombre": "Factura A2701",
+    "cliente": "BONNO FREE SHOP LTDA, BONNO FREE SHOP",
+    "entrega": "BONNO FREE SHOP",
+    "carpeta": "BONNO-S00161-24NOV26",
+    "pallets": []
+   }
+  ]
+ },
+ {
+  "id": "SAL-HIST-A5576-A5580-A5577-7uhCQ7fs",
+  "titulo": "HIPER T Y N SRL · A5576 · A5580 · A5577 · A5581 · A5582 · A5584 · A5583 · A5585",
+  "nota": "Ya había salido según la pizarra (HIPER 5) — marcado a pedido de Mario 04/12",
+  "fecha": "2026-12-01",
+  "creado": "2026-12-01T11:57:16.503000Z",
+  "estado": "cerrada",
+  "cerrada": "2026-12-01T11:57:16.503000Z",
+  "resultado": {
+   "op": "(según pizarra)",
+   "matricula": "",
+   "chofer": ""
+  },
+  "grupos": [
+   {
+    "clave": "A5576-A5580-A5577",
+    "alias": [
+     "A5576",
+     "A5576-A5580-A5577",
+     "A5577",
+     "A5580",
+     "A5581",
+     "A5582",
+     "A5583",
+     "A5584",
+     "A5585"
+    ],
+    "nombre": "Facturas A5576 · A5580 · A5577 · A5581 · A5582 · A5584 · A5583 · A5585",
+    "cliente": "HIPER T Y N SRL",
+    "entrega": "HIPER FREE SHOP",
+    "carpeta": "HIPER-A5576-A5580-A5577-A5581-25NOV26",
+    "pallets": []
+   }
+  ]
  }
 ]
