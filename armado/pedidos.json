@@ -5252,7 +5252,7 @@
  },
  {
   "id": "A5603-x9XYAgqh",
-  "titulo": "Facturas A5603 · A5608 · A5610",
+  "titulo": "Facturas A5603 · A5608",
   "cliente": "NEUTAX S.R.L.",
   "entrega": "NEUTRAL FREE SHOP",
   "lineas": 8,
@@ -5372,5 +5372,14 @@
   "lineas": 6,
   "botellas": 1035,
   "creado": "2026-12-04T19:44:30.758434+00:00"
+ },
+ {
+  "id": "A5610-HQPFqUbO",
+  "titulo": "Factura A5610",
+  "cliente": "NEUTAX S.R.L.",
+  "entrega": "NEUTRAL FREE SHOP",
+  "lineas": 1,
+  "botellas": 600,
+  "creado": "2026-12-04T19:58:57.557255+00:00"
  }
 ]
