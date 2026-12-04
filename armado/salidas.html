@@ -99,7 +99,7 @@ async function verTomado(){try{const r=await getJ('/tablero?ids='+encodeURICompo
 async function tomar(forzar){if(!SAL.dua){toast('Sin orden de salida con DUA no se puede cargar',4000);return}if(!OP){toast('Poné tu nombre arriba');$('op').focus();return}if(!getPin())await pedirPin();
   try{await api('/tomar/'+encodeURIComponent(SAL.id),{quien:yo(),forzar:!!forzar});await verTomado();render(true);toast('Listo, la salida es tuya')}
   catch(e){if(e.message==='tomado'){await verTomado();render(true);toast('La tomó '+nomT(TOM&&TOM.quien),4000)}else if(/limit|HTTP 5/i.test(e.message)){lsSet(KEY+'_ltom',yo());TOM={quien:yo(),at:Date.now(),local:1};render(true);toast('Servidor sin cupo: la tomaste en este celular. Podés cargar y cerrar normal.',5000)}else toast(e.message==='PIN'?'PIN incorrecto':'No se pudo: '+e.message,4000)}}
-async function traer(){if(!SAL)return;if(!CER)await verTomado();try{const r=await getJ('/progreso/'+encodeURIComponent(SAL.id));if(!r)return;const antes=JSON.stringify(M);M=mergeM(M,r.m);if(r.cerrada&&!CER)CER=r.cerrada;
+async function traer(){if(!SAL)return;if(!CER)await verTomado();try{const r=await getJ('/progreso/'+encodeURIComponent(SAL.id));if(!r)return;const antes=JSON.stringify(M);M=mergeM(M,r.m);reponerLibres();if(r.cerrada&&!CER)CER=r.cerrada;
   const pend=Object.entries(M).some(([k,v])=>!r.m||!r.m[k]||(r.m[k].at||0)<(v.at||0));guardar();if(pend)push();if(JSON.stringify(M)!==antes&&!scanOn)render(true)}catch(e){}}
 
 /* ---- marcar ---- */
@@ -107,7 +107,11 @@ function marcar(x,via,extra){if(!esMio())return;M[x.k]={on:true,at:Date.now(),op
 function desmarcar(x){if(!esMio())return;M[x.k]={on:false,at:Date.now(),op:OP,via:'desmarcado'};guardar();push()}
 function buscar(txt){const t=String(txt||'').trim();const m=t.match(/^AST\|(.+)\|P(\d+)$/i);if(!m)return{err:'no'};
   const k=m[1].toUpperCase(),p='P'+parseInt(m[2]);const g=SAL.grupos.find(g=>(g.alias||[g.clave]).map(a=>String(a).toUpperCase()).includes(k));
-  if(!g)return{err:'otro',k,p};const pa=g.pallets.find(z=>z.p===p);if(!pa)return{err:'otropal',g,k,p};return{x:{g,p:pa,k:g.clave+'|'+pa.p}}}
+  if(!g)return{err:'otro',k,p};let pa=g.pallets.find(z=>z.p===p);
+  if(!pa&&g.libre){pa={p,bot:0,items:[],nuevo:true};g.pallets.push(pa);g.pallets.sort((a,b)=>a.p.localeCompare(b.p,'es',{numeric:true}))}  // factura del DUA sin armado terminado: el pallet se suma al escanearlo
+  if(!pa)return{err:'otropal',g,k,p};return{x:{g,p:pa,k:g.clave+'|'+pa.p}}}
+function reponerLibres(){if(!SAL)return;for(const [k,v] of Object.entries(M)){if(!v||!v.on)continue;const i=k.lastIndexOf('|'),c=k.slice(0,i),p=k.slice(i+1);const g=SAL.grupos.find(g=>g.clave===c&&g.libre);
+  if(g&&!g.pallets.some(z=>z.p===p)){g.pallets.push({p,bot:0,items:[],nuevo:true});g.pallets.sort((a,b)=>a.p.localeCompare(b.p,'es',{numeric:true}))}}}
 
 /* ---- escaneo continuo ---- */
 let scan=null,scanOn=false,ultimo={t:'',at:0};
@@ -158,6 +162,7 @@ function achicar(file){return new Promise((ok,ko)=>{const im=new Image();im.onlo
 $('cam').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{FOTOS.push(await achicar(f));hojaCerrar()}catch(er){toast('No se pudo leer la foto')}};
 function hojaCerrar(){const falt=pals().filter(x=>!marcado(x.k));const mat=($('mat')||{}).value||lsGet(KEY+'_mat')||'',cho=($('cho')||{}).value||lsGet(KEY+'_cho')||'',mot=($('mot')||{}).value||'';
   sheet(hdr('Cerrar salida')+`
+  ${SAL.grupos.filter(g=>g.libre&&!g.pallets.some(p=>marcado(g.clave+'|'+p.p))).map(g=>`<div class="alert wa">⚠️ De ${esc(g.nombre)} no se cargó ningún pallet.</div>`).join('')}
   ${falt.length?`<div class="alert bad">Faltan ${falt.length} pallet${falt.length>1?'s':''}: ${falt.map(x=>esc(x.g.nombre+' '+x.p.p)).join(', ')}</div>`:`<div class="alert ok">✅ Están los ${pals().length} pallets</div>`}
   <label class="mu">Matrícula del camión (obligatoria)</label><input id="mat" class="inp" value="${esc(mat)}" placeholder="ej. ABC 1234" autocapitalize="characters">
   <label class="mu">Chofer (opcional)</label><input id="cho" class="inp" value="${esc(cho)}">
@@ -210,6 +215,7 @@ function render(soft){
   <div class="card"><div class="cnt">${ok} <small>de ${tot} pallets</small></div><div class="bar" style="margin-top:8px"><i style="width:${tot?100*ok/tot:0}%"></i></div><div class="sync" style="margin-top:6px">${esc(syncTxt)}</div></div>
   ${SAL.grupos.map((g,gi)=>{const gok=g.pallets.filter(p=>marcado(g.clave+'|'+p.p)).length;return `<div class="grp"><div class="gh"><h2>${esc(g.nombre)}</h2><span class="mu"><b>${gok}/${g.pallets.length}</b></span></div>
     ${g.cliente?`<div class="mu" style="margin-top:-6px">${esc(g.cliente)}</div>`:''}
+    ${g.libre&&!CER?`<div class="mu">Sin armado terminado en la app: cada pallet se suma al escanear su etiqueta${esMio()?` o <button class="ver" data-addpal="${gi}">➕ agregar pallet a mano</button>`:''}.</div>`:''}
     ${g.pallets.map((p,pi)=>{const k=g.clave+'|'+p.p,m=M[k],on=marcado(k);return `<button class="pal${on?' on':''}" data-g="${gi}" data-p="${pi}"><div class="ck">${on?'✓':''}</div>
       <div><div class="pn">${esc(p.p)}</div><div class="mu">${p.bot?fmt(p.bot)+' bot · ':''}${(p.items||[]).length} artículo${(p.items||[]).length===1?'':'s'}${p.desc?' · '+esc(p.desc):''}</div></div>
       <div class="r">${on?`${new Date(m.at).toTimeString().slice(0,5)}<br>${esc(m.op||'')}${m.via==='mano'?'<br>a mano':''}${m.via==='foto'?'<br>📷 con foto':''}`:'falta'}</div></button>
@@ -231,6 +237,8 @@ function render(soft){
   bindQuien();if($('bscan')){$('bscan').onclick=()=>{if(!OP){toast('Poné tu nombre arriba');$('op').focus();return}startScan()};$('bcer').onclick=()=>{if(!OP){toast('Poné tu nombre arriba');$('op').focus();return}hojaCerrar()}}
   if(soft)window.scrollTo(0,y)}
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.addpal!==undefined){if(CER||!esMio())return;const g=SAL.grupos[+b.dataset.addpal];const n=parseInt(prompt('Número de pallet de '+g.nombre+' (ej. 3):')||'');if(!n)return;const p='P'+n;
+    let pa=g.pallets.find(z=>z.p===p);if(!pa){pa={p,bot:0,items:[],nuevo:true};g.pallets.push(pa);g.pallets.sort((a,b)=>a.p.localeCompare(b.p,'es',{numeric:true}))}render(true);hojaMano({g,p:pa,k:g.clave+'|'+p});return}
   if(b.dataset.ver){const d=$('v'+b.dataset.ver);d.hidden=!d.hidden;b.textContent=d.hidden?'ver contenido':'ocultar';return}
   if(b.dataset.g!==undefined){if(CER){toast('La salida ya está cerrada');return}if(!esMio()){toast(TOM?'La está cargando '+nomT(TOM.quien)+' desde otro celular':'Primero tocá "Empezar a cargar este camión"',3500);return}if(!OP){toast('Poné tu nombre arriba');$('op').focus();return}
     const g=SAL.grupos[+b.dataset.g],p=g.pallets[+b.dataset.p],x={g,p,k:g.clave+'|'+p.p};
@@ -276,10 +284,13 @@ let DUAS=null;
 async function duas(){if(DUAS)return DUAS;let r=null;try{r=await getJ('/progreso/DUA-INDEX')}catch(e){}
   if(!r){try{r=await (await fetch(FB+'DUA/index.json?t='+Date.now(),{cache:'no-store'})).json()}catch(e){}}DUAS=((r&&r.lista)||[]).filter(d=>!d.anulada);return DUAS}
 async function salidaDeDua(sid){const n=sid.replace(/^SAL-DUA-/,'');const d=(await duas()).find(x=>String(x.n).toUpperCase()===n.toUpperCase());if(!d)return null;
-  const P=await pedidos(),G=[];for(const pid of d.pedidos||[]){const p=P.find(x=>x.id===pid);if(p)G.push(await grupoDe(p))}if(!G.length)return null;
-  const tot=G.reduce((a,g)=>a+g.pallets.length,0),cli=[...new Set(G.map(g=>g._cli))].join(' / ');
+  const P=await pedidos(),G=[];for(const pid of d.pedidos||[]){const p=P.find(x=>x.id===pid);if(p){const g=await grupoDe(p);g.libre=!p.listo||!!p.reabierto||!g.pallets.length;G.push(g)}}
+  // facturas autorizadas sin orden de armado en la app (Mario 04/12): se aceptan sus etiquetas aunque no haya respaldo
+  for(const f of d.facturas||[]){const F=String(f).toUpperCase(),num=F.replace(/^[A-Z]+/,'');G.push({clave:F,alias:[...new Set([F,num,'A'+num])],nombre:'Factura '+F+' (sin armado en la app)',cliente:'',entrega:'',carpeta:'',armo:'',pallets:[],sueltos:0,pedido:'',_cli:'',_nums:[F],libre:true})}
+  if(!G.length)return null;
+  const tot=G.reduce((a,g)=>a+g.pallets.length,0),cli=[...new Set(G.map(g=>g._cli).filter(Boolean))].join(' / ')||'FACTURAS';
   return {id:sid,dua:d.n,titulo:('DUA '+d.n+' · '+cli+' · '+G.flatMap(g=>g._nums).join(' · ')+' · '+tot+' PLT').toUpperCase(),
-    nota:(d.nota?d.nota+' · ':'')+'Orden de salida de '+(d.por||'la oficina')+(G.some(g=>!g.pallets.length)?' · ⚠️ hay facturas sin respaldo de armado (sin pallets)':''),
+    nota:(d.nota?d.nota+' · ':'')+'Orden de salida de '+(d.por||'la oficina')+(G.some(g=>g.libre)?' · hay facturas sin armado terminado: sus pallets se suman al escanear la etiqueta':''),
     fecha:new Date(d.at).toLocaleDateString('es-UY',{day:'2-digit',month:'2-digit'}),estado:'abierta',grupos:G}}
 const enSal=p=>{const base=p.id.replace(/-[A-Za-z0-9]{8}$/,''),ks=[p.clave||base,base,...base.split('-'),...((String(p.titulo||'').match(/\b[AS]\d{3,}\b/g))||[])].map(x=>String(x).toUpperCase());
   return g=>(g.alias||[g.clave]).some(a=>ks.includes(String(a).toUpperCase()))};
@@ -298,7 +309,7 @@ async function hojaSumar(){const P=await pedidos(),cerr=LIST.filter(s=>s.estado=
     if(!SAL&&/^SAL-DUA-/i.test(sid)){SAL=await salidaDeDua(sid);if(SAL)LIST.push(SAL)}
     if(!SAL&&/^SAL-AUTO-/.test(sid)){SAL=await salidaDePedido(sid);if(SAL)LIST.push(SAL)}if(!SAL){$('root').innerHTML='<a href="./">← Tablero de armado</a><div class="alert bad">No encontré esa salida. Si es una orden con DUA, puede que la hayan anulado.</div>';return}
     if(!SAL.dua){try{const r=await getJ('/progreso/'+encodeURIComponent(SAL.id));for(const x of ((r&&r.extra)||[]))await sumarPedido(x,true)}catch(e){}}  // pedidos sumados desde otro celular (salidas viejas)
-    KEY='sal_'+SAL.id;try{const s=JSON.parse(lsGet(KEY)||'null');if(s){M=s.M||{};CER=s.CER||null}}catch(e){}
+    KEY='sal_'+SAL.id;try{const s=JSON.parse(lsGet(KEY)||'null');if(s){M=s.M||{};CER=s.CER||null}}catch(e){}reponerLibres();
     await verTomado();if(SAL.estado==='cerrada'&&!CER&&SAL.resultado){const r=SAL.resultado;CER={at:Date.parse(SAL.cerrada)||Date.now(),op:r.op,matricula:r.matricula,faltan:(r.faltan||[]).length}}
     if(SAL.estado==='cerrada'&&SAL.resultado&&SAL.resultado.m&&!Object.keys(M).length)M=SAL.resultado.m;
     render();await traer();render(true);setInterval(traer,8000);window.addEventListener('online',push);document.addEventListener('visibilitychange',()=>{if(!document.hidden)traer()})}
