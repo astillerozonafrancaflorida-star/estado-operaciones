@@ -4455,7 +4455,7 @@
  },
  {
   "id": "S00364-utx8zsrp",
-  "titulo": "Pedido S00364",
+  "titulo": "Factura A2711 · S00364",
   "cliente": "LETRA L SRL, LETRA L SRL",
   "entrega": "LETRA L SRL",
   "lineas": 21,
@@ -4755,7 +4755,8 @@
    "inicio_txt": "18/11 12:27",
    "fin_txt": "02/12 17:01",
    "activo_txt": "1 h 34 min"
-  }
+  },
+  "clave": "S00364"
  },
  {
   "id": "A5607-Jlajtn2J",
