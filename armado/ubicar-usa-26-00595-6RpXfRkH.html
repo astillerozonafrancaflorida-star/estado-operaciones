@@ -76,6 +76,7 @@ document.title=D.titulo;
 /* ---- estado: movimientos (locales + del intermediario, compartidos entre celulares) ---- */
 const KEY='ubi_'+D.id;
 let MV=[];try{MV=JSON.parse(ls(KEY)||'[]')}catch(e){}
+const ANUL=new Set((D&&D.anulados)||[]);MV=MV.filter(m=>!ANUL.has(m.id));  // movimientos anulados por la oficina (Mario 04/12): se pueden volver a hacer
 const saveMV=()=>ls(KEY,JSON.stringify(MV));
 const hecho=c=>MV.filter(m=>m.code===c&&!m.anulado).reduce((a,m)=>a+m.cant,0);
 const pend=l=>Math.max(0,l.q-hecho(l.c));
@@ -199,8 +200,11 @@ function guardar(forzar){if(faltanF(F.l).length){toast('Faltan fotos del product
       ${prev.length?`<div class="mu" style="margin-top:8px">Ya registrado:</div>${prev.map(m=>`<div class="card" style="padding:8px 10px">${fmt(m.cant)} → <b>${esc(m.hacia)}</b> · ${esc(m.quien||'')} ${new Date(m.at).toLocaleTimeString('es-UY',{hour:'2-digit',minute:'2-digit'})}</div>`).join('')}`:''}
       <div class="mu" style="margin-top:8px">Si lo que pasó es que <b>te equivocaste de lugar</b> o <b>lo moviste</b>, NO lo registres de nuevo: avisale a Mario o usá <b>Movimientos de mercadería</b> para pasarlo de un lugar al otro.</div>
       <button class="btn" data-a="volverF" style="padding:14px;margin-top:10px">← Volver sin registrar</button>
-      <button class="btn bad" data-a="guardarF" style="padding:14px;margin-top:6px">Llegó más: registrar ${fmt(tot)} igual</button>`);return}
-  const mv={id:Date.now().toString(36)+Math.random().toString(36).slice(2,6),tipo:'ubicar',origen:D.titulo,orden:D.id,code:l.c,nombre:l.n,cant:tot,cajas:F.cajas,sueltas:F.sueltas,upc:u,desde:'LLEGADA',hacia,quien:$('op').value.trim(),at:new Date().toISOString(),hacia_en_mapa:UBS.includes(hacia),sugerida:l.loc_m||l.loc};
+      <div class="alert bad" style="margin-top:12px">Para registrarlo igual, escribí la cantidad <b>${fmt(tot)}</b> y tocá el botón rojo. Queda marcado como <b>excedido</b> y le llega el aviso a la oficina.</div>
+      <input id="confF" inputmode="numeric" placeholder="Escribí ${tot} para confirmar" style="width:100%;padding:12px;font-size:18px;border:2px solid #C0392B;border-radius:10px;margin-top:6px">
+      <button class="btn bad" data-a="guardarF" style="padding:14px;margin-top:6px">Llegó más: registrar ${fmt(tot)} igual</button>`);F.exc={tot,p};return}
+  if(forzar&&tot>p){const cv=String(($('confF')||{}).value||'').replace(/\D/g,'');if(+cv!==tot){toast('Escribí '+tot+' para confirmar');return}}
+  const mv={id:Date.now().toString(36)+Math.random().toString(36).slice(2,6),excedido:tot>p?{llegaron:l.q,pendiente:p,registrado:tot}:undefined,tipo:'ubicar',origen:D.titulo,orden:D.id,code:l.c,nombre:l.n,cant:tot,cajas:F.cajas,sueltas:F.sueltas,upc:u,desde:'LLEGADA',hacia,quien:$('op').value.trim(),at:new Date().toISOString(),hacia_en_mapa:UBS.includes(hacia),sugerida:l.loc_m||l.loc};
   MV.push({...mv,local:true,env:false});saveMV();close();render();toast(`✔ ${l.c} · ${fmt(tot)} → ${hacia}`);enviar();sync();
   setTimeout(()=>{if(!F&&!$('scan'))startScan()},700)}
 /* ---- envío: cada registro va como movimiento "Ubicar lo que llega" (se aplica solo en Odoo) + progreso compartido ---- */
@@ -212,7 +216,7 @@ async function enviar(){if(enviando)return;enviando=true;try{for(const m of MV.f
 let _sy=false;
 async function sync(){if(_sy)return;_sy=true;try{
   const r=await fetch(API+'/progreso/'+encodeURIComponent(D.id),{cache:'no-store'});const R=await r.json();
-  let nuevos=0;((R&&R.movs)||[]).forEach(m=>{if(!MV.some(x=>x.id===m.id)){MV.push({...m,local:false,env:true});nuevos++}});
+  let nuevos=0;((R&&R.movs)||[]).forEach(m=>{if(!ANUL.has(m.id)&&!MV.some(x=>x.id===m.id)){MV.push({...m,local:false,env:true});nuevos++}});
   if(nuevos){saveMV();render()}
   const mios=MV.filter(m=>m.local&&m.env),faltan=mios.some(m=>!((R&&R.movs)||[]).some(x=>x.id===m.id));
   if(faltan||!R){const movs=MV.filter(m=>m.env).map(({local,env,...m})=>m);
