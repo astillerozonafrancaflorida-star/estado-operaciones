@@ -5363,5 +5363,14 @@
    "fin_txt": "24/11",
    "activo_txt": "(armado a mano)"
   }
+ },
+ {
+  "id": "A5613-A5614-A5615-ijcZrpsd",
+  "titulo": "Facturas A5613 · A5614 · A5615",
+  "cliente": "HIPER T Y N SRL",
+  "entrega": "HIPER FREE SHOP",
+  "lineas": 6,
+  "botellas": 1035,
+  "creado": "2026-12-04T19:44:30.758434+00:00"
  }
 ]
