@@ -5499,15 +5499,6 @@
   }
  },
  {
-  "id": "A5611-pxBxmSO7",
-  "titulo": "Factura A5611",
-  "cliente": "IBERPARK SA",
-  "entrega": "IBERPARK SA",
-  "lineas": 2,
-  "botellas": 6714,
-  "creado": "2026-12-04T15:31:27.312149+00:00"
- },
- {
   "id": "S00445-QsnRs2Qv",
   "titulo": "IBER COMPLEMENTO · S00445",
   "cliente": "IBERPARK SA",
@@ -5925,5 +5916,14 @@
    "fin_txt": "07/12 11:17",
    "activo_txt": "38 min"
   }
+ },
+ {
+  "id": "A5611-pxBxmSO7",
+  "titulo": "Facturas A5611 · A5626",
+  "cliente": "IBERPARK SA",
+  "entrega": "IBERPARK SA",
+  "lineas": 3,
+  "botellas": 8674,
+  "creado": "2026-12-04T15:31:27.312149+00:00"
  }
 ]
