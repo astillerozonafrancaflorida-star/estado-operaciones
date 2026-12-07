@@ -3481,5 +3481,98 @@
     "sueltos": 0
    }
   ]
+ },
+ {
+  "id": "SAL-AUTO-A5571-LQRLxS0M",
+  "titulo": "LUMIEN / YURYS · A5571 · 4 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "07/12",
+  "creado": "2026-12-07T12:43-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5571",
+    "alias": [
+     "A5571"
+    ],
+    "nombre": "YURYS FREE SHOP · A5571",
+    "cliente": "LUMIEN LTDA",
+    "entrega": "YURYS FREE SHOP",
+    "carpeta": "LUMIEN-A5571-07DIC26",
+    "armo": "Brian",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 600,
+      "items": [
+       [
+        "3104",
+        "VINO LA RIOJA ALTA VIÑA ARDANZA RESERVA 2020 750 ML",
+        600
+       ]
+      ]
+     },
+     {
+      "p": "P2",
+      "bot": 600,
+      "items": [
+       [
+        "3336",
+        "VINO LA RIOJA ALTA VIÑA ALBERDI RESERVA 2021 750 ML",
+        600
+       ]
+      ]
+     },
+     {
+      "p": "P3",
+      "bot": 600,
+      "items": [
+       [
+        "3336",
+        "VINO LA RIOJA ALTA VIÑA ALBERDI RESERVA 2021 750 ML",
+        600
+       ]
+      ]
+     },
+     {
+      "p": "P4",
+      "bot": 462,
+      "items": [
+       [
+        "2555",
+        "VINO LA RIOJA ALTA VIÑA ARANA GRAN RESERVA 2017 750 ML",
+        180
+       ],
+       [
+        "3485",
+        "VINO LA RIOJA ALTA FINCA MARTELO 2021 750 ML ",
+        120
+       ],
+       [
+        "696",
+        "VINO LA RIOJA ALTA GRAN RESERVA 890 2011 750 ML",
+        78
+       ],
+       [
+        "3486",
+        "VINO LA RIOJA ALTA FINCA SAN MARTIN 2022 750 ML ",
+        60
+       ],
+       [
+        "2426",
+        "VINO LINDEIROS ALBARIÑO 2022 750 ML",
+        12
+       ],
+       [
+        "3484",
+        "VINO LA RIOJA ALTA EL CAMINO 2023 750 ML ",
+        12
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
  }
 ]

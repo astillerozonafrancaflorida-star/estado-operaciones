@@ -4847,7 +4847,76 @@
   "entrega": "YURYS FREE SHOP",
   "lineas": 8,
   "botellas": 2262,
-  "creado": "2026-11-30T19:42:24.843024+00:00"
+  "creado": "2026-11-30T19:42:24.843024+00:00",
+  "listo": {
+   "carpeta": "LUMIEN-A5571-07DIC26",
+   "armo": "Brian",
+   "fecha": "2026-12-07T15:23:41.579Z",
+   "ok": 8,
+   "n": 8,
+   "bot": 2262,
+   "lin": [
+    [
+     "696",
+     "VINO LA RIOJA ALTA GRAN RESERVA 890 2011 750 ML",
+     78,
+     78
+    ],
+    [
+     "2555",
+     "VINO LA RIOJA ALTA VIÑA ARANA GRAN RESERVA 2017 750 ML",
+     180,
+     180
+    ],
+    [
+     "3336",
+     "VINO LA RIOJA ALTA VIÑA ALBERDI RESERVA 2021 750 ML",
+     1200,
+     1200
+    ],
+    [
+     "3104",
+     "VINO LA RIOJA ALTA VIÑA ARDANZA RESERVA 2020 750 ML",
+     600,
+     600
+    ],
+    [
+     "3484",
+     "VINO LA RIOJA ALTA EL CAMINO 2023 750 ML ",
+     12,
+     12
+    ],
+    [
+     "3485",
+     "VINO LA RIOJA ALTA FINCA MARTELO 2021 750 ML ",
+     120,
+     120
+    ],
+    [
+     "3486",
+     "VINO LA RIOJA ALTA FINCA SAN MARTIN 2022 750 ML ",
+     60,
+     60
+    ],
+    [
+     "2426",
+     "VINO LINDEIROS ALBARIÑO 2022 750 ML",
+     12,
+     12
+    ]
+   ],
+   "pal": 4,
+   "inicio": 1796655067139,
+   "fin": 1796656306024,
+   "activo_min": 20.6,
+   "lab_min": 20.6,
+   "lineas": 8,
+   "min_linea": 2.6,
+   "seg_bot": 0.5,
+   "inicio_txt": "07/12 11:51",
+   "fin_txt": "07/12 12:11",
+   "activo_txt": "21 min"
+  }
  },
  {
   "id": "S00364-utx8zsrp",
@@ -5640,15 +5709,6 @@
   }
  },
  {
-  "id": "A5572-1KAf6euo",
-  "titulo": "Factura A5572",
-  "cliente": "IBERPARK SA",
-  "entrega": "IBERPARK SA",
-  "lineas": 3,
-  "botellas": 1188,
-  "creado": "2026-12-04T12:13:59.370464+00:00"
- },
- {
   "id": "A5611-pxBxmSO7",
   "titulo": "Factura A5611",
   "cliente": "IBERPARK SA",
@@ -5911,5 +5971,15 @@
    "fin_txt": "07/12 11:17",
    "activo_txt": "38 min"
   }
+ },
+ {
+  "id": "A5572-1KAf6euo",
+  "titulo": "Facturas A5621 · A5622 (ex A5572)",
+  "cliente": "IBERPARK SA",
+  "entrega": "IBERPARK SA",
+  "lineas": 3,
+  "botellas": 1188,
+  "creado": "2026-12-04T12:13:59.370464+00:00",
+  "clave": "A5572"
  }
 ]
