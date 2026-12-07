@@ -4877,97 +4877,6 @@
   }
  },
  {
-  "id": "A5613-A5614-A5615-ijcZrpsd",
-  "titulo": "Facturas A5613 · A5614 · A5615 · A5616 · A5617 · A5619",
-  "cliente": "HIPER T Y N SRL",
-  "entrega": "HIPER FREE SHOP",
-  "lineas": 10,
-  "botellas": 1371,
-  "creado": "2026-12-04T19:44:30.758434+00:00",
-  "clave": "A5613-A5614-A5615",
-  "listo": {
-   "carpeta": "HIPER-A5613-A5614-A5615-07DIC26",
-   "armo": "Brian",
-   "fecha": "2026-12-07T14:28:59.557Z",
-   "ok": 10,
-   "n": 10,
-   "bot": 1371,
-   "lin": [
-    [
-     "2092",
-     "VINO HARLAN ESTATE 2021 750 ML",
-     3,
-     3
-    ],
-    [
-     "2454",
-     "VINO CORIMBO I 2018 750 ML",
-     12,
-     12
-    ],
-    [
-     "2259",
-     "VINO ARGIANO BRUNELLO DI MONTALCINO DOCG 2020 750 ML",
-     600,
-     600
-    ],
-    [
-     "2849",
-     "VINO OPUS ONE 2022 750 ML",
-     60,
-     60
-    ],
-    [
-     "3350",
-     "VINO LOUIS JADOT CHABLIS 2025 750 ML",
-     240,
-     240
-    ],
-    [
-     "2726",
-     "VINO PAPALE ORO PRIMITIVO MANDURIA DOP 2021 750 ML",
-     120,
-     120
-    ],
-    [
-     "1694",
-     "VINO MARQUES DE MURRIETA TINTO CON ESTUCHE 2020 1500 ML",
-     120,
-     120
-    ],
-    [
-     "1839",
-     "VINO TOKAJI OREMUS ASZU 3 PUTTONYOS 2013 500 ML",
-     132,
-     132
-    ],
-    [
-     "3430",
-     "VINO GERARD BERTRAND COTE DES ROSES ROSE 2025 750 ML",
-     24,
-     24
-    ],
-    [
-     "1112",
-     "VINO GERARD BERTRAND COTE DES ROSES ROSE 2024 750 ML",
-     60,
-     60
-    ]
-   ],
-   "pal": 2,
-   "inicio": 1796645781464,
-   "fin": 1796653025459,
-   "activo_min": 37.6,
-   "lab_min": 120.7,
-   "lineas": 10,
-   "min_linea": 3.8,
-   "seg_bot": 1.6,
-   "inicio_txt": "07/12 09:16",
-   "fin_txt": "07/12 11:17",
-   "activo_txt": "38 min"
-  }
- },
- {
   "id": "S00364-utx8zsrp",
   "titulo": "Factura A2711 · S00364",
   "cliente": "LETRA L SRL, LETRA L SRL",
@@ -6093,5 +6002,96 @@
   "lineas": 2,
   "botellas": 54,
   "creado": "2026-12-07T18:41:43.648380+00:00"
+ },
+ {
+  "id": "A5613-A5614-A5615-ijcZrpsd",
+  "titulo": "Facturas A5613 · A5614 · A5615 · A5616 · A5617 · A5620",
+  "cliente": "HIPER T Y N SRL",
+  "entrega": "HIPER FREE SHOP",
+  "lineas": 10,
+  "botellas": 1371,
+  "creado": "2026-12-04T19:44:30.758434+00:00",
+  "clave": "A5613-A5614-A5615",
+  "listo": {
+   "carpeta": "HIPER-A5613-A5614-A5615-07DIC26",
+   "armo": "Brian",
+   "fecha": "2026-12-07T14:28:59.557Z",
+   "ok": 10,
+   "n": 10,
+   "bot": 1371,
+   "lin": [
+    [
+     "2092",
+     "VINO HARLAN ESTATE 2021 750 ML",
+     3,
+     3
+    ],
+    [
+     "2454",
+     "VINO CORIMBO I 2018 750 ML",
+     12,
+     12
+    ],
+    [
+     "2259",
+     "VINO ARGIANO BRUNELLO DI MONTALCINO DOCG 2020 750 ML",
+     600,
+     600
+    ],
+    [
+     "2849",
+     "VINO OPUS ONE 2022 750 ML",
+     60,
+     60
+    ],
+    [
+     "3350",
+     "VINO LOUIS JADOT CHABLIS 2025 750 ML",
+     240,
+     240
+    ],
+    [
+     "2726",
+     "VINO PAPALE ORO PRIMITIVO MANDURIA DOP 2021 750 ML",
+     120,
+     120
+    ],
+    [
+     "1694",
+     "VINO MARQUES DE MURRIETA TINTO CON ESTUCHE 2020 1500 ML",
+     120,
+     120
+    ],
+    [
+     "1839",
+     "VINO TOKAJI OREMUS ASZU 3 PUTTONYOS 2013 500 ML",
+     132,
+     132
+    ],
+    [
+     "3430",
+     "VINO GERARD BERTRAND COTE DES ROSES ROSE 2025 750 ML",
+     24,
+     24
+    ],
+    [
+     "1112",
+     "VINO GERARD BERTRAND COTE DES ROSES ROSE 2024 750 ML",
+     60,
+     60
+    ]
+   ],
+   "pal": 2,
+   "inicio": 1796645781464,
+   "fin": 1796653025459,
+   "activo_min": 37.6,
+   "lab_min": 120.7,
+   "lineas": 10,
+   "min_linea": 3.8,
+   "seg_bot": 1.6,
+   "inicio_txt": "07/12 09:16",
+   "fin_txt": "07/12 11:17",
+   "activo_txt": "38 min"
+  }
  }
 ]
