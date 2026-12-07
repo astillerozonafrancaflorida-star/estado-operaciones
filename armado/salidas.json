@@ -3625,5 +3625,40 @@
     "sueltos": 0
    }
   ]
+ },
+ {
+  "id": "SAL-AUTO-A5618-EedTnEHI",
+  "titulo": "PROMEDICO / BARAO · A5618 · 1 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "07/12",
+  "creado": "2026-12-07T15:41-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5618",
+    "alias": [
+     "A5618"
+    ],
+    "nombre": "BARAO FREE SHOP · A5618",
+    "cliente": "PROMEDICO S.A.",
+    "entrega": "BARAO FREE SHOP",
+    "carpeta": "PROMEDICO-A5618-07DIC26",
+    "armo": "Denis Pecora",
+    "pallets": [
+     {
+      "p": "P11",
+      "bot": 180,
+      "items": [
+       [
+        "640",
+        "VINO SAN MARZANO COLLEZIONE 50 VINO ROSSO D'ITALIA 750 ML",
+        180
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
  }
 ]
