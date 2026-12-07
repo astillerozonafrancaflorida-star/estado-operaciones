@@ -4841,16 +4841,6 @@
   }
  },
  {
-  "id": "A5613-A5614-A5615-ijcZrpsd",
-  "titulo": "Facturas A5613 · A5614 · A5615 · A5616 · A5617 · A5619",
-  "cliente": "HIPER T Y N SRL",
-  "entrega": "HIPER FREE SHOP",
-  "lineas": 10,
-  "botellas": 1371,
-  "creado": "2026-12-04T19:44:30.758434+00:00",
-  "clave": "A5613-A5614-A5615"
- },
- {
   "id": "A5571-LQRLxS0M",
   "titulo": "Factura A5571",
   "cliente": "LUMIEN LTDA",
@@ -5830,5 +5820,15 @@
   "lineas": 1,
   "botellas": 180,
   "creado": "2026-12-07T11:13:49.822581+00:00"
+ },
+ {
+  "id": "A5613-A5614-A5615-ijcZrpsd",
+  "titulo": "Facturas A5613 · A5614 · A5615 · A5616 · A5617 · A5619",
+  "cliente": "HIPER T Y N SRL",
+  "entrega": "HIPER FREE SHOP",
+  "lineas": 10,
+  "botellas": 1371,
+  "creado": "2026-12-04T19:44:30.758434+00:00",
+  "clave": "A5613-A5614-A5615"
  }
 ]
