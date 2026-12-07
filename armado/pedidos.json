@@ -4818,15 +4818,6 @@
   "creado": "2026-11-24T13:18:09.389972+00:00"
  },
  {
-  "id": "S00445-QsnRs2Qv",
-  "titulo": "IBER COMPLEMENTO · S00445",
-  "cliente": "IBERPARK SA",
-  "entrega": "IBERPARK SA",
-  "lineas": 12,
-  "botellas": 430,
-  "creado": "2026-12-04T14:02:39.267981+00:00"
- },
- {
   "id": "A5517-uBcbObxU",
   "titulo": "Factura A5517 · A169 BRANDARG-LUMIEN",
   "cliente": "BRANDARG SAS",
@@ -5830,5 +5821,14 @@
   "lineas": 2,
   "botellas": 6714,
   "creado": "2026-12-04T15:31:27.312149+00:00"
+ },
+ {
+  "id": "S00445-QsnRs2Qv",
+  "titulo": "IBER COMPLEMENTO · S00445",
+  "cliente": "IBERPARK SA",
+  "entrega": "IBERPARK SA",
+  "lineas": 12,
+  "botellas": 430,
+  "creado": "2026-12-04T14:02:39.267981+00:00"
  }
 ]
