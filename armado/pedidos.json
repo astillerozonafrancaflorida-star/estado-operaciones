@@ -5980,5 +5980,14 @@
   "lineas": 1,
   "botellas": 360,
   "creado": "2026-12-07T17:10:20.045530+00:00"
+ },
+ {
+  "id": "A5622-mRTEwOHo",
+  "titulo": "Factura A5622",
+  "cliente": "IBERPARK SA",
+  "entrega": "IBERPARK SA",
+  "lineas": 2,
+  "botellas": 828,
+  "creado": "2026-12-07T17:10:35.891359+00:00"
  }
 ]
