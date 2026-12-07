@@ -4877,15 +4877,6 @@
   }
  },
  {
-  "id": "A5618-EedTnEHI",
-  "titulo": "Factura A5618",
-  "cliente": "PROMEDICO S.A.",
-  "entrega": "BARAO FREE SHOP",
-  "lineas": 1,
-  "botellas": 180,
-  "creado": "2026-12-07T11:13:49.822581+00:00"
- },
- {
   "id": "A5613-A5614-A5615-ijcZrpsd",
   "titulo": "Facturas A5613 · A5614 · A5615 · A5616 · A5617 · A5619",
   "cliente": "HIPER T Y N SRL",
@@ -5991,5 +5982,14 @@
    "fin_txt": "03/12 00:39",
    "activo_txt": "0 min"
   }
+ },
+ {
+  "id": "A5618-EedTnEHI",
+  "titulo": "Factura A5618",
+  "cliente": "PROMEDICO S.A.",
+  "entrega": "BARAO FREE SHOP",
+  "lineas": 1,
+  "botellas": 180,
+  "creado": "2026-12-07T11:13:49.822581+00:00"
  }
 ]
