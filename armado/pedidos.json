@@ -5818,15 +5818,6 @@
   }
  },
  {
-  "id": "A5624-A5625-ALv8HDMr",
-  "titulo": "Facturas A5624 · A5625",
-  "cliente": "HIPER T Y N SRL",
-  "entrega": "HIPER FREE SHOP",
-  "lineas": 2,
-  "botellas": 54,
-  "creado": "2026-12-07T18:41:43.648380+00:00"
- },
- {
   "id": "A5613-A5614-A5615-ijcZrpsd",
   "titulo": "Facturas A5613 · A5614 · A5615 · A5616 · A5617 · A5620",
   "cliente": "HIPER T Y N SRL",
@@ -5925,5 +5916,14 @@
   "lineas": 3,
   "botellas": 8674,
   "creado": "2026-12-04T15:31:27.312149+00:00"
+ },
+ {
+  "id": "A5624-A5625-ALv8HDMr",
+  "titulo": "Facturas A5624 · A5625 (van en el P3 de Hiper)",
+  "cliente": "HIPER T Y N SRL",
+  "entrega": "HIPER FREE SHOP",
+  "lineas": 2,
+  "botellas": 54,
+  "creado": "2026-12-07T18:41:43.648380+00:00"
  }
 ]

@@ -2499,7 +2499,7 @@
   "nota": "Automática al terminar el armado",
   "fecha": "03/12",
   "creado": "2026-12-03T16:24-03:00",
-  "estado": "abierta",
+  "estado": "cerrada",
   "grupos": [
    {
     "clave": "A5565-A5599-A5605",
@@ -2613,7 +2613,89 @@
     ],
     "sueltos": 0
    }
-  ]
+  ],
+  "cerrada": "2026-12-07T19:44:03.923Z",
+  "incluida_en": "SAL-DUA-835805",
+  "resultado": {
+   "matricula": "RTP2986",
+   "chofer": "Chelo",
+   "op": "Natalia",
+   "ok": 11,
+   "total": 11,
+   "faltan": [],
+   "motivo": "",
+   "fotos": [
+    "camion_1.jpg"
+   ],
+   "m": {
+    "A5565-A5599-A5605|P1": {
+     "on": true,
+     "at": 1796670706916,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5565-A5599-A5605|P2": {
+     "on": true,
+     "at": 1796670606421,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5565-A5599-A5605|P3": {
+     "on": true,
+     "at": 1796670917377,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5565-A5599-A5605|P4": {
+     "on": true,
+     "at": 1796671030721,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5565-A5599-A5605|P5": {
+     "on": true,
+     "at": 1796671171147,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5570|P1": {
+     "on": true,
+     "at": 1796671718065,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5570|P2": {
+     "on": true,
+     "at": 1796672076179,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5570|P3": {
+     "on": true,
+     "at": 1796672300488,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5570|P4": {
+     "on": true,
+     "at": 1796671862779,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5570|P5": {
+     "on": true,
+     "at": 1796672193739,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5618|P11": {
+     "on": true,
+     "at": 1796670347416,
+     "op": "Natalia",
+     "via": "qr"
+    }
+   }
+  }
  },
  {
   "id": "SAL-AUTO-A5570-xMaDmxQw",
@@ -2621,7 +2703,7 @@
   "nota": "Automática al terminar el armado",
   "fecha": "04/12",
   "creado": "2026-12-04T11:02-03:00",
-  "estado": "abierta",
+  "estado": "cerrada",
   "grupos": [
    {
     "clave": "A5570",
@@ -2717,7 +2799,89 @@
     ],
     "sueltos": 0
    }
-  ]
+  ],
+  "cerrada": "2026-12-07T19:44:03.923Z",
+  "incluida_en": "SAL-DUA-835805",
+  "resultado": {
+   "matricula": "RTP2986",
+   "chofer": "Chelo",
+   "op": "Natalia",
+   "ok": 11,
+   "total": 11,
+   "faltan": [],
+   "motivo": "",
+   "fotos": [
+    "camion_1.jpg"
+   ],
+   "m": {
+    "A5565-A5599-A5605|P1": {
+     "on": true,
+     "at": 1796670706916,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5565-A5599-A5605|P2": {
+     "on": true,
+     "at": 1796670606421,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5565-A5599-A5605|P3": {
+     "on": true,
+     "at": 1796670917377,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5565-A5599-A5605|P4": {
+     "on": true,
+     "at": 1796671030721,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5565-A5599-A5605|P5": {
+     "on": true,
+     "at": 1796671171147,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5570|P1": {
+     "on": true,
+     "at": 1796671718065,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5570|P2": {
+     "on": true,
+     "at": 1796672076179,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5570|P3": {
+     "on": true,
+     "at": 1796672300488,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5570|P4": {
+     "on": true,
+     "at": 1796671862779,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5570|P5": {
+     "on": true,
+     "at": 1796672193739,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5618|P11": {
+     "on": true,
+     "at": 1796670347416,
+     "op": "Natalia",
+     "via": "qr"
+    }
+   }
+  }
  },
  {
   "id": "SAL-HIST-A5535-A5539-sMfUODlO",
@@ -3632,7 +3796,7 @@
   "nota": "Automática al terminar el armado",
   "fecha": "07/12",
   "creado": "2026-12-07T15:41-03:00",
-  "estado": "abierta",
+  "estado": "cerrada",
   "grupos": [
    {
     "clave": "A5618",
@@ -3659,6 +3823,407 @@
     ],
     "sueltos": 0
    }
-  ]
+  ],
+  "cerrada": "2026-12-07T19:44:03.923Z",
+  "incluida_en": "SAL-DUA-835805",
+  "resultado": {
+   "matricula": "RTP2986",
+   "chofer": "Chelo",
+   "op": "Natalia",
+   "ok": 11,
+   "total": 11,
+   "faltan": [],
+   "motivo": "",
+   "fotos": [
+    "camion_1.jpg"
+   ],
+   "m": {
+    "A5565-A5599-A5605|P1": {
+     "on": true,
+     "at": 1796670706916,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5565-A5599-A5605|P2": {
+     "on": true,
+     "at": 1796670606421,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5565-A5599-A5605|P3": {
+     "on": true,
+     "at": 1796670917377,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5565-A5599-A5605|P4": {
+     "on": true,
+     "at": 1796671030721,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5565-A5599-A5605|P5": {
+     "on": true,
+     "at": 1796671171147,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5570|P1": {
+     "on": true,
+     "at": 1796671718065,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5570|P2": {
+     "on": true,
+     "at": 1796672076179,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5570|P3": {
+     "on": true,
+     "at": 1796672300488,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5570|P4": {
+     "on": true,
+     "at": 1796671862779,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5570|P5": {
+     "on": true,
+     "at": 1796672193739,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5618|P11": {
+     "on": true,
+     "at": 1796670347416,
+     "op": "Natalia",
+     "via": "qr"
+    }
+   }
+  }
+ },
+ {
+  "id": "SAL-DUA-835805",
+  "titulo": "DUA 835805 · PROMEDICO S.A. · A5565 · A5599 · A5605 · A5570 · A5618 · 11 PLT",
+  "nota": "Salida hecha desde el tablero",
+  "fecha": "2026-12-07",
+  "creado": "2026-12-07T19:44:03.923Z",
+  "estado": "cerrada",
+  "grupos": [
+   {
+    "clave": "A5565-A5599-A5605",
+    "alias": [
+     "A5565-A5599-A5605",
+     "A5565",
+     "A5599",
+     "A5605"
+    ],
+    "nombre": "BARAO FREE SHOP · A5565 · A5599 · A5605",
+    "cliente": "PROMEDICO S.A.",
+    "entrega": "BARAO FREE SHOP",
+    "carpeta": "PROMEDICO-A5565-A5599-A5605-03DIC26",
+    "armo": "Brian",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 480,
+      "items": [
+       [
+        "721",
+        "CHAMPAGNE POMMERY BRUT ROYAL CON ESTUCHE 750 ML",
+        480
+       ]
+      ]
+     },
+     {
+      "p": "P2",
+      "bot": 480,
+      "items": [
+       [
+        "721",
+        "CHAMPAGNE POMMERY BRUT ROYAL CON ESTUCHE 750 ML",
+        480
+       ]
+      ]
+     },
+     {
+      "p": "P3",
+      "bot": 480,
+      "items": [
+       [
+        "721",
+        "CHAMPAGNE POMMERY BRUT ROYAL CON ESTUCHE 750 ML",
+        480
+       ]
+      ]
+     },
+     {
+      "p": "P4",
+      "bot": 462,
+      "items": [
+       [
+        "721",
+        "CHAMPAGNE POMMERY BRUT ROYAL CON ESTUCHE 750 ML",
+        360
+       ],
+       [
+        "1245",
+        "VINO CHATEAU MONTELENA NAPA VALLEY CHARDONNAY 2022 750 ML",
+        30
+       ],
+       [
+        "3261",
+        "VINO CASTELLO DI AMA SAN LORENZO 2020 750 ML",
+        36
+       ],
+       [
+        "3262",
+        "VINO CASTELLO DI AMA IGT HAIKU 2021 750 ML",
+        36
+       ]
+      ]
+     },
+     {
+      "p": "P5",
+      "bot": 354,
+      "items": [
+       [
+        "1273",
+        "VINO PAUL HOBBS CROSSBARN NAPA VALLEY CABERNET SAUVIGNON 2021 750 ML",
+        60
+       ],
+       [
+        "3186",
+        "VINO QUINTARELLI VALPOLICELLA CLASSICO SUPERIORE 2018 750 ML",
+        60
+       ],
+       [
+        "3474",
+        "VINO SILVER OAK ALEXANDER VALLEY CABERNET SAUVIGNON 2021 750 ML ",
+        120
+       ],
+       [
+        "3475",
+        "VINO SILVER OAK NAPA VALLEY CABERNET SAUVIGNON 2021 750 ML ",
+        60
+       ],
+       [
+        "3477",
+        "VINO PAUL HOBBS COOMBSVILLE NAPA VALLEY CABERNET SAUVIGNON 2022 750 ML ",
+        42
+       ],
+       [
+        "3479",
+        "VINO PAUL HOBBS RUSSIAN RIVER VALLEY  SONOMA COUNTY PINOT NOIR  2023 750 ML ",
+        12
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "clave": "A5570",
+    "alias": [
+     "A5570"
+    ],
+    "nombre": "BARAO FREE SHOP · A5570",
+    "cliente": "PROMEDICO S.A.",
+    "entrega": "BARAO FREE SHOP",
+    "carpeta": "PROMEDICO-A5570-04DIC26",
+    "armo": "Brian",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 600,
+      "items": [
+       [
+        "3336",
+        "VINO LA RIOJA ALTA VIÑA ALBERDI RESERVA 2021 750 ML",
+        600
+       ]
+      ]
+     },
+     {
+      "p": "P2",
+      "bot": 600,
+      "items": [
+       [
+        "3336",
+        "VINO LA RIOJA ALTA VIÑA ALBERDI RESERVA 2021 750 ML",
+        600
+       ]
+      ]
+     },
+     {
+      "p": "P3",
+      "bot": 624,
+      "items": [
+       [
+        "3336",
+        "VINO LA RIOJA ALTA VIÑA ALBERDI RESERVA 2021 750 ML",
+        600
+       ],
+       [
+        "3484",
+        "VINO LA RIOJA ALTA EL CAMINO 2023 750 ML ",
+        24
+       ]
+      ]
+     },
+     {
+      "p": "P4",
+      "bot": 600,
+      "items": [
+       [
+        "3104",
+        "VINO LA RIOJA ALTA VIÑA ARDANZA RESERVA 2020 750 ML",
+        600
+       ]
+      ]
+     },
+     {
+      "p": "P5",
+      "bot": 660,
+      "items": [
+       [
+        "2426",
+        "VINO LINDEIROS ALBARIÑO 2022 750 ML",
+        36
+       ],
+       [
+        "2555",
+        "VINO LA RIOJA ALTA VIÑA ARANA GRAN RESERVA 2017 750 ML",
+        240
+       ],
+       [
+        "2789",
+        "VINO LA RIOJA ALTA GRAN RESERVA 904 2016 750 ML",
+        60
+       ],
+       [
+        "2791",
+        "VINO LA RIOJA ALTA ASTER EL ESPINO 2021 750 ML",
+        24
+       ],
+       [
+        "3104",
+        "VINO LA RIOJA ALTA VIÑA ARDANZA RESERVA 2020 750 ML",
+        300
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "clave": "A5618",
+    "alias": [
+     "A5618"
+    ],
+    "nombre": "BARAO FREE SHOP · A5618",
+    "cliente": "PROMEDICO S.A.",
+    "entrega": "BARAO FREE SHOP",
+    "carpeta": "PROMEDICO-A5618-07DIC26",
+    "armo": "Denis Pecora",
+    "pallets": [
+     {
+      "p": "P11",
+      "bot": 180,
+      "items": [
+       [
+        "640",
+        "VINO SAN MARZANO COLLEZIONE 50 VINO ROSSO D'ITALIA 750 ML",
+        180
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "cerrada": "2026-12-07T19:44:03.923Z",
+  "resultado": {
+   "matricula": "RTP2986",
+   "chofer": "Chelo",
+   "op": "Natalia",
+   "ok": 11,
+   "total": 11,
+   "faltan": [],
+   "motivo": "",
+   "fotos": [
+    "camion_1.jpg"
+   ],
+   "m": {
+    "A5565-A5599-A5605|P1": {
+     "on": true,
+     "at": 1796670706916,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5565-A5599-A5605|P2": {
+     "on": true,
+     "at": 1796670606421,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5565-A5599-A5605|P3": {
+     "on": true,
+     "at": 1796670917377,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5565-A5599-A5605|P4": {
+     "on": true,
+     "at": 1796671030721,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5565-A5599-A5605|P5": {
+     "on": true,
+     "at": 1796671171147,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5570|P1": {
+     "on": true,
+     "at": 1796671718065,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5570|P2": {
+     "on": true,
+     "at": 1796672076179,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5570|P3": {
+     "on": true,
+     "at": 1796672300488,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5570|P4": {
+     "on": true,
+     "at": 1796671862779,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5570|P5": {
+     "on": true,
+     "at": 1796672193739,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5618|P11": {
+     "on": true,
+     "at": 1796670347416,
+     "op": "Natalia",
+     "via": "qr"
+    }
+   }
+  }
  }
 ]
