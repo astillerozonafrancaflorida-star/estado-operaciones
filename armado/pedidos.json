@@ -4325,7 +4325,70 @@
   "entrega": "HIPER FREE SHOP",
   "lineas": 7,
   "botellas": 1092,
-  "creado": "2026-11-30T19:42:39.964337+00:00"
+  "creado": "2026-11-30T19:42:39.964337+00:00",
+  "listo": {
+   "carpeta": "HIPER-A5568-07DIC26",
+   "armo": "Brian",
+   "fecha": "2026-12-07T12:05:08.269Z",
+   "ok": 7,
+   "n": 7,
+   "bot": 1092,
+   "lin": [
+    [
+     "696",
+     "VINO LA RIOJA ALTA GRAN RESERVA 890 2011 750 ML",
+     24,
+     24
+    ],
+    [
+     "2555",
+     "VINO LA RIOJA ALTA VIÑA ARANA GRAN RESERVA 2017 750 ML",
+     300,
+     300
+    ],
+    [
+     "2790",
+     "VINO LA RIOJA ALTA ASTER FINCA EL OTERO 2021 750 ML",
+     24,
+     24
+    ],
+    [
+     "2791",
+     "VINO LA RIOJA ALTA ASTER EL ESPINO 2021 750 ML",
+     12,
+     12
+    ],
+    [
+     "3104",
+     "VINO LA RIOJA ALTA VIÑA ARDANZA RESERVA 2020 750 ML",
+     600,
+     600
+    ],
+    [
+     "2789",
+     "VINO LA RIOJA ALTA GRAN RESERVA 904 2016 750 ML",
+     120,
+     120
+    ],
+    [
+     "3487",
+     "VINO PAZO DE SEOANE 2025 750 ML ",
+     12,
+     12
+    ]
+   ],
+   "pal": 2,
+   "inicio": 1796643488982,
+   "fin": 1796644143868,
+   "activo_min": 10.9,
+   "lab_min": 10.9,
+   "lineas": 7,
+   "min_linea": 1.6,
+   "seg_bot": 0.6,
+   "inicio_txt": "07/12 08:38",
+   "fin_txt": "07/12 08:49",
+   "activo_txt": "11 min"
+  }
  },
  {
   "id": "A5604-BHTpwtWx",
@@ -5400,7 +5463,82 @@
   "entrega": "MARIO FREE SHOP",
   "lineas": 9,
   "botellas": 546,
-  "creado": "2026-12-03T18:55:08.948592+00:00"
+  "creado": "2026-12-03T18:55:08.948592+00:00",
+  "listo": {
+   "carpeta": "MARIO-A5514-04DIC26",
+   "armo": "Denis Pecora",
+   "fecha": "2026-12-06T22:14:23.049Z",
+   "ok": 9,
+   "n": 9,
+   "bot": 546,
+   "lin": [
+    [
+     "1597",
+     "VINO CHATEAU PAVIE 2021 750 ML",
+     30,
+     30
+    ],
+    [
+     "3494",
+     "VINO CHATEAU COS D ESTOURNEL SAINT ESTEPHE 2021 750 ML",
+     60,
+     60
+    ],
+    [
+     "3505",
+     "VINO CHATEAU CALON SEGUR SAINT ESTEPHE 2021 750 ML",
+     6,
+     6
+    ],
+    [
+     "3511",
+     "VINO CHATEAU RAUZAN SEGLA MARGAUX 2021 750 ML",
+     30,
+     30
+    ],
+    [
+     "3090",
+     "VINO CHATEAU DUCRU-BEAUCAILLOU SAINT JULIEN AOC ROUGE 2023 750 ML",
+     72,
+     72
+    ],
+    [
+     "3491",
+     "VINO CHATEAU GLORIA SAINT JULIEN AOC ROUGE 2023 750 ML",
+     240,
+     240
+    ],
+    [
+     "3522",
+     "VINO CHATEAU PICHON LONGUEVILLE LALANDE 2017 750 ML",
+     60,
+     60
+    ],
+    [
+     "3517",
+     "VINO CHATEAU SOCIANDO MALLET 2021 750 ML",
+     36,
+     36
+    ],
+    [
+     "3498",
+     "VINO CHATEAU LEOVILLE LAS CASES LE PETIT LION SAINT JULIEN 2019 750 ML",
+     12,
+     12
+    ]
+   ],
+   "pal": 1,
+   "inicio": 1796333786273,
+   "fin": 1796594706766,
+   "activo_min": 0.0,
+   "lab_min": 540.0,
+   "lineas": 9,
+   "min_linea": 0.0,
+   "seg_bot": 0.0,
+   "inicio_txt": "03/12 18:36",
+   "fin_txt": "06/12 19:05",
+   "activo_txt": "0 min"
+  }
  },
  {
   "id": "A5609-eSorRrep",
@@ -5675,16 +5813,6 @@
   }
  },
  {
-  "id": "A5613-A5614-A5615-ijcZrpsd",
-  "titulo": "Facturas A5613 · A5614 · A5615 · A5616 · A5617",
-  "cliente": "HIPER T Y N SRL",
-  "entrega": "HIPER FREE SHOP",
-  "lineas": 8,
-  "botellas": 1287,
-  "creado": "2026-12-04T19:44:30.758434+00:00",
-  "clave": "A5613-A5614-A5615"
- },
- {
   "id": "A5618-EedTnEHI",
   "titulo": "Factura A5618",
   "cliente": "PROMEDICO S.A.",
@@ -5692,5 +5820,15 @@
   "lineas": 1,
   "botellas": 180,
   "creado": "2026-12-07T11:13:49.822581+00:00"
+ },
+ {
+  "id": "A5613-A5614-A5615-ijcZrpsd",
+  "titulo": "Facturas A5613 · A5614 · A5615 · A5616 · A5617 · A5619",
+  "cliente": "HIPER T Y N SRL",
+  "entrega": "HIPER FREE SHOP",
+  "lineas": 10,
+  "botellas": 1371,
+  "creado": "2026-12-04T19:44:30.758434+00:00",
+  "clave": "A5613-A5614-A5615"
  }
 ]

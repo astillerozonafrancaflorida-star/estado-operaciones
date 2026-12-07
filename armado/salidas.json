@@ -3243,5 +3243,151 @@
     "sueltos": 0
    }
   ]
+ },
+ {
+  "id": "SAL-AUTO-A5568-2WfmFK0c",
+  "titulo": "HIPER T Y N · A5568 · 2 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "07/12",
+  "creado": "2026-12-07T09:21-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5568",
+    "alias": [
+     "A5568"
+    ],
+    "nombre": "HIPER FREE SHOP · A5568",
+    "cliente": "HIPER T Y N SRL",
+    "entrega": "HIPER FREE SHOP",
+    "carpeta": "HIPER-A5568-07DIC26",
+    "armo": "Brian",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 600,
+      "items": [
+       [
+        "3104",
+        "VINO LA RIOJA ALTA VIÑA ARDANZA RESERVA 2020 750 ML",
+        600
+       ]
+      ]
+     },
+     {
+      "p": "P2",
+      "bot": 492,
+      "items": [
+       [
+        "2555",
+        "VINO LA RIOJA ALTA VIÑA ARANA GRAN RESERVA 2017 750 ML",
+        300
+       ],
+       [
+        "2789",
+        "VINO LA RIOJA ALTA GRAN RESERVA 904 2016 750 ML",
+        120
+       ],
+       [
+        "696",
+        "VINO LA RIOJA ALTA GRAN RESERVA 890 2011 750 ML",
+        24
+       ],
+       [
+        "2790",
+        "VINO LA RIOJA ALTA ASTER FINCA EL OTERO 2021 750 ML",
+        24
+       ],
+       [
+        "3487",
+        "VINO PAZO DE SEOANE 2025 750 ML ",
+        12
+       ],
+       [
+        "2791",
+        "VINO LA RIOJA ALTA ASTER EL ESPINO 2021 750 ML",
+        12
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
+ },
+ {
+  "id": "SAL-AUTO-A5514-kUmAeQ5X",
+  "titulo": "MARIO H VIDALES · A5514 · 1 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "07/12",
+  "creado": "2026-12-07T09:21-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5514",
+    "alias": [
+     "A5514"
+    ],
+    "nombre": "MARIO FREE SHOP · A5514",
+    "cliente": "MARIO H VIDALES Y CIA SC",
+    "entrega": "MARIO FREE SHOP",
+    "carpeta": "MARIO-A5514-04DIC26",
+    "armo": "Denis Pecora",
+    "pallets": [
+     {
+      "p": "P9",
+      "bot": 546,
+      "items": [
+       [
+        "3491",
+        "VINO CHATEAU GLORIA SAINT JULIEN AOC ROUGE 2023 750 ML",
+        240
+       ],
+       [
+        "3090",
+        "VINO CHATEAU DUCRU-BEAUCAILLOU SAINT JULIEN AOC ROUGE 2023 750 ML",
+        72
+       ],
+       [
+        "3494",
+        "VINO CHATEAU COS D ESTOURNEL SAINT ESTEPHE 2021 750 ML",
+        60
+       ],
+       [
+        "3522",
+        "VINO CHATEAU PICHON LONGUEVILLE LALANDE 2017 750 ML",
+        60
+       ],
+       [
+        "3517",
+        "VINO CHATEAU SOCIANDO MALLET 2021 750 ML",
+        36
+       ],
+       [
+        "3511",
+        "VINO CHATEAU RAUZAN SEGLA MARGAUX 2021 750 ML",
+        30
+       ],
+       [
+        "1597",
+        "VINO CHATEAU PAVIE 2021 750 ML",
+        30
+       ],
+       [
+        "3498",
+        "VINO CHATEAU LEOVILLE LAS CASES LE PETIT LION SAINT JULIEN 2019 750 ML",
+        12
+       ],
+       [
+        "3505",
+        "VINO CHATEAU CALON SEGUR SAINT ESTEPHE 2021 750 ML",
+        6
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
  }
 ]
