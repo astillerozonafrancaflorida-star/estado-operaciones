@@ -4225,5 +4225,47 @@
     }
    }
   }
+ },
+ {
+  "id": "SAL-AUTO-A5624-A5625-ALv8HDMr",
+  "titulo": "HIPER T Y N · A5624 · A5625 · 1 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "07/12",
+  "creado": "2026-12-07T18:01-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5624-A5625",
+    "alias": [
+     "A5624",
+     "A5624-A5625",
+     "A5625"
+    ],
+    "nombre": "HIPER FREE SHOP · A5624 · A5625",
+    "cliente": "HIPER T Y N SRL",
+    "entrega": "HIPER FREE SHOP",
+    "carpeta": "HIPER-A5624-A5625-07DIC26",
+    "armo": "Brian",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 54,
+      "items": [
+       [
+        "3441",
+        "VINO ALVARO PALACIOS LES TERRASSES 2018 750 ML",
+        30
+       ],
+       [
+        "2456",
+        "VINO BARISTA PINOTAGE 2024 750 ML",
+        24
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
  }
 ]

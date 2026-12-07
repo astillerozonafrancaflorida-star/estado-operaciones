@@ -5924,7 +5924,40 @@
   "entrega": "HIPER FREE SHOP",
   "lineas": 2,
   "botellas": 54,
-  "creado": "2026-12-07T18:41:43.648380+00:00"
+  "creado": "2026-12-07T18:41:43.648380+00:00",
+  "listo": {
+   "carpeta": "HIPER-A5624-A5625-07DIC26",
+   "armo": "Brian",
+   "fecha": "2026-12-07T20:48:54.853Z",
+   "ok": 2,
+   "n": 2,
+   "bot": 54,
+   "lin": [
+    [
+     "3441",
+     "VINO ALVARO PALACIOS LES TERRASSES 2018 750 ML",
+     30,
+     30
+    ],
+    [
+     "2456",
+     "VINO BARISTA PINOTAGE 2024 750 ML",
+     24,
+     24
+    ]
+   ],
+   "pal": 1,
+   "inicio": 1796675999182,
+   "fin": 1796676252989,
+   "activo_min": 4.2,
+   "lab_min": 4.2,
+   "lineas": 2,
+   "min_linea": 2.1,
+   "seg_bot": 4.7,
+   "inicio_txt": "07/12 17:39",
+   "fin_txt": "07/12 17:44",
+   "activo_txt": "4 min"
+  }
  },
  {
   "id": "A5515-0IraPHWn",
