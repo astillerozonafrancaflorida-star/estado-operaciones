@@ -128,11 +128,13 @@ td.r,th.r{text-align:right}
 
 <script src="fotos_productos.js"></script><script src="catalogo.js"></script>
 <script>
-const D={"nombres": ["A5597-EF"], "so": false, "cliente": "VESPA BERTONE Y AGUINSKY FERNANDEZ", "entrega": "LE CARROUSSEL FREE SHOP", "fecha": "27/11/2026", "pedidos": ["A5597-EF: S00427"], "lineas": [{"code": "3022", "name": "VINO SOLDERA CASE BASSE 2021 750 ML", "qty": 24, "upc": 6, "eans": [], "ceans": [], "loc": "10-1 (24)", "fac": "A5597"}, {"code": "2553", "name": "VINO VIÑA GRAVONIA CRIANZA  BLANCO 2017 750 ML", "qty": 132, "upc": 6, "eans": ["8423954260122"], "ceans": [], "loc": "27-4 (132)", "fac": "A5597"}], "id": "A5597-PX7Dz7eJ", "ver": "7776b7762a"};
+const D={"nombres": ["A5597-EF"], "so": false, "cliente": "VESPA BERTONE Y AGUINSKY FERNANDEZ", "entrega": "LE CARROUSSEL FREE SHOP", "fecha": "07/12/2026", "pedidos": ["A5623-EF: S00427"], "lineas": [{"code": "2553", "name": "VINO VIÑA GRAVONIA CRIANZA  BLANCO 2017 750 ML", "qty": 192, "upc": 6, "eans": ["8423954260122"], "ceans": ["8423954260382"], "loc": "27-4 (96); SIN UBICACIÓN", "fac": "A5623"}, {"code": "3022", "name": "VINO SOLDERA CASE BASSE 2021 750 ML", "qty": 24, "upc": 6, "eans": [], "ceans": [], "loc": "SIN UBICACIÓN", "fac": "A5623"}], "id": "A5597-PX7Dz7eJ", "ver": "fb17ac401b"};
 const CAT=window.CAT||{map:{},hermanos:{}};
 const FPR=window.FP||{};  // fotos del producto: botella, código de barras y caja (Mario 25/11)
 const TIPF=[['botella','🍾 Botella','la botella de frente, que se lea la etiqueta'],['codigo','▥ Código de barras','de cerca, el código de barras de la botella'],['caja','📦 Caja','la caja, con su etiqueta y código']];
-const tiposP=l=>TIPF.filter(t=>t[0]!=='caja'||(l.upc||1)>1);
+const sinCajaF=l=>(D.sinFotoCaja||[]).includes(l.code);  // producto sin caja: no pide foto ni código de caja (Mario 30/11)
+const sinCodF=l=>(D.sinCodigo||[]).includes(l.code)||(()=>{try{return !!((S&&S.sinc)||{})[l.code]}catch(e){return false}})();  // sin código de barras en Odoo (x_sin_barcode): no pide foto ni escaneo del código (Mario 30/11)
+const tiposP=l=>TIPF.filter(t=>(t[0]!=='caja'||((l.upc||1)>1&&!sinCajaF(l)))&&(t[0]!=='codigo'||!sinCodF(l)));
 const tieneTipo=(c,t)=>!!(((FPR[c]||{})[t]||[]).length)||!!((S.fpOk||{})[c+'|'+t]);
 const fotosFaltan=l=>tiposP(l).filter(t=>!tieneTipo(l.code,t[0]));
 const tieneFotoP=c=>{const l=L.find(x=>x.code===c);return !l||!fotosFaltan(l).length};
@@ -152,7 +154,9 @@ for(const k in S.pal){if(S.pal[k]===true)S.pal[k]=['pal_'+k]}
 const CARAS=['Cara 1','Cara 2','Cara 3','Cara 4'];
 const palKeys=p=>(S.pal[p]||[]).filter(Boolean);
 const SUELTO='SUELTO';const isOrig=p=>/^O\d+$/.test(p);const nCaras=p=>isOrig(p)?1:4;const caraNom=(p,i)=>isOrig(p)?'Etiqueta':CARAS[i];
-function nuevoNom(pre){const P=pallets();let n=1;while(P.includes(pre+n))n++;return pre+n}
+// 07/12 (Mario, prueba): el número del primer pallet lo pone quien toma el pedido (no se sugiere desde el plan)
+function pdesde(){if(S.palDesde)return S.palDesde;if(pallets().some(p=>/^P\d+$/.test(p)))return (+D.palDesde)||1;let n=parseInt((prompt('¿Con qué número de pallet empezás este pedido?\n(el número que va en la etiqueta del primer pallet)')||'').trim());if(!(n>0))n=1;S.palDesde=n;save();return n}
+function nuevoNom(pre){const P=pallets();let n=(pre==='P'&&pdesde())||1;while(P.includes(pre+n))n++;return pre+n}
 function save(){lsSet(KEY,JSON.stringify(S))}
 
 /* ---- fotos en IndexedDB ---- */
@@ -184,7 +188,7 @@ function pallets(){const p=new Set(S.ents.map(e=>e.pallet).filter(x=>x&&x!==SINP
 const REC=!!D.recorrido;
 const rutaOrd=(a,b)=>(!a.loc)-(!b.loc)||String(a.loc||'').localeCompare(String(b.loc||''),'es',{numeric:true});
 const tieneBot=l=>(l.eans||[]).length>0||Object.values(S.nuevos||{}).includes(l.code);
-function faltan(l){const f=[];if(!l.img)f.push('foto de la botella');if(l.upc>1&&!l.imgc)f.push('foto de la caja');if(!tieneBot(l))f.push('código de barras de la botella');if(l.upc>1&&!tieneCaja(l))f.push('código de barras de la caja');return f}
+function faltan(l){const f=[],cj=l.upc>1&&!sinCajaF(l);if(!l.img)f.push('foto de la botella');if(cj&&!l.imgc)f.push('foto de la caja');if(!tieneBot(l)&&!sinCodF(l))f.push('código de barras de la botella');if(cj&&!tieneCaja(l))f.push('código de barras de la caja');return f}
 function sigPend(desde){const O=L.slice().sort(rutaOrd),all=O.filter(l=>st(l)==='pen'||st(l)==='par');if(!all.length)return null;const sk=S.salt||{},R=all.filter(l=>!sk[l.code]),pool=R.length?R:all,ord=O.map(l=>l.code),pi=ord.indexOf(desde);return pool.find(l=>l.code!==desde&&ord.indexOf(l.code)>pi)||pool.find(l=>l.code!==desde)||null}
 function saltar(code,m){S.salt=S.salt||{};S.salt[code]={m,at:Date.now()};save();close();render();pushProg();const n=sigPend(code);toast('⏭️ '+code+' queda pendiente: '+m,2500);if(n)setTimeout(()=>openLine(n.code),350)}
 function cj(l,q){if(l.upc<=1)return fmt(q)+' u.';const c=Math.floor(q/l.upc),s=q%l.upc;return (c?c+' cj':'')+(c&&s?' + ':'')+(s?s+' u.':'')||'0'}
@@ -205,14 +209,14 @@ function render(){
   const recBtn=REC?(()=>{const n=sigPend(null);const pend=L.filter(l=>st(l)!=='ok').length;return `<div class="card rec"><b>🧭 Modo recorrido</b>${(()=>{const k=L.filter(l=>(S.salt||{})[l.code]&&st(l)!=='ok');return k.length?`<div class="alert wa">⏭️ Quedaron pendientes ${k.length}: ${k.map(l=>esc(l.code)+' ('+esc(S.salt[l.code].m)+')').join(', ')}. Cuando lleguen, tocalos en la lista.</div>`:''})()}<div class="mu">Los productos están ordenados por ubicación: seguí el orden y hacés un solo recorrido. Cada producto muestra la foto de la botella y de la caja.</div>${(()=>{const k=L.filter(l=>faltan(l).length).length;return k?`<div class="alert wa">⚠️ ${k} de ${L.length} productos tienen datos sin cargar (fotos o códigos). Están marcados con ⚠️: al pasar por ellos sacá la foto o escaneá el código.</div>`:''})()}${n?`<button class="btn ok recgo" data-code="${esc(n.code)}" style="padding:14px">${pend===L.length?'Empezar recorrido':'Seguir recorrido'} → ${esc(n.loc||'sin ubicación')}</button>`:'<div class="alert ok">✅ Recorrido terminado</div>'}</div>`})():'';
   $('list').innerHTML=recBtn+(show.length?show.map(l=>{const s=st(l),sm=sumC(l.code),pl=[...new Set(S.ents.filter(e=>e.code===l.code).map(e=>e.pallet))].join(', ');
     return `<button class="ln ${s}${REC&&l.img?' th':''}" data-code="${esc(l.code)}">${REC&&l.img?`<img class="thb" src="${esc(l.img)}" alt="" loading="lazy">`:''}<div><div class="nm">${REC&&faltan(l).length?'<span style="color:var(--wa)">⚠️ </span>':''}${esc(l.name)}</div>
-    <div class="meta"><span class="loc">${esc(l.loc)}</span><span class="mono">${esc(l.code)}</span><span>${l.upc>1?'caja x'+l.upc:'unidad'}</span>${tieneBot(l)?'':'<span>🍾 sin código</span>'}${(S.drafts||{})[l.code]?'<span style="color:var(--wa);font-weight:700">✏️ sin guardar</span>':''}${(S.salt||{})[l.code]&&st(l)!=='ok'?'<span style="color:var(--wa);font-weight:700">⏭️ pendiente: '+esc(S.salt[l.code].m)+'</span>':''}${l.upc>1?(tieneCaja(l)?'<span style="color:var(--ok);font-weight:700">📦 caja ✔ <span class="mono">…'+codsCaja(l).map(c=>c.slice(-5)).join(' / …')+'</span></span>':'<span>📦 sin cód. caja</span>'):''}${fotosFaltan(l).length?'<span style="color:var(--wa);font-weight:700">📸 faltan '+fotosFaltan(l).length+' fotos</span>':'<span style="color:var(--ok)">📸 ✔</span>'}${pl?'<span>'+esc(pl)+'</span>':''}${REC?((S.verif||{})[l.code]?'<span style="color:var(--ok);font-weight:700">✔ confirmado</span>':'<span>📦 sin confirmar</span>'):''}${D.fotoLote?((S.lotes||{})[l.code]?'<span style="color:var(--ok);font-weight:700">🏷️ lote ✔</span>':'<span style="color:var(--wa);font-weight:700">🏷️ falta foto lote</span>'):''}</div></div>
+    <div class="meta"><span class="loc">${esc(l.loc)}</span><span class="mono">${esc(l.code)}</span><span>${l.upc>1?'caja x'+l.upc:'unidad'}</span>${tieneBot(l)?'':'<span>🍾 sin código</span>'}${(S.drafts||{})[l.code]?'<span style="color:var(--wa);font-weight:700">✏️ sin guardar</span>':''}${(S.salt||{})[l.code]&&st(l)!=='ok'?'<span style="color:var(--wa);font-weight:700">⏭️ pendiente: '+esc(S.salt[l.code].m)+'</span>':''}${sinCajaF(l)?'<span>📦 sin caja</span>':l.upc>1?(tieneCaja(l)?'<span style="color:var(--ok);font-weight:700">📦 caja ✔ <span class="mono">…'+codsCaja(l).map(c=>c.slice(-5)).join(' / …')+'</span></span>':'<span>📦 sin cód. caja</span>'):''}${fotosFaltan(l).length?'<span style="color:var(--wa);font-weight:700">📸 faltan '+fotosFaltan(l).length+' fotos</span>':'<span style="color:var(--ok)">📸 ✔</span>'}${pl?'<span>'+esc(pl)+'</span>':''}${REC?((S.verif||{})[l.code]?'<span style="color:var(--ok);font-weight:700">✔ confirmado</span>':'<span>📦 sin confirmar</span>'):''}${D.fotoLote?((S.lotes||{})[l.code]?'<span style="color:var(--ok);font-weight:700">🏷️ lote ✔</span>':'<span style="color:var(--wa);font-weight:700">🏷️ falta foto lote</span>'):''}</div></div>
     <div class="q">${fmt(sm)}<span style="color:var(--mu);font-size:15px">/${fmt(l.qty)}</span><small class="${ST[s][1]}">${ST[s][0]}${s==='par'?' '+fmt(l.qty-sm):s==='exc'?' '+fmt(sm-l.qty):''}</small></div></button>`}).join(''):'<div class="empty">No hay líneas en este filtro.</div>');
   if(tab==='P')renderP();if(tab==='F')renderF();
 }
 /* ---- fase 2 (piloto): del ÁREA DE ARMADO al pallet ---- */
 const enArea=c=>S.ents.filter(e=>e.code===c&&e.pallet===SINPAL).reduce((a,e)=>a+e.total,0);
 let PZ=null;
-function palSheet(code){const l=L.find(x=>x.code===code),max=enArea(code);const P=pallets();if(!PZ||PZ.code!==code)PZ={code,cajas:l.upc>1?Math.floor(max/l.upc):0,sueltas:l.upc>1?max%l.upc:max,pallet:S.last&&!isOrig(S.last)&&(P.includes(S.last)||S.last===SUELTO)?S.last:(P.filter(x=>!isOrig(x)).slice(-1)[0]||'P1')};
+function palSheet(code){const l=L.find(x=>x.code===code),max=enArea(code);const P=pallets();if(!PZ||PZ.code!==code)PZ={code,cajas:l.upc>1?Math.floor(max/l.upc):0,sueltas:l.upc>1?max%l.upc:max,pallet:S.last&&!isOrig(S.last)&&(P.includes(S.last)||S.last===SUELTO)?S.last:(P.filter(x=>!isOrig(x)).slice(-1)[0]||('P'+((+D.palDesde)||1)))};
   const pals=(P.includes(PZ.pallet)||PZ.pallet===SUELTO)?P:[...P,PZ.pallet];const t=PZ.cajas*l.upc+PZ.sueltas;
   sheet(hdr('Paso 2 · Armar pallet')+`<div class="card"><div style="font-weight:800">${esc(l.name)}</div><div class="mu">En ÁREA DE ARMADO: <b>${cj(l,max)}</b></div></div>
   ${l.upc>1?`<div class="stp"><b>Cajas (x${l.upc})</b><div class="ctl"><button data-z="c-">−</button><input id="zc" inputmode="numeric" value="${PZ.cajas}"><button data-z="c+">+</button></div></div>`:''}
@@ -320,7 +324,7 @@ function openLine(code,via,aviso,cajas0){
   if(!S.inicio){S.inicio=Date.now();save()}
   if(REC&&!(S.verif||{})[code]){F=null;S.openCode=null;return verifSheet(l)}
   const falta=Math.max(0,l.qty-sumC(code));
-  const pals=pallets(),pa=pals.filter(x=>!isOrig(x));const p=S.last&&!isOrig(S.last)&&(pals.includes(S.last)||S.last===SUELTO)?S.last:(pa[pa.length-1]||'P1');
+  const pals=pallets(),pa=pals.filter(x=>!isOrig(x));const p=S.last&&!isOrig(S.last)&&(pals.includes(S.last)||S.last===SUELTO)?S.last:(pa[pa.length-1]||('P'+pdesde()));
   const d=(S.drafts||{})[code];
   F={code,via:via||'lista',cajas:cajas0||0,sueltas:0,pallet:REC?SINPAL:p,foto:null,aviso};
   if(d){F.cajas=(d.cajas||0)+(via==='caja'&&cajas0&&d.cajas?cajas0:0)||F.cajas;F.sueltas=d.sueltas||0;if(d.pallet)F.pallet=d.pallet;if(via==='lista'&&d.via)F.via=d.via;
@@ -346,6 +350,7 @@ function showQ(){
   <button class="btn ${F.foto?'':'pri'}" data-a="foto" style="${F.foto?'':'padding:14px'}">${F.foto?'✔ Foto tomada (cambiar)':'📷 Foto de lo que cargás (obligatoria)'}</button>
   ${D.fotoLote?`<button class="btn ${((S.lotes||{})[F.code])?'':'pri'}" data-a="lote">${((S.lotes||{})[F.code])?'✔ Foto del LOTE tomada (cambiar)':'🏷️ Sacar foto del código de LOTE'}</button>${((S.lotes||{})[F.code])?`<img data-k="${(S.lotes||{})[F.code]}" alt="Lote" style="max-height:120px;object-fit:contain;border-radius:8px">`:''}`:''}
   ${tieneBot(l)?'':`<button class="btn" data-a="botcod">🍾 Escanear código de la BOTELLA</button>`}
+  ${tieneBot(l)||(D.sinCodigo||[]).includes(l.code)?'':((S.sinc||{})[l.code]?`<div class="mu">🚫 Marcado: <b>no tiene código de barras</b> (no se pide la foto del código). <button class="btn" data-a="sincno" style="padding:6px 10px;font-size:13px">Deshacer</button></div>`:`<button class="btn" data-a="sincsi">🚫 No tiene código de barras</button>`)}
   ${l.upc>1?`<button class="btn" data-a="cajacod">📦 ${tieneCaja(l)?'Escanear otro código de caja':'Escanear código de la CAJA'}</button>${tieneCaja(l)?`<div class="alert ok">📦 Código de caja: <b class="mono">${codsCaja(l).map(esc).join(' · ')}</b></div>`:''}`:''}
   ${REC?`<div class="eb" style="margin:6px 0">⏭️ ¿No está o no alcanza? Pasá al siguiente (este queda pendiente)</div><div class="chips"><button class="chip" data-salt="No llegó" data-code="${esc(l.code)}">No llegó</button><button class="chip" data-salt="En el otro depósito" data-code="${esc(l.code)}">Está en el otro depósito</button><button class="chip" data-salt="No alcanza" data-code="${esc(l.code)}">No alcanza / falta parte</button></div>`:''}
   <button class="btn ok" id="bSave" data-a="save" style="padding:14px" ${tot&&F.foto&&tieneFotoP(l.code)?'':'disabled'}>${!tieneFotoP(l.code)?'📸 Faltan fotos del producto':!F.foto?'📷 Sacá la foto para guardar':REC?'✔ Saqué '+fmt(tot):'Guardar '+fmt(tot)+' en '+esc(F.pallet)}</button>
@@ -655,6 +660,7 @@ document.addEventListener('click',async e=>{
     case 'zsave':palSave();break;
     case 'newpal':{F.pallet=nuevoNom('P');showQ();break}
     case 'foto':camFor='line';$('cam').value='';tomarFoto('cam');break;
+    case 'sincsi':case 'sincno':{const cc=F.code;S.sinc=S.sinc||{};if(b.dataset.a==='sincsi'){S.sinc[cc]=Date.now();(async()=>{try{await api('/foto',{carpeta:'SIN-CODIGO',nombre:cc+'_'+Date.now()+'.txt',b64:await b64txt('SIN CODIGO '+cc+' · armado '+D.id+' · '+(S.op||''))})}catch(e){}})()}else delete S.sinc[cc];save();showQ();render();break}  // botón "No tiene código" (Mario 30/11)
     case 'fprod':camFor='fprod:'+(b.dataset.tipo||'botella');$('cam').value='';tomarFoto('cam');break;
     case 'lote':camFor='lote';$('cam').value='';tomarFoto('cam');break;
     case 'verif':case 'verifbot':{const c=(document.querySelector('.sheet .card .mono')||{}).textContent;MODO={verif:c,bot:b.dataset.a==='verifbot'};close();startScan();setTimeout(()=>{const m=$('smsg');if(m)m.textContent=MODO&&MODO.bot?'Apuntá al código de la BOTELLA':'Apuntá al código de barras de la CAJA'},300);break}
