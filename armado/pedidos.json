@@ -4508,311 +4508,6 @@
   }
  },
  {
-  "id": "S00364-utx8zsrp",
-  "titulo": "Factura A2711 · S00364",
-  "cliente": "LETRA L SRL, LETRA L SRL",
-  "entrega": "LETRA L SRL",
-  "lineas": 21,
-  "botellas": 2071,
-  "creado": "2026-11-24T20:40:47.161321+00:00",
-  "listo_anterior": {
-   "carpeta": "LETRA-S00364-25NOV26",
-   "armo": "Natalia",
-   "fecha": "2026-12-02T17:45:57.505Z",
-   "ok": 21,
-   "n": 21,
-   "bot": 2071,
-   "lin": [
-    [
-     "2810",
-     "CHAMPAGNE LOUISE POMMERY 2006 PARCELLE 750 ML",
-     18,
-     18
-    ],
-    [
-     "731",
-     "CHAMPAGNE POMMERY BRUT ROYAL 1500 ML",
-     13,
-     13
-    ],
-    [
-     "732",
-     "CHAMPAGNE POMMERY BRUT ROYAL 3000 ML",
-     2,
-     2
-    ],
-    [
-     "2590",
-     "CHAMPAGNE POMMERY ROSE CON ESTUCHE 750 ML",
-     48,
-     48
-    ],
-    [
-     "721",
-     "CHAMPAGNE POMMERY BRUT ROYAL CON ESTUCHE 750 ML",
-     1200,
-     1200
-    ],
-    [
-     "745",
-     "CHAMPAGNE DELAMOTTE BRUT 750 ML",
-     48,
-     48
-    ],
-    [
-     "3446",
-     "CHAMPAGNE DELAMOTTE BLANC DE BLANCS 750 ML",
-     24,
-     24
-    ],
-    [
-     "725",
-     "CHAMPAGNE POMMERY BLUE SKY CON ESTUCHE 750 ML",
-     36,
-     36
-    ],
-    [
-     "2320",
-     "VINO TENUTA SAN GUIDO GUIDALBERTO 2023 3000 ML",
-     1,
-     1
-    ],
-    [
-     "3386",
-     "VINO TENUTA SAN GUIDO GUIDALBERTO 2024 1500 ML",
-     3,
-     3
-    ],
-    [
-     "696",
-     "VINO LA RIOJA ALTA GRAN RESERVA 890 2011 750 ML",
-     18,
-     18
-    ],
-    [
-     "2897",
-     "VINO ANTINORI PIAN DELLE VIGNE BRUNELLO DI MONTALCINO 2021 750 ML",
-     24,
-     24
-    ],
-    [
-     "3430",
-     "VINO GERARD BERTRAND COTE DES ROSES ROSE 2025 750 ML",
-     240,
-     240
-    ],
-    [
-     "1345",
-     "VINO CHATEAU RIEUSSEC 2016 750 ML",
-     12,
-     12
-    ],
-    [
-     "2995",
-     "VINO BOUZA ALBARIÑO 2025 750 ML",
-     24,
-     24
-    ],
-    [
-     "2259",
-     "VINO ARGIANO BRUNELLO DI MONTALCINO DOCG 2020 750 ML",
-     24,
-     24
-    ],
-    [
-     "2602",
-     "VINO GERARD BERTRAND COTE DES ROSES BLANCO 2024 750 ML",
-     108,
-     108
-    ],
-    [
-     "3145",
-     "VINO CLARENDELLE MEDOC ROUGE 2022 750 ML",
-     24,
-     24
-    ],
-    [
-     "3143",
-     "VINO CLARENDELLE ROUGE 2018 750 ML",
-     60,
-     60
-    ],
-    [
-     "3144",
-     "VINO CLARENDELLE PESSAC LEOGNAN ROUGE 2023 750 ML",
-     24,
-     24
-    ],
-    [
-     "3486",
-     "VINO LA RIOJA ALTA FINCA SAN MARTIN 2022 750 ML ",
-     120,
-     120
-    ]
-   ],
-   "pal": 4,
-   "inicio": 1795015622679,
-   "fin": 1796233174703,
-   "activo_min": 93.7,
-   "lab_min": 5472.5,
-   "lineas": 21,
-   "min_linea": 4.5,
-   "seg_bot": 2.7,
-   "inicio_txt": "18/11 12:27",
-   "fin_txt": "02/12 14:39",
-   "activo_txt": "1 h 34 min"
-  },
-  "reabierto": "2026-12-02T17:45:57.505Z",
-  "listo": {
-   "carpeta": "LETRA-S00364-25NOV26",
-   "armo": "Natalia",
-   "fecha": "2026-12-03T18:00:02.032Z",
-   "ok": 21,
-   "n": 21,
-   "bot": 2071,
-   "lin": [
-    [
-     "2810",
-     "CHAMPAGNE LOUISE POMMERY 2006 PARCELLE 750 ML",
-     18,
-     18
-    ],
-    [
-     "731",
-     "CHAMPAGNE POMMERY BRUT ROYAL 1500 ML",
-     13,
-     13
-    ],
-    [
-     "732",
-     "CHAMPAGNE POMMERY BRUT ROYAL 3000 ML",
-     2,
-     2
-    ],
-    [
-     "2590",
-     "CHAMPAGNE POMMERY ROSE CON ESTUCHE 750 ML",
-     48,
-     48
-    ],
-    [
-     "721",
-     "CHAMPAGNE POMMERY BRUT ROYAL CON ESTUCHE 750 ML",
-     1200,
-     1200
-    ],
-    [
-     "745",
-     "CHAMPAGNE DELAMOTTE BRUT 750 ML",
-     48,
-     48
-    ],
-    [
-     "3446",
-     "CHAMPAGNE DELAMOTTE BLANC DE BLANCS 750 ML",
-     24,
-     24
-    ],
-    [
-     "725",
-     "CHAMPAGNE POMMERY BLUE SKY CON ESTUCHE 750 ML",
-     36,
-     36
-    ],
-    [
-     "2320",
-     "VINO TENUTA SAN GUIDO GUIDALBERTO 2023 3000 ML",
-     1,
-     1
-    ],
-    [
-     "3386",
-     "VINO TENUTA SAN GUIDO GUIDALBERTO 2024 1500 ML",
-     3,
-     3
-    ],
-    [
-     "696",
-     "VINO LA RIOJA ALTA GRAN RESERVA 890 2011 750 ML",
-     18,
-     18
-    ],
-    [
-     "2897",
-     "VINO ANTINORI PIAN DELLE VIGNE BRUNELLO DI MONTALCINO 2021 750 ML",
-     24,
-     24
-    ],
-    [
-     "3430",
-     "VINO GERARD BERTRAND COTE DES ROSES ROSE 2025 750 ML",
-     240,
-     240
-    ],
-    [
-     "1345",
-     "VINO CHATEAU RIEUSSEC 2016 750 ML",
-     12,
-     12
-    ],
-    [
-     "2995",
-     "VINO BOUZA ALBARIÑO 2025 750 ML",
-     24,
-     24
-    ],
-    [
-     "2259",
-     "VINO ARGIANO BRUNELLO DI MONTALCINO DOCG 2020 750 ML",
-     24,
-     24
-    ],
-    [
-     "2602",
-     "VINO GERARD BERTRAND COTE DES ROSES BLANCO 2024 750 ML",
-     108,
-     108
-    ],
-    [
-     "3145",
-     "VINO CLARENDELLE MEDOC ROUGE 2022 750 ML",
-     24,
-     24
-    ],
-    [
-     "3143",
-     "VINO CLARENDELLE ROUGE 2018 750 ML",
-     60,
-     60
-    ],
-    [
-     "3144",
-     "VINO CLARENDELLE PESSAC LEOGNAN ROUGE 2023 750 ML",
-     24,
-     24
-    ],
-    [
-     "3486",
-     "VINO LA RIOJA ALTA FINCA SAN MARTIN 2022 750 ML ",
-     120,
-     120
-    ]
-   ],
-   "pal": 4,
-   "inicio": 1795015622679,
-   "fin": 1796241686260,
-   "activo_min": 93.7,
-   "lab_min": 5614.4,
-   "lineas": 21,
-   "min_linea": 4.5,
-   "seg_bot": 2.7,
-   "inicio_txt": "18/11 12:27",
-   "fin_txt": "02/12 17:01",
-   "activo_txt": "1 h 34 min"
-  },
-  "clave": "S00364"
- },
- {
   "id": "A5607-Jlajtn2J",
   "titulo": "Factura A5607",
   "cliente": "MARIO H VIDALES Y CIA SC",
@@ -5830,5 +5525,310 @@
   "lineas": 8,
   "botellas": 2262,
   "creado": "2026-11-30T19:42:24.843024+00:00"
+ },
+ {
+  "id": "S00364-utx8zsrp",
+  "titulo": "Factura A2711 · S00364",
+  "cliente": "LETRA L SRL, LETRA L SRL",
+  "entrega": "LETRA L SRL",
+  "lineas": 21,
+  "botellas": 2071,
+  "creado": "2026-11-24T20:40:47.161321+00:00",
+  "clave": "S00364",
+  "listo": {
+   "carpeta": "LETRA-S00364-25NOV26",
+   "armo": "Natalia",
+   "fecha": "2026-12-03T18:00:02.032Z",
+   "ok": 21,
+   "n": 21,
+   "bot": 2071,
+   "lin": [
+    [
+     "2810",
+     "CHAMPAGNE LOUISE POMMERY 2006 PARCELLE 750 ML",
+     18,
+     18
+    ],
+    [
+     "731",
+     "CHAMPAGNE POMMERY BRUT ROYAL 1500 ML",
+     13,
+     13
+    ],
+    [
+     "732",
+     "CHAMPAGNE POMMERY BRUT ROYAL 3000 ML",
+     2,
+     2
+    ],
+    [
+     "2590",
+     "CHAMPAGNE POMMERY ROSE CON ESTUCHE 750 ML",
+     48,
+     48
+    ],
+    [
+     "721",
+     "CHAMPAGNE POMMERY BRUT ROYAL CON ESTUCHE 750 ML",
+     1200,
+     1200
+    ],
+    [
+     "745",
+     "CHAMPAGNE DELAMOTTE BRUT 750 ML",
+     48,
+     48
+    ],
+    [
+     "3446",
+     "CHAMPAGNE DELAMOTTE BLANC DE BLANCS 750 ML",
+     24,
+     24
+    ],
+    [
+     "725",
+     "CHAMPAGNE POMMERY BLUE SKY CON ESTUCHE 750 ML",
+     36,
+     36
+    ],
+    [
+     "2320",
+     "VINO TENUTA SAN GUIDO GUIDALBERTO 2023 3000 ML",
+     1,
+     1
+    ],
+    [
+     "3386",
+     "VINO TENUTA SAN GUIDO GUIDALBERTO 2024 1500 ML",
+     3,
+     3
+    ],
+    [
+     "696",
+     "VINO LA RIOJA ALTA GRAN RESERVA 890 2011 750 ML",
+     18,
+     18
+    ],
+    [
+     "2897",
+     "VINO ANTINORI PIAN DELLE VIGNE BRUNELLO DI MONTALCINO 2021 750 ML",
+     24,
+     24
+    ],
+    [
+     "3430",
+     "VINO GERARD BERTRAND COTE DES ROSES ROSE 2025 750 ML",
+     240,
+     240
+    ],
+    [
+     "1345",
+     "VINO CHATEAU RIEUSSEC 2016 750 ML",
+     12,
+     12
+    ],
+    [
+     "2995",
+     "VINO BOUZA ALBARIÑO 2025 750 ML",
+     24,
+     24
+    ],
+    [
+     "2259",
+     "VINO ARGIANO BRUNELLO DI MONTALCINO DOCG 2020 750 ML",
+     24,
+     24
+    ],
+    [
+     "2602",
+     "VINO GERARD BERTRAND COTE DES ROSES BLANCO 2024 750 ML",
+     108,
+     108
+    ],
+    [
+     "3145",
+     "VINO CLARENDELLE MEDOC ROUGE 2022 750 ML",
+     24,
+     24
+    ],
+    [
+     "3143",
+     "VINO CLARENDELLE ROUGE 2018 750 ML",
+     60,
+     60
+    ],
+    [
+     "3144",
+     "VINO CLARENDELLE PESSAC LEOGNAN ROUGE 2023 750 ML",
+     24,
+     24
+    ],
+    [
+     "3486",
+     "VINO LA RIOJA ALTA FINCA SAN MARTIN 2022 750 ML ",
+     120,
+     120
+    ]
+   ],
+   "pal": 4,
+   "inicio": 1795015622679,
+   "fin": 1796241686260,
+   "activo_min": 93.7,
+   "lab_min": 5614.4,
+   "lineas": 21,
+   "min_linea": 4.5,
+   "seg_bot": 2.7,
+   "inicio_txt": "18/11 12:27",
+   "fin_txt": "02/12 17:01",
+   "activo_txt": "1 h 34 min"
+  },
+  "reabierto": "2026-12-02T17:45:57.505Z",
+  "listo_anterior": {
+   "carpeta": "LETRA-S00364-25NOV26",
+   "armo": "Natalia",
+   "fecha": "2026-12-02T17:45:57.505Z",
+   "ok": 21,
+   "n": 21,
+   "bot": 2071,
+   "lin": [
+    [
+     "2810",
+     "CHAMPAGNE LOUISE POMMERY 2006 PARCELLE 750 ML",
+     18,
+     18
+    ],
+    [
+     "731",
+     "CHAMPAGNE POMMERY BRUT ROYAL 1500 ML",
+     13,
+     13
+    ],
+    [
+     "732",
+     "CHAMPAGNE POMMERY BRUT ROYAL 3000 ML",
+     2,
+     2
+    ],
+    [
+     "2590",
+     "CHAMPAGNE POMMERY ROSE CON ESTUCHE 750 ML",
+     48,
+     48
+    ],
+    [
+     "721",
+     "CHAMPAGNE POMMERY BRUT ROYAL CON ESTUCHE 750 ML",
+     1200,
+     1200
+    ],
+    [
+     "745",
+     "CHAMPAGNE DELAMOTTE BRUT 750 ML",
+     48,
+     48
+    ],
+    [
+     "3446",
+     "CHAMPAGNE DELAMOTTE BLANC DE BLANCS 750 ML",
+     24,
+     24
+    ],
+    [
+     "725",
+     "CHAMPAGNE POMMERY BLUE SKY CON ESTUCHE 750 ML",
+     36,
+     36
+    ],
+    [
+     "2320",
+     "VINO TENUTA SAN GUIDO GUIDALBERTO 2023 3000 ML",
+     1,
+     1
+    ],
+    [
+     "3386",
+     "VINO TENUTA SAN GUIDO GUIDALBERTO 2024 1500 ML",
+     3,
+     3
+    ],
+    [
+     "696",
+     "VINO LA RIOJA ALTA GRAN RESERVA 890 2011 750 ML",
+     18,
+     18
+    ],
+    [
+     "2897",
+     "VINO ANTINORI PIAN DELLE VIGNE BRUNELLO DI MONTALCINO 2021 750 ML",
+     24,
+     24
+    ],
+    [
+     "3430",
+     "VINO GERARD BERTRAND COTE DES ROSES ROSE 2025 750 ML",
+     240,
+     240
+    ],
+    [
+     "1345",
+     "VINO CHATEAU RIEUSSEC 2016 750 ML",
+     12,
+     12
+    ],
+    [
+     "2995",
+     "VINO BOUZA ALBARIÑO 2025 750 ML",
+     24,
+     24
+    ],
+    [
+     "2259",
+     "VINO ARGIANO BRUNELLO DI MONTALCINO DOCG 2020 750 ML",
+     24,
+     24
+    ],
+    [
+     "2602",
+     "VINO GERARD BERTRAND COTE DES ROSES BLANCO 2024 750 ML",
+     108,
+     108
+    ],
+    [
+     "3145",
+     "VINO CLARENDELLE MEDOC ROUGE 2022 750 ML",
+     24,
+     24
+    ],
+    [
+     "3143",
+     "VINO CLARENDELLE ROUGE 2018 750 ML",
+     60,
+     60
+    ],
+    [
+     "3144",
+     "VINO CLARENDELLE PESSAC LEOGNAN ROUGE 2023 750 ML",
+     24,
+     24
+    ],
+    [
+     "3486",
+     "VINO LA RIOJA ALTA FINCA SAN MARTIN 2022 750 ML ",
+     120,
+     120
+    ]
+   ],
+   "pal": 4,
+   "inicio": 1795015622679,
+   "fin": 1796233174703,
+   "activo_min": 93.7,
+   "lab_min": 5472.5,
+   "lineas": 21,
+   "min_linea": 4.5,
+   "seg_bot": 2.7,
+   "inicio_txt": "18/11 12:27",
+   "fin_txt": "02/12 14:39",
+   "activo_txt": "1 h 34 min"
+  }
  }
 ]
