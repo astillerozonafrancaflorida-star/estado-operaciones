@@ -5620,5 +5620,14 @@
   "botellas": 1287,
   "creado": "2026-12-04T19:44:30.758434+00:00",
   "clave": "A5613-A5614-A5615"
+ },
+ {
+  "id": "A5618-EedTnEHI",
+  "titulo": "Factura A5618",
+  "cliente": "PROMEDICO S.A.",
+  "entrega": "BARAO FREE SHOP",
+  "lineas": 1,
+  "botellas": 180,
+  "creado": "2026-12-07T11:13:49.822581+00:00"
  }
 ]
