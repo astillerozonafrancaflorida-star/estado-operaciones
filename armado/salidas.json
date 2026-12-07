@@ -3574,5 +3574,56 @@
     "sueltos": 0
    }
   ]
+ },
+ {
+  "id": "SAL-AUTO-A5622-mRTEwOHo",
+  "titulo": "IBERPARK · A5622 · 2 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "07/12",
+  "creado": "2026-12-07T15:02-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5622",
+    "alias": [
+     "A5622"
+    ],
+    "nombre": "IBERPARK SA · A5622",
+    "cliente": "IBERPARK SA",
+    "entrega": "IBERPARK SA",
+    "carpeta": "IBERPARK-A5622-07DIC26",
+    "armo": "Brian",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 600,
+      "items": [
+       [
+        "3337",
+        "VINO LAGAR DE CERVERA 2025 750 ML",
+        600
+       ]
+      ]
+     },
+     {
+      "p": "P2",
+      "bot": 228,
+      "items": [
+       [
+        "3487",
+        "VINO PAZO DE SEOANE 2025 750 ML ",
+        168
+       ],
+       [
+        "3337",
+        "VINO LAGAR DE CERVERA 2025 750 ML",
+        60
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
  }
 ]

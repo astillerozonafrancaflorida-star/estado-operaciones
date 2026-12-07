@@ -5946,7 +5946,40 @@
   "entrega": "IBERPARK SA",
   "lineas": 2,
   "botellas": 828,
-  "creado": "2026-12-07T17:10:35.891359+00:00"
+  "creado": "2026-12-07T17:10:35.891359+00:00",
+  "listo": {
+   "carpeta": "IBERPARK-A5622-07DIC26",
+   "armo": "Brian",
+   "fecha": "2026-12-07T17:43:30.949Z",
+   "ok": 2,
+   "n": 2,
+   "bot": 828,
+   "lin": [
+    [
+     "3337",
+     "VINO LAGAR DE CERVERA 2025 750 ML",
+     660,
+     660
+    ],
+    [
+     "3487",
+     "VINO PAZO DE SEOANE 2025 750 ML ",
+     168,
+     168
+    ]
+   ],
+   "pal": 2,
+   "inicio": 1796664231950,
+   "fin": 1796664587060,
+   "activo_min": 5.9,
+   "lab_min": 5.9,
+   "lineas": 2,
+   "min_linea": 3.0,
+   "seg_bot": 0.4,
+   "inicio_txt": "07/12 14:23",
+   "fin_txt": "07/12 14:29",
+   "activo_txt": "6 min"
+  }
  },
  {
   "id": "A5597-PX7Dz7eJ",
