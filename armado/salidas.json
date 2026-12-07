@@ -3389,5 +3389,97 @@
     "sueltos": 0
    }
   ]
+ },
+ {
+  "id": "SAL-AUTO-A5613-A5614-A5615-ijcZrpsd",
+  "titulo": "HIPER T Y N · A5613 · A5614 · A5615 · A5616 · A5617 · A5619 · 2 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "07/12",
+  "creado": "2026-12-07T12:01-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5613-A5614-A5615",
+    "alias": [
+     "A5613",
+     "A5613-A5614-A5615",
+     "A5614",
+     "A5615",
+     "A5616",
+     "A5617",
+     "A5619"
+    ],
+    "nombre": "HIPER FREE SHOP · A5613 · A5614 · A5615",
+    "cliente": "HIPER T Y N SRL",
+    "entrega": "HIPER FREE SHOP",
+    "carpeta": "HIPER-A5613-A5614-A5615-07DIC26",
+    "armo": "Brian",
+    "pallets": [
+     {
+      "p": "P3",
+      "bot": 540,
+      "items": [
+       [
+        "3350",
+        "VINO LOUIS JADOT CHABLIS 2025 750 ML",
+        240
+       ],
+       [
+        "1694",
+        "VINO MARQUES DE MURRIETA TINTO CON ESTUCHE 2020 1500 ML",
+        120
+       ],
+       [
+        "2726",
+        "VINO PAPALE ORO PRIMITIVO MANDURIA DOP 2021 750 ML",
+        120
+       ],
+       [
+        "2849",
+        "VINO OPUS ONE 2022 750 ML",
+        60
+       ]
+      ]
+     },
+     {
+      "p": "P4",
+      "bot": 831,
+      "items": [
+       [
+        "2259",
+        "VINO ARGIANO BRUNELLO DI MONTALCINO DOCG 2020 750 ML",
+        600
+       ],
+       [
+        "1839",
+        "VINO TOKAJI OREMUS ASZU 3 PUTTONYOS 2013 500 ML",
+        132
+       ],
+       [
+        "1112",
+        "VINO GERARD BERTRAND COTE DES ROSES ROSE 2024 750 ML",
+        60
+       ],
+       [
+        "3430",
+        "VINO GERARD BERTRAND COTE DES ROSES ROSE 2025 750 ML",
+        24
+       ],
+       [
+        "2454",
+        "VINO CORIMBO I 2018 750 ML",
+        12
+       ],
+       [
+        "2092",
+        "VINO HARLAN ESTATE 2021 750 ML",
+        3
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
  }
 ]
