@@ -38,16 +38,18 @@ const $=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"]/g,c
 const Q=new URLSearchParams(location.search),id=Q.get('p')||'',AUTO=Q.get('auto')==='1',API='https://astillero-armado.astillerozonafrancaflorida.workers.dev';let CLAVE='';
 const ls=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}};
 function qr(t){const q=qrcode(0,'M');q.addData(t);q.make();return q.createSvgTag({cellSize:4,margin:2,scalable:true})}
-function dibujar(){const cli=$('cli').value.trim(),n=Math.max(1,Math.min(60,+$('n').value||1)),d=Math.max(1,+$('d').value||1);let h='',et=[];
+function listo(){return +$('n').value>0&&+$('d').value>0}
+function dibujar(){const ok=listo();$('env').disabled=!ok;$('imp').disabled=!ok;if(!ok){$('hojas').innerHTML='<div style="padding:30px;text-align:center;font-weight:700;color:#1f3864">Poné la cantidad de pallets y desde qué número para ver las etiquetas.</div>';return}
+  const cli=$('cli').value.trim(),n=Math.max(1,Math.min(60,+$('n').value||1)),d=Math.max(1,+$('d').value||1);let h='',et=[];
   const cop=Math.max(1,Math.min(8,+$('c').value||4));for(let k=0;k<n;k++)for(let r=0;r<cop;r++){const p=d+k;et.push(`<div class="et"><div class="cli">${esc(cli)}</div><div class="num">${p}</div><div class="pie"><div class="t">${esc(CLAVE)} · P${p}</div>${qr('AST|'+CLAVE+'|P'+p)}</div></div>`)}
   for(let i=0;i<et.length;i+=2)h+=`<div class="hoja">${et[i]}${et[i+1]||''}</div>`;$('hojas').innerHTML=h}
 (async()=>{try{const d=await (await fetch('plan/'+encodeURIComponent(id)+'.json?t='+Date.now(),{cache:'no-store'})).json();const e=d.etq||{};
-  CLAVE=e.clave||id.replace(/-[A-Za-z0-9]{8}$/,'');$('cli').value=e.cli||String(d.cliente||'').split(', ')[0].toUpperCase();$('n').value=Q.get('n')||e.npal||1;$('d').value=Q.get('d')||e.desde||1;if(Q.get('cli'))$('cli').value=Q.get('cli');if(Q.get('clave'))CLAVE=Q.get('clave');
-  $('info').textContent=`${CLAVE} · ${String(d.entrega||d.cliente||'').split(', ').slice(-1)[0]} · cantidad de pallets estimada: ${e.npal||1} (podés cambiarla antes de imprimir)`;dibujar();if(AUTO){window.onafterprint=()=>setTimeout(()=>window.close(),500);setTimeout(()=>window.print(),800)}}
+  CLAVE=e.clave||id.replace(/-[A-Za-z0-9]{8}$/,'');$('cli').value=e.cli||String(d.cliente||'').split(', ')[0].toUpperCase();$('n').value=Q.get('n')||'';$('d').value=Q.get('d')||'';  /* 07/12 (Mario, prueba): cantidad y número los pone quien imprime, sin sugerencia */if(Q.get('cli'))$('cli').value=Q.get('cli');if(Q.get('clave'))CLAVE=Q.get('clave');
+  $('info').textContent=`${CLAVE} · ${String(d.entrega||d.cliente||'').split(', ').slice(-1)[0]} · completá la cantidad de pallets y desde qué número`;dibujar();if(AUTO){window.onafterprint=()=>setTimeout(()=>window.close(),500);if(listo())setTimeout(()=>window.print(),800)}}
  catch(err){$('info').textContent='No encontré el pedido '+id}})();
 if(Q.get('c'))$('c').value=Q.get('c');
-['cli','n','d','c'].forEach(k=>$(k).addEventListener('input',dibujar));$('imp').onclick=()=>window.print();
-async function enviar(){let pin=ls('arm_pin');if(!pin){pin=(prompt('PIN del depósito:')||'').trim();if(!pin)return;ls('arm_pin',pin)}
+['cli','n','d','c'].forEach(k=>$(k).addEventListener('input',dibujar));$('imp').onclick=()=>{if(listo())window.print()};
+async function enviar(){if(!listo()){$('est').textContent='Falta la cantidad de pallets o el número inicial';return}let pin=ls('arm_pin');if(!pin){pin=(prompt('PIN del depósito:')||'').trim();if(!pin)return;ls('arm_pin',pin)}
   $('est').textContent='Enviando…';
   try{const r=await fetch(API+'/imprimir',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({pin,pedido:id,cli:$('cli').value.trim(),clave:CLAVE,n:$('n').value,d:$('d').value,quien:ls('arm_op')||''})});const j=await r.json().catch(()=>({}));
     if(r.status===403){ls('arm_pin','');$('est').textContent='PIN incorrecto: tocá de nuevo';return}if(!r.ok){$('est').textContent='Error: '+(j.error||r.status);return}
