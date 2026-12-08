@@ -5919,7 +5919,7 @@
  },
  {
   "id": "A5624-A5625-ALv8HDMr",
-  "titulo": "Facturas A5624 · A5625 (van en el P3 de Hiper)",
+  "titulo": "Facturas A5624 · A5625",
   "cliente": "HIPER T Y N SRL",
   "entrega": "HIPER FREE SHOP",
   "lineas": 2,
@@ -5957,6 +5957,9 @@
    "inicio_txt": "07/12 17:39",
    "fin_txt": "07/12 17:44",
    "activo_txt": "4 min"
+  },
+  "dentro": {
+   "P1": "A5613-A5614-A5615|P3"
   }
  },
  {

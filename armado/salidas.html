@@ -83,7 +83,9 @@ function senal(tipo){const col={ok:'rgba(47,122,63,.55)',bad:'rgba(179,38,30,.7)
 /* ---- datos ---- */
 let LIST=[],SAL=null,M={},CER=null,KEY='',syncTxt='';
 const sid=new URLSearchParams(location.search).get('s');
-const pals=()=>SAL?SAL.grupos.flatMap(g=>g.pallets.map(p=>({g,p,k:g.clave+'|'+p.p}))):[];
+// 08/12 (Mario): pallet de un pedido que va DENTRO de un pallet de otro pedido (ej. A5624·A5625 en el P3 de A5613…): no cuenta como pallet aparte; se marca solo al marcar el de afuera
+const hostDe=d=>{if(!SAL||!d)return null;const [c,pp]=String(d).toUpperCase().split('|');const g=SAL.grupos.find(g=>(g.alias||[g.clave]).map(a=>String(a).toUpperCase()).includes(c));const z=g&&g.pallets.find(z=>z.p===pp);return z?{g,p:z,k:g.clave+'|'+z.p}:null};
+const pals=()=>SAL?SAL.grupos.flatMap(g=>g.pallets.filter(p=>!hostDe(p.dentro)).map(p=>({g,p,k:g.clave+'|'+p.p}))):[];
 const marcado=k=>!!(M[k]&&M[k].on);
 const nOk=()=>pals().filter(x=>marcado(x.k)).length;
 function guardar(){lsSet(KEY,JSON.stringify({M,CER}))}
@@ -103,12 +105,15 @@ async function traer(){if(!SAL)return;if(!CER)await verTomado();try{const r=awai
   const pend=Object.entries(M).some(([k,v])=>!r.m||!r.m[k]||(r.m[k].at||0)<(v.at||0));guardar();if(pend)push();if(JSON.stringify(M)!==antes&&!scanOn)render(true)}catch(e){}}
 
 /* ---- marcar ---- */
-function marcar(x,via,extra){if(!esMio())return;M[x.k]={on:true,at:Date.now(),op:OP,via,...(extra||{})};guardar();push()}
+function marcar(x,via,extra){if(!esMio())return;M[x.k]={on:true,at:Date.now(),op:OP,via,...(extra||{})};
+  SAL.grupos.forEach(g=>g.pallets.forEach(z=>{const h=hostDe(z.dentro);if(h&&h.k===x.k)M[g.clave+'|'+z.p]={on:true,at:Date.now(),op:OP,via:'dentro de '+x.k}}));guardar();push()}
 function desmarcar(x){if(!esMio())return;M[x.k]={on:false,at:Date.now(),op:OP,via:'desmarcado'};guardar();push()}
 function buscar(txt){const t=String(txt||'').trim();const m=t.match(/^AST\|(.+)\|P(\d+)$/i);if(!m)return{err:'no'};
   const k=m[1].toUpperCase(),p='P'+parseInt(m[2]);const g=SAL.grupos.find(g=>(g.alias||[g.clave]).map(a=>String(a).toUpperCase()).includes(k));
   if(!g)return{err:'otro',k,p};let pa=g.pallets.find(z=>z.p===p);
   if(!pa&&g.libre){pa={p,bot:0,items:[],nuevo:true};g.pallets.push(pa);g.pallets.sort((a,b)=>a.p.localeCompare(b.p,'es',{numeric:true}))}  // factura del DUA sin armado terminado: el pallet se suma al escanearlo
+  if(pa&&hostDe(pa.dentro))return{x:hostDe(pa.dentro)};  // etiqueta del pedido de adentro → cuenta como el pallet de afuera
+  if(!pa&&g.pallets.some(z=>hostDe(z.dentro)))return{x:hostDe(g.pallets.find(z=>hostDe(z.dentro)).dentro)};
   if(!pa)return{err:'otropal',g,k,p};return{x:{g,p:pa,k:g.clave+'|'+pa.p}}}
 function reponerLibres(){if(!SAL)return;for(const [k,v] of Object.entries(M)){if(!v||!v.on)continue;const i=k.lastIndexOf('|'),c=k.slice(0,i),p=k.slice(i+1);const g=SAL.grupos.find(g=>g.clave===c&&g.libre);
   if(g&&!g.pallets.some(z=>z.p===p)){g.pallets.push({p,bot:0,items:[],nuevo:true});g.pallets.sort((a,b)=>a.p.localeCompare(b.p,'es',{numeric:true}))}}}
@@ -275,6 +280,7 @@ async function grupoDe(p){
   if(!pal.length){let e=null;try{e=await (await fetch(API+'/progreso/'+encodeURIComponent(p.id),{cache:'no-store'})).json()}catch(x){}
     const pz=(e&&e.pallets)||{},nom={};((e&&e.lineas)||[]).forEach(l=>nom[l.c]=l.n);armo=(e&&e.op)||armo;
     pal=Object.keys(pz).filter(k=>/^P\d+$/i.test(k)).sort((a,b)=>a.localeCompare(b,'es',{numeric:true})).map(k=>({p:k,bot:pz[k].u,items:Object.entries(pz[k].c||{}).map(([c,q])=>[c,nom[c]||c,q])}))}
+  pal.forEach(z=>{if((p.dentro||{})[z.p])z.dentro=p.dentro[z.p]});
   return {clave,alias:[...new Set([clave,base,...nums,...base.split('-')])],nombre:(ent||cli)+' · '+nums.join(' · '),cliente:p.cliente,entrega:p.entrega,carpeta:car,armo,pallets:pal,sueltos:0,pedido:p.id,_cli:cli,_nums:nums}}
 async function salidaDePedido(sid){const pid=sid.replace(/^SAL-AUTO-/,'');const p=(await pedidos()).find(x=>x.id===pid);if(!p)return null;
   const g=await grupoDe(p);if(!g.pallets.length)return null;
