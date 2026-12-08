@@ -115,7 +115,7 @@ async function cargar(){
   else $('upd').textContent='No hay pedidos cargados.';
   try{SL=await (await fetch('salidas.json?t='+Date.now(),{cache:'no-store'})).json()}catch(e){SL=SL||[]}
   if(Date.now()-(cargar.du||0)>120000){cargar.du=Date.now();try{let r=await (await fetch(API+'/progreso/DUA-INDEX',{cache:'no-store'})).json();if(!r)r=await (await fetch(FB+'DUA/index.json?t='+Date.now(),{cache:'no-store'})).json();DU=((r&&r.lista)||[]).filter(d=>!d.anulada)}catch(e){}}  // cada 2 min (cupo de lecturas)
-  try{const ids=[...new Set(P.filter(p=>estado(p)===2&&!(salDe(p)||{}).cerrada&&Date.now()-Date.parse((p.listo||{}).fecha||0)<7*86400000).map(sidDe))].slice(0,30);if(ids.length&&Date.now()-(cargar.es||0)>60000){cargar.es=Date.now();ES=await (await fetch(API+'/tablero?ids='+ids.map(encodeURIComponent).join(','),{cache:'no-store'})).json()}}catch(e){}
+  try{const ids=[...new Set(P.filter(p=>estado(p)===2&&!(salDe(p)||{}).cerrada&&(duaDe(p)||Date.now()-Date.parse((p.listo||{}).fecha||0)<7*86400000)).map(sidDe))].slice(0,30);if(ids.length&&Date.now()-(cargar.es||0)>60000){cargar.es=Date.now();ES=await (await fetch(API+'/tablero?ids='+ids.map(encodeURIComponent).join(','),{cache:'no-store'})).json()}}catch(e){}
   try{AU=await (await fetch('espera.json?t='+Date.now(),{cache:'no-store'})).json()}catch(e){}
   if(Date.now()-(cargar.ex||0)>120000){cargar.ex=Date.now();await leerEsp()}
   render();
