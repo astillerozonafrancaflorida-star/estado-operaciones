@@ -1,5 +1,5 @@
 {
- "generado": "08/12 08:52",
+ "generado": "08/12 08:53",
  "sos": [
   {
    "so": "S00453",
@@ -67,14 +67,14 @@
      "name": "VINO GANDOLINI LAS 3 MARIAS VINEYARD CABERNET SAUVIGNON 2020",
      "qty": 120,
      "hay": 0,
-     "llega": "CAMION"
+     "llega": "camión P00134"
     },
     {
      "code": "3141",
      "name": "VINO MEMORIAS 2024 750 ML",
      "qty": 600,
      "hay": 0,
-     "llega": "CAMION"
+     "llega": "camión P00130"
     }
    ],
    "cerveza": false
@@ -93,91 +93,91 @@
      "name": "VINO UNDURRAGA ALTAZOR 2024 750 ML",
      "qty": 180,
      "hay": 0,
-     "llega": "CAMION"
+     "llega": "camión P00137"
     },
     {
      "code": "3556",
      "name": "VINO UNDURRAGA EXTINTO CARMENERE 2024 750 ML",
      "qty": 60,
      "hay": 0,
-     "llega": "CAMION"
+     "llega": "camión P00137"
     },
     {
      "code": "3557",
      "name": "VINO UNDURRAGA FOUNDER´S COLLECTION CABERNET SAUVIGNON 2023 ",
      "qty": 60,
      "hay": 0,
-     "llega": "CAMION"
+     "llega": "camión P00137"
     },
     {
      "code": "3558",
      "name": "VINO UNDURRAGA FOUNDER´S COLLECTION CARMENERE 2023 750 ML",
      "qty": 60,
      "hay": 0,
-     "llega": "CAMION"
+     "llega": "camión P00137"
     },
     {
      "code": "3559",
      "name": "VINO UNDURRAGA T.H. CABERNET SAUVIGNON MAIPO 2023 750 ML",
      "qty": 60,
      "hay": 0,
-     "llega": "CAMION"
+     "llega": "camión P00137"
     },
     {
      "code": "3141",
      "name": "VINO MEMORIAS 2024 750 ML",
      "qty": 600,
      "hay": 0,
-     "llega": "CAMION"
+     "llega": "camión P00130"
     },
     {
      "code": "3549",
      "name": "VINO GANDOLINI LAS 3 MARIAS VINEYARD CABERNET SAUVIGNON 2020",
      "qty": 120,
      "hay": 0,
-     "llega": "CAMION"
+     "llega": "camión P00134"
     },
     {
      "code": "3543",
      "name": "VINO CHATEAU LOS BOLDOS TRADICION RESERVA CABERNET 2024 750 ",
      "qty": 240,
      "hay": 0,
-     "llega": "CAMION"
+     "llega": "camión P00132"
     },
     {
      "code": "3542",
      "name": "VINO CHATEAU LOS BOLDOS TRADICION RESERVA CARMENERE 2025 750",
      "qty": 240,
      "hay": 0,
-     "llega": "CAMION"
+     "llega": "camión P00132"
     },
     {
      "code": "3544",
      "name": "VINO CHATEAU LOS BOLDOS TRADICION RESERVA CHARDONNAY 2026 75",
      "qty": 120,
      "hay": 0,
-     "llega": "CAMION"
+     "llega": "camión P00132"
     },
     {
      "code": "2416",
      "name": "VINO CHATEAU LOS BOLDOS TRADICION RESERVA MERLOT 2024 750 ML",
      "qty": 240,
      "hay": 0,
-     "llega": "CAMION"
+     "llega": "camión P00132"
     },
     {
      "code": "3545",
      "name": "VINO CHATEAU LOS BOLDOS TRADICION RESERVA SAUVIGNON BLANC 20",
      "qty": 120,
      "hay": 0,
-     "llega": "CAMION"
+     "llega": "camión P00132"
     },
     {
      "code": "3532",
      "name": "VINO ALMA VIVA 2024 750 ML ",
      "qty": 120,
      "hay": 0,
-     "llega": "CAMION"
+     "llega": "camión P00131"
     }
    ],
    "cerveza": false
@@ -226,7 +226,7 @@
      "name": "COGNAC REMY MARTIN LOUIS XIII 700 ML",
      "qty": 2,
      "hay": 0,
-     "llega": "P00158"
+     "llega": "OC P00158 (abierta)"
     }
    ],
    "cerveza": false
@@ -421,7 +421,7 @@
      "name": "VINO ALMA VIVA 2024 750 ML ",
      "qty": 120,
      "hay": 0,
-     "llega": "CAMION"
+     "llega": "camión P00131"
     }
    ],
    "cerveza": false
