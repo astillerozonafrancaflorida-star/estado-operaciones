@@ -6035,5 +6035,14 @@
   "lineas": 13,
   "botellas": 460,
   "creado": "2026-12-04T14:02:39.267981+00:00"
+ },
+ {
+  "id": "A5630-SLW8Ghys",
+  "titulo": "Factura A5630",
+  "cliente": "PROMEDICO S.A.",
+  "entrega": "BARAO FREE SHOP",
+  "lineas": 43,
+  "botellas": 2352,
+  "creado": "2026-12-08T17:34:09.435398+00:00"
  }
 ]
