@@ -2324,7 +2324,7 @@
   "nota": "Automática al terminar el armado",
   "fecha": "03/12",
   "creado": "2026-12-03T12:07-03:00",
-  "estado": "abierta",
+  "estado": "cerrada",
   "grupos": [
    {
     "clave": "A5607",
@@ -2362,7 +2362,83 @@
     ],
     "sueltos": 0
    }
-  ]
+  ],
+  "cerrada": "2026-12-07T20:29:37.784Z",
+  "incluida_en": "SAL-DUA-835804",
+  "resultado": {
+   "matricula": "OTP4026",
+   "chofer": "De Maria",
+   "op": "Natalia",
+   "ok": 10,
+   "total": 10,
+   "faltan": [],
+   "motivo": "",
+   "fotos": [
+    "camion_1.jpg"
+   ],
+   "m": {
+    "A5554|P4": {
+     "on": true,
+     "at": 1796674538415,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5554|P5": {
+     "on": true,
+     "at": 1796675011030,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5554|P6": {
+     "on": true,
+     "at": 1796673927934,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5554|P7": {
+     "on": true,
+     "at": 1796674207583,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5554|P8": {
+     "on": true,
+     "at": 1796674005294,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5598|P3": {
+     "on": true,
+     "at": 1796674376613,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5607|P1": {
+     "on": true,
+     "at": 1796673039255,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5607|P2": {
+     "on": true,
+     "at": 1796675122708,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5514|P9": {
+     "on": true,
+     "at": 1796673310621,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5609|P10": {
+     "on": true,
+     "at": 1796673653226,
+     "op": "Natalia",
+     "via": "qr"
+    }
+   }
+  }
  },
  {
   "id": "SAL-AUTO-A5598-w3RxOdMU",
@@ -2370,7 +2446,7 @@
   "nota": "Automática al terminar el armado",
   "fecha": "03/12",
   "creado": "2026-12-03T12:07-03:00",
-  "estado": "abierta",
+  "estado": "cerrada",
   "grupos": [
    {
     "clave": "A5598",
@@ -2402,7 +2478,83 @@
     ],
     "sueltos": 0
    }
-  ]
+  ],
+  "cerrada": "2026-12-07T20:29:37.784Z",
+  "incluida_en": "SAL-DUA-835804",
+  "resultado": {
+   "matricula": "OTP4026",
+   "chofer": "De Maria",
+   "op": "Natalia",
+   "ok": 10,
+   "total": 10,
+   "faltan": [],
+   "motivo": "",
+   "fotos": [
+    "camion_1.jpg"
+   ],
+   "m": {
+    "A5554|P4": {
+     "on": true,
+     "at": 1796674538415,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5554|P5": {
+     "on": true,
+     "at": 1796675011030,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5554|P6": {
+     "on": true,
+     "at": 1796673927934,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5554|P7": {
+     "on": true,
+     "at": 1796674207583,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5554|P8": {
+     "on": true,
+     "at": 1796674005294,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5598|P3": {
+     "on": true,
+     "at": 1796674376613,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5607|P1": {
+     "on": true,
+     "at": 1796673039255,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5607|P2": {
+     "on": true,
+     "at": 1796675122708,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5514|P9": {
+     "on": true,
+     "at": 1796673310621,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5609|P10": {
+     "on": true,
+     "at": 1796673653226,
+     "op": "Natalia",
+     "via": "qr"
+    }
+   }
+  }
  },
  {
   "id": "SAL-AUTO-A5554-iMZ7we40",
@@ -2410,7 +2562,7 @@
   "nota": "Automática al terminar el armado",
   "fecha": "03/12",
   "creado": "2026-12-03T15:52-03:00",
-  "estado": "abierta",
+  "estado": "cerrada",
   "grupos": [
    {
     "clave": "A5554",
@@ -2491,7 +2643,83 @@
     ],
     "sueltos": 0
    }
-  ]
+  ],
+  "cerrada": "2026-12-07T20:29:37.784Z",
+  "incluida_en": "SAL-DUA-835804",
+  "resultado": {
+   "matricula": "OTP4026",
+   "chofer": "De Maria",
+   "op": "Natalia",
+   "ok": 10,
+   "total": 10,
+   "faltan": [],
+   "motivo": "",
+   "fotos": [
+    "camion_1.jpg"
+   ],
+   "m": {
+    "A5554|P4": {
+     "on": true,
+     "at": 1796674538415,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5554|P5": {
+     "on": true,
+     "at": 1796675011030,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5554|P6": {
+     "on": true,
+     "at": 1796673927934,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5554|P7": {
+     "on": true,
+     "at": 1796674207583,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5554|P8": {
+     "on": true,
+     "at": 1796674005294,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5598|P3": {
+     "on": true,
+     "at": 1796674376613,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5607|P1": {
+     "on": true,
+     "at": 1796673039255,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5607|P2": {
+     "on": true,
+     "at": 1796675122708,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5514|P9": {
+     "on": true,
+     "at": 1796673310621,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5609|P10": {
+     "on": true,
+     "at": 1796673653226,
+     "op": "Natalia",
+     "via": "qr"
+    }
+   }
+  }
  },
  {
   "id": "SAL-AUTO-A5565-A5599-A5605-BZ0mfXqa",
@@ -3343,7 +3571,7 @@
   "nota": "Automática al terminar el armado",
   "fecha": "04/12",
   "creado": "2026-12-04T13:01-03:00",
-  "estado": "abierta",
+  "estado": "cerrada",
   "grupos": [
    {
     "clave": "A5609",
@@ -3370,7 +3598,83 @@
     ],
     "sueltos": 0
    }
-  ]
+  ],
+  "cerrada": "2026-12-07T20:29:37.784Z",
+  "incluida_en": "SAL-DUA-835804",
+  "resultado": {
+   "matricula": "OTP4026",
+   "chofer": "De Maria",
+   "op": "Natalia",
+   "ok": 10,
+   "total": 10,
+   "faltan": [],
+   "motivo": "",
+   "fotos": [
+    "camion_1.jpg"
+   ],
+   "m": {
+    "A5554|P4": {
+     "on": true,
+     "at": 1796674538415,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5554|P5": {
+     "on": true,
+     "at": 1796675011030,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5554|P6": {
+     "on": true,
+     "at": 1796673927934,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5554|P7": {
+     "on": true,
+     "at": 1796674207583,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5554|P8": {
+     "on": true,
+     "at": 1796674005294,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5598|P3": {
+     "on": true,
+     "at": 1796674376613,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5607|P1": {
+     "on": true,
+     "at": 1796673039255,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5607|P2": {
+     "on": true,
+     "at": 1796675122708,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5514|P9": {
+     "on": true,
+     "at": 1796673310621,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5609|P10": {
+     "on": true,
+     "at": 1796673653226,
+     "op": "Natalia",
+     "via": "qr"
+    }
+   }
+  }
  },
  {
   "id": "SAL-AUTO-A5517-uBcbObxU",
@@ -3485,7 +3789,7 @@
   "nota": "Automática al terminar el armado",
   "fecha": "07/12",
   "creado": "2026-12-07T09:21-03:00",
-  "estado": "abierta",
+  "estado": "cerrada",
   "grupos": [
    {
     "clave": "A5514",
@@ -3552,7 +3856,83 @@
     ],
     "sueltos": 0
    }
-  ]
+  ],
+  "cerrada": "2026-12-07T20:29:37.784Z",
+  "incluida_en": "SAL-DUA-835804",
+  "resultado": {
+   "matricula": "OTP4026",
+   "chofer": "De Maria",
+   "op": "Natalia",
+   "ok": 10,
+   "total": 10,
+   "faltan": [],
+   "motivo": "",
+   "fotos": [
+    "camion_1.jpg"
+   ],
+   "m": {
+    "A5554|P4": {
+     "on": true,
+     "at": 1796674538415,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5554|P5": {
+     "on": true,
+     "at": 1796675011030,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5554|P6": {
+     "on": true,
+     "at": 1796673927934,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5554|P7": {
+     "on": true,
+     "at": 1796674207583,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5554|P8": {
+     "on": true,
+     "at": 1796674005294,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5598|P3": {
+     "on": true,
+     "at": 1796674376613,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5607|P1": {
+     "on": true,
+     "at": 1796673039255,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5607|P2": {
+     "on": true,
+     "at": 1796675122708,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5514|P9": {
+     "on": true,
+     "at": 1796673310621,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5609|P10": {
+     "on": true,
+     "at": 1796673653226,
+     "op": "Natalia",
+     "via": "qr"
+    }
+   }
+  }
  },
  {
   "id": "SAL-AUTO-A5613-A5614-A5615-ijcZrpsd",
@@ -4267,5 +4647,320 @@
     "sueltos": 0
    }
   ]
+ },
+ {
+  "id": "SAL-DUA-835804",
+  "titulo": "DUA 835804 · MARIO H VIDALES Y CIA SC · A5554 · A5598 · A5607 · A5514 · A5609 · 10 PLT",
+  "nota": "Salida hecha desde el tablero",
+  "fecha": "2026-12-07",
+  "creado": "2026-12-07T20:29:37.784Z",
+  "estado": "cerrada",
+  "grupos": [
+   {
+    "clave": "A5554",
+    "alias": [
+     "A5554"
+    ],
+    "nombre": "MARIO FREE SHOP · A5554",
+    "cliente": "MARIO H VIDALES Y CIA SC",
+    "entrega": "MARIO FREE SHOP",
+    "carpeta": "MARIO-A5554-03DIC26",
+    "armo": "Sebastian",
+    "pallets": [
+     {
+      "p": "P4",
+      "bot": 720,
+      "items": [
+       [
+        "3104",
+        "VINO LA RIOJA ALTA VIÑA ARDANZA RESERVA 2020 750 ML",
+        720
+       ]
+      ]
+     },
+     {
+      "p": "P5",
+      "bot": 804,
+      "items": [
+       [
+        "2555",
+        "VINO LA RIOJA ALTA VIÑA ARANA GRAN RESERVA 2017 750 ML",
+        720
+       ],
+       [
+        "3105",
+        "VINO LA RIOJA ALTA  ASTER RESERVA 2022 750 ML",
+        84
+       ]
+      ]
+     },
+     {
+      "p": "P6",
+      "bot": 480,
+      "items": [
+       [
+        "3485",
+        "VINO LA RIOJA ALTA FINCA MARTELO 2021 750 ML ",
+        480
+       ]
+      ]
+     },
+     {
+      "p": "P7",
+      "bot": 336,
+      "items": [
+       [
+        "696",
+        "VINO LA RIOJA ALTA GRAN RESERVA 890 2011 750 ML",
+        120
+       ],
+       [
+        "2789",
+        "VINO LA RIOJA ALTA GRAN RESERVA 904 2016 750 ML",
+        216
+       ]
+      ]
+     },
+     {
+      "p": "P8",
+      "bot": 504,
+      "items": [
+       [
+        "2789",
+        "VINO LA RIOJA ALTA GRAN RESERVA 904 2016 750 ML",
+        504
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "clave": "A5598",
+    "alias": [
+     "A5598"
+    ],
+    "nombre": "MARIO FREE SHOP · A5598",
+    "cliente": "MARIO H VIDALES Y CIA SC",
+    "entrega": "MARIO FREE SHOP",
+    "carpeta": "MARIO-A5598-03DIC26",
+    "armo": "Sebastian",
+    "pallets": [
+     {
+      "p": "P3",
+      "bot": 630,
+      "items": [
+       [
+        "1",
+        "CHAMPAGNE VEUVE CLICQUOT BRUT SIN ESTUCHE 750 ML",
+        600
+       ],
+       [
+        "3565",
+        "CHAMPAGNE DOM PERIGNON BLANC 2018 SIN ESTUCHE 750 ML",
+        30
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "clave": "A5607",
+    "alias": [
+     "A5607"
+    ],
+    "nombre": "MARIO FREE SHOP · A5607",
+    "cliente": "MARIO H VIDALES Y CIA SC",
+    "entrega": "MARIO FREE SHOP",
+    "carpeta": "MARIO-A5607-03DIC26",
+    "armo": "Sebastian",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 600,
+      "items": [
+       [
+        "3189",
+        "VINO ANTINORI TIGNANELLO 2023 750 ML",
+        600
+       ]
+      ]
+     },
+     {
+      "p": "P2",
+      "bot": 300,
+      "items": [
+       [
+        "2389",
+        "VINO HARAS DE PIRQUE HUSSONET CABERNET SAUVIGNON 2021 750 ML",
+        300
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "clave": "A5514",
+    "alias": [
+     "A5514"
+    ],
+    "nombre": "MARIO FREE SHOP · A5514",
+    "cliente": "MARIO H VIDALES Y CIA SC",
+    "entrega": "MARIO FREE SHOP",
+    "carpeta": "MARIO-A5514-04DIC26",
+    "armo": "Denis Pecora",
+    "pallets": [
+     {
+      "p": "P9",
+      "bot": 546,
+      "items": [
+       [
+        "1597",
+        "VINO CHATEAU PAVIE 2021 750 ML",
+        30
+       ],
+       [
+        "3090",
+        "VINO CHATEAU DUCRU-BEAUCAILLOU SAINT JULIEN AOC ROUGE 2023 750 ML",
+        72
+       ],
+       [
+        "3491",
+        "VINO CHATEAU GLORIA SAINT JULIEN AOC ROUGE 2023 750 ML",
+        240
+       ],
+       [
+        "3494",
+        "VINO CHATEAU COS D ESTOURNEL SAINT ESTEPHE 2021 750 ML",
+        60
+       ],
+       [
+        "3498",
+        "VINO CHATEAU LEOVILLE LAS CASES LE PETIT LION SAINT JULIEN 2019 750 ML",
+        12
+       ],
+       [
+        "3505",
+        "VINO CHATEAU CALON SEGUR SAINT ESTEPHE 2021 750 ML",
+        6
+       ],
+       [
+        "3511",
+        "VINO CHATEAU RAUZAN SEGLA MARGAUX 2021 750 ML",
+        30
+       ],
+       [
+        "3517",
+        "VINO CHATEAU SOCIANDO MALLET 2021 750 ML",
+        36
+       ],
+       [
+        "3522",
+        "VINO CHATEAU PICHON LONGUEVILLE LALANDE 2017 750 ML",
+        60
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "clave": "A5609",
+    "alias": [
+     "A5609"
+    ],
+    "nombre": "MARIO FREE SHOP · A5609",
+    "cliente": "MARIO H VIDALES Y CIA SC",
+    "entrega": "MARIO FREE SHOP",
+    "carpeta": "MARIO-A5609-04DIC26",
+    "armo": "Denis Pecora",
+    "pallets": [
+     {
+      "p": "P10",
+      "bot": 300,
+      "items": [
+       [
+        "2969",
+        "VINO MACAN CLASICO 2022 750 ML",
+        300
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "cerrada": "2026-12-07T20:29:37.784Z",
+  "resultado": {
+   "matricula": "OTP4026",
+   "chofer": "De Maria",
+   "op": "Natalia",
+   "ok": 10,
+   "total": 10,
+   "faltan": [],
+   "motivo": "",
+   "fotos": [
+    "camion_1.jpg"
+   ],
+   "m": {
+    "A5554|P4": {
+     "on": true,
+     "at": 1796674538415,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5554|P5": {
+     "on": true,
+     "at": 1796675011030,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5554|P6": {
+     "on": true,
+     "at": 1796673927934,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5554|P7": {
+     "on": true,
+     "at": 1796674207583,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5554|P8": {
+     "on": true,
+     "at": 1796674005294,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5598|P3": {
+     "on": true,
+     "at": 1796674376613,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5607|P1": {
+     "on": true,
+     "at": 1796673039255,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5607|P2": {
+     "on": true,
+     "at": 1796675122708,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5514|P9": {
+     "on": true,
+     "at": 1796673310621,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5609|P10": {
+     "on": true,
+     "at": 1796673653226,
+     "op": "Natalia",
+     "via": "qr"
+    }
+   }
+  }
  }
 ]
