@@ -415,7 +415,7 @@
   "nota": "Automática al terminar el armado",
   "fecha": "01/12",
   "creado": "2026-12-01T14:43-03:00",
-  "estado": "abierta",
+  "estado": "cerrada",
   "grupos": [
    {
     "clave": "A5520",
@@ -472,7 +472,29 @@
     ],
     "sueltos": 0
    }
-  ]
+  ],
+  "cerrada": "2026-12-08T14:36:40.242Z",
+  "incluida_en": "SAL-DUA-835578",
+  "resultado": {
+   "matricula": "LTP7173",
+   "chofer": "",
+   "op": "Brian",
+   "ok": 1,
+   "total": 1,
+   "faltan": [],
+   "motivo": "",
+   "fotos": [
+    "camion_1.jpg"
+   ],
+   "m": {
+    "A5520|P1": {
+     "on": true,
+     "at": 1796740051565,
+     "op": "Brian",
+     "via": "foto"
+    }
+   }
+  }
  },
  {
   "id": "SAL-BAH-A2695-5-PLT-0112-9da8",
@@ -5211,5 +5233,125 @@
     }
    }
   }
+ },
+ {
+  "id": "SAL-DUA-835578",
+  "titulo": "DUA 835578 · FM RADIO INTEGRACION 101.5 MHZ S.R.L. · A5520 · 1 PLT",
+  "nota": "Salida hecha desde el tablero",
+  "fecha": "2026-12-08",
+  "creado": "2026-12-08T14:36:40.242Z",
+  "estado": "cerrada",
+  "grupos": [
+   {
+    "clave": "A5520",
+    "alias": [
+     "A5520"
+    ],
+    "nombre": "447 FREE SHOP · A5520",
+    "cliente": "FM RADIO INTEGRACION 101.5 MHZ S.R.L.",
+    "entrega": "447 FREE SHOP",
+    "carpeta": "FM-RADIO-A5520-19NOV26",
+    "armo": "Natalia",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 192,
+      "items": [
+       [
+        "75",
+        "LICOR BOTTEGA LIMONCELLO 500 ML",
+        24
+       ],
+       [
+        "622",
+        "CHAMPAGNE VEUVE CLICQUOT BRUT CON ESTUCHE 750 ML",
+        48
+       ],
+       [
+        "966",
+        "LICOR COINTREAU 700 ML",
+        18
+       ],
+       [
+        "2234",
+        "CHAMPAGNE VEUVE CLICQUOT RICH ON ICE 750 ML",
+        36
+       ],
+       [
+        "2398",
+        "VINO ERRAZURIZ ESTATE CARMENERE 2024 750 ML",
+        18
+       ],
+       [
+        "3132",
+        "VINO ERRAZURIZ ESTATE SAUVIGNON BLANC 2025 750 ML",
+        12
+       ],
+       [
+        "3174",
+        "CHAMPAGNE VEUVE CLICQUOT BRUT COFFRET ARROW SAO PAULO 750 ML",
+        36
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "cerrada": "2026-12-08T14:36:40.242Z",
+  "resultado": {
+   "matricula": "LTP7173",
+   "chofer": "",
+   "op": "Brian",
+   "ok": 1,
+   "total": 1,
+   "faltan": [],
+   "motivo": "",
+   "fotos": [
+    "camion_1.jpg"
+   ],
+   "m": {
+    "A5520|P1": {
+     "on": true,
+     "at": 1796740051565,
+     "op": "Brian",
+     "via": "foto"
+    }
+   }
+  }
+ },
+ {
+  "id": "SAL-AUTO-A5610-HQPFqUbO",
+  "titulo": "NEUTAX / NEUTRAL · A5610 · 1 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "08/12",
+  "creado": "2026-12-08T13:02-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5610",
+    "alias": [
+     "A5610"
+    ],
+    "nombre": "NEUTRAL FREE SHOP · A5610",
+    "cliente": "NEUTAX S.R.L.",
+    "entrega": "NEUTRAL FREE SHOP",
+    "carpeta": "NEUTAX-A5610-08DIC26",
+    "armo": "Brian",
+    "pallets": [
+     {
+      "p": "P5",
+      "bot": 600,
+      "items": [
+       [
+        "3273",
+        "LICOR SHERIDANS 700 ML",
+        600
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
  }
 ]

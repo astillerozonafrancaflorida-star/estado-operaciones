@@ -5515,7 +5515,34 @@
   "lineas": 1,
   "botellas": 600,
   "creado": "2026-12-04T19:58:57.557255+00:00",
-  "clave": "A5610"
+  "clave": "A5610",
+  "listo": {
+   "carpeta": "NEUTAX-A5610-08DIC26",
+   "armo": "Brian",
+   "fecha": "2026-12-08T15:54:17.685Z",
+   "ok": 1,
+   "n": 1,
+   "bot": 600,
+   "lin": [
+    [
+     "3273",
+     "LICOR SHERIDANS 700 ML",
+     600,
+     600
+    ]
+   ],
+   "pal": 1,
+   "inicio": 1796745174554,
+   "fin": 1796745194772,
+   "activo_min": 0.3,
+   "lab_min": 0.3,
+   "lineas": 1,
+   "min_linea": 0.3,
+   "seg_bot": 0.0,
+   "inicio_txt": "08/12 12:52",
+   "fin_txt": "08/12 12:53",
+   "activo_txt": "0 min"
+  }
  },
  {
   "id": "A5603-x9XYAgqh",
