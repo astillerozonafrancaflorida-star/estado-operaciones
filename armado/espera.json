@@ -1,42 +1,6 @@
 {
- "generado": "08/12 09:19",
+ "generado": "08/12 09:25",
  "sos": [
-  {
-   "so": "S00453",
-   "cliente": "MARIO H VIDALES Y CIA SC",
-   "entrega": "MARIO FREE SHOP",
-   "fecha": "2026-12-05",
-   "lineas": 3,
-   "botellas": 600,
-   "parcial": false,
-   "falta": [],
-   "presupuesto": false,
-   "cerveza": false
-  },
-  {
-   "so": "S00452",
-   "cliente": "VESPA BERTONE Y AGUINSKY FERNANDEZ",
-   "entrega": "LE CARROUSSEL FREE SHOP",
-   "fecha": "2026-12-04",
-   "lineas": 2,
-   "botellas": 600,
-   "parcial": false,
-   "falta": [],
-   "presupuesto": false,
-   "cerveza": false
-  },
-  {
-   "so": "S00451",
-   "cliente": "LUMIEN LTDA",
-   "entrega": "YURYS FREE SHOP",
-   "fecha": "2026-12-04",
-   "lineas": 4,
-   "botellas": 1856,
-   "parcial": false,
-   "falta": [],
-   "presupuesto": false,
-   "cerveza": false
-  },
   {
    "so": "S00441",
    "cliente": "PROMEDICO S.A.",
@@ -676,7 +640,68 @@
    "cerveza": false
   }
  ],
- "falta": {},
+ "falta": {
+  "A5627-FFmhx9vq": [
+   {
+    "code": "2840",
+    "name": "VINO ALION 2022 750 ML",
+    "qty": 600,
+    "llega": "26/00917 · llega 07/12"
+   },
+   {
+    "code": "2843",
+    "name": "VINO PINTIA 2021 750 ML",
+    "qty": 600,
+    "llega": "26/00917 · llega 07/12"
+   },
+   {
+    "code": "2552",
+    "name": "VINO TOKAJI OREMUS MANDOLAS BLANCO 2023 750 ML",
+    "qty": 600,
+    "llega": "26/00917 · llega 07/12"
+   },
+   {
+    "code": "2844",
+    "name": "VINO PINTIA 2021 1500 ML",
+    "qty": 56,
+    "llega": "26/00917 · llega 07/12"
+   }
+  ],
+  "A5628-gxtKPgie": [
+   {
+    "code": "2843",
+    "name": "VINO PINTIA 2021 750 ML",
+    "qty": 300,
+    "llega": "26/00917 · llega 07/12"
+   },
+   {
+    "code": "2552",
+    "name": "VINO TOKAJI OREMUS MANDOLAS BLANCO 2023 750 ML",
+    "qty": 300,
+    "llega": "26/00917 · llega 07/12"
+   }
+  ],
+  "A5629-q0of3ezq": [
+   {
+    "code": "2844",
+    "name": "VINO PINTIA 2021 1500 ML",
+    "qty": 60,
+    "llega": "26/00917 · llega 07/12"
+   },
+   {
+    "code": "2965",
+    "name": "VINO MACAN 2021 750 ML",
+    "qty": 240,
+    "llega": "26/00917 · llega 07/12"
+   },
+   {
+    "code": "2834",
+    "name": "VINO VEGA SICILIA VALBUENA 2021 750 ML",
+    "qty": 300,
+    "llega": "26/00917 · llega 07/12"
+   }
+  ]
+ },
  "facturas": [
   {
    "fac": "A2710",

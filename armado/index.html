@@ -81,13 +81,21 @@ function renderEsp(ESP,q){
 }
 async function guardarEsp(){const estado={tipo:'espera-index',items:EX};const r=await post('/progreso/ESPERA-INDEX',{estado});if(!r.ok)throw new Error('No se pudo guardar ('+r.status+')');try{await post('/foto',{carpeta:'ESPERA',nombre:'index.json',b64:btoa(unescape(encodeURIComponent(JSON.stringify(estado,null,1))))})}catch(e){}}
 async function leerEsp(){let r=null;try{r=await (await fetch(API+'/progreso/ESPERA-INDEX',{cache:'no-store'})).json()}catch(e){}if(!r){try{r=await (await fetch(FB+'ESPERA/index.json?t='+Date.now(),{cache:'no-store'})).json()}catch(e){}}EX=(r&&r.items)||{}}
+// ENVIADO agrupado por salida (Mario 08/12): una tarjeta por salida (cliente / DUA), con sus pedidos adentro.
+function envHTML(L){if(!L.length)return '<div class="empty">—</div>';const G={},O=[];
+  L.forEach(p=>{const k=sidDe(p);if(!G[k]){G[k]=[];O.push(k)}G[k].push(p)});
+  return O.map(k=>{const ps=G[k],p0=ps[0],sv=enviado(p0)||{},rs=sv.s&&sv.s.resultado||{},pal=ps.reduce((a,p)=>a+(+((p.listo||{}).pal)||0),0),bot=ps.reduce((a,p)=>a+(+p.botellas||0),0),dua=(k.match(/^SAL-DUA-(.+)$/)||[])[1];
+    return `<div class="card env"><b>${esc(String(p0.cliente||p0.entrega||'').split(', ')[0])}</b><div class="mu">${dua?'DUA '+esc(dua)+' · ':''}${ps.length} pedido${ps.length>1?'s':''} · ${pal?pal+' pallet'+(pal>1?'s':'')+' · ':''}${fmt(bot)} bot.</div>
+    <div class="mu" style="color:#1F3864"><b style="display:inline">🚚 ${sv.s?'Salió '+new Date(sv.at).toLocaleString('es-UY',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}):'Recién cerrada'}</b>${rs.matricula?' · camión '+esc(rs.matricula):''}${rs.chofer?' · '+esc(rs.chofer):''}${rs.op?' · cargó '+esc(rs.op):''}${rs.faltan&&rs.faltan.length?' · ⚠️ faltaron '+rs.faltan.length:''}</div>
+    ${ps.map(p=>`<div class="mu" style="margin-top:3px">• <a href="vivo.html?p=${encodeURIComponent(p.id)}&t=${Date.now()}" style="color:inherit;font-weight:700">${esc(String(p.titulo).replace(/^Facturas? /,''))}</a>${(p.listo||{}).pal?' · '+p.listo.pal+' PLT':''} · ${fmt(p.botellas)} bot.</div>`).join('')}
+    <div class="btns"><a class="btn sm" href="salidas.html?s=${encodeURIComponent(k)}">Ver salida</a></div></div>`}).join('')}
 function render(){
   const yo=($('op').value||'').trim().toLowerCase();const C=[[],[],[],[]];
   const q=($('q').value||'').trim().toLowerCase().replace(/^a(?=\d)/,'');  // buscador (Mario 03/12): factura, SO o cliente; busca también en los terminados viejos
   P.forEach(p=>{let s=estado(p);const e=E[p.id]||{},en=s===2?enviado(p):null;if(en)s=3;if(q){if(!(p.id+' '+(p.titulo||'')+' '+(p.cliente||'')+' '+(p.entrega||'')+' '+(p.clave||'')).toLowerCase().includes(q))return}else if(s===3&&en.at<lunes())return;else if(s===2&&!salDe(p)&&String((p.listo||{}).fecha||'')<'2026-12-01'&&Date.now()-Date.parse((p.listo||{}).fecha||0)>3*86400000)return;/* terminados viejos sin salida (antes del 01/12): ya salieron */C[s].push(p)});
   C[3].sort((a,b)=>enviado(b).at-enviado(a).at);
   const ESP=[];C[0]=C[0].filter(p=>{const m=motEsp(p);if(m){ESP.push([p,m]);return false}return true});renderEsp(ESP,q);
-  C.forEach((L,i)=>{const np=L.reduce((a,p)=>a+(+((p.listo||{}).pal)||0),0);$('n'+i).textContent=L.length+(i>=2&&np?' · '+np+' pallets':'');$('c'+i).innerHTML=L.length?L.map(p=>{const e=E[p.id]||{},g=e.prog,t=e.tomado||(i===1&&g&&g.op?{quien:g.op,at:g.recibido,auto:1}:null),mio=t&&String(t.quien).toLowerCase()===yo;  // sin 'Tomar' pero con avance: dueño = quien lo está armando (24/11)
+  C.forEach((L,i)=>{const np=L.reduce((a,p)=>a+(+((p.listo||{}).pal)||0),0);$('n'+i).textContent=L.length+(i>=2&&np?' · '+np+' pallets':'');$('c'+i).innerHTML=i===3?envHTML(L):L.length?L.map(p=>{const e=E[p.id]||{},g=e.prog,t=e.tomado||(i===1&&g&&g.op?{quien:g.op,at:g.recibido,auto:1}:null),mio=t&&String(t.quien).toLowerCase()===yo;  // sin 'Tomar' pero con avance: dueño = quien lo está armando (24/11)
     const pct=g&&g.q?Math.round(g.s/g.q*100):0;
     const sid=sidDe(p),xs=ES[sid]||{},sv=i===3?enviado(p):null,rs=sv&&sv.s?sv.s.resultado||{}:{};
     return `<div class="card ${i===1?'cur':i===2?'fin':i===3?'env':''}"><b>${esc(p.titulo)}</b><div class="mu">${esc(String(p.cliente||p.entrega||'').split(', ')[0])} · ${p.lineas} líneas · ${fmt(p.botellas)} bot.</div>
