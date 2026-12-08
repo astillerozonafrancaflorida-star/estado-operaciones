@@ -1,6 +1,18 @@
 {
- "generado": "08/12 14:37",
+ "generado": "08/12 15:04",
  "sos": [
+  {
+   "so": "S00469",
+   "cliente": "HIPER T Y N SRL",
+   "entrega": "HIPER FREE SHOP",
+   "fecha": "2026-12-08",
+   "lineas": 1,
+   "botellas": 30,
+   "parcial": false,
+   "falta": [],
+   "presupuesto": false,
+   "cerveza": false
+  },
   {
    "so": "S00468",
    "cliente": "BRANDARG SAS",
