@@ -1,5 +1,5 @@
 {
- "generado": "08/12 17:34",
+ "generado": "08/12 18:10",
  "sos": [
   {
    "so": "S00472",
@@ -636,18 +636,6 @@
    "cerveza": true
   },
   {
-   "so": "S00322",
-   "cliente": "HIPER T Y N SRL",
-   "entrega": "HIPER FREE SHOP",
-   "fecha": "2026-10-31",
-   "lineas": 5,
-   "botellas": 780,
-   "parcial": true,
-   "falta": [],
-   "presupuesto": false,
-   "cerveza": false
-  },
-  {
    "so": "S00290",
    "cliente": "RECAHO SAS",
    "entrega": "",
@@ -739,6 +727,13 @@
  "falta": {},
  "facturas": [
   {
+   "fac": "A5633",
+   "cliente": "HIPER T Y N SRL",
+   "entrega": "HIPER FREE SHOP",
+   "fecha": "2026-12-08",
+   "so": "S00322"
+  },
+  {
    "fac": "A5631",
    "cliente": "PROMEDICO S.A.",
    "entrega": "BARAO FREE SHOP",
@@ -786,13 +781,6 @@
    "entrega": "HIPER FREE SHOP",
    "fecha": "2026-11-24",
    "so": "S00263"
-  },
-  {
-   "fac": "A5504",
-   "cliente": "HIPER T Y N SRL",
-   "entrega": "HIPER FREE SHOP",
-   "fecha": "2026-11-02",
-   "so": "S00322"
   }
  ]
 }
