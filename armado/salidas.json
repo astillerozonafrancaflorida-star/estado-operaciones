@@ -5353,5 +5353,137 @@
     "sueltos": 0
    }
   ]
+ },
+ {
+  "id": "SAL-DUA-865456",
+  "titulo": "DUA 865456 · NEUTAX S.R.L. · A5603 · A5608 · 4 PLT",
+  "nota": "Salida hecha desde el tablero",
+  "fecha": "2026-12-08",
+  "creado": "2026-12-08T15:48:40.187Z",
+  "estado": "cerrada",
+  "grupos": [
+   {
+    "clave": "A5603",
+    "alias": [
+     "A5603",
+     "A5608"
+    ],
+    "nombre": "NEUTRAL FREE SHOP · A5603 · A5608",
+    "cliente": "NEUTAX S.R.L.",
+    "entrega": "NEUTRAL FREE SHOP",
+    "carpeta": "NEUTAX-A5603-01DIC26",
+    "armo": "Denis Pecora",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 600,
+      "items": [
+       [
+        "622",
+        "CHAMPAGNE VEUVE CLICQUOT BRUT CON ESTUCHE 750 ML",
+        300
+       ],
+       [
+        "623",
+        "CHAMPAGNE MOET CHANDON BRUT IMPERIAL CON ESTUCHE 750 ML",
+        300
+       ]
+      ]
+     },
+     {
+      "p": "P2",
+      "bot": 630,
+      "items": [
+       [
+        "15",
+        "CHAMPAGNE MOET CHANDON BRUT IMPERIAL SIN ESTUCHE 750 ML",
+        630
+       ]
+      ]
+     },
+     {
+      "p": "P3",
+      "bot": 660,
+      "items": [
+       [
+        "1",
+        "CHAMPAGNE VEUVE CLICQUOT BRUT SIN ESTUCHE 750 ML",
+        390
+       ],
+       [
+        "15",
+        "CHAMPAGNE MOET CHANDON BRUT IMPERIAL SIN ESTUCHE 750 ML",
+        270
+       ]
+      ]
+     },
+     {
+      "p": "P4",
+      "bot": 540,
+      "items": [
+       [
+        "1",
+        "CHAMPAGNE VEUVE CLICQUOT BRUT SIN ESTUCHE 750 ML",
+        510
+       ],
+       [
+        "724",
+        "CHAMPAGNE POMMERY BLUE SKY SIN ESTUCHE 750 ML",
+        6
+       ],
+       [
+        "725",
+        "CHAMPAGNE POMMERY BLUE SKY CON ESTUCHE 750 ML",
+        18
+       ],
+       [
+        "2782",
+        "CHAMPAGNE DOM PERIGNON BLANC 2013 SIN ESTUCHE 1500 ML",
+        6
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "cerrada": "2026-12-08T15:48:40.187Z",
+  "resultado": {
+   "matricula": "MTP6023",
+   "chofer": "",
+   "op": "Brian",
+   "ok": 4,
+   "total": 4,
+   "faltan": [],
+   "motivo": "",
+   "fotos": [
+    "camion_1.jpg"
+   ],
+   "m": {
+    "A5603|P1": {
+     "on": true,
+     "at": 1796744281795,
+     "op": "Brian",
+     "via": "qr"
+    },
+    "A5603|P2": {
+     "on": true,
+     "at": 1796744291649,
+     "op": "Brian",
+     "via": "qr"
+    },
+    "A5603|P3": {
+     "on": true,
+     "at": 1796744277896,
+     "op": "Brian",
+     "via": "qr"
+    },
+    "A5603|P4": {
+     "on": true,
+     "at": 1796744285558,
+     "op": "Brian",
+     "via": "qr"
+    }
+   }
+  }
  }
 ]
