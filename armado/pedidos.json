@@ -5977,5 +5977,14 @@
   "lineas": 2,
   "botellas": 360,
   "creado": "2026-12-08T12:18:33.130623+00:00"
+ },
+ {
+  "id": "A5627-FFmhx9vq",
+  "titulo": "Factura A5627",
+  "cliente": "LUMIEN LTDA",
+  "entrega": "YURYS FREE SHOP",
+  "lineas": 4,
+  "botellas": 1856,
+  "creado": "2026-12-08T12:22:29.876964+00:00"
  }
 ]
