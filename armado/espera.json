@@ -1,18 +1,6 @@
 {
- "generado": "08/12 15:06",
+ "generado": "08/12 15:34",
  "sos": [
-  {
-   "so": "S00469",
-   "cliente": "HIPER T Y N SRL",
-   "entrega": "HIPER FREE SHOP",
-   "fecha": "2026-12-08",
-   "lineas": 1,
-   "botellas": 30,
-   "parcial": false,
-   "falta": [],
-   "presupuesto": false,
-   "cerveza": false
-  },
   {
    "so": "S00468",
    "cliente": "BRANDARG SAS",
@@ -775,6 +763,13 @@
   ]
  },
  "facturas": [
+  {
+   "fac": "A5632",
+   "cliente": "HIPER T Y N SRL",
+   "entrega": "HIPER FREE SHOP",
+   "fecha": "2026-12-08",
+   "so": "S00469"
+  },
   {
    "fac": "A5631",
    "cliente": "PROMEDICO S.A.",
