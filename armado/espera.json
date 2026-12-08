@@ -1,5 +1,5 @@
 {
- "generado": "08/12 16:35",
+ "generado": "08/12 17:04",
  "sos": [
   {
    "so": "S00472",
@@ -847,13 +847,6 @@
    "entrega": "HIPER FREE SHOP",
    "fecha": "2026-11-24",
    "so": "S00263"
-  },
-  {
-   "fac": "A5504",
-   "cliente": "HIPER T Y N SRL",
-   "entrega": "HIPER FREE SHOP",
-   "fecha": "2026-11-02",
-   "so": "S00322"
   }
  ]
 }
