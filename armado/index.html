@@ -7,7 +7,7 @@ header{background:#1F3864;color:#fff;padding:12px 16px;position:sticky;top:0;z-i
 h1{margin:0;font-size:19px}.sub{font-size:12px;opacity:.85}
 .who{display:flex;gap:6px;align-items:center}.who input{border:0;border-radius:8px;padding:8px 10px;width:150px;font:inherit}
 main{padding:12px 12px 40px;max-width:none;margin:0}
-.kan{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;align-items:start}
+.kan{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;align-items:start}
 .col{background:#fff;border:1px solid #D9DDD6;border-radius:12px;padding:8px}
 .colh{color:#fff;font-weight:800;text-align:center;border-radius:8px;padding:7px;margin-bottom:8px}.colh small{font-weight:400;opacity:.85}
 .card{border:1px solid #D9DDD6;border-left:6px solid #D9DDD6;border-radius:10px;padding:8px 10px;background:#fff;font-size:13px}
@@ -31,6 +31,7 @@ main{padding:12px 12px 40px;max-width:none;margin:0}
 <section class="col"><div class="colh" style="background:#E0B400">EN PROCESO <small id="n1"></small></div><div id="c1"></div></section>
 <section class="col"><div class="colh" style="background:#22A867">TERMINADO <small id="n2"></small></div><div id="c2"></div></section>
 <section class="col"><div class="colh" style="background:#1F3864">🚚 ENVIADO <small id="n3"></small></div><div id="c3"></div></section>
+<section class="col"><div class="colh" style="background:#8C8C8C">📦 RECIBIDO <small id="nR"></small></div><div id="cR"></div><div class="mu" style="font-weight:800;margin:10px 2px 6px">⏳ Por llegar (10 días)</div><div id="cL"></div></section>
 </div></main><div class="toast" id="toast" hidden></div>
 <script>
 const API='https://astillero-armado.astillerozonafrancaflorida.workers.dev';
@@ -100,9 +101,19 @@ function envHTML(L){if(!L.length)return '<div class="empty">—</div>';const G={
     <div class="mu" style="color:#1F3864"><b style="display:inline">🚚 ${sv.s?'Salió '+new Date(sv.at).toLocaleString('es-UY',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}):'Recién cerrada'}</b>${rs.matricula?' · camión '+esc(rs.matricula):''}${rs.chofer?' · '+esc(rs.chofer):''}${rs.op?' · cargó '+esc(rs.op):''}${rs.faltan&&rs.faltan.length?' · ⚠️ faltaron '+rs.faltan.length:''}</div>
     ${ps.map(p=>`<div class="mu" style="margin-top:3px">• <a href="vivo.html?p=${encodeURIComponent(p.id)}&t=${Date.now()}" style="color:inherit;font-weight:700">${esc(String(p.titulo).replace(/^Facturas? /,''))}</a>${/^BRANDARG/i.test(String(p.cliente||''))?' · vía Brandarg':''}${(p.listo||{}).pal?' · <b style="display:inline;font-size:12px">'+p.listo.pal+' PLT</b>':''}${stockOn(p)?' · <span style="color:#22A867;font-weight:800">✓ STOCK</span>':''} · ${fmt(p.botellas)} bot.</div>`).join('')}
     <div class="btns">${sids.map(x=>`<a class="btn sm" href="salidas.html?s=${encodeURIComponent(x)}">Ver salida${sids.length>1&&x.startsWith('SAL-DUA-')?' '+esc(x.slice(8)):''}</a>`).join('')}</div></div>`}).join('')}
+// RECIBIDO (Mario 08/12): contenedores descargados esta semana + los que llegan en los próximos 10 días (sale de Odoo)
+let RC={recibidos:[],llegan:[]};
+function dmy(d){return d?String(d).slice(8,10)+'/'+String(d).slice(5,7):''}
+function renderRec(q){const fq=r=>!q||(r.ro+' '+r.origen+' '+r.prov.join(' ')).toLowerCase().includes(q);
+  const R=(RC.recibidos||[]).filter(fq),L=(RC.llegan||[]).filter(fq);
+  $('nR').textContent=R.length||'';
+  const card=(r,lle)=>{const venc=lle&&r.eta&&r.eta<RC.hoy;return `<div class="card" style="border-left-color:${lle?(venc?'#C0392B':'#C9CED6'):'#8C8C8C'}"><b>${esc(r.origen||r.ro)}</b><div class="mu">${esc(r.ro)}${r.barco?' · '+esc(r.barco):''}</div><div class="mu">${esc(r.prov.join(' · '))}</div><div class="mu">${fmt(r.bot)} bot. · ${r.arts} productos</div><div class="mu" style="font-weight:700">${lle?(venc?'⚠ ETA '+dmy(r.eta)+' (vencida, sin descargar)':'ETA '+dmy(r.eta)):'Descargado '+dmy(r.desc)}</div></div>`};
+  $('cR').innerHTML=R.length?R.map(r=>card(r,0)).join(''):'<div class="empty">—</div>';
+  $('cL').innerHTML=L.length?L.map(r=>card(r,1)).join(''):'<div class="empty">—</div>'}
 function render(){
   const yo=($('op').value||'').trim().toLowerCase();const C=[[],[],[],[]];
   const q=($('q').value||'').trim().toLowerCase().replace(/^a(?=\d)/,'');  // buscador (Mario 03/12): factura, SO o cliente; busca también en los terminados viejos
+  renderRec(q);
   P.forEach(p=>{let s=estado(p);const e=E[p.id]||{},en=s===2?enviado(p):null;if(en)s=3;if(q&&!(p.id+' '+(p.titulo||'')+' '+(p.cliente||'')+' '+(p.entrega||'')+' '+(p.clave||'')).toLowerCase().includes(q))return;  /* 08/12 (Mario): buscando por nombre se respeta la semana; buscando un número (factura/SO) se ven también los anteriores */
   if(q&&/\d/.test(q)){}else if(s===3&&en.at<lunes())return;else if(s===2&&!salDe(p)&&String((p.listo||{}).fecha||'')<'2026-12-01'&&Date.now()-Date.parse((p.listo||{}).fecha||0)>3*86400000)return;/* terminados viejos sin salida (antes del 01/12): ya salieron */C[s].push(p)});
   C[3].sort((a,b)=>enviado(b).at-enviado(a).at);
@@ -133,6 +144,7 @@ async function cargar(){
   try{AU=await (await fetch('espera.json?t='+Date.now(),{cache:'no-store'})).json()}catch(e){}
   if(Date.now()-(cargar.ex||0)>120000){cargar.ex=Date.now();await leerEsp();await leerStk()}
   try{SK0=await (await fetch('stock.json?t='+Date.now(),{cache:'no-store'})).json()}catch(e){}
+  try{RC=await (await fetch('recibido.json?t='+Date.now(),{cache:'no-store'})).json()}catch(e){}
   render();
 }
 document.addEventListener('click',async ev=>{const sk=ev.target.closest('[data-stk]');if(sk){ev.preventDefault();const yo=($('op').value||'').trim();if(!yo){toast('Poné tu nombre arriba ("Soy:")');$('op').focus();return}
