@@ -1,5 +1,5 @@
 {
- "generado": "08/12 17:04",
+ "generado": "08/12 17:23",
  "sos": [
   {
    "so": "S00472",
@@ -736,68 +736,7 @@
    "cerveza": false
   }
  ],
- "falta": {
-  "A5627-FFmhx9vq": [
-   {
-    "code": "2840",
-    "name": "VINO ALION 2022 750 ML",
-    "qty": 600,
-    "llega": "26/00917 · llega 07/12"
-   },
-   {
-    "code": "2843",
-    "name": "VINO PINTIA 2021 750 ML",
-    "qty": 600,
-    "llega": "26/00917 · llega 07/12"
-   },
-   {
-    "code": "2552",
-    "name": "VINO TOKAJI OREMUS MANDOLAS BLANCO 2023 750 ML",
-    "qty": 600,
-    "llega": "26/00917 · llega 07/12"
-   },
-   {
-    "code": "2844",
-    "name": "VINO PINTIA 2021 1500 ML",
-    "qty": 56,
-    "llega": "26/00917 · llega 07/12"
-   }
-  ],
-  "A5628-gxtKPgie": [
-   {
-    "code": "2843",
-    "name": "VINO PINTIA 2021 750 ML",
-    "qty": 300,
-    "llega": "26/00917 · llega 07/12"
-   },
-   {
-    "code": "2552",
-    "name": "VINO TOKAJI OREMUS MANDOLAS BLANCO 2023 750 ML",
-    "qty": 300,
-    "llega": "26/00917 · llega 07/12"
-   }
-  ],
-  "A5629-q0of3ezq": [
-   {
-    "code": "2844",
-    "name": "VINO PINTIA 2021 1500 ML",
-    "qty": 60,
-    "llega": "26/00917 · llega 07/12"
-   },
-   {
-    "code": "2965",
-    "name": "VINO MACAN 2021 750 ML",
-    "qty": 240,
-    "llega": "26/00917 · llega 07/12"
-   },
-   {
-    "code": "2834",
-    "name": "VINO VEGA SICILIA VALBUENA 2021 750 ML",
-    "qty": 300,
-    "llega": "26/00917 · llega 07/12"
-   }
-  ]
- },
+ "falta": {},
  "facturas": [
   {
    "fac": "A5631",
@@ -847,6 +786,13 @@
    "entrega": "HIPER FREE SHOP",
    "fecha": "2026-11-24",
    "so": "S00263"
+  },
+  {
+   "fac": "A5504",
+   "cliente": "HIPER T Y N SRL",
+   "entrega": "HIPER FREE SHOP",
+   "fecha": "2026-11-02",
+   "so": "S00322"
   }
  ]
 }

@@ -6299,5 +6299,15 @@
    "fin_txt": "08/12 15:44",
    "activo_txt": "4 min"
   }
+ },
+ {
+  "id": "ubicar-espana-26-00917-8DOYoL60",
+  "tipo": "ubicar",
+  "titulo": "📥 Ubicar · Ingreso contenedor España 26/00917",
+  "cliente": "VEGA SICILIA · BENJAMIN DE ROTHSCHILD & VEGA SICILIA",
+  "entrega": "",
+  "lineas": 21,
+  "botellas": 11586,
+  "creado": "2026-12-08T20:22:16.533949+00:00"
  }
 ]
