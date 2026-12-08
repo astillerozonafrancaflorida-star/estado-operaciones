@@ -1,6 +1,30 @@
 {
- "generado": "08/12 15:37",
+ "generado": "08/12 16:03",
  "sos": [
+  {
+   "so": "S00471",
+   "cliente": "LUMIEN LTDA",
+   "entrega": "YURYS FREE SHOP",
+   "fecha": "2026-12-08",
+   "lineas": 5,
+   "botellas": 792,
+   "parcial": false,
+   "falta": [],
+   "presupuesto": false,
+   "cerveza": false
+  },
+  {
+   "so": "S00470",
+   "cliente": "LUMIEN LTDA",
+   "entrega": "YURYS FREE SHOP",
+   "fecha": "2026-12-08",
+   "lineas": 1,
+   "botellas": 1092,
+   "parcial": false,
+   "falta": [],
+   "presupuesto": false,
+   "cerveza": false
+  },
   {
    "so": "S00468",
    "cliente": "BRANDARG SAS",

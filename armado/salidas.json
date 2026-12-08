@@ -5562,5 +5562,270 @@
     }
    }
   }
+ },
+ {
+  "id": "SAL-AUTO-A5515-0IraPHWn",
+  "titulo": "HIPER T Y N · A5515 · 6 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "08/12",
+  "creado": "2026-12-08T16:03-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5515",
+    "alias": [
+     "A5515"
+    ],
+    "nombre": "HIPER FREE SHOP · A5515",
+    "cliente": "HIPER T Y N SRL",
+    "entrega": "HIPER FREE SHOP",
+    "carpeta": "HIPER-A5515-08DIC26",
+    "armo": "Brian",
+    "pallets": [
+     {
+      "p": "P5",
+      "bot": 516,
+      "items": [
+       [
+        "3524",
+        "VINO CHATEAU LYNCH-BAGES PAUILLAC AOC ROUGE 2023 750 ML",
+        300
+       ],
+       [
+        "3528",
+        "VINO CHATEAU MONTROSE SAINT ESTEPHE 2013 750 ML",
+        60
+       ],
+       [
+        "3526",
+        "VINO CHATEAU DARMAILHAC PAUILLAC 2023 750 ML",
+        60
+       ],
+       [
+        "3508",
+        "VINO CHATEAU MONTROSE SAINT ESTEPHE 2011 750 ML",
+        60
+       ],
+       [
+        "3500",
+        "VINO CHATEAU LA FLEUR PETRUS POMEROL 2020 750 ML",
+        12
+       ],
+       [
+        "3496",
+        "VINO CHATEAU TROPLONG MONDOT SAINT EMILION GRAND CRU 2019 750 ML",
+        12
+       ],
+       [
+        "3499",
+        "VINO CHATEAU PAVIE MACQUIN SAINT EMILION GRAND CRU 2018 750 ML",
+        12
+       ]
+      ]
+     },
+     {
+      "p": "P6",
+      "bot": 462,
+      "items": [
+       [
+        "3512",
+        "VINO PAGODES DE COS SAINT ESTEPHE 2021 750 ML",
+        120
+       ],
+       [
+        "3491",
+        "VINO CHATEAU GLORIA SAINT JULIEN AOC ROUGE 2023 750 ML",
+        120
+       ],
+       [
+        "2543",
+        "VINO CHATEAU POTENSAC MEDOC AOC ROUGE 2017 750 ML",
+        60
+       ],
+       [
+        "2144",
+        "VINO CHATEAU FIGEAC SAINT EMILION GRAND CRU 2021 750 ML",
+        48
+       ],
+       [
+        "3501",
+        "VINO BARON DE BRANE MARGAUX 2020 750 ML",
+        48
+       ],
+       [
+        "3527",
+        "VINO CHATEAU TALBOT SAINT JULIEN 2023 750 ML",
+        36
+       ],
+       [
+        "3523",
+        "VINO CHATEAU PICHON LONGUEVILLE COMTESSE DE LALANDE PAUILLAC 2017 750 ML",
+        18
+       ],
+       [
+        "3497",
+        "VINO CHATEAU ANGELUS LE CARILLON DANGELUS 2019 750 ML",
+        12
+       ]
+      ]
+     },
+     {
+      "p": "P7",
+      "bot": 516,
+      "items": [
+       [
+        "3518",
+        "VINO CHATEAU GLORIA 2021 750 ML",
+        300
+       ],
+       [
+        "3509",
+        "VINO LA DAME DE MONTROSE SAINT ESTEPHE 2021 750 ML",
+        96
+       ],
+       [
+        "3507",
+        "VINO CHATEAU PHELAN SEGUR SAINT ESTEPHE 2021 750 ML",
+        90
+       ],
+       [
+        "3520",
+        "VINO CHATEAU DE PEZ SAINT ESTEPHE 2016 750 ML",
+        30
+       ]
+      ]
+     },
+     {
+      "p": "P8",
+      "bot": 390,
+      "items": [
+       [
+        "3519",
+        "VINO CHATEAU PONTET CANET 2021 750 ML",
+        390
+       ]
+      ]
+     },
+     {
+      "p": "P9",
+      "bot": 636,
+      "items": [
+       [
+        "3490",
+        "VINO CHATEAU DISSAN MARGAUX 2023 750 ML",
+        120
+       ],
+       [
+        "3521",
+        "VINO BLASON DISSAN MARGAUX 2021 750 ML",
+        120
+       ],
+       [
+        "3504",
+        "VINO LE C DE CALON SEGUR SAINT ESTEPHE 2021 750 ML",
+        120
+       ],
+       [
+        "3519",
+        "VINO CHATEAU PONTET CANET 2021 750 ML",
+        90
+       ],
+       [
+        "3529",
+        "VINO CHATEAU LASCOMBES MARGAUX AOC ROUGE 2020 750 ML",
+        48
+       ],
+       [
+        "3493",
+        "VINO RESERVE DE LA COMTESSE PAUILLAC 2023 750 ML",
+        48
+       ],
+       [
+        "3502",
+        "VINO LES FORTS DE LATOUR 2020 750 ML",
+        36
+       ],
+       [
+        "3525",
+        "VINO ECHO DE LYNCH-BAGES PAUILLAC 2023 750 ML",
+        24
+       ],
+       [
+        "3495",
+        "VINO CHATEAU DU TERTRE MARGAUX 2023 750 ML",
+        18
+       ],
+       [
+        "2145",
+        "VINO CHATEAU PALMER MARGAUX AOC ROUGE 2017 750 ML",
+        12
+       ]
+      ]
+     },
+     {
+      "p": "P10",
+      "bot": 486,
+      "items": [
+       [
+        "2604",
+        "VINO CHATEAU ANGELUS TEMPO 2023 750 ML",
+        240
+       ],
+       [
+        "2605",
+        "VINO CHATEAU ANGELUS Nº 3 2023 750 ML",
+        180
+       ],
+       [
+        "3506",
+        "VINO CHATEAU LEOVILLE POYFERRE SAINT JULIEN 2021 750 ML",
+        60
+       ],
+       [
+        "3492",
+        "VINO CHATEAU LATOUR 2012 750 ML",
+        6
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
+ },
+ {
+  "id": "SAL-AUTO-A5632-4s95n4Wx",
+  "titulo": "HIPER T Y N · A5632 · 1 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "08/12",
+  "creado": "2026-12-08T16:03-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5632",
+    "alias": [
+     "A5632"
+    ],
+    "nombre": "HIPER FREE SHOP · A5632",
+    "cliente": "HIPER T Y N SRL",
+    "entrega": "HIPER FREE SHOP",
+    "carpeta": "HIPER-A5632-08DIC26",
+    "armo": "Brian",
+    "pallets": [
+     {
+      "p": "P8",
+      "bot": 30,
+      "items": [
+       [
+        "2838",
+        "VINO VEGA SICILIA UNICO RESERVA ESPECIAL \"VENTA 2026\" 750 ML",
+        30
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
  }
 ]

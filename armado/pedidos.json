@@ -6025,7 +6025,226 @@
   "entrega": "HIPER FREE SHOP",
   "lineas": 33,
   "botellas": 3006,
-  "creado": "2026-12-07T20:44:57.741332+00:00"
+  "creado": "2026-12-07T20:44:57.741332+00:00",
+  "listo": {
+   "carpeta": "HIPER-A5515-08DIC26",
+   "armo": "Brian",
+   "fecha": "2026-12-08T18:39:33.249Z",
+   "ok": 33,
+   "n": 33,
+   "bot": 3006,
+   "lin": [
+    [
+     "2145",
+     "VINO CHATEAU PALMER MARGAUX AOC ROUGE 2017 750 ML",
+     12,
+     12
+    ],
+    [
+     "3500",
+     "VINO CHATEAU LA FLEUR PETRUS POMEROL 2020 750 ML",
+     12,
+     12
+    ],
+    [
+     "2144",
+     "VINO CHATEAU FIGEAC SAINT EMILION GRAND CRU 2021 750 ML",
+     48,
+     48
+    ],
+    [
+     "3527",
+     "VINO CHATEAU TALBOT SAINT JULIEN 2023 750 ML",
+     36,
+     36
+    ],
+    [
+     "3528",
+     "VINO CHATEAU MONTROSE SAINT ESTEPHE 2013 750 ML",
+     60,
+     60
+    ],
+    [
+     "3529",
+     "VINO CHATEAU LASCOMBES MARGAUX AOC ROUGE 2020 750 ML",
+     48,
+     48
+    ],
+    [
+     "3496",
+     "VINO CHATEAU TROPLONG MONDOT SAINT EMILION GRAND CRU 2019 750 ML",
+     12,
+     12
+    ],
+    [
+     "3524",
+     "VINO CHATEAU LYNCH-BAGES PAUILLAC AOC ROUGE 2023 750 ML",
+     300,
+     300
+    ],
+    [
+     "3508",
+     "VINO CHATEAU MONTROSE SAINT ESTEPHE 2011 750 ML",
+     60,
+     60
+    ],
+    [
+     "3526",
+     "VINO CHATEAU DARMAILHAC PAUILLAC 2023 750 ML",
+     60,
+     60
+    ],
+    [
+     "2604",
+     "VINO CHATEAU ANGELUS TEMPO 2023 750 ML",
+     240,
+     240
+    ],
+    [
+     "3491",
+     "VINO CHATEAU GLORIA SAINT JULIEN AOC ROUGE 2023 750 ML",
+     120,
+     120
+    ],
+    [
+     "3497",
+     "VINO CHATEAU ANGELUS LE CARILLON DANGELUS 2019 750 ML",
+     12,
+     12
+    ],
+    [
+     "3520",
+     "VINO CHATEAU DE PEZ SAINT ESTEPHE 2016 750 ML",
+     30,
+     30
+    ],
+    [
+     "2543",
+     "VINO CHATEAU POTENSAC MEDOC AOC ROUGE 2017 750 ML",
+     60,
+     60
+    ],
+    [
+     "3525",
+     "VINO ECHO DE LYNCH-BAGES PAUILLAC 2023 750 ML",
+     24,
+     24
+    ],
+    [
+     "3501",
+     "VINO BARON DE BRANE MARGAUX 2020 750 ML",
+     48,
+     48
+    ],
+    [
+     "3492",
+     "VINO CHATEAU LATOUR 2012 750 ML",
+     6,
+     6
+    ],
+    [
+     "3502",
+     "VINO LES FORTS DE LATOUR 2020 750 ML",
+     36,
+     36
+    ],
+    [
+     "3509",
+     "VINO LA DAME DE MONTROSE SAINT ESTEPHE 2021 750 ML",
+     96,
+     96
+    ],
+    [
+     "3512",
+     "VINO PAGODES DE COS SAINT ESTEPHE 2021 750 ML",
+     120,
+     120
+    ],
+    [
+     "2605",
+     "VINO CHATEAU ANGELUS Nº 3 2023 750 ML",
+     180,
+     180
+    ],
+    [
+     "3518",
+     "VINO CHATEAU GLORIA 2021 750 ML",
+     300,
+     300
+    ],
+    [
+     "3506",
+     "VINO CHATEAU LEOVILLE POYFERRE SAINT JULIEN 2021 750 ML",
+     60,
+     60
+    ],
+    [
+     "3507",
+     "VINO CHATEAU PHELAN SEGUR SAINT ESTEPHE 2021 750 ML",
+     90,
+     90
+    ],
+    [
+     "3519",
+     "VINO CHATEAU PONTET CANET 2021 750 ML",
+     480,
+     480
+    ],
+    [
+     "3504",
+     "VINO LE C DE CALON SEGUR SAINT ESTEPHE 2021 750 ML",
+     120,
+     120
+    ],
+    [
+     "3521",
+     "VINO BLASON DISSAN MARGAUX 2021 750 ML",
+     120,
+     120
+    ],
+    [
+     "3523",
+     "VINO CHATEAU PICHON LONGUEVILLE COMTESSE DE LALANDE PAUILLAC 2017 750 ML",
+     18,
+     18
+    ],
+    [
+     "3490",
+     "VINO CHATEAU DISSAN MARGAUX 2023 750 ML",
+     120,
+     120
+    ],
+    [
+     "3493",
+     "VINO RESERVE DE LA COMTESSE PAUILLAC 2023 750 ML",
+     48,
+     48
+    ],
+    [
+     "3495",
+     "VINO CHATEAU DU TERTRE MARGAUX 2023 750 ML",
+     18,
+     18
+    ],
+    [
+     "3499",
+     "VINO CHATEAU PAVIE MACQUIN SAINT EMILION GRAND CRU 2018 750 ML",
+     12,
+     12
+    ]
+   ],
+   "pal": 6,
+   "inicio": 1796729511678,
+   "fin": 1796754150332,
+   "activo_min": 121.0,
+   "lab_min": 350.6,
+   "lineas": 33,
+   "min_linea": 3.7,
+   "seg_bot": 2.4,
+   "inicio_txt": "08/12 08:31",
+   "fin_txt": "08/12 15:22",
+   "activo_txt": "2 h 01 min"
+  }
  },
  {
   "id": "S00445-QsnRs2Qv",
@@ -6052,6 +6271,33 @@
   "entrega": "HIPER FREE SHOP",
   "lineas": 1,
   "botellas": 30,
-  "creado": "2026-12-08T18:36:01.485589+00:00"
+  "creado": "2026-12-08T18:36:01.485589+00:00",
+  "listo": {
+   "carpeta": "HIPER-A5632-08DIC26",
+   "armo": "Brian",
+   "fecha": "2026-12-08T18:53:36.212Z",
+   "ok": 1,
+   "n": 1,
+   "bot": 30,
+   "lin": [
+    [
+     "2838",
+     "VINO VEGA SICILIA UNICO RESERVA ESPECIAL \"VENTA 2026\" 750 ML",
+     30,
+     30
+    ]
+   ],
+   "pal": 1,
+   "inicio": 1796755219551,
+   "fin": 1796755454023,
+   "activo_min": 3.9,
+   "lab_min": 3.9,
+   "lineas": 1,
+   "min_linea": 3.9,
+   "seg_bot": 7.8,
+   "inicio_txt": "08/12 15:40",
+   "fin_txt": "08/12 15:44",
+   "activo_txt": "4 min"
+  }
  }
 ]
