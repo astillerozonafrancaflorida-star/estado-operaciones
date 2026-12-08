@@ -5967,5 +5967,15 @@
   "lineas": 33,
   "botellas": 3006,
   "creado": "2026-12-07T20:44:57.741332+00:00"
+ },
+ {
+  "id": "ubicar-desarmar-a5256-xpM8Prva",
+  "tipo": "ubicar",
+  "titulo": "📥 Ubicar · Desarmar pedido Iber A5256 (no sale)",
+  "cliente": "IBERPARK SA · devolución A5256 · España",
+  "entrega": "",
+  "lineas": 2,
+  "botellas": 360,
+  "creado": "2026-12-08T12:18:33.130623+00:00"
  }
 ]

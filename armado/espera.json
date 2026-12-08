@@ -1,5 +1,5 @@
 {
- "generado": "08/12 09:04",
+ "generado": "08/12 09:19",
  "sos": [
   {
    "so": "S00453",
@@ -660,6 +660,18 @@
      "llega": ""
     }
    ],
+   "presupuesto": false,
+   "cerveza": false
+  },
+  {
+   "so": "S00103",
+   "cliente": "IBERPARK SA",
+   "entrega": "",
+   "fecha": "2026-08-24",
+   "lineas": 2,
+   "botellas": 360,
+   "parcial": true,
+   "falta": [],
    "presupuesto": false,
    "cerveza": false
   }
