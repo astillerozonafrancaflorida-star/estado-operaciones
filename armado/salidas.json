@@ -5325,7 +5325,7 @@
   "nota": "Automática al terminar el armado",
   "fecha": "08/12",
   "creado": "2026-12-08T13:02-03:00",
-  "estado": "abierta",
+  "estado": "cerrada",
   "grupos": [
    {
     "clave": "A5610",
@@ -5352,7 +5352,29 @@
     ],
     "sueltos": 0
    }
-  ]
+  ],
+  "cerrada": "2026-12-08T17:11:03.243Z",
+  "incluida_en": "SAL-DUA-835456",
+  "resultado": {
+   "matricula": "Q",
+   "chofer": "Q",
+   "op": "Mario",
+   "ok": 1,
+   "total": 1,
+   "faltan": [],
+   "motivo": "",
+   "fotos": [
+    "camion_1.jpg"
+   ],
+   "m": {
+    "A5610|P5": {
+     "on": true,
+     "at": 1796749822721,
+     "op": "Mario",
+     "via": "foto"
+    }
+   }
+  }
  },
  {
   "id": "SAL-DUA-865456",
@@ -5482,6 +5504,61 @@
      "at": 1796744285558,
      "op": "Brian",
      "via": "qr"
+    }
+   }
+  }
+ },
+ {
+  "id": "SAL-DUA-835456",
+  "titulo": "DUA 835456 · NEUTAX S.R.L. · A5610 · 1 PLT",
+  "nota": "Salida hecha desde el tablero",
+  "fecha": "2026-12-08",
+  "creado": "2026-12-08T17:11:03.243Z",
+  "estado": "cerrada",
+  "grupos": [
+   {
+    "clave": "A5610",
+    "alias": [
+     "A5610"
+    ],
+    "nombre": "NEUTRAL FREE SHOP · A5610",
+    "cliente": "NEUTAX S.R.L.",
+    "entrega": "NEUTRAL FREE SHOP",
+    "carpeta": "NEUTAX-A5610-08DIC26",
+    "armo": "Brian",
+    "pallets": [
+     {
+      "p": "P5",
+      "bot": 600,
+      "items": [
+       [
+        "3273",
+        "LICOR SHERIDANS 700 ML",
+        600
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "cerrada": "2026-12-08T17:11:03.243Z",
+  "resultado": {
+   "matricula": "Q",
+   "chofer": "Q",
+   "op": "Mario",
+   "ok": 1,
+   "total": 1,
+   "faltan": [],
+   "motivo": "",
+   "fotos": [
+    "camion_1.jpg"
+   ],
+   "m": {
+    "A5610|P5": {
+     "on": true,
+     "at": 1796749822721,
+     "op": "Mario",
+     "via": "foto"
     }
    }
   }
