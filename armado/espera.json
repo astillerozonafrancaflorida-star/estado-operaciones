@@ -1,5 +1,5 @@
 {
- "generado": "08/12 08:53",
+ "generado": "08/12 09:01",
  "sos": [
   {
    "so": "S00453",
@@ -10,6 +10,7 @@
    "botellas": 600,
    "parcial": false,
    "falta": [],
+   "presupuesto": false,
    "cerveza": false
   },
   {
@@ -21,6 +22,7 @@
    "botellas": 600,
    "parcial": false,
    "falta": [],
+   "presupuesto": false,
    "cerveza": false
   },
   {
@@ -32,6 +34,7 @@
    "botellas": 1856,
    "parcial": false,
    "falta": [],
+   "presupuesto": false,
    "cerveza": false
   },
   {
@@ -51,7 +54,76 @@
      "llega": ""
     }
    ],
+   "presupuesto": false,
    "cerveza": true
+  },
+  {
+   "so": "S00440",
+   "cliente": "MARIO H VIDALES Y CIA SC",
+   "entrega": "MARIO FREE SHOP",
+   "fecha": "2026-12-02",
+   "lineas": 2,
+   "botellas": 1500,
+   "parcial": false,
+   "falta": [
+    {
+     "code": "2911",
+     "name": "VINO JACOPO BIONDI SANTI SASSOALLORO 2024 750 ML",
+     "qty": 1200,
+     "hay": 0,
+     "llega": ""
+    },
+    {
+     "code": "3023",
+     "name": "VINO JACOPO BIONDI SANTI SASSOALLORO ORO 2022 750 ML",
+     "qty": 300,
+     "hay": 0,
+     "llega": ""
+    }
+   ],
+   "presupuesto": true,
+   "cerveza": false
+  },
+  {
+   "so": "S00432",
+   "cliente": "LUMIEN LTDA",
+   "entrega": "YURYS FREE SHOP",
+   "fecha": "2026-11-28",
+   "lineas": 5,
+   "botellas": 1380,
+   "parcial": true,
+   "falta": [
+    {
+     "code": "3549",
+     "name": "VINO GANDOLINI LAS 3 MARIAS VINEYARD CABERNET SAUVIGNON 2020",
+     "qty": 300,
+     "hay": 0,
+     "llega": "camión P00134"
+    },
+    {
+     "code": "2761",
+     "name": "VINO SEÑA 2023 750 ML",
+     "qty": 120,
+     "hay": 0,
+     "llega": "camión P00135"
+    },
+    {
+     "code": "3532",
+     "name": "VINO ALMA VIVA 2024 750 ML ",
+     "qty": 360,
+     "hay": 0,
+     "llega": "camión P00131"
+    },
+    {
+     "code": "3141",
+     "name": "VINO MEMORIAS 2024 750 ML",
+     "qty": 240,
+     "hay": 0,
+     "llega": "camión P00130"
+    }
+   ],
+   "presupuesto": false,
+   "cerveza": false
   },
   {
    "so": "S00431",
@@ -77,6 +149,7 @@
      "llega": "camión P00130"
     }
    ],
+   "presupuesto": false,
    "cerveza": false
   },
   {
@@ -180,6 +253,55 @@
      "llega": "camión P00131"
     }
    ],
+   "presupuesto": false,
+   "cerveza": false
+  },
+  {
+   "so": "S00414",
+   "cliente": "PROMEDICO S.A.",
+   "entrega": "BARAO FREE SHOP",
+   "fecha": "2026-11-25",
+   "lineas": 5,
+   "botellas": 108,
+   "parcial": false,
+   "falta": [
+    {
+     "code": "3555",
+     "name": "VINO UNDURRAGA ALTAZOR 2024 750 ML",
+     "qty": 60,
+     "hay": 0,
+     "llega": "camión P00137"
+    },
+    {
+     "code": "3556",
+     "name": "VINO UNDURRAGA EXTINTO CARMENERE 2024 750 ML",
+     "qty": 12,
+     "hay": 0,
+     "llega": "camión P00137"
+    },
+    {
+     "code": "3557",
+     "name": "VINO UNDURRAGA FOUNDER´S COLLECTION CABERNET SAUVIGNON 2023 ",
+     "qty": 12,
+     "hay": 0,
+     "llega": "camión P00137"
+    },
+    {
+     "code": "3558",
+     "name": "VINO UNDURRAGA FOUNDER´S COLLECTION CARMENERE 2023 750 ML",
+     "qty": 12,
+     "hay": 0,
+     "llega": "camión P00137"
+    },
+    {
+     "code": "3559",
+     "name": "VINO UNDURRAGA T.H. CABERNET SAUVIGNON MAIPO 2023 750 ML",
+     "qty": 12,
+     "hay": 0,
+     "llega": "camión P00137"
+    }
+   ],
+   "presupuesto": true,
    "cerveza": false
   },
   {
@@ -191,6 +313,7 @@
    "botellas": 66,
    "parcial": false,
    "falta": [],
+   "presupuesto": false,
    "cerveza": false
   },
   {
@@ -210,6 +333,7 @@
      "llega": ""
     }
    ],
+   "presupuesto": false,
    "cerveza": false
   },
   {
@@ -229,6 +353,7 @@
      "llega": "OC P00158 (abierta)"
     }
    ],
+   "presupuesto": false,
    "cerveza": false
   },
   {
@@ -248,6 +373,7 @@
      "llega": ""
     }
    ],
+   "presupuesto": false,
    "cerveza": false
   },
   {
@@ -267,6 +393,7 @@
      "llega": ""
     }
    ],
+   "presupuesto": false,
    "cerveza": false
   },
   {
@@ -286,6 +413,7 @@
      "llega": ""
     }
    ],
+   "presupuesto": false,
    "cerveza": true
   },
   {
@@ -312,6 +440,7 @@
      "llega": ""
     }
    ],
+   "presupuesto": false,
    "cerveza": true
   },
   {
@@ -331,7 +460,20 @@
      "llega": ""
     }
    ],
+   "presupuesto": false,
    "cerveza": true
+  },
+  {
+   "so": "S00377",
+   "cliente": "IBERPARK SA",
+   "entrega": "",
+   "fecha": "2026-11-17",
+   "lineas": 10,
+   "botellas": 630,
+   "parcial": true,
+   "falta": [],
+   "presupuesto": false,
+   "cerveza": false
   },
   {
    "so": "S00376",
@@ -342,6 +484,19 @@
    "botellas": 252,
    "parcial": false,
    "falta": [],
+   "presupuesto": false,
+   "cerveza": false
+  },
+  {
+   "so": "S00375",
+   "cliente": "IBERPARK SA",
+   "entrega": "",
+   "fecha": "2026-11-17",
+   "lineas": 5,
+   "botellas": 276,
+   "parcial": true,
+   "falta": [],
+   "presupuesto": false,
    "cerveza": false
   },
   {
@@ -353,6 +508,7 @@
    "botellas": 720,
    "parcial": false,
    "falta": [],
+   "presupuesto": false,
    "cerveza": false
   },
   {
@@ -364,6 +520,7 @@
    "botellas": 192,
    "parcial": false,
    "falta": [],
+   "presupuesto": false,
    "cerveza": false
   },
   {
@@ -383,7 +540,40 @@
      "llega": ""
     }
    ],
+   "presupuesto": false,
    "cerveza": false
+  },
+  {
+   "so": "S00359",
+   "cliente": "GEMISTER S.A",
+   "entrega": "BRASIL FREE SHOP",
+   "fecha": "2026-11-13",
+   "lineas": 1,
+   "botellas": 1980,
+   "parcial": true,
+   "falta": [],
+   "presupuesto": false,
+   "cerveza": false
+  },
+  {
+   "so": "S00361",
+   "cliente": "GEMISTER S.A",
+   "entrega": "BRASIL FREE SHOP",
+   "fecha": "2026-11-11",
+   "lineas": 1,
+   "botellas": 15120,
+   "parcial": true,
+   "falta": [
+    {
+     "code": "367",
+     "name": "CERVEZA BUDWEISER LIGHT BOTELLA 473 ML",
+     "qty": 15120,
+     "hay": 0,
+     "llega": ""
+    }
+   ],
+   "presupuesto": false,
+   "cerveza": true
   },
   {
    "so": "S00322",
@@ -394,6 +584,7 @@
    "botellas": 780,
    "parcial": true,
    "falta": [],
+   "presupuesto": false,
    "cerveza": false
   },
   {
@@ -405,6 +596,7 @@
    "botellas": 480,
    "parcial": false,
    "falta": [],
+   "presupuesto": false,
    "cerveza": false
   },
   {
@@ -424,6 +616,7 @@
      "llega": "camión P00131"
     }
    ],
+   "presupuesto": false,
    "cerveza": false
   },
   {
@@ -435,6 +628,7 @@
    "botellas": 162,
    "parcial": true,
    "falta": [],
+   "presupuesto": false,
    "cerveza": false
   },
   {
@@ -446,8 +640,87 @@
    "botellas": 960,
    "parcial": true,
    "falta": [],
+   "presupuesto": false,
    "cerveza": true
+  },
+  {
+   "so": "S00161",
+   "cliente": "BONNO FREE SHOP LTDA",
+   "entrega": "BONNO FREE SHOP",
+   "fecha": "2026-09-08",
+   "lineas": 2,
+   "botellas": 12072,
+   "parcial": true,
+   "falta": [
+    {
+     "code": "367",
+     "name": "CERVEZA BUDWEISER LIGHT BOTELLA 473 ML",
+     "qty": 9072,
+     "hay": 0,
+     "llega": ""
+    }
+   ],
+   "presupuesto": false,
+   "cerveza": false
   }
  ],
- "falta": {}
+ "falta": {},
+ "facturas": [
+  {
+   "fac": "A2710",
+   "cliente": "LETRA L SRL",
+   "entrega": "LETRA L SRL",
+   "fecha": "2026-12-03",
+   "so": "S00364"
+  },
+  {
+   "fac": "A5595",
+   "cliente": "PROMEDICO S.A.",
+   "entrega": "BARAO FREE SHOP",
+   "fecha": "2026-11-26",
+   "so": "S00424"
+  },
+  {
+   "fac": "A5590",
+   "cliente": "MARIO H VIDALES Y CIA SC",
+   "entrega": "MARIO FREE SHOP",
+   "fecha": "2026-11-25",
+   "so": "S00420"
+  },
+  {
+   "fac": "A5586",
+   "cliente": "MARIO H VIDALES Y CIA SC",
+   "entrega": "MARIO FREE SHOP",
+   "fecha": "2026-11-25",
+   "so": "S00417"
+  },
+  {
+   "fac": "A5574",
+   "cliente": "BRANDARG SAS",
+   "entrega": "",
+   "fecha": "2026-11-24",
+   "so": "S00397"
+  },
+  {
+   "fac": "A5569",
+   "cliente": "MARIO H VIDALES Y CIA SC",
+   "entrega": "MARIO FREE SHOP",
+   "fecha": "2026-11-24",
+   "so": "S00368"
+  },
+  {
+   "fac": "A5562",
+   "cliente": "HIPER T Y N SRL",
+   "entrega": "HIPER FREE SHOP",
+   "fecha": "2026-11-24",
+   "so": "S00263"
+  },
+  {
+   "fac": "A5504",
+   "cliente": "HIPER T Y N SRL",
+   "entrega": "HIPER FREE SHOP",
+   "fecha": "2026-11-02",
+   "so": "S00322"
+  }
+ ]
 }

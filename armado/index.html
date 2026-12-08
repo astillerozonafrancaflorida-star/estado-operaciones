@@ -64,11 +64,20 @@ function motEsp(p){const it=EX[p.id]||{};if(it.espera)return {txt:'⏸ '+(it.mot
 const faltaTxt=f=>f.slice(0,2).map(z=>`<div class="mu">• <b style="display:inline;font-size:12px">${esc(z.code)}</b> ${esc(z.name.slice(0,28))} · ${fmt(z.qty)}${z.hay?' (hay '+fmt(z.hay)+')':''}${z.llega?' · '+esc(z.llega):' · sin stock'}</div>`).join('')+(f.length>2?`<div class="mu">… y ${f.length-2} más</div>`:'');
 function renderEsp(ESP,q){
   $('cE').innerHTML=ESP.length?ESP.map(([p,m])=>`<div class="card esp"><b>${esc(p.titulo)}</b><div class="mu">${esc(String(p.cliente||p.entrega||'').split(', ')[0])} · ${p.lineas} líneas · ${fmt(p.botellas)} bot.</div><span class="mot ${m.manual?'':'r'}">${esc(m.txt)}</span>${m.manual&&m.por?`<div class="mu">${esc(m.por)} · ${ago(m.at)}</div>`:''}${m.f?faltaTxt(m.f):''}<div class="btns"><button class="btn sm" data-lib="${esc(p.id)}">▶ Liberar</button><a class="btn sm" href="vivo.html?p=${encodeURIComponent(p.id)}&t=${Date.now()}">Ver</a><a class="btn sm" href="etiquetas.html?p=${encodeURIComponent(p.id)}">🖨 Etiquetas</a></div></div>`).join(''):'';
-  let S=(AU.sos||[]);if(q)S=S.filter(s=>(s.so+' '+s.cliente+' '+s.entrega).toLowerCase().includes(q));
+  const fq=t=>!q||t.toLowerCase().includes(q);
+  const S=(AU.sos||[]).filter(s=>fq(s.so+' '+s.cliente+' '+s.entrega)),FC=(AU.facturas||[]).filter(f=>fq(f.fac+' '+f.so+' '+f.cliente+' '+f.entrega));
+  const G={};const gg=(c,e)=>{const g=G[c]=G[c]||{cli:c,ent:new Set(),L:[],F:[]};if(e)g.ent.add(e);return g};
+  S.forEach(s=>gg(s.cliente,s.entrega).L.push(s));FC.forEach(f=>gg(f.cliente,f.entrega).F.push(f));
+  const GL=Object.values(G).sort((a,b)=>a.cli.localeCompare(b.cli));
   const ver=ls('esp_so')!=='0';
-  $('cS').innerHTML=S.length?`<div class="soh"><span>📝 Órdenes de venta sin facturar · ${S.length}</span><button data-toggso="1">${ver?'Ocultar':'Mostrar'}</button></div>`+(ver?Object.values(S.reduce((g,s)=>{(g[s.cliente]=g[s.cliente]||{cli:s.cliente,ent:new Set(),L:[]}).L.push(s);if(s.entrega)g[s.cliente].ent.add(s.entrega);return g},{})).sort((a,b)=>a.cli.localeCompare(b.cli)).map(G=>{const F=G.L.flatMap(s=>s.falta||[]);return `<div class="card so"><b>${esc(G.cli)}</b><div class="mu">${[...G.ent].map(esc).join(' · ')}${G.ent.size?' · ':''}${G.L.length} SO · ${fmt(G.L.reduce((a,s)=>a+s.botellas,0))} bot.</div>${G.L.map(s=>`<div class="mu" style="margin-top:3px">📝 <b style="display:inline;font-size:12px">${esc(s.so)}</b> · ${s.lineas} lín. · ${fmt(s.botellas)} bot.${s.parcial?' · resto':''}${s.cerveza?' · 🍺':''}${s.falta&&s.falta.length?' · <span style="color:#9B1C14;font-weight:700">🚢 falta '+s.falta.length+'</span>':''}</div>`).join('')}${F.length?'<span class="mot r">🚢 Falta mercadería</span>'+faltaTxt(F):''}</div>`}).join(''):''):'';
-  $('nE').textContent=ESP.length+(S.length?' · '+S.length+' SO':'');
-  if(!ESP.length&&!S.length)$('cE').innerHTML='<div class="empty">—</div>';
+  $('cS').innerHTML=GL.length?`<div class="soh"><span>📝 Sin orden de armado · ${GL.length} clientes</span><button data-toggso="1">${ver?'Ocultar':'Mostrar'}</button></div>`+(ver?GL.map(g=>{const F=g.L.flatMap(s=>s.falta||[]);const bot=g.L.reduce((a,s)=>a+s.botellas,0);
+    return `<div class="card so"><b>${esc(g.cli)}</b><div class="mu">${[...g.ent].map(esc).join(' · ')}${g.ent.size?' · ':''}${g.F.length?g.F.length+' fact. · ':''}${g.L.length?g.L.length+' SO · '+fmt(bot)+' bot.':''}</div>`
+    +g.F.map(f=>`<div class="mu" style="margin-top:3px">📄 <b style="display:inline;font-size:12px">${esc(f.fac)}</b> · facturada, sin orden de armado${f.so?' · '+esc(f.so):''}</div>`).join('')
+    +g.L.map(s=>`<div class="mu" style="margin-top:3px">${s.presupuesto?'📋':'📝'} <b style="display:inline;font-size:12px">${esc(s.so)}</b>${s.presupuesto?' · presupuesto':''} · ${s.lineas} lín. · ${fmt(s.botellas)} bot.${s.parcial?' · resto':''}${s.cerveza?' · 🍺':''}${s.falta&&s.falta.length?' · <span style="color:#9B1C14;font-weight:700">🚢 falta '+s.falta.length+'</span>':''}</div>`).join('')
+    +(F.length?'<span class="mot r">🚢 Falta mercadería</span>'+faltaTxt(F):'')+'</div>'}).join(''):''):'';
+  const S_n=S.length+FC.length;
+  $('nE').textContent=ESP.length+(GL.length?' · '+GL.length+' clientes':'');
+  if(!ESP.length&&!GL.length)$('cE').innerHTML='<div class="empty">—</div>';
 }
 async function guardarEsp(){const estado={tipo:'espera-index',items:EX};const r=await post('/progreso/ESPERA-INDEX',{estado});if(!r.ok)throw new Error('No se pudo guardar ('+r.status+')');try{await post('/foto',{carpeta:'ESPERA',nombre:'index.json',b64:btoa(unescape(encodeURIComponent(JSON.stringify(estado,null,1))))})}catch(e){}}
 async function leerEsp(){let r=null;try{r=await (await fetch(API+'/progreso/ESPERA-INDEX',{cache:'no-store'})).json()}catch(e){}if(!r){try{r=await (await fetch(FB+'ESPERA/index.json?t='+Date.now(),{cache:'no-store'})).json()}catch(e){}}EX=(r&&r.items)||{}}
