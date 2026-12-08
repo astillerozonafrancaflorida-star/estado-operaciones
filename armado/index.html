@@ -31,7 +31,7 @@ main{padding:12px 12px 40px;max-width:none;margin:0}
 <section class="col"><div class="colh" style="background:#E0B400">EN PROCESO <small id="n1"></small></div><div id="c1"></div></section>
 <section class="col"><div class="colh" style="background:#22A867">TERMINADO <small id="n2"></small></div><div id="c2"></div></section>
 <section class="col"><div class="colh" style="background:#1F3864">🚚 ENVIADO <small id="n3"></small></div><div id="c3"></div></section>
-<section class="col"><div class="colh" style="background:#8C8C8C">📦 RECIBIDO <small id="nR"></small></div><div id="cR"></div><div class="mu" style="font-weight:800;margin:10px 2px 6px">⏳ Por llegar (10 días)</div><div id="cL"></div></section>
+<section class="col"><div class="colh" style="background:#8C8C8C">📦 RECIBIDO <small id="nR"></small></div><div id="cR"></div></section>
 </div></main><div class="toast" id="toast" hidden></div>
 <script>
 const API='https://astillero-armado.astillerozonafrancaflorida.workers.dev';
@@ -109,7 +109,7 @@ function renderRec(q){const fq=r=>!q||(r.ro+' '+r.origen+' '+r.prov.join(' ')).t
   $('nR').textContent=R.length||'';
   const card=(r,lle)=>{const venc=lle&&r.eta&&r.eta<RC.hoy;return `<div class="card" style="border-left-color:${lle?(venc?'#C0392B':'#C9CED6'):'#8C8C8C'}"><b>${esc(r.origen||r.ro)}</b><div class="mu">${esc(r.ro)}${r.barco?' · '+esc(r.barco):''}</div><div class="mu">${esc(r.prov.join(' · '))}</div><div class="mu">${fmt(r.bot)} bot. · ${r.arts} productos</div><div class="mu" style="font-weight:700">${lle?(venc?'⚠ ETA '+dmy(r.eta)+' (vencida, sin descargar)':'ETA '+dmy(r.eta)):'Descargado '+dmy(r.desc)}</div></div>`};
   $('cR').innerHTML=R.length?R.map(r=>card(r,0)).join(''):'<div class="empty">—</div>';
-  $('cL').innerHTML=L.length?L.map(r=>card(r,1)).join(''):'<div class="empty">—</div>'}
+}
 function render(){
   const yo=($('op').value||'').trim().toLowerCase();const C=[[],[],[],[]];
   const q=($('q').value||'').trim().toLowerCase().replace(/^a(?=\d)/,'');  // buscador (Mario 03/12): factura, SO o cliente; busca también en los terminados viejos

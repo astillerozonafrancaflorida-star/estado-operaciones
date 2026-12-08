@@ -1,13 +1,25 @@
 {
- "generado": "08/12 16:03",
+ "generado": "08/12 16:35",
  "sos": [
+  {
+   "so": "S00472",
+   "cliente": "LUMIEN LTDA",
+   "entrega": "YURYS FREE SHOP",
+   "fecha": "2026-12-08",
+   "lineas": 7,
+   "botellas": 726,
+   "parcial": false,
+   "falta": [],
+   "presupuesto": false,
+   "cerveza": false
+  },
   {
    "so": "S00471",
    "cliente": "LUMIEN LTDA",
    "entrega": "YURYS FREE SHOP",
    "fecha": "2026-12-08",
-   "lineas": 5,
-   "botellas": 792,
+   "lineas": 6,
+   "botellas": 816,
    "parcial": false,
    "falta": [],
    "presupuesto": false,
