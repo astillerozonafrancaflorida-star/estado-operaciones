@@ -1,5 +1,5 @@
 {
- "generado": "08/12 14:02",
+ "generado": "08/12 14:37",
  "sos": [
   {
    "so": "S00468",
@@ -60,52 +60,6 @@
    "falta": [],
    "presupuesto": false,
    "cerveza": true
-  },
-  {
-   "so": "S00463",
-   "cliente": "PROMEDICO S.A.",
-   "entrega": "BARAO FREE SHOP",
-   "fecha": "2026-12-08",
-   "lineas": 43,
-   "botellas": 2352,
-   "parcial": false,
-   "falta": [],
-   "presupuesto": true,
-   "cerveza": false
-  },
-  {
-   "so": "S00462",
-   "cliente": "PROMEDICO S.A.",
-   "entrega": "BARAO FREE SHOP",
-   "fecha": "2026-12-08",
-   "lineas": 8,
-   "botellas": 1977,
-   "parcial": false,
-   "falta": [
-    {
-     "code": "2552",
-     "name": "VINO TOKAJI OREMUS MANDOLAS BLANCO 2023 750 ML",
-     "qty": 492,
-     "hay": 486,
-     "llega": "26/00917 · llega 07/12"
-    },
-    {
-     "code": "3168",
-     "name": "VINO TOKAJI OREMUS MANDOLAS BLANCO 2023 1500 ML",
-     "qty": 19,
-     "hay": 18,
-     "llega": "26/00917 · llega 07/12"
-    },
-    {
-     "code": "1432",
-     "name": "VINO MATEUS BRANCO 750 ML",
-     "qty": 120,
-     "hay": 0,
-     "llega": "26/00932 · llega 10/12"
-    }
-   ],
-   "presupuesto": true,
-   "cerveza": false
   },
   {
    "so": "S00441",
@@ -810,11 +764,11 @@
  },
  "facturas": [
   {
-   "fac": "A2710",
-   "cliente": "LETRA L SRL",
-   "entrega": "LETRA L SRL",
-   "fecha": "2026-12-03",
-   "so": "S00364"
+   "fac": "A5631",
+   "cliente": "PROMEDICO S.A.",
+   "entrega": "BARAO FREE SHOP",
+   "fecha": "2026-12-08",
+   "so": "S00462"
   },
   {
    "fac": "A5595",
