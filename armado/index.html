@@ -112,8 +112,12 @@ function render(){
     ${i===1&&t&&!mio?`<button class="btn sm" data-tomar="${esc(p.id)}" data-forzar="1">Tomar igual</button>`:''}
     ${p.tipo==="ubicar"?`<a class="btn sm" href="${esc(p.id)}.html?v=${Date.now()}">Ver</a>`:`<a class="btn sm" href="vivo.html?p=${encodeURIComponent(p.id)}&t=${Date.now()}">${p.listo?"Ver detalle":"Ver en vivo"}</a>`}${p.tipo!=="ubicar"?`<a class="btn sm" href="etiquetas.html?p=${encodeURIComponent(p.id)}">🖨 Etiquetas</a>`:""}${i===1&&mio&&!t.auto?`<button class="btn sm" data-soltar="${esc(p.id)}">Soltar</button>`:''}</div></div>`}).join(''):'<div class="empty">—</div>'});
 }
+/* 08/12 (Mario): pedidos UNIDOS (p.unida_a = id del pedido principal): se muestran dentro del principal */
+function unir(P){const H={};P.forEach(p=>H[p.id]=p);P.forEach(c=>{const h=c.unida_a&&H[c.unida_a];if(!h)return;h._hijos=(h._hijos||[]).concat(c.id);
+  h.titulo=String(h.titulo)+' · '+((String(c.titulo).match(/\b[AS]\d{3,}\b/g))||[c.id]).join(' · ');h.lineas=(+h.lineas||0)+(+c.lineas||0);h.botellas=(+h.botellas||0)+(+c.botellas||0)});
+  return P.filter(c=>!(c.unida_a&&H[c.unida_a]))}
 async function cargar(){
-  try{P=await (await fetch('pedidos.json?t='+Date.now(),{cache:'no-store'})).json();P=P.filter(p=>p.tipo!=='ubicar');P.sort((a,b)=>(b.creado||'').localeCompare(a.creado||''))}catch(e){P=[]}  // las órdenes de ubicar van en Movimientos (24/11)
+  try{P=await (await fetch('pedidos.json?t='+Date.now(),{cache:'no-store'})).json();P=unir(P.filter(p=>p.tipo!=='ubicar'));P.sort((a,b)=>(b.creado||'').localeCompare(a.creado||''))}catch(e){P=[]}  // las órdenes de ubicar van en Movimientos (24/11)
   const PV=P.filter(p=>!p.listo||p.reabierto);  // 03/12: ahorrar lecturas del servidor (cupo diario): los terminados no se consultan
   if(P.length){try{E=PV.length?await (await fetch(API+'/tablero?ids='+PV.map(p=>encodeURIComponent(p.id)).join(','),{cache:'no-store'})).json():{};$('upd').textContent='Se actualiza solo cada 30 segundos · '+new Date().toTimeString().slice(0,5)}catch(e){$('upd').textContent='Sin conexión con el intermediario. Reintentando…'}}
   else $('upd').textContent='No hay pedidos cargados.';

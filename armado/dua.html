@@ -45,8 +45,13 @@ const cli=p=>String(p.cliente||p.entrega||'').split(', ')[0];
 let P=[],SL=[],DU=[],SEL=new Set((new URLSearchParams(location.search).get('p')||'').split(',').filter(Boolean)),PROG={};
 const cerradaDe=p=>SL.find(s=>s.estado==='cerrada'&&(s.grupos||[]).some(g=>(g.alias||[g.clave]).some(a=>keys(p).includes(String(a).toUpperCase()))));
 const cerradaDua=d=>SL.some(s=>s.estado==='cerrada'&&String(s.id).toUpperCase()==='SAL-DUA-'+String(d.n).toUpperCase())||((PROG['SAL-DUA-'+d.n]||{}).cerrada);
+/* 08/12 (Mario): pedidos UNIDOS (p.unida_a = id del pedido principal): se muestran dentro del principal */
+function unir(P){const H={};P.forEach(p=>H[p.id]=p);P.forEach(c=>{const h=c.unida_a&&H[c.unida_a];if(!h)return;h._hijos=(h._hijos||[]).concat(c.id);
+  h.titulo=String(h.titulo)+' · '+((String(c.titulo).match(/\b[AS]\d{3,}\b/g))||[c.id]).join(' · ');h.lineas=(+h.lineas||0)+(+c.lineas||0);h.botellas=(+h.botellas||0)+(+c.botellas||0)});
+  return P.filter(c=>!(c.unida_a&&H[c.unida_a]))}
+let PALL=[];
 async function cargar(){
-  try{P=(await (await fetch('pedidos.json?t='+Date.now(),{cache:'no-store'})).json()).filter(p=>p.tipo!=='ubicar')}catch(e){P=[]}
+  try{PALL=(await (await fetch('pedidos.json?t='+Date.now(),{cache:'no-store'})).json()).filter(p=>p.tipo!=='ubicar');P=unir(PALL.map(p=>({...p})))}catch(e){P=[]}
   try{SL=await (await fetch('salidas.json?t='+Date.now(),{cache:'no-store'})).json()}catch(e){SL=[]}
   DU=await leerIndice();
   const ab=DU.filter(d=>!d.anulada);PROG={};
@@ -87,7 +92,7 @@ function render(){
   $('crear').onclick=crear;
   document.querySelectorAll('[data-anular]').forEach(b=>b.onclick=()=>anular(b.dataset.anular,b))}
 function facX(){return [...new Set((($('fx')||{}).value||'').toUpperCase().split(/[\s,;]+/).map(x=>x.replace(/-EF.*$/,'').replace(/[^A-Z0-9]/g,'')).filter(Boolean).map(x=>/^\d+$/.test(x)?'A'+x:x))]}
-async function crear(){const n=$('n').value.trim().toUpperCase().replace(/[^A-Z0-9\-]/g,''),por=$('por').value.trim(),nota=$('nota').value.trim(),ids=[...SEL].filter(id=>P.some(p=>p.id===id));
+async function crear(){const n=$('n').value.trim().toUpperCase().replace(/[^A-Z0-9\-]/g,''),por=$('por').value.trim(),nota=$('nota').value.trim(),ids=[...SEL].filter(id=>P.some(p=>p.id===id));ids.push(...PALL.filter(c=>c.unida_a&&ids.includes(c.unida_a)&&!ids.includes(c.id)).map(c=>c.id));
   if(!n){toast('Falta el N° de DUA');$('n').focus();return}if(!por){toast('Poné quién crea la orden');$('por').focus();return}const fx=facX();if(!ids.length&&!fx.length){toast('Marcá al menos una factura');return}
   ls('arm_op',por);const b=$('crear');b.disabled=true;b.textContent='Guardando…';
   try{const L=await leerIndice();if(L.some(d=>!d.anulada&&String(d.n)===n)){toast('Ya existe una orden abierta con el DUA '+n,4000);b.disabled=false;b.textContent='Crear orden de salida';return}
