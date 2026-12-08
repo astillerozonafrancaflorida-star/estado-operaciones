@@ -5986,5 +5986,14 @@
   "lineas": 4,
   "botellas": 1856,
   "creado": "2026-12-08T12:22:29.876964+00:00"
+ },
+ {
+  "id": "A5628-gxtKPgie",
+  "titulo": "Factura A5628",
+  "cliente": "VESPA BERTONE Y AGUINSKY FERNANDEZ",
+  "entrega": "LE CARROUSSEL FREE SHOP",
+  "lineas": 2,
+  "botellas": 600,
+  "creado": "2026-12-08T12:22:49.397569+00:00"
  }
 ]
