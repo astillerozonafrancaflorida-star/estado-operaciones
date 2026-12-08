@@ -7,12 +7,12 @@ header{background:#1F3864;color:#fff;padding:12px 16px;position:sticky;top:0;z-i
 h1{margin:0;font-size:19px}.sub{font-size:12px;opacity:.85}
 .who{display:flex;gap:6px;align-items:center}.who input{border:0;border-radius:8px;padding:8px 10px;width:150px;font:inherit}
 main{padding:12px 12px 40px;max-width:none;margin:0}
-.kan{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;align-items:start}
+.kan{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;align-items:start}
 .col{background:#fff;border:1px solid #D9DDD6;border-radius:12px;padding:8px}
 .colh{color:#fff;font-weight:800;text-align:center;border-radius:8px;padding:7px;margin-bottom:8px}.colh small{font-weight:400;opacity:.85}
 .card{border:1px solid #D9DDD6;border-left:6px solid #D9DDD6;border-radius:10px;padding:8px 10px;background:#fff;font-size:13px}
 .col>div[id^=c]{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px;align-items:start}
-.card.cur{border-left-color:#E0B400;background:#FFFBEA}.card.env{border-left-color:#1F3864;background:#EEF2F9}.card.fin{border-left-color:#2F7A3F;background:#E9F6EC}
+.card.cur{border-left-color:#E0B400;background:#FFFBEA}.card.esp{border-left-color:#8A94A6;background:#F4F5F8}.card.so{border-left-color:#B8BFCC;background:#fff;font-size:12px;padding:6px 9px}.card.so b{font-size:13px}.mot{display:inline-block;margin:3px 0;padding:2px 7px;border-radius:999px;background:#E6E8EE;color:#39414F;font-size:11.5px;font-weight:700}.mot.r{background:#FDECEA;color:#9B1C14}.soh{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;font-size:12px;font-weight:700;color:#5E6862;margin:10px 2px 2px;border-top:1px dashed #C9CED6;padding-top:8px}.soh button{border:1px solid #C9CED6;background:#fff;border-radius:7px;font-size:11px;padding:2px 8px;cursor:pointer}.card.env{border-left-color:#1F3864;background:#EEF2F9}.card.fin{border-left-color:#2F7A3F;background:#E9F6EC}
 .card b{display:block;font-size:14px}.mu{color:#5E6862;font-size:12px}
 .bar{height:7px;border-radius:4px;background:#E4E7EC;overflow:hidden;margin:6px 0}.bar i{display:block;height:100%;background:#2F7A3F}
 .btns{display:flex;gap:5px;flex-wrap:wrap;margin-top:6px}
@@ -26,6 +26,7 @@ main{padding:12px 12px 40px;max-width:none;margin:0}
 <header><div><a href="../app/" style="color:#fff;font-weight:700;font-size:13px;text-decoration:none;display:inline-block;margin-bottom:4px">🏠 ← Inicio</a><h1>Tablero de armado</h1><div class="sub" id="upd">Cargando…</div><a href="movimientos.html" style="color:#fff;font-weight:700;font-size:13px">↔️ Movimientos de mercadería →</a> &nbsp; <a href="dua.html" style="color:#fff;font-weight:700;font-size:13px">📄 Órdenes de salida (DUA) →</a><div style="margin-top:8px"><input id="q" type="search" placeholder="🔎 Buscar factura, SO o cliente" style="border:0;border-radius:8px;padding:8px 10px;width:260px;max-width:100%;font:inherit"></div></div>
 <div class="who"><label for="op">Soy:</label><input id="op" placeholder="Tu nombre"></div></header>
 <main><div class="kan">
+<section class="col"><div class="colh" style="background:#8A94A6">⏸ EN ESPERA <small id="nE"></small></div><div id="cE"></div><div id="cS"></div></section>
 <section class="col"><div class="colh" style="background:#F28C38">PENDIENTE <small id="n0"></small></div><div id="c0"></div></section>
 <section class="col"><div class="colh" style="background:#E0B400">EN PROCESO <small id="n1"></small></div><div id="c1"></div></section>
 <section class="col"><div class="colh" style="background:#22A867">TERMINADO <small id="n2"></small></div><div id="c2"></div></section>
@@ -56,11 +57,27 @@ async function post(path,body){const r=await fetch(API+path,{method:'POST',heade
 function estado(p){const e=E[p.id]||{},g=e.prog;if(p.listo){if(p.listo.ok<p.listo.n&&g&&g.recibido&&p.listo.fecha&&g.recibido>Date.parse(p.listo.fecha)+120000&&g.s!==p.listo.bot)return 1;return 2}  // respaldo parcial y siguen armando: sigue EN ARMADO (24/11)
   if(g&&g.subido&&!p.reabierto)return 2;if(p.reabierto)return 1;if(e.tomado||(g&&g.s>0))return 1;return 0}  // completo sin respaldo subido sigue EN ARMADO (Mario 19/11)
 function ago(t){if(!t)return'';const m=Math.round((Date.now()-t)/60000);return m<1?'recién':m<60?`hace ${m} min`:m<1440?`hace ${Math.round(m/60)} h`:`hace ${Math.round(m/1440)} d`}
+// EN ESPERA (Mario 08/12): lo que existe pero el depósito todavía no puede tomar.
+//  automático: espera.json (SO sin facturar, mercadería que no llegó) · manual: oficina con PIN (KV progreso/ESPERA-INDEX + copia armados-fotos/ESPERA/index.json)
+let AU={sos:[],falta:{}},EX={};
+function motEsp(p){const it=EX[p.id]||{};if(it.espera)return {txt:'⏸ '+(it.motivo||'En espera'),por:it.por,at:it.at,manual:1};const f=(AU.falta||{})[p.id];if(f&&f.length&&!it.liberado)return {txt:'🚢 Falta mercadería',f};return null}
+const faltaTxt=f=>f.slice(0,4).map(z=>`<div class="mu">• <b style="display:inline;font-size:12px">${esc(z.code)}</b> ${esc(z.name.slice(0,28))} · ${fmt(z.qty)}${z.hay?' (hay '+fmt(z.hay)+')':''}${z.llega?' · '+esc(z.llega):' · sin stock'}</div>`).join('')+(f.length>4?`<div class="mu">… y ${f.length-4} más</div>`:'');
+function renderEsp(ESP,q){
+  $('cE').innerHTML=ESP.length?ESP.map(([p,m])=>`<div class="card esp"><b>${esc(p.titulo)}</b><div class="mu">${esc(String(p.cliente||p.entrega||'').split(', ')[0])} · ${p.lineas} líneas · ${fmt(p.botellas)} bot.</div><span class="mot ${m.manual?'':'r'}">${esc(m.txt)}</span>${m.manual&&m.por?`<div class="mu">${esc(m.por)} · ${ago(m.at)}</div>`:''}${m.f?faltaTxt(m.f):''}<div class="btns"><button class="btn sm" data-lib="${esc(p.id)}">▶ Liberar</button><a class="btn sm" href="vivo.html?p=${encodeURIComponent(p.id)}&t=${Date.now()}">Ver</a><a class="btn sm" href="etiquetas.html?p=${encodeURIComponent(p.id)}">🖨 Etiquetas</a></div></div>`).join(''):'';
+  let S=(AU.sos||[]);if(q)S=S.filter(s=>(s.so+' '+s.cliente+' '+s.entrega).toLowerCase().includes(q));
+  const ver=ls('esp_so')!=='0';
+  $('cS').innerHTML=S.length?`<div class="soh"><span>📝 Órdenes de venta sin facturar · ${S.length}</span><button data-toggso="1">${ver?'Ocultar':'Mostrar'}</button></div>`+(ver?S.map(s=>`<div class="card so"><b>${esc(s.so)} · ${esc(s.cliente)}</b><div class="mu">${s.entrega?esc(s.entrega)+' · ':''}${s.lineas} líneas · ${fmt(s.botellas)} bot.${s.parcial?' · resto de una SO ya facturada en parte':''}${s.cerveza?' · 🍺':''}</div><span class="mot">📝 Sin facturar</span>${s.falta&&s.falta.length?' <span class="mot r">🚢 Falta mercadería</span>'+faltaTxt(s.falta):''}</div>`).join(''):''):'';
+  $('nE').textContent=ESP.length+(S.length?' · '+S.length+' SO':'');
+  if(!ESP.length&&!S.length)$('cE').innerHTML='<div class="empty">—</div>';
+}
+async function guardarEsp(){const estado={tipo:'espera-index',items:EX};const r=await post('/progreso/ESPERA-INDEX',{estado});if(!r.ok)throw new Error('No se pudo guardar ('+r.status+')');try{await post('/foto',{carpeta:'ESPERA',nombre:'index.json',b64:btoa(unescape(encodeURIComponent(JSON.stringify(estado,null,1))))})}catch(e){}}
+async function leerEsp(){let r=null;try{r=await (await fetch(API+'/progreso/ESPERA-INDEX',{cache:'no-store'})).json()}catch(e){}if(!r){try{r=await (await fetch(FB+'ESPERA/index.json?t='+Date.now(),{cache:'no-store'})).json()}catch(e){}}EX=(r&&r.items)||{}}
 function render(){
   const yo=($('op').value||'').trim().toLowerCase();const C=[[],[],[],[]];
   const q=($('q').value||'').trim().toLowerCase().replace(/^a(?=\d)/,'');  // buscador (Mario 03/12): factura, SO o cliente; busca también en los terminados viejos
   P.forEach(p=>{let s=estado(p);const e=E[p.id]||{},en=s===2?enviado(p):null;if(en)s=3;if(q){if(!(p.id+' '+(p.titulo||'')+' '+(p.cliente||'')+' '+(p.entrega||'')+' '+(p.clave||'')).toLowerCase().includes(q))return}else if(s===3&&en.at<lunes())return;else if(s===2&&!salDe(p)&&String((p.listo||{}).fecha||'')<'2026-12-01'&&Date.now()-Date.parse((p.listo||{}).fecha||0)>3*86400000)return;/* terminados viejos sin salida (antes del 01/12): ya salieron */C[s].push(p)});
   C[3].sort((a,b)=>enviado(b).at-enviado(a).at);
+  const ESP=[];C[0]=C[0].filter(p=>{const m=motEsp(p);if(m){ESP.push([p,m]);return false}return true});renderEsp(ESP,q);
   C.forEach((L,i)=>{const np=L.reduce((a,p)=>a+(+((p.listo||{}).pal)||0),0);$('n'+i).textContent=L.length+(i>=2&&np?' · '+np+' pallets':'');$('c'+i).innerHTML=L.length?L.map(p=>{const e=E[p.id]||{},g=e.prog,t=e.tomado||(i===1&&g&&g.op?{quien:g.op,at:g.recibido,auto:1}:null),mio=t&&String(t.quien).toLowerCase()===yo;  // sin 'Tomar' pero con avance: dueño = quien lo está armando (24/11)
     const pct=g&&g.q?Math.round(g.s/g.q*100):0;
     const sid=sidDe(p),xs=ES[sid]||{},sv=i===3?enviado(p):null,rs=sv&&sv.s?sv.s.resultado||{}:{};
@@ -68,7 +85,7 @@ function render(){
     ${t&&i<2?`<div class="mu">${t.auto?'Lo está armando':'Tomado por'} <b style="display:inline">${esc(t.quien)}</b>${mio?'<span class="yo">vos</span>':''} · ${ago(t.at)}</div>`:''}
     ${p.listo&&p.listo.n?`<div class="mu">${p.listo.ok}/${p.listo.n} líneas OK${p.listo.pal?' · <b style="display:inline;font-size:12px">'+p.listo.pal+' pallet'+(p.listo.pal>1?'s':'')+'</b>':''}</div>`:g?`<div class="bar"><i style="width:${pct}%"></i></div><div class="mu">${g.ok}/${g.n} líneas OK · ${fmt(g.s)}/${fmt(g.q)} bot. · ${ago(g.recibido)}${g.subido?' · ☁️ respaldo subido':''}</div>${!g.subido&&g.n&&g.ok===g.n?'<div class="mu" style="color:#B26A00;font-weight:700">✔ Completo · falta subir el respaldo (fotos)</div>':''}`:''}${p.listo?`<div class="mu">✅ ${esc(p.listo.armo||'Respaldado')}${p.listo.fin_txt?' · 🕒 '+esc(p.listo.fin_txt):''}${p.listo.activo_txt?' · '+esc(p.listo.activo_txt):''}</div>`:''}
     ${i===2&&xs.tomado?`<div class="mu" style="color:#1F3864;font-weight:700">🚚 Cargando ${esc(String(xs.tomado.quien).replace(/ -[a-z0-9]{4}$/,''))}${xs.prog?' · '+xs.prog.ok+'/'+xs.prog.n+' pallets':''}</div>`:''}${i===3?`<div class="mu" style="color:#1F3864"><b style="display:inline">🚚 ${sv.s?'Salió '+new Date(sv.at).toLocaleString('es-UY',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}):'Recién cerrada'}</b>${rs.matricula?' · camión '+esc(rs.matricula):''}${rs.chofer?' · '+esc(rs.chofer):''}${rs.op?' · cargó '+esc(rs.op):''}${rs.faltan&&rs.faltan.length?' · ⚠️ faltaron '+rs.faltan.length:''}</div>`:''}
-    <div class="btns">${i===2?(duaDe(p)?`<a class="btn pri" href="salidas.html?s=${encodeURIComponent(sid)}">🚚 Cargar al camión · DUA ${esc(duaDe(p).n)}</a>`:`<span class="mu" style="color:#B3261E;font-weight:700">⛔ Sin DUA</span><a class="btn sm" href="dua.html?p=${encodeURIComponent(p.id)}">📄 Orden de salida</a>`):i===3?`<a class="btn sm" href="salidas.html?s=${encodeURIComponent(sid)}">Ver salida</a>`:''}${i===0?`<button class="btn pri" data-tomar="${esc(p.id)}">Tomar</button>`:i===1&&(!t||mio)?`<a class="btn pri" href="${esc(p.id)}.html?v=${Date.now()}">Continuar</a>`:''}
+    <div class="btns">${i===2?(duaDe(p)?`<a class="btn pri" href="salidas.html?s=${encodeURIComponent(sid)}">🚚 Cargar al camión · DUA ${esc(duaDe(p).n)}</a>`:`<span class="mu" style="color:#B3261E;font-weight:700">⛔ Sin DUA</span><a class="btn sm" href="dua.html?p=${encodeURIComponent(p.id)}">📄 Orden de salida</a>`):i===3?`<a class="btn sm" href="salidas.html?s=${encodeURIComponent(sid)}">Ver salida</a>`:''}${i===0?`<button class="btn pri" data-tomar="${esc(p.id)}">Tomar</button><button class="btn sm" data-esp="${esc(p.id)}" title="Oficina: no se puede tomar todavía">⏸ En espera</button>`:i===1&&(!t||mio)?`<a class="btn pri" href="${esc(p.id)}.html?v=${Date.now()}">Continuar</a>`:''}
     ${i===1&&t&&!mio?`<button class="btn sm" data-tomar="${esc(p.id)}" data-forzar="1">Tomar igual</button>`:''}
     ${p.tipo==="ubicar"?`<a class="btn sm" href="${esc(p.id)}.html?v=${Date.now()}">Ver</a>`:`<a class="btn sm" href="vivo.html?p=${encodeURIComponent(p.id)}&t=${Date.now()}">${p.listo?"Ver detalle":"Ver en vivo"}</a>`}${p.tipo!=="ubicar"?`<a class="btn sm" href="etiquetas.html?p=${encodeURIComponent(p.id)}">🖨 Etiquetas</a>`:""}${i===1&&mio&&!t.auto?`<button class="btn sm" data-soltar="${esc(p.id)}">Soltar</button>`:''}</div></div>`}).join(''):'<div class="empty">—</div>'});
 }
@@ -80,6 +97,8 @@ async function cargar(){
   try{SL=await (await fetch('salidas.json?t='+Date.now(),{cache:'no-store'})).json()}catch(e){SL=SL||[]}
   if(Date.now()-(cargar.du||0)>120000){cargar.du=Date.now();try{let r=await (await fetch(API+'/progreso/DUA-INDEX',{cache:'no-store'})).json();if(!r)r=await (await fetch(FB+'DUA/index.json?t='+Date.now(),{cache:'no-store'})).json();DU=((r&&r.lista)||[]).filter(d=>!d.anulada)}catch(e){}}  // cada 2 min (cupo de lecturas)
   try{const ids=[...new Set(P.filter(p=>estado(p)===2&&!(salDe(p)||{}).cerrada&&Date.now()-Date.parse((p.listo||{}).fecha||0)<7*86400000).map(sidDe))].slice(0,30);if(ids.length&&Date.now()-(cargar.es||0)>60000){cargar.es=Date.now();ES=await (await fetch(API+'/tablero?ids='+ids.map(encodeURIComponent).join(','),{cache:'no-store'})).json()}}catch(e){}
+  try{AU=await (await fetch('espera.json?t='+Date.now(),{cache:'no-store'})).json()}catch(e){}
+  if(Date.now()-(cargar.ex||0)>120000){cargar.ex=Date.now();await leerEsp()}
   render();
 }
 document.addEventListener('click',async ev=>{const b=ev.target.closest('button');if(!b)return;
@@ -90,6 +109,13 @@ document.addEventListener('click',async ev=>{const b=ev.target.closest('button')
       if(r.status===409){toast('Ya lo tomó '+r.j.tomado.quien);await cargar();return}
       if(!r.ok){toast('Error: '+(r.j.error||r.status));return}
       location.href=b.dataset.tomar+'.html?v='+Date.now()}catch(e){toast(e.message)}}
+  if(b.dataset.toggso){ls('esp_so',ls('esp_so')==='0'?'1':'0');render();return}
+  if(b.dataset.esp||b.dataset.lib){if(!yo){toast('Poné tu nombre arriba ("Soy:")');$('op').focus();return}
+    const id=b.dataset.esp||b.dataset.lib;
+    try{await leerEsp();
+      if(b.dataset.esp){const m=(prompt('¿Por qué no se puede tomar todavía? (ej: esperando pago, falta confirmar el cliente)')||'').trim();if(!m)return;EX[id]={espera:true,motivo:m,por:yo,at:Date.now()}}
+      else{if(!confirm('¿Liberar este pedido para que el depósito lo pueda tomar?'))return;EX[id]={liberado:true,por:yo,at:Date.now()}}
+      await guardarEsp();toast(b.dataset.esp?'Pasó a EN ESPERA':'Liberado: pasa a PENDIENTE');render()}catch(e){toast(e.message)}return}
   if(b.dataset.soltar){if(!confirm('¿Soltar este pedido para que lo tome otro?'))return;try{await post('/soltar/'+encodeURIComponent(b.dataset.soltar),{});await cargar()}catch(e){toast(e.message)}}
 });
 cargar();setInterval(()=>{if(!document.hidden)cargar()},30000);
