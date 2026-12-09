@@ -1,6 +1,30 @@
 {
- "generado": "08/12 18:10",
+ "generado": "09/12 08:10",
  "sos": [
+  {
+   "so": "S00474",
+   "cliente": "HIPER T Y N SRL",
+   "entrega": "HIPER FREE SHOP",
+   "fecha": "2026-12-08",
+   "lineas": 4,
+   "botellas": 468,
+   "parcial": false,
+   "falta": [],
+   "presupuesto": true,
+   "cerveza": false
+  },
+  {
+   "so": "S00473",
+   "cliente": "BRANDARG SAS",
+   "entrega": "",
+   "fecha": "2026-12-08",
+   "lineas": 1,
+   "botellas": 90,
+   "parcial": false,
+   "falta": [],
+   "presupuesto": false,
+   "cerveza": false
+  },
   {
    "so": "S00472",
    "cliente": "LUMIEN LTDA",
