@@ -6251,15 +6251,6 @@
   "nota_union": "Mario 09/12: Hiper armado en 1 sola etiqueta, 10 PLT en total"
  },
  {
-  "id": "S00445-QsnRs2Qv",
-  "titulo": "IBER COMPLEMENTO · S00445",
-  "cliente": "IBERPARK SA",
-  "entrega": "IBERPARK SA",
-  "lineas": 13,
-  "botellas": 460,
-  "creado": "2026-12-04T14:02:39.267981+00:00"
- },
- {
   "id": "A5630-SLW8Ghys",
   "titulo": "Factura A5630",
   "cliente": "PROMEDICO S.A.",
@@ -6422,5 +6413,14 @@
   "lineas": 1,
   "botellas": 576,
   "creado": "2026-12-09T13:37:09.437053+00:00"
+ },
+ {
+  "id": "S00445-QsnRs2Qv",
+  "titulo": "IBER COMPLEMENTO · S00445",
+  "cliente": "IBERPARK SA",
+  "entrega": "IBERPARK SA",
+  "lineas": 13,
+  "botellas": 484,
+  "creado": "2026-12-04T14:02:39.267981+00:00"
  }
 ]
