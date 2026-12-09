@@ -1,6 +1,33 @@
 {
- "generado": "09/12 11:39",
+ "generado": "09/12 11:50",
  "sos": [
+  {
+   "so": "S00478",
+   "cliente": "LUMIEN LTDA",
+   "entrega": "YURYS FREE SHOP",
+   "fecha": "2026-12-09",
+   "lineas": 2,
+   "botellas": 32256,
+   "parcial": false,
+   "falta": [
+    {
+     "code": "161",
+     "name": "CERVEZA BUDWEISER LIGHT BOTELLA 355 ML",
+     "qty": 16128,
+     "hay": 0,
+     "llega": ""
+    },
+    {
+     "code": "134",
+     "name": "CERVEZA BUDWEISER BOTELLA 355 ML",
+     "qty": 16128,
+     "hay": 0,
+     "llega": ""
+    }
+   ],
+   "presupuesto": true,
+   "cerveza": true
+  },
   {
    "so": "S00477",
    "cliente": "MARIO H VIDALES Y CIA SC",
