@@ -1,5 +1,5 @@
 {
- "generado": "09/12 15:16",
+ "generado": "09/12 15:37",
  "sos": [
   {
    "so": "S00478",
@@ -27,18 +27,6 @@
    ],
    "presupuesto": true,
    "cerveza": true
-  },
-  {
-   "so": "S00477",
-   "cliente": "MARIO H VIDALES Y CIA SC",
-   "entrega": "MARIO FREE SHOP",
-   "fecha": "2026-12-09",
-   "lineas": 3,
-   "botellas": 1620,
-   "parcial": false,
-   "falta": [],
-   "presupuesto": true,
-   "cerveza": false
   },
   {
    "so": "S00474",
@@ -199,18 +187,6 @@
    "lineas": 5,
    "botellas": 1380,
    "parcial": true,
-   "falta": [],
-   "presupuesto": false,
-   "cerveza": false
-  },
-  {
-   "so": "S00431",
-   "cliente": "MARIO H VIDALES Y CIA SC",
-   "entrega": "MARIO FREE SHOP",
-   "fecha": "2026-11-28",
-   "lineas": 2,
-   "botellas": 720,
-   "parcial": false,
    "falta": [],
    "presupuesto": false,
    "cerveza": false
@@ -604,20 +580,6 @@
    "entrega": "BARAO FREE SHOP",
    "fecha": "2026-11-26",
    "so": "S00424"
-  },
-  {
-   "fac": "A5590",
-   "cliente": "MARIO H VIDALES Y CIA SC",
-   "entrega": "MARIO FREE SHOP",
-   "fecha": "2026-11-25",
-   "so": "S00420"
-  },
-  {
-   "fac": "A5586",
-   "cliente": "MARIO H VIDALES Y CIA SC",
-   "entrega": "MARIO FREE SHOP",
-   "fecha": "2026-11-25",
-   "so": "S00417"
   },
   {
    "fac": "A5574",
