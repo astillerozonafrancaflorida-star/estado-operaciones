@@ -6360,7 +6360,52 @@
   "lineas": 4,
   "botellas": 462,
   "creado": "2026-12-09T19:41:40.964437+00:00",
-  "clave": "A5647"
+  "clave": "A5647",
+  "listo": {
+   "carpeta": "VESPA-A5647-09DIC26",
+   "armo": "Sebastian",
+   "fecha": "2026-12-09T20:49:32.224Z",
+   "ok": 4,
+   "n": 4,
+   "bot": 462,
+   "lin": [
+    [
+     "2843",
+     "VINO PINTIA 2021 750 ML",
+     180,
+     180
+    ],
+    [
+     "2553",
+     "VINO VIÑA GRAVONIA CRIANZA  BLANCO 2017 750 ML",
+     90,
+     90
+    ],
+    [
+     "3022",
+     "VINO SOLDERA CASE BASSE 2021 750 ML",
+     12,
+     12
+    ],
+    [
+     "2552",
+     "VINO TOKAJI OREMUS MANDOLAS BLANCO 2023 750 ML",
+     180,
+     180
+    ]
+   ],
+   "pal": 1,
+   "inicio": 1796848358705,
+   "fin": 1796848825199,
+   "activo_min": 7.8,
+   "lab_min": 7.8,
+   "lineas": 4,
+   "min_linea": 1.9,
+   "seg_bot": 1.0,
+   "inicio_txt": "09/12 17:32",
+   "fin_txt": "09/12 17:40",
+   "activo_txt": "8 min"
+  }
  },
  {
   "id": "A5623-A5628-2DA-5JmYyLaC",

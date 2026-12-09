@@ -7170,5 +7170,56 @@
     "sueltos": 0
    }
   ]
+ },
+ {
+  "id": "SAL-AUTO-A5623-A5628-1RA-oAYd8UVB",
+  "titulo": "VESPA BERTONE Y AGUINSKY FERNANDEZ / LE CARROUSSEL · A5647 · 1 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "09/12",
+  "creado": "2026-12-09T18:10-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5647",
+    "alias": [
+     "A5623-A5628-1RA",
+     "A5647"
+    ],
+    "nombre": "LE CARROUSSEL FREE SHOP · A5647",
+    "cliente": "VESPA BERTONE Y AGUINSKY FERNANDEZ",
+    "entrega": "LE CARROUSSEL FREE SHOP",
+    "carpeta": "VESPA-A5647-09DIC26",
+    "armo": "Sebastian",
+    "pallets": [
+     {
+      "p": "P2",
+      "bot": 462,
+      "items": [
+       [
+        "2843",
+        "VINO PINTIA 2021 750 ML",
+        180
+       ],
+       [
+        "2552",
+        "VINO TOKAJI OREMUS MANDOLAS BLANCO 2023 750 ML",
+        180
+       ],
+       [
+        "2553",
+        "VINO VIÑA GRAVONIA CRIANZA  BLANCO 2017 750 ML",
+        90
+       ],
+       [
+        "3022",
+        "VINO SOLDERA CASE BASSE 2021 750 ML",
+        12
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
  }
 ]

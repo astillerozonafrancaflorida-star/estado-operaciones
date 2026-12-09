@@ -1,5 +1,5 @@
 {
- "generado": "09/12 17:32",
+ "generado": "09/12 18:10",
  "sos": [
   {
    "so": "S00478",
@@ -469,6 +469,13 @@
  ],
  "falta": {},
  "facturas": [
+  {
+   "fac": "A5653",
+   "cliente": "CASA AMERICA S.A.",
+   "entrega": "SHOPPING CHINA RIVERA",
+   "fecha": "2026-12-09",
+   "so": "S00479"
+  },
   {
    "fac": "A5649",
    "cliente": "LUMIEN LTDA",
