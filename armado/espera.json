@@ -1,5 +1,5 @@
 {
- "generado": "09/12 08:10",
+ "generado": "09/12 09:02",
  "sos": [
   {
    "so": "S00474",
@@ -11,18 +11,6 @@
    "parcial": false,
    "falta": [],
    "presupuesto": true,
-   "cerveza": false
-  },
-  {
-   "so": "S00473",
-   "cliente": "BRANDARG SAS",
-   "entrega": "",
-   "fecha": "2026-12-08",
-   "lineas": 1,
-   "botellas": 90,
-   "parcial": false,
-   "falta": [],
-   "presupuesto": false,
    "cerveza": false
   },
   {
@@ -56,18 +44,6 @@
    "fecha": "2026-12-08",
    "lineas": 1,
    "botellas": 1092,
-   "parcial": false,
-   "falta": [],
-   "presupuesto": false,
-   "cerveza": false
-  },
-  {
-   "so": "S00468",
-   "cliente": "BRANDARG SAS",
-   "entrega": "",
-   "fecha": "2026-12-08",
-   "lineas": 1,
-   "botellas": 18,
    "parcial": false,
    "falta": [],
    "presupuesto": false,
@@ -389,25 +365,13 @@
    "cerveza": false
   },
   {
-   "so": "S00412",
-   "cliente": "BRANDARG SAS",
-   "entrega": "",
-   "fecha": "2026-11-25",
-   "lineas": 7,
-   "botellas": 66,
-   "parcial": false,
-   "falta": [],
-   "presupuesto": false,
-   "cerveza": false
-  },
-  {
    "so": "S00410",
    "cliente": "BRANDARG SAS",
    "entrega": "",
    "fecha": "2026-11-25",
-   "lineas": 44,
-   "botellas": 10464,
-   "parcial": false,
+   "lineas": 1,
+   "botellas": 8064,
+   "parcial": true,
    "falta": [
     {
      "code": "134",
@@ -418,7 +382,7 @@
     }
    ],
    "presupuesto": false,
-   "cerveza": false
+   "cerveza": true
   },
   {
    "so": "S00366",
@@ -445,9 +409,9 @@
    "cliente": "BRANDARG SAS",
    "entrega": "",
    "fecha": "2026-11-19",
-   "lineas": 7,
-   "botellas": 4884,
-   "parcial": false,
+   "lineas": 1,
+   "botellas": 3024,
+   "parcial": true,
    "falta": [
     {
      "code": "367",
@@ -458,27 +422,7 @@
     }
    ],
    "presupuesto": false,
-   "cerveza": false
-  },
-  {
-   "so": "S00395",
-   "cliente": "BRANDARG SAS",
-   "entrega": "",
-   "fecha": "2026-11-19",
-   "lineas": 17,
-   "botellas": 582,
-   "parcial": false,
-   "falta": [
-    {
-     "code": "367",
-     "name": "CERVEZA BUDWEISER LIGHT BOTELLA 473 ML",
-     "qty": 480,
-     "hay": 0,
-     "llega": ""
-    }
-   ],
-   "presupuesto": false,
-   "cerveza": false
+   "cerveza": true
   },
   {
    "so": "S00394",
@@ -751,18 +695,46 @@
  "falta": {},
  "facturas": [
   {
-   "fac": "A5633",
-   "cliente": "HIPER T Y N SRL",
-   "entrega": "HIPER FREE SHOP",
-   "fecha": "2026-12-08",
-   "so": "S00322"
+   "fac": "A5639",
+   "cliente": "BRANDARG SAS",
+   "entrega": "",
+   "fecha": "2026-12-09",
+   "so": "S00468"
   },
   {
-   "fac": "A5631",
-   "cliente": "PROMEDICO S.A.",
-   "entrega": "BARAO FREE SHOP",
-   "fecha": "2026-12-08",
-   "so": "S00462"
+   "fac": "A5638",
+   "cliente": "BRANDARG SAS",
+   "entrega": "",
+   "fecha": "2026-12-09",
+   "so": "S00473"
+  },
+  {
+   "fac": "A5637",
+   "cliente": "BRANDARG SAS",
+   "entrega": "",
+   "fecha": "2026-12-09",
+   "so": "S00412"
+  },
+  {
+   "fac": "A5636",
+   "cliente": "BRANDARG SAS",
+   "entrega": "",
+   "fecha": "2026-12-09",
+   "so": "S00410"
+  },
+  {
+   "fac": "A5635",
+   "cliente": "BRANDARG SAS",
+   "entrega": "",
+   "fecha": "2026-12-09",
+   "so": "S00395"
+  },
+  {
+   "fac": "A5634",
+   "cliente": "BRANDARG SAS",
+   "entrega": "",
+   "fecha": "2026-12-09",
+   "so": "S00396"
   },
   {
    "fac": "A5595",
@@ -798,13 +770,6 @@
    "entrega": "MARIO FREE SHOP",
    "fecha": "2026-11-24",
    "so": "S00368"
-  },
-  {
-   "fac": "A5562",
-   "cliente": "HIPER T Y N SRL",
-   "entrega": "HIPER FREE SHOP",
-   "fecha": "2026-11-24",
-   "so": "S00263"
   }
  ]
 }
