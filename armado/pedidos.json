@@ -6434,5 +6434,14 @@
   "lineas": 1,
   "botellas": 3360,
   "creado": "2026-12-09T20:30:42.342397+00:00"
+ },
+ {
+  "id": "A5652-PyfOhtwB",
+  "titulo": "Factura A5652",
+  "cliente": "BRANDARG SAS",
+  "entrega": "CORDOBA FREE SHOP (RIVERA)",
+  "lineas": 1,
+  "botellas": 3360,
+  "creado": "2026-12-09T20:30:53.410994+00:00"
  }
 ]
