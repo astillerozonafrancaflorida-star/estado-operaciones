@@ -6333,5 +6333,14 @@
   "lineas": 7,
   "botellas": 2100,
   "creado": "2026-12-09T11:53:14.890560+00:00"
+ },
+ {
+  "id": "A5638-2ftBvv4H",
+  "titulo": "Factura A5638",
+  "cliente": "BRANDARG SAS",
+  "entrega": "SIX FREE SHOP (CHUY)",
+  "lineas": 1,
+  "botellas": 90,
+  "creado": "2026-12-09T13:02:17.201038+00:00"
  }
 ]
