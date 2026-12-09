@@ -1,5 +1,5 @@
 {
- "generado": "09/12 17:10",
+ "generado": "09/12 17:32",
  "sos": [
   {
    "so": "S00478",
@@ -39,48 +39,6 @@
    "falta": [],
    "presupuesto": false,
    "cerveza": false
-  },
-  {
-   "so": "S00467",
-   "cliente": "BRANDARG SAS",
-   "entrega": "",
-   "fecha": "2026-12-08",
-   "lineas": 1,
-   "botellas": 3360,
-   "parcial": false,
-   "falta": [],
-   "presupuesto": false,
-   "cerveza": true,
-   "destino": "SHOPPING CHINA CHUY",
-   "zona": "CHUY"
-  },
-  {
-   "so": "S00466",
-   "cliente": "BRANDARG SAS",
-   "entrega": "",
-   "fecha": "2026-12-08",
-   "lineas": 1,
-   "botellas": 3360,
-   "parcial": false,
-   "falta": [],
-   "presupuesto": false,
-   "cerveza": true,
-   "destino": "SIX FREE SHOP",
-   "zona": "CHUY"
-  },
-  {
-   "so": "S00465",
-   "cliente": "BRANDARG SAS",
-   "entrega": "",
-   "fecha": "2026-12-08",
-   "lineas": 1,
-   "botellas": 3360,
-   "parcial": false,
-   "falta": [],
-   "presupuesto": false,
-   "cerveza": true,
-   "destino": "CORDOBA FREE SHOP",
-   "zona": "RIVERA"
   },
   {
    "so": "S00464",
