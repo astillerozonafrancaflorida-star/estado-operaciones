@@ -6349,7 +6349,70 @@
   "entrega": "HIPER FREE SHOP",
   "lineas": 7,
   "botellas": 2100,
-  "creado": "2026-12-09T11:53:14.890560+00:00"
+  "creado": "2026-12-09T11:53:14.890560+00:00",
+  "listo": {
+   "carpeta": "HIPER-A5633-A5504-A5562-A5640-09DIC26",
+   "armo": "Sebastian",
+   "fecha": "2026-12-09T14:31:50.682Z",
+   "ok": 7,
+   "n": 7,
+   "bot": 2100,
+   "lin": [
+    [
+     "2969",
+     "VINO MACAN CLASICO 2022 750 ML",
+     300,
+     300
+    ],
+    [
+     "2840",
+     "VINO ALION 2022 750 ML",
+     420,
+     420
+    ],
+    [
+     "2843",
+     "VINO PINTIA 2021 750 ML",
+     420,
+     420
+    ],
+    [
+     "2552",
+     "VINO TOKAJI OREMUS MANDOLAS BLANCO 2023 750 ML",
+     420,
+     420
+    ],
+    [
+     "2965",
+     "VINO MACAN 2021 750 ML",
+     300,
+     300
+    ],
+    [
+     "2834",
+     "VINO VEGA SICILIA VALBUENA 2021 750 ML",
+     120,
+     120
+    ],
+    [
+     "2772",
+     "VINO PRINCIPAL GRANDE RESERVA TINTO 2013 750ML",
+     120,
+     120
+    ]
+   ],
+   "pal": 4,
+   "inicio": 1796820214208,
+   "fin": 1796826289288,
+   "activo_min": 37.0,
+   "lab_min": 101.3,
+   "lineas": 7,
+   "min_linea": 5.3,
+   "seg_bot": 1.1,
+   "inicio_txt": "09/12 09:43",
+   "fin_txt": "09/12 11:24",
+   "activo_txt": "37 min"
+  }
  },
  {
   "id": "A5641-zc987yOx",

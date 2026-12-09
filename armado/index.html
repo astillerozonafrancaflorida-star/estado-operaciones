@@ -126,7 +126,7 @@ function render(){
   const q=($('q').value||'').trim().toLowerCase().replace(/^a(?=\d)/,'');  // buscador (Mario 03/12): factura, SO o cliente; busca también en los terminados viejos
   renderRec(q);
   P.forEach(p=>{let s=estado(p);const e=E[p.id]||{},en=s===2?enviado(p):null;if(en)s=3;if(q&&!(p.id+' '+(p.titulo||'')+' '+(p.cliente||'')+' '+(p.entrega||'')+' '+(p.clave||'')).toLowerCase().includes(q))return;  /* 08/12 (Mario): buscando por nombre se respeta la semana; buscando un número (factura/SO) se ven también los anteriores */
-  if(q&&/\d/.test(q)){}else if(s===3&&en.at<lunes())return;else if(s===2&&!salDe(p)&&String((p.listo||{}).fecha||'')<'2026-12-01'&&Date.now()-Date.parse((p.listo||{}).fecha||0)>3*86400000)return;/* terminados viejos sin salida (antes del 01/12): ya salieron */C[s].push(p)});
+  if(q&&/\d/.test(q)){}else if(s===3&&en.at<lunes())return;else if(s===2&&p.listo&&p.listo.fecha&&!salDe(p)&&String((p.listo||{}).fecha||'')<'2026-12-01'&&Date.now()-Date.parse((p.listo||{}).fecha||0)>3*86400000)return;/* terminados viejos sin salida (antes del 01/12): ya salieron */C[s].push(p)});
   C[3].sort((a,b)=>enviado(b).at-enviado(a).at);
   const ESP=[];C[0]=C[0].filter(p=>{const m=motEsp(p);if(m){ESP.push([p,m]);return false}return true});renderEsp(ESP,q);
   C.forEach((L,i)=>{const np=L.reduce((a,p)=>a+Math.max(0,(+((p.listo||{}).pal)||0)-Object.keys(p.dentro||{}).length),0);$('n'+i).textContent=L.length+(i>=2&&np?' · '+np+' pallets':'');$('c'+i).innerHTML=i===3?envHTML(L):L.length?L.map(p=>{const e=E[p.id]||{},g=e.prog,t=e.tomado||(i===1&&g&&g.op?{quien:g.op,at:g.recibido,auto:1}:null),mio=t&&String(t.quien).toLowerCase()===yo;  // sin 'Tomar' pero con avance: dueño = quien lo está armando (24/11)
