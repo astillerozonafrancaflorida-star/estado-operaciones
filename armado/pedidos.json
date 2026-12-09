@@ -6370,6 +6370,60 @@
   "lineas": 4,
   "botellas": 354,
   "creado": "2026-12-09T19:42:01.339548+00:00",
-  "clave": "A5648"
+  "clave": "A5648",
+  "listo": {
+   "carpeta": "VESPA-A5648-09DIC26",
+   "armo": "Sebastian",
+   "fecha": "2026-12-09T20:28:34.663Z",
+   "ok": 4,
+   "n": 4,
+   "bot": 354,
+   "lin": [
+    [
+     "2843",
+     "VINO PINTIA 2021 750 ML",
+     120,
+     120
+    ],
+    [
+     "2553",
+     "VINO VIÑA GRAVONIA CRIANZA  BLANCO 2017 750 ML",
+     102,
+     102
+    ],
+    [
+     "3022",
+     "VINO SOLDERA CASE BASSE 2021 750 ML",
+     12,
+     12
+    ],
+    [
+     "2552",
+     "VINO TOKAJI OREMUS MANDOLAS BLANCO 2023 750 ML",
+     120,
+     120
+    ]
+   ],
+   "pal": 1,
+   "inicio": 1796847178828,
+   "fin": 1796847642082,
+   "activo_min": 7.7,
+   "lab_min": 7.7,
+   "lineas": 4,
+   "min_linea": 1.9,
+   "seg_bot": 1.3,
+   "inicio_txt": "09/12 17:12",
+   "fin_txt": "09/12 17:20",
+   "activo_txt": "8 min"
+  }
+ },
+ {
+  "id": "A5650-JzdjRgpA",
+  "titulo": "Factura A5650",
+  "cliente": "BRANDARG SAS",
+  "entrega": "SHOPPING CHINA CHUY (CHUY)",
+  "lineas": 1,
+  "botellas": 3360,
+  "creado": "2026-12-09T20:30:25.517745+00:00"
  }
 ]
