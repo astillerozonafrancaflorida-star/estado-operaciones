@@ -1,5 +1,5 @@
 {
- "generado": "09/12 15:37",
+ "generado": "09/12 15:50",
  "sos": [
   {
    "so": "S00478",
@@ -36,18 +36,6 @@
    "lineas": 3,
    "botellas": 348,
    "parcial": true,
-   "falta": [],
-   "presupuesto": false,
-   "cerveza": false
-  },
-  {
-   "so": "S00472",
-   "cliente": "LUMIEN LTDA",
-   "entrega": "YURYS FREE SHOP",
-   "fecha": "2026-12-08",
-   "lineas": 7,
-   "botellas": 726,
-   "parcial": false,
    "falta": [],
    "presupuesto": false,
    "cerveza": false
@@ -166,14 +154,14 @@
      "name": "VINO JACOPO BIONDI SANTI SASSOALLORO 2024 750 ML",
      "qty": 1200,
      "hay": 0,
-     "llega": ""
+     "llega": "OC P00163 (abierta)"
     },
     {
      "code": "3023",
      "name": "VINO JACOPO BIONDI SANTI SASSOALLORO ORO 2022 750 ML",
      "qty": 300,
      "hay": 0,
-     "llega": ""
+     "llega": "OC P00163 (abierta)"
     }
    ],
    "presupuesto": true,
