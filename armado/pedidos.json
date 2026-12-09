@@ -6354,20 +6354,23 @@
  },
  {
   "id": "A5623-A5628-1RA-oAYd8UVB",
-  "titulo": "Facturas A5623 · A5628 · 1RA",
+  "titulo": "Factura A5647 · Vespa 1ª entrega",
   "cliente": "VESPA BERTONE Y AGUINSKY FERNANDEZ",
   "entrega": "LE CARROUSSEL FREE SHOP",
   "lineas": 4,
   "botellas": 462,
-  "creado": "2026-12-09T19:41:40.964437+00:00"
+  "creado": "2026-12-09T19:41:40.964437+00:00",
+  "clave": "A5647"
  },
  {
   "id": "A5623-A5628-2DA-5JmYyLaC",
-  "titulo": "Facturas A5623 · A5628 · 2DA",
+  "titulo": "Factura A5648 · Vespa 2ª entrega",
   "cliente": "VESPA BERTONE Y AGUINSKY FERNANDEZ",
   "entrega": "LE CARROUSSEL FREE SHOP",
   "lineas": 4,
   "botellas": 354,
-  "creado": "2026-12-09T19:42:01.339548+00:00"
+  "creado": "2026-12-09T19:42:01.339548+00:00",
+  "clave": "A5648",
+  "nota": "2ª entrega · no tomar hasta que avise la oficina"
  }
 ]
