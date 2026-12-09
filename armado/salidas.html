@@ -284,7 +284,7 @@ async function grupoDe(p){
   return {clave,alias:[...new Set([clave,base,...nums,...base.split('-')])],nombre:(ent||cli)+' · '+nums.join(' · '),cliente:p.cliente,entrega:p.entrega,carpeta:car,armo,pallets:pal,sueltos:0,pedido:p.id,_cli:cli,_nums:nums}}
 async function salidaDePedido(sid){const pid=sid.replace(/^SAL-AUTO-/,'');const p=(await pedidos()).find(x=>x.id===pid);if(!p)return null;
   const g=await grupoDe(p);if(!g.pallets.length)return null;
-  return {id:sid,provisoria:true,titulo:(g._cli+(g.entrega&&String(g.entrega).split(', ').slice(-1)[0]!==g._cli?' / '+String(g.entrega).split(', ').slice(-1)[0]:'')+' · '+g._nums.join(' · ')+' · '+g.pallets.length+' PLT').toUpperCase(),nota:'',fecha:new Date().toLocaleDateString('es-UY',{day:'2-digit',month:'2-digit'}),estado:'abierta',grupos:[g]}}
+  return {id:sid,provisoria:true,titulo:(g._cli+(g.entrega&&String(g.entrega).split(', ').slice(-1)[0]!==g._cli?' / '+String(g.entrega).split(', ').slice(-1)[0]:'')+' · '+g._nums.join(' · ')+' · '+g.pallets.filter(z=>!z.dentro).length+' PLT').toUpperCase(),nota:'',fecha:new Date().toLocaleDateString('es-UY',{day:'2-digit',month:'2-digit'}),estado:'abierta',grupos:[g]}}
 // Órdenes de salida con DUA (Mario 04/12): las crea la oficina en dua.html (KV DUA-INDEX + copia en armados-fotos/DUA/index.json).
 let DUAS=null;
 async function duas(){if(DUAS)return DUAS;let r=null;try{r=await getJ('/progreso/DUA-INDEX')}catch(e){}
@@ -294,7 +294,7 @@ async function salidaDeDua(sid){const n=sid.replace(/^SAL-DUA-/,'');const d=(awa
   // facturas autorizadas sin orden de armado en la app (Mario 04/12): se aceptan sus etiquetas aunque no haya respaldo
   for(const f of d.facturas||[]){const F=String(f).toUpperCase(),num=F.replace(/^[A-Z]+/,'');G.push({clave:F,alias:[...new Set([F,num,'A'+num])],nombre:'Factura '+F+' (sin armado en la app)',cliente:'',entrega:'',carpeta:'',armo:'',pallets:[],sueltos:0,pedido:'',_cli:'',_nums:[F],libre:true})}
   if(!G.length)return null;
-  const tot=G.reduce((a,g)=>a+g.pallets.length,0),cli=[...new Set(G.map(g=>g._cli).filter(Boolean))].join(' / ')||'FACTURAS';
+  const tot=G.reduce((a,g)=>a+g.pallets.filter(z=>!z.dentro).length,0),cli=[...new Set(G.map(g=>g._cli).filter(Boolean))].join(' / ')||'FACTURAS';
   return {id:sid,dua:d.n,titulo:('DUA '+d.n+' · '+cli+' · '+G.flatMap(g=>g._nums).join(' · ')+' · '+tot+' PLT').toUpperCase(),
     nota:(d.nota?d.nota+' · ':'')+'Orden de salida de '+(d.por||'la oficina')+(G.some(g=>g.libre)?' · hay facturas sin armado terminado: sus pallets se suman al escanear la etiqueta':''),
     fecha:new Date(d.at).toLocaleDateString('es-UY',{day:'2-digit',month:'2-digit'}),estado:'abierta',grupos:G}}
