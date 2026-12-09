@@ -1,16 +1,16 @@
 {
- "generado": "09/12 09:10",
+ "generado": "09/12 09:37",
  "sos": [
   {
    "so": "S00474",
    "cliente": "HIPER T Y N SRL",
    "entrega": "HIPER FREE SHOP",
-   "fecha": "2026-12-08",
+   "fecha": "2026-12-09",
    "lineas": 4,
    "botellas": 468,
    "parcial": false,
    "falta": [],
-   "presupuesto": true,
+   "presupuesto": false,
    "cerveza": false
   },
   {
@@ -59,7 +59,9 @@
    "parcial": false,
    "falta": [],
    "presupuesto": false,
-   "cerveza": true
+   "cerveza": true,
+   "destino": "SHOPPING CHINA CHUY",
+   "zona": "CHUY"
   },
   {
    "so": "S00466",
@@ -71,7 +73,9 @@
    "parcial": false,
    "falta": [],
    "presupuesto": false,
-   "cerveza": true
+   "cerveza": true,
+   "destino": "SIX FREE SHOP",
+   "zona": "CHUY"
   },
   {
    "so": "S00465",
@@ -83,7 +87,9 @@
    "parcial": false,
    "falta": [],
    "presupuesto": false,
-   "cerveza": true
+   "cerveza": true,
+   "destino": "CORDOBA FREE SHOP",
+   "zona": "RIVERA"
   },
   {
    "so": "S00464",
@@ -95,7 +101,9 @@
    "parcial": false,
    "falta": [],
    "presupuesto": false,
-   "cerveza": true
+   "cerveza": true,
+   "destino": "NEPAL FREE SHOP",
+   "zona": "RIVERA"
   },
   {
    "so": "S00441",
@@ -382,7 +390,9 @@
     }
    ],
    "presupuesto": false,
-   "cerveza": true
+   "cerveza": true,
+   "destino": "NATURAL FREE SHOP",
+   "zona": "CHUY"
   },
   {
    "so": "S00366",
@@ -422,7 +432,9 @@
     }
    ],
    "presupuesto": false,
-   "cerveza": true
+   "cerveza": true,
+   "destino": "CONTINENTAL FREE SHOP",
+   "zona": "RIVERA"
   },
   {
    "so": "S00394",
@@ -442,7 +454,9 @@
     }
    ],
    "presupuesto": false,
-   "cerveza": true
+   "cerveza": true,
+   "destino": "ALFA FREE SHOP",
+   "zona": "RIVERA"
   },
   {
    "so": "S00386",
@@ -469,7 +483,9 @@
     }
    ],
    "presupuesto": false,
-   "cerveza": true
+   "cerveza": true,
+   "destino": "ZEBRA FREE SHOP",
+   "zona": "RIVERA"
   },
   {
    "so": "S00385",
@@ -489,7 +505,9 @@
     }
    ],
    "presupuesto": false,
-   "cerveza": true
+   "cerveza": true,
+   "destino": "MADRID FREE SHOP",
+   "zona": "RIVERA"
   },
   {
    "so": "S00377",
@@ -699,42 +717,54 @@
    "cliente": "BRANDARG SAS",
    "entrega": "",
    "fecha": "2026-12-09",
-   "so": "S00468"
+   "so": "S00468",
+   "destino": "BARAO FREE SHOP",
+   "zona": "RIVERA"
   },
   {
    "fac": "A5638",
    "cliente": "BRANDARG SAS",
    "entrega": "",
    "fecha": "2026-12-09",
-   "so": "S00473"
+   "so": "S00473",
+   "destino": "SIX FREE SHOP",
+   "zona": "CHUY"
   },
   {
    "fac": "A5637",
    "cliente": "BRANDARG SAS",
    "entrega": "",
    "fecha": "2026-12-09",
-   "so": "S00412"
+   "so": "S00412",
+   "destino": "ANGRA FREE SHOP",
+   "zona": "CHUY"
   },
   {
    "fac": "A5636",
    "cliente": "BRANDARG SAS",
    "entrega": "",
    "fecha": "2026-12-09",
-   "so": "S00410"
+   "so": "S00410",
+   "destino": "NATURAL FREE SHOP",
+   "zona": "CHUY"
   },
   {
    "fac": "A5635",
    "cliente": "BRANDARG SAS",
    "entrega": "",
    "fecha": "2026-12-09",
-   "so": "S00395"
+   "so": "S00395",
+   "destino": "ALFA FREE SHOP",
+   "zona": "RIVERA"
   },
   {
    "fac": "A5634",
    "cliente": "BRANDARG SAS",
    "entrega": "",
    "fecha": "2026-12-09",
-   "so": "S00396"
+   "so": "S00396",
+   "destino": "CONTINENTAL FREE SHOP",
+   "zona": "RIVERA"
   },
   {
    "fac": "A5595",
@@ -762,7 +792,9 @@
    "cliente": "BRANDARG SAS",
    "entrega": "",
    "fecha": "2026-11-24",
-   "so": "S00397"
+   "so": "S00397",
+   "destino": "MADRID FREE SHOP",
+   "zona": "RIVERA"
   },
   {
    "fac": "A5569",

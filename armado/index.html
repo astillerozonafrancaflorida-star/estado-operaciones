@@ -73,8 +73,13 @@ function renderEsp(ESP,q){
   const ver=ls('esp_so')!=='0';
   $('cS').innerHTML=GL.length?`<div class="soh"><span>📝 Sin orden de armado · ${GL.length} clientes</span><button data-toggso="1">${ver?'Ocultar':'Mostrar'}</button></div>`+(ver?GL.map(g=>{const F=g.L.flatMap(s=>s.falta||[]);const bot=g.L.reduce((a,s)=>a+s.botellas,0);
     return `<div class="card so"><b>${esc(g.cli)}</b><div class="mu">${[...g.ent].map(esc).join(' · ')}${g.ent.size?' · ':''}${g.F.length?g.F.length+' fact. · ':''}${g.L.length?g.L.length+' SO · '+fmt(bot)+' bot.':''}</div>`
-    +g.F.map(f=>`<div class="mu" style="margin-top:3px">📄 <b style="display:inline;font-size:12px">${esc(f.fac)}</b> · facturada, sin orden de armado${f.so?' · '+esc(f.so):''}</div>`).join('')
-    +g.L.map(s=>`<div class="mu" style="margin-top:3px">${s.presupuesto?'📋':'📝'} <b style="display:inline;font-size:12px">${esc(s.so)}</b>${s.presupuesto?' · presupuesto':''} · ${s.lineas} lín. · ${fmt(s.botellas)} bot.${s.parcial?' · resto':''}${s.cerveza?' · 🍺':''}${s.falta&&s.falta.length?' · <span style="color:#9B1C14;font-weight:700">🚢 falta '+s.falta.length+'</span>':''}</div>`).join('')
+    +(()=>{const rL=s=>`<div class="mu" style="margin-top:3px">${s.presupuesto?'📋':'📝'} <b style="display:inline;font-size:12px">${esc(s.so)}</b>${s.presupuesto?' · presupuesto':''} · ${s.lineas} lín. · ${fmt(s.botellas)} bot.${s.destino?' · '+esc(s.destino):''}${s.parcial?' · resto':''}${s.cerveza?' · 🍺':''}${s.falta&&s.falta.length?' · <span style="color:#9B1C14;font-weight:700">🚢 falta '+s.falta.length+'</span>':''}</div>`;const rF=f=>`<div class="mu" style="margin-top:3px">📄 <b style="display:inline;font-size:12px">${esc(f.fac)}</b> · facturada, sin orden de armado${f.so?' · '+esc(f.so):''}${f.destino?' · '+esc(f.destino):''}</div>`;
+      if(!/^BRANDARG/i.test(g.cli))return g.F.map(rF).join('')+g.L.map(rL).join('');
+      /* 09/12 Mario: BRANDARG con sub-etiquetas por ubicación del free shop */
+      const Z={};g.F.forEach(f=>(Z[f.zona||'SIN DESTINO']=Z[f.zona||'SIN DESTINO']||{F:[],L:[]}).F.push(f));g.L.forEach(x=>(Z[x.zona||'SIN DESTINO']=Z[x.zona||'SIN DESTINO']||{F:[],L:[]}).L.push(x));
+      return Object.keys(Z).sort((a,b)=>(a==='SIN DESTINO')-(b==='SIN DESTINO')||a.localeCompare(b)).map(z=>{const b=Z[z].L.reduce((a,x)=>a+x.botellas,0);
+        return `<div style="margin-top:8px;border-left:3px solid #1F3864;padding:2px 0 2px 7px;background:rgba(31,56,100,.05);border-radius:4px"><b style="font-size:12.5px">📍 ${esc(z)}</b><div class="mu">${Z[z].F.length?Z[z].F.length+' fact. · ':''}${Z[z].L.length?Z[z].L.length+' SO · '+fmt(b)+' bot.':''}</div>`+Z[z].F.map(rF).join('')+Z[z].L.map(rL).join('')+'</div>'}).join('')})()
+    
     +(F.length?'<span class="mot r">🚢 Falta mercadería</span>'+faltaTxt(F):'')+'</div>'}).join(''):''):'';
   const S_n=S.length+FC.length;
   $('nE').textContent=ESP.length+(GL.length?' · '+GL.length+' clientes':'');
