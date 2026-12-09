@@ -83,10 +83,10 @@ function renderEsp(ESP,q){
             /* 09/12 Mario: dentro de la ciudad, una etiqueta por cliente (free shop) */
             return Object.keys(C).sort().map(c=>{const bc=C[c].L.reduce((a,x)=>a+x.botellas,0);
               return `<div style="margin:6px 4px 2px 0;border:1px solid rgba(31,56,100,.18);border-radius:6px;padding:4px 7px;background:#fff"><b style="font-size:12px">${esc(c)}</b><div class="mu" style="font-size:11px">${C[c].F.length?C[c].F.length+' fact. · ':''}${C[c].L.length?C[c].L.length+' SO · '+fmt(bc)+' bot.':''}</div>`
-                +C[c].F.map(f=>rF(f,1)).join('')+C[c].L.map(x=>rL(x,1)).join('')+'</div>'}).join('')})()
+                +C[c].F.map(f=>rF(f,1)).join('')+C[c].L.map(x=>rL(x,1)).join('')+((Fc=>Fc.length?'<span class="mot r">🚢 Falta mercadería</span>'+faltaTxt(Fc):'')(C[c].L.flatMap(x=>x.falta||[])))+'</div>'}).join('')})()
           +'</div>'}).join('')})()
     
-    +(F.length?'<span class="mot r">🚢 Falta mercadería</span>'+faltaTxt(F):'')+'</div>'}).join(''):''):'';
+    +(F.length&&!/^BRANDARG/i.test(g.cli)?'<span class="mot r">🚢 Falta mercadería</span>'+faltaTxt(F):'')+'</div>'}).join(''):''):'';
   const S_n=S.length+FC.length;
   $('nE').textContent=ESP.length+(GL.length?' · '+GL.length+' clientes':'');
   if(!ESP.length&&!GL.length)$('cE').innerHTML='<div class="empty">—</div>';
