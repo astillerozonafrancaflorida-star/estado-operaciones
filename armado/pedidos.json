@@ -4169,7 +4169,8 @@
    "inicio_txt": "07/12 08:38",
    "fin_txt": "07/12 08:49",
    "activo_txt": "11 min"
-  }
+  },
+  "unida_a": "A5515-0IraPHWn"
  },
  {
   "id": "A5604-BHTpwtWx",
@@ -5924,7 +5925,8 @@
    "inicio_txt": "07/12 09:16",
    "fin_txt": "07/12 11:17",
    "activo_txt": "38 min"
-  }
+  },
+  "unida_a": "A5515-0IraPHWn"
  },
  {
   "id": "A5611-pxBxmSO7",
@@ -5979,7 +5981,7 @@
   "dentro": {
    "P1": "A5613-A5614-A5615|P3"
   },
-  "unida_a": "A5613-A5614-A5615-ijcZrpsd"
+  "unida_a": "A5515-0IraPHWn"
  },
  {
   "id": "ubicar-desarmar-a5256-xpM8Prva",
@@ -6244,7 +6246,9 @@
    "inicio_txt": "08/12 08:31",
    "fin_txt": "08/12 15:22",
    "activo_txt": "2 h 01 min"
-  }
+  },
+  "pal_fijo": 10,
+  "nota_union": "Mario 09/12: Hiper armado en 1 sola etiqueta, 10 PLT en total"
  },
  {
   "id": "S00445-QsnRs2Qv",
@@ -6298,7 +6302,8 @@
    "inicio_txt": "08/12 15:40",
    "fin_txt": "08/12 15:44",
    "activo_txt": "4 min"
-  }
+  },
+  "unida_a": "A5515-0IraPHWn"
  },
  {
   "id": "ubicar-espana-26-00917-8DOYoL60",
