@@ -6350,5 +6350,14 @@
   "lineas": 7,
   "botellas": 2100,
   "creado": "2026-12-09T11:53:14.890560+00:00"
+ },
+ {
+  "id": "A5641-zc987yOx",
+  "titulo": "Factura A5641",
+  "cliente": "GEMISTER S.A",
+  "entrega": "BRASIL FREE SHOP",
+  "lineas": 1,
+  "botellas": 576,
+  "creado": "2026-12-09T13:37:09.437053+00:00"
  }
 ]
