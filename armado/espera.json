@@ -1,5 +1,5 @@
 {
- "generado": "09/12 16:56",
+ "generado": "09/12 17:10",
  "sos": [
   {
    "so": "S00478",
@@ -8,7 +8,7 @@
    "fecha": "2026-12-09",
    "lineas": 2,
    "botellas": 32256,
-   "parcial": false,
+   "parcial": true,
    "falta": [
     {
      "code": "161",
@@ -25,7 +25,7 @@
      "llega": ""
     }
    ],
-   "presupuesto": true,
+   "presupuesto": false,
    "cerveza": true
   },
   {
@@ -511,6 +511,13 @@
  ],
  "falta": {},
  "facturas": [
+  {
+   "fac": "A5649",
+   "cliente": "LUMIEN LTDA",
+   "entrega": "YURYS FREE SHOP",
+   "fecha": "2026-12-09",
+   "so": "S00478"
+  },
   {
    "fac": "A5646",
    "cliente": "LUMIEN LTDA",
