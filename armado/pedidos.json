@@ -6351,5 +6351,14 @@
   "lineas": 7,
   "botellas": 66,
   "creado": "2026-12-09T13:02:33.403496+00:00"
+ },
+ {
+  "id": "A5636-c0PlhjwB",
+  "titulo": "Factura A5636",
+  "cliente": "BRANDARG SAS",
+  "entrega": "NATURAL FREE SHOP (CHUY)",
+  "lineas": 43,
+  "botellas": 2400,
+  "creado": "2026-12-09T13:02:42.466663+00:00"
  }
 ]
