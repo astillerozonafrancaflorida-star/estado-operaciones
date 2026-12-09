@@ -6443,5 +6443,14 @@
   "lineas": 3,
   "botellas": 1620,
   "creado": "2026-12-09T18:30:00.581640+00:00"
+ },
+ {
+  "id": "A5643-LublxKeP",
+  "titulo": "Factura A5643",
+  "cliente": "MARIO H VIDALES Y CIA SC",
+  "entrega": "MARIO FREE SHOP",
+  "lineas": 2,
+  "botellas": 720,
+  "creado": "2026-12-09T18:32:53.537502+00:00"
  }
 ]
