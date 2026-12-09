@@ -1,5 +1,5 @@
 {
- "generado": "09/12 10:24",
+ "generado": "09/12 10:29",
  "sos": [
   {
    "so": "S00474",
@@ -166,28 +166,28 @@
      "name": "VINO GANDOLINI LAS 3 MARIAS VINEYARD CABERNET SAUVIGNON 2020",
      "qty": 300,
      "hay": 0,
-     "llega": "camión P00134 · llega 09/12"
+     "llega": ""
     },
     {
      "code": "2761",
      "name": "VINO SEÑA 2023 750 ML",
      "qty": 120,
      "hay": 0,
-     "llega": "camión P00135 · llega 09/12"
+     "llega": ""
     },
     {
      "code": "3532",
      "name": "VINO ALMA VIVA 2024 750 ML ",
      "qty": 360,
      "hay": 0,
-     "llega": "camión P00131 · llega 09/12"
+     "llega": ""
     },
     {
      "code": "3141",
      "name": "VINO MEMORIAS 2024 750 ML",
      "qty": 240,
      "hay": 0,
-     "llega": "camión P00130 · llega 09/12"
+     "llega": ""
     }
    ],
    "presupuesto": false,
@@ -207,14 +207,14 @@
      "name": "VINO GANDOLINI LAS 3 MARIAS VINEYARD CABERNET SAUVIGNON 2020",
      "qty": 120,
      "hay": 0,
-     "llega": "camión P00134 · llega 09/12"
+     "llega": ""
     },
     {
      "code": "3141",
      "name": "VINO MEMORIAS 2024 750 ML",
      "qty": 600,
      "hay": 0,
-     "llega": "camión P00130 · llega 09/12"
+     "llega": ""
     }
    ],
    "presupuesto": false,
@@ -234,91 +234,91 @@
      "name": "VINO UNDURRAGA ALTAZOR 2024 750 ML",
      "qty": 180,
      "hay": 0,
-     "llega": "camión P00137 · llega 09/12"
+     "llega": ""
     },
     {
      "code": "3556",
      "name": "VINO UNDURRAGA EXTINTO CARMENERE 2024 750 ML",
      "qty": 60,
      "hay": 0,
-     "llega": "camión P00137 · llega 09/12"
+     "llega": ""
     },
     {
      "code": "3557",
      "name": "VINO UNDURRAGA FOUNDER´S COLLECTION CABERNET SAUVIGNON 2023 ",
      "qty": 60,
      "hay": 0,
-     "llega": "camión P00137 · llega 09/12"
+     "llega": ""
     },
     {
      "code": "3558",
      "name": "VINO UNDURRAGA FOUNDER´S COLLECTION CARMENERE 2023 750 ML",
      "qty": 60,
      "hay": 0,
-     "llega": "camión P00137 · llega 09/12"
+     "llega": ""
     },
     {
      "code": "3559",
      "name": "VINO UNDURRAGA T.H. CABERNET SAUVIGNON MAIPO 2023 750 ML",
      "qty": 60,
      "hay": 0,
-     "llega": "camión P00137 · llega 09/12"
+     "llega": ""
     },
     {
      "code": "3141",
      "name": "VINO MEMORIAS 2024 750 ML",
      "qty": 600,
      "hay": 0,
-     "llega": "camión P00130 · llega 09/12"
+     "llega": ""
     },
     {
      "code": "3549",
      "name": "VINO GANDOLINI LAS 3 MARIAS VINEYARD CABERNET SAUVIGNON 2020",
      "qty": 120,
      "hay": 0,
-     "llega": "camión P00134 · llega 09/12"
+     "llega": ""
     },
     {
      "code": "3543",
      "name": "VINO CHATEAU LOS BOLDOS TRADICION RESERVA CABERNET 2024 750 ",
      "qty": 240,
      "hay": 0,
-     "llega": "camión P00132 · llega 09/12"
+     "llega": ""
     },
     {
      "code": "3542",
      "name": "VINO CHATEAU LOS BOLDOS TRADICION RESERVA CARMENERE 2025 750",
      "qty": 240,
      "hay": 0,
-     "llega": "camión P00132 · llega 09/12"
+     "llega": ""
     },
     {
      "code": "3544",
      "name": "VINO CHATEAU LOS BOLDOS TRADICION RESERVA CHARDONNAY 2026 75",
      "qty": 120,
      "hay": 0,
-     "llega": "camión P00132 · llega 09/12"
+     "llega": ""
     },
     {
      "code": "2416",
      "name": "VINO CHATEAU LOS BOLDOS TRADICION RESERVA MERLOT 2024 750 ML",
      "qty": 240,
      "hay": 0,
-     "llega": "camión P00132 · llega 09/12"
+     "llega": ""
     },
     {
      "code": "3545",
      "name": "VINO CHATEAU LOS BOLDOS TRADICION RESERVA SAUVIGNON BLANC 20",
      "qty": 120,
      "hay": 0,
-     "llega": "camión P00132 · llega 09/12"
+     "llega": ""
     },
     {
      "code": "3532",
      "name": "VINO ALMA VIVA 2024 750 ML ",
      "qty": 120,
      "hay": 0,
-     "llega": "camión P00131 · llega 09/12"
+     "llega": ""
     }
    ],
    "presupuesto": false,
@@ -338,35 +338,35 @@
      "name": "VINO UNDURRAGA ALTAZOR 2024 750 ML",
      "qty": 60,
      "hay": 0,
-     "llega": "camión P00137 · llega 09/12"
+     "llega": ""
     },
     {
      "code": "3556",
      "name": "VINO UNDURRAGA EXTINTO CARMENERE 2024 750 ML",
      "qty": 12,
      "hay": 0,
-     "llega": "camión P00137 · llega 09/12"
+     "llega": ""
     },
     {
      "code": "3557",
      "name": "VINO UNDURRAGA FOUNDER´S COLLECTION CABERNET SAUVIGNON 2023 ",
      "qty": 12,
      "hay": 0,
-     "llega": "camión P00137 · llega 09/12"
+     "llega": ""
     },
     {
      "code": "3558",
      "name": "VINO UNDURRAGA FOUNDER´S COLLECTION CARMENERE 2023 750 ML",
      "qty": 12,
      "hay": 0,
-     "llega": "camión P00137 · llega 09/12"
+     "llega": ""
     },
     {
      "code": "3559",
      "name": "VINO UNDURRAGA T.H. CABERNET SAUVIGNON MAIPO 2023 750 ML",
      "qty": 12,
      "hay": 0,
-     "llega": "camión P00137 · llega 09/12"
+     "llega": ""
     }
    ],
    "presupuesto": true,
@@ -647,7 +647,7 @@
      "name": "VINO ALMA VIVA 2024 750 ML ",
      "qty": 120,
      "hay": 0,
-     "llega": "camión P00131 · llega 09/12"
+     "llega": ""
     }
    ],
    "presupuesto": false,
