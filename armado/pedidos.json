@@ -6406,7 +6406,9 @@
   "entrega": "BRASIL FREE SHOP",
   "lineas": 1,
   "botellas": 576,
-  "creado": "2026-12-09T13:37:09.437053+00:00"
+  "creado": "2026-12-09T13:37:09.437053+00:00",
+  "interna": true,
+  "nota": "Venta interna · autorizada a salir al terminar el armado"
  },
  {
   "id": "S00445-QsnRs2Qv",

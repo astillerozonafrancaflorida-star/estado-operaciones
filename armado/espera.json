@@ -1,5 +1,5 @@
 {
- "generado": "09/12 16:11",
+ "generado": "09/12 16:36",
  "sos": [
   {
    "so": "S00478",
@@ -36,30 +36,6 @@
    "lineas": 3,
    "botellas": 348,
    "parcial": true,
-   "falta": [],
-   "presupuesto": false,
-   "cerveza": false
-  },
-  {
-   "so": "S00471",
-   "cliente": "LUMIEN LTDA",
-   "entrega": "YURYS FREE SHOP",
-   "fecha": "2026-12-08",
-   "lineas": 6,
-   "botellas": 816,
-   "parcial": false,
-   "falta": [],
-   "presupuesto": false,
-   "cerveza": false
-  },
-  {
-   "so": "S00470",
-   "cliente": "LUMIEN LTDA",
-   "entrega": "YURYS FREE SHOP",
-   "fecha": "2026-12-08",
-   "lineas": 1,
-   "botellas": 1092,
-   "parcial": false,
    "falta": [],
    "presupuesto": false,
    "cerveza": false
@@ -535,6 +511,20 @@
  ],
  "falta": {},
  "facturas": [
+  {
+   "fac": "A5646",
+   "cliente": "LUMIEN LTDA",
+   "entrega": "YURYS FREE SHOP",
+   "fecha": "2026-12-09",
+   "so": "S00470"
+  },
+  {
+   "fac": "A5645",
+   "cliente": "LUMIEN LTDA",
+   "entrega": "YURYS FREE SHOP",
+   "fecha": "2026-12-09",
+   "so": "S00471"
+  },
   {
    "fac": "A5639",
    "cliente": "BRANDARG SAS",

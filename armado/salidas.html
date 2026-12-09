@@ -227,6 +227,7 @@ function render(soft){
       ${m&&m.foto?`<div class="items"><a class="ver" href="${FB}SALIDA-${SAL.id.toUpperCase()}/${m.foto}" target="_blank">ver foto de respaldo</a></div>`:''}
       ${(p.items||[]).length?`<div class="items"><button class="ver" data-ver="${gi}-${pi}">ver contenido</button><div id="v${gi}-${pi}" hidden>${p.items.map(i=>`${esc(i[0])} · ${esc(i[1])} · <b>${fmt(i[2])}</b>`).join('<br>')}</div></div>`:''}`}).join('')}</div>`}).join('')}
   ${esMio()&&!CER?'<div class="mu">Si el QR no se lee, tocá el pallet: podés marcarlo con una foto de respaldo o a mano. Para desmarcarlo, tocalo dos veces.</div>':''}`;
+  // 09/12 (Mario): venta INTERNA (p.interna en pedidos.json) = autorizada a salir ni bien queda armada, sin DUA (salidaDePedido le pone dua 'VENTA INTERNA').
   // Órdenes de salida con DUA (Mario 04/12): sin DUA no se carga nada; con DUA solo los pallets de las facturas de la orden.
   if(!CER&&!SAL.dua){$('root').querySelector('.card').insertAdjacentHTML('beforebegin',`<div class="alert bad">⛔ Esta salida no tiene orden de salida con DUA. No se puede cargar.<br><span style="font-weight:500">La oficina (Mario, Emilia o Analía) tiene que crear la orden en el tablero → 📄 Órdenes de salida (DUA), con las facturas autorizadas.</span></div>`)}
   else if(!CER){const mio=esMio();
@@ -284,7 +285,7 @@ async function grupoDe(p){
   return {clave,alias:[...new Set([clave,base,...nums,...base.split('-')])],nombre:(ent||cli)+' · '+nums.join(' · '),cliente:p.cliente,entrega:p.entrega,carpeta:car,armo,pallets:pal,sueltos:0,pedido:p.id,_cli:cli,_nums:nums}}
 async function salidaDePedido(sid){const pid=sid.replace(/^SAL-AUTO-/,'');const p=(await pedidos()).find(x=>x.id===pid);if(!p)return null;
   const g=await grupoDe(p);if(!g.pallets.length)return null;
-  return {id:sid,provisoria:true,titulo:(g._cli+(g.entrega&&String(g.entrega).split(', ').slice(-1)[0]!==g._cli?' / '+String(g.entrega).split(', ').slice(-1)[0]:'')+' · '+g._nums.join(' · ')+' · '+g.pallets.filter(z=>!z.dentro).length+' PLT').toUpperCase(),nota:'',fecha:new Date().toLocaleDateString('es-UY',{day:'2-digit',month:'2-digit'}),estado:'abierta',grupos:[g]}}
+  return {id:sid,provisoria:true,...(p.interna?{dua:'VENTA INTERNA',interna:true}:{}),titulo:(g._cli+(g.entrega&&String(g.entrega).split(', ').slice(-1)[0]!==g._cli?' / '+String(g.entrega).split(', ').slice(-1)[0]:'')+' · '+g._nums.join(' · ')+' · '+g.pallets.filter(z=>!z.dentro).length+' PLT').toUpperCase(),nota:'',fecha:new Date().toLocaleDateString('es-UY',{day:'2-digit',month:'2-digit'}),estado:'abierta',grupos:[g]}}
 // Órdenes de salida con DUA (Mario 04/12): las crea la oficina en dua.html (KV DUA-INDEX + copia en armados-fotos/DUA/index.json).
 let DUAS=null;
 async function duas(){if(DUAS)return DUAS;let r=null;try{r=await getJ('/progreso/DUA-INDEX')}catch(e){}
