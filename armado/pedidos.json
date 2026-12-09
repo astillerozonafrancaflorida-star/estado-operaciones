@@ -6353,15 +6353,6 @@
   "nota": "semana del 21"
  },
  {
-  "id": "A5623-A5628-1RA-oAYd8UVB",
-  "titulo": "Facturas A5623 · A5628 · 1RA",
-  "cliente": "VESPA BERTONE Y AGUINSKY FERNANDEZ",
-  "entrega": "LE CARROUSSEL FREE SHOP",
-  "lineas": 4,
-  "botellas": 462,
-  "creado": "2026-12-09T19:41:40.964437+00:00"
- },
- {
   "id": "A5623-A5628-2DA-5JmYyLaC",
   "titulo": "Facturas A5623 · A5628 · 2DA",
   "cliente": "VESPA BERTONE Y AGUINSKY FERNANDEZ",
@@ -6369,5 +6360,14 @@
   "lineas": 4,
   "botellas": 354,
   "creado": "2026-12-09T19:42:01.339548+00:00"
+ },
+ {
+  "id": "A5623-A5628-1RA-oAYd8UVB",
+  "titulo": "Facturas A5623 · A5628 · 1RA",
+  "cliente": "VESPA BERTONE Y AGUINSKY FERNANDEZ",
+  "entrega": "LE CARROUSSEL FREE SHOP",
+  "lineas": 4,
+  "botellas": 462,
+  "creado": "2026-12-09T19:41:40.964437+00:00"
  }
 ]
