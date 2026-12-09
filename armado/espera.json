@@ -1,5 +1,5 @@
 {
- "generado": "09/12 09:48",
+ "generado": "09/12 10:10",
  "sos": [
   {
    "so": "S00474",
@@ -713,13 +713,6 @@
  "falta": {},
  "facturas": [
   {
-   "fac": "A5640",
-   "cliente": "HIPER T Y N SRL",
-   "entrega": "HIPER FREE SHOP",
-   "fecha": "2026-12-09",
-   "so": "S00474"
-  },
-  {
    "fac": "A5639",
    "cliente": "BRANDARG SAS",
    "entrega": "",
@@ -727,33 +720,6 @@
    "so": "S00468",
    "destino": "BARAO FREE SHOP",
    "zona": "RIVERA"
-  },
-  {
-   "fac": "A5638",
-   "cliente": "BRANDARG SAS",
-   "entrega": "",
-   "fecha": "2026-12-09",
-   "so": "S00473",
-   "destino": "SIX FREE SHOP",
-   "zona": "CHUY"
-  },
-  {
-   "fac": "A5637",
-   "cliente": "BRANDARG SAS",
-   "entrega": "",
-   "fecha": "2026-12-09",
-   "so": "S00412",
-   "destino": "ANGRA FREE SHOP",
-   "zona": "CHUY"
-  },
-  {
-   "fac": "A5636",
-   "cliente": "BRANDARG SAS",
-   "entrega": "",
-   "fecha": "2026-12-09",
-   "so": "S00410",
-   "destino": "NATURAL FREE SHOP",
-   "zona": "CHUY"
   },
   {
    "fac": "A5635",
