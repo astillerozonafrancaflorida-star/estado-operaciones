@@ -3762,7 +3762,7 @@
   "nota": "Automática al terminar el armado",
   "fecha": "07/12",
   "creado": "2026-12-07T09:21-03:00",
-  "estado": "abierta",
+  "estado": "cerrada",
   "grupos": [
    {
     "clave": "A5568",
@@ -3825,7 +3825,107 @@
     ],
     "sueltos": 0
    }
-  ]
+  ],
+  "cerrada": "2026-12-09T18:22:56.164Z",
+  "incluida_en": "SAL-DUA-836627",
+  "resultado": {
+   "matricula": "MTP5539",
+   "chofer": "Expreso Rutas",
+   "op": "Natalia",
+   "ok": 14,
+   "total": 14,
+   "faltan": [],
+   "motivo": "",
+   "fotos": [
+    "camion_1.jpg"
+   ],
+   "m": {
+    "A5633-A5504-A5562|P11": {
+     "on": true,
+     "at": 1796837903835,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5633-A5504-A5562|P12": {
+     "on": true,
+     "at": 1796838427552,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5633-A5504-A5562|P13": {
+     "on": true,
+     "at": 1796838329900,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5633-A5504-A5562|P14": {
+     "on": true,
+     "at": 1796838589384,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5515|P5": {
+     "on": true,
+     "at": 1796838831040,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5515|P6": {
+     "on": true,
+     "at": 1796838794487,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5515|P7": {
+     "on": true,
+     "at": 1796839025737,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5515|P8": {
+     "on": true,
+     "at": 1796839125975,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5515|P9": {
+     "on": true,
+     "at": 1796838725771,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5515|P10": {
+     "on": true,
+     "at": 1796838662914,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5568|P1": {
+     "on": true,
+     "at": 1796839894208,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5568|P2": {
+     "on": true,
+     "at": 1796840481229,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5613-A5614-A5615|P3": {
+     "on": true,
+     "at": 1796838967571,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5613-A5614-A5615|P4": {
+     "on": true,
+     "at": 1796838221057,
+     "op": "Natalia",
+     "via": "qr"
+    }
+   }
+  }
  },
  {
   "id": "SAL-AUTO-A5514-kUmAeQ5X",
@@ -3984,7 +4084,7 @@
   "nota": "Automática al terminar el armado",
   "fecha": "07/12",
   "creado": "2026-12-07T12:01-03:00",
-  "estado": "abierta",
+  "estado": "cerrada",
   "grupos": [
    {
     "clave": "A5613-A5614-A5615",
@@ -4068,7 +4168,107 @@
     ],
     "sueltos": 0
    }
-  ]
+  ],
+  "cerrada": "2026-12-09T18:22:56.164Z",
+  "incluida_en": "SAL-DUA-836627",
+  "resultado": {
+   "matricula": "MTP5539",
+   "chofer": "Expreso Rutas",
+   "op": "Natalia",
+   "ok": 14,
+   "total": 14,
+   "faltan": [],
+   "motivo": "",
+   "fotos": [
+    "camion_1.jpg"
+   ],
+   "m": {
+    "A5633-A5504-A5562|P11": {
+     "on": true,
+     "at": 1796837903835,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5633-A5504-A5562|P12": {
+     "on": true,
+     "at": 1796838427552,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5633-A5504-A5562|P13": {
+     "on": true,
+     "at": 1796838329900,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5633-A5504-A5562|P14": {
+     "on": true,
+     "at": 1796838589384,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5515|P5": {
+     "on": true,
+     "at": 1796838831040,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5515|P6": {
+     "on": true,
+     "at": 1796838794487,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5515|P7": {
+     "on": true,
+     "at": 1796839025737,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5515|P8": {
+     "on": true,
+     "at": 1796839125975,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5515|P9": {
+     "on": true,
+     "at": 1796838725771,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5515|P10": {
+     "on": true,
+     "at": 1796838662914,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5568|P1": {
+     "on": true,
+     "at": 1796839894208,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5568|P2": {
+     "on": true,
+     "at": 1796840481229,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5613-A5614-A5615|P3": {
+     "on": true,
+     "at": 1796838967571,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5613-A5614-A5615|P4": {
+     "on": true,
+     "at": 1796838221057,
+     "op": "Natalia",
+     "via": "qr"
+    }
+   }
+  }
  },
  {
   "id": "SAL-AUTO-A5571-LQRLxS0M",
@@ -4696,7 +4896,7 @@
   "nota": "Automática al terminar el armado",
   "fecha": "07/12",
   "creado": "2026-12-07T18:01-03:00",
-  "estado": "abierta",
+  "estado": "cerrada",
   "grupos": [
    {
     "clave": "A5624-A5625",
@@ -4730,7 +4930,107 @@
     ],
     "sueltos": 0
    }
-  ]
+  ],
+  "cerrada": "2026-12-09T18:22:56.164Z",
+  "incluida_en": "SAL-DUA-836627",
+  "resultado": {
+   "matricula": "MTP5539",
+   "chofer": "Expreso Rutas",
+   "op": "Natalia",
+   "ok": 14,
+   "total": 14,
+   "faltan": [],
+   "motivo": "",
+   "fotos": [
+    "camion_1.jpg"
+   ],
+   "m": {
+    "A5633-A5504-A5562|P11": {
+     "on": true,
+     "at": 1796837903835,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5633-A5504-A5562|P12": {
+     "on": true,
+     "at": 1796838427552,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5633-A5504-A5562|P13": {
+     "on": true,
+     "at": 1796838329900,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5633-A5504-A5562|P14": {
+     "on": true,
+     "at": 1796838589384,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5515|P5": {
+     "on": true,
+     "at": 1796838831040,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5515|P6": {
+     "on": true,
+     "at": 1796838794487,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5515|P7": {
+     "on": true,
+     "at": 1796839025737,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5515|P8": {
+     "on": true,
+     "at": 1796839125975,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5515|P9": {
+     "on": true,
+     "at": 1796838725771,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5515|P10": {
+     "on": true,
+     "at": 1796838662914,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5568|P1": {
+     "on": true,
+     "at": 1796839894208,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5568|P2": {
+     "on": true,
+     "at": 1796840481229,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5613-A5614-A5615|P3": {
+     "on": true,
+     "at": 1796838967571,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5613-A5614-A5615|P4": {
+     "on": true,
+     "at": 1796838221057,
+     "op": "Natalia",
+     "via": "qr"
+    }
+   }
+  }
  },
  {
   "id": "SAL-DUA-835804",
@@ -5572,7 +5872,7 @@
   "nota": "Automática al terminar el armado",
   "fecha": "08/12",
   "creado": "2026-12-08T16:03-03:00",
-  "estado": "abierta",
+  "estado": "cerrada",
   "grupos": [
    {
     "clave": "A5515",
@@ -5794,7 +6094,107 @@
     ],
     "sueltos": 0
    }
-  ]
+  ],
+  "cerrada": "2026-12-09T18:22:56.164Z",
+  "incluida_en": "SAL-DUA-836627",
+  "resultado": {
+   "matricula": "MTP5539",
+   "chofer": "Expreso Rutas",
+   "op": "Natalia",
+   "ok": 14,
+   "total": 14,
+   "faltan": [],
+   "motivo": "",
+   "fotos": [
+    "camion_1.jpg"
+   ],
+   "m": {
+    "A5633-A5504-A5562|P11": {
+     "on": true,
+     "at": 1796837903835,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5633-A5504-A5562|P12": {
+     "on": true,
+     "at": 1796838427552,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5633-A5504-A5562|P13": {
+     "on": true,
+     "at": 1796838329900,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5633-A5504-A5562|P14": {
+     "on": true,
+     "at": 1796838589384,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5515|P5": {
+     "on": true,
+     "at": 1796838831040,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5515|P6": {
+     "on": true,
+     "at": 1796838794487,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5515|P7": {
+     "on": true,
+     "at": 1796839025737,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5515|P8": {
+     "on": true,
+     "at": 1796839125975,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5515|P9": {
+     "on": true,
+     "at": 1796838725771,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5515|P10": {
+     "on": true,
+     "at": 1796838662914,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5568|P1": {
+     "on": true,
+     "at": 1796839894208,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5568|P2": {
+     "on": true,
+     "at": 1796840481229,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5613-A5614-A5615|P3": {
+     "on": true,
+     "at": 1796838967571,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5613-A5614-A5615|P4": {
+     "on": true,
+     "at": 1796838221057,
+     "op": "Natalia",
+     "via": "qr"
+    }
+   }
+  }
  },
  {
   "id": "SAL-AUTO-A5632-4s95n4Wx",
@@ -5802,7 +6202,7 @@
   "nota": "Automática al terminar el armado",
   "fecha": "08/12",
   "creado": "2026-12-08T16:03-03:00",
-  "estado": "abierta",
+  "estado": "cerrada",
   "grupos": [
    {
     "clave": "A5632",
@@ -5829,7 +6229,107 @@
     ],
     "sueltos": 0
    }
-  ]
+  ],
+  "cerrada": "2026-12-09T18:22:56.164Z",
+  "incluida_en": "SAL-DUA-836627",
+  "resultado": {
+   "matricula": "MTP5539",
+   "chofer": "Expreso Rutas",
+   "op": "Natalia",
+   "ok": 14,
+   "total": 14,
+   "faltan": [],
+   "motivo": "",
+   "fotos": [
+    "camion_1.jpg"
+   ],
+   "m": {
+    "A5633-A5504-A5562|P11": {
+     "on": true,
+     "at": 1796837903835,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5633-A5504-A5562|P12": {
+     "on": true,
+     "at": 1796838427552,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5633-A5504-A5562|P13": {
+     "on": true,
+     "at": 1796838329900,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5633-A5504-A5562|P14": {
+     "on": true,
+     "at": 1796838589384,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5515|P5": {
+     "on": true,
+     "at": 1796838831040,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5515|P6": {
+     "on": true,
+     "at": 1796838794487,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5515|P7": {
+     "on": true,
+     "at": 1796839025737,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5515|P8": {
+     "on": true,
+     "at": 1796839125975,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5515|P9": {
+     "on": true,
+     "at": 1796838725771,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5515|P10": {
+     "on": true,
+     "at": 1796838662914,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5568|P1": {
+     "on": true,
+     "at": 1796839894208,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5568|P2": {
+     "on": true,
+     "at": 1796840481229,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5613-A5614-A5615|P3": {
+     "on": true,
+     "at": 1796838967571,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5613-A5614-A5615|P4": {
+     "on": true,
+     "at": 1796838221057,
+     "op": "Natalia",
+     "via": "qr"
+    }
+   }
+  }
  },
  {
   "id": "SAL-AUTO-A5633-A5504-A5562-XwMl2kW5",
@@ -5837,7 +6337,7 @@
   "nota": "Automática al terminar el armado",
   "fecha": "09/12",
   "creado": "2026-12-09T11:39-03:00",
-  "estado": "abierta",
+  "estado": "cerrada",
   "grupos": [
    {
     "clave": "A5633-A5504-A5562",
@@ -5916,6 +6416,708 @@
     ],
     "sueltos": 0
    }
-  ]
+  ],
+  "cerrada": "2026-12-09T18:22:56.164Z",
+  "incluida_en": "SAL-DUA-836627",
+  "resultado": {
+   "matricula": "MTP5539",
+   "chofer": "Expreso Rutas",
+   "op": "Natalia",
+   "ok": 14,
+   "total": 14,
+   "faltan": [],
+   "motivo": "",
+   "fotos": [
+    "camion_1.jpg"
+   ],
+   "m": {
+    "A5633-A5504-A5562|P11": {
+     "on": true,
+     "at": 1796837903835,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5633-A5504-A5562|P12": {
+     "on": true,
+     "at": 1796838427552,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5633-A5504-A5562|P13": {
+     "on": true,
+     "at": 1796838329900,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5633-A5504-A5562|P14": {
+     "on": true,
+     "at": 1796838589384,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5515|P5": {
+     "on": true,
+     "at": 1796838831040,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5515|P6": {
+     "on": true,
+     "at": 1796838794487,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5515|P7": {
+     "on": true,
+     "at": 1796839025737,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5515|P8": {
+     "on": true,
+     "at": 1796839125975,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5515|P9": {
+     "on": true,
+     "at": 1796838725771,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5515|P10": {
+     "on": true,
+     "at": 1796838662914,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5568|P1": {
+     "on": true,
+     "at": 1796839894208,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5568|P2": {
+     "on": true,
+     "at": 1796840481229,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5613-A5614-A5615|P3": {
+     "on": true,
+     "at": 1796838967571,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5613-A5614-A5615|P4": {
+     "on": true,
+     "at": 1796838221057,
+     "op": "Natalia",
+     "via": "qr"
+    }
+   }
+  }
+ },
+ {
+  "id": "SAL-DUA-836627",
+  "titulo": "DUA 836627 · HIPER T Y N SRL · A5633 · A5504 · A5562 · A5640 · A5515 · A5568 · A5613 · A5614 · A5615 · A5616 · A5617 · A5620 · A5624 · A5625 · A5632 · 14 PLT",
+  "nota": "Salida hecha desde el tablero",
+  "fecha": "2026-12-09",
+  "creado": "2026-12-09T18:22:56.164Z",
+  "estado": "cerrada",
+  "grupos": [
+   {
+    "clave": "A5633-A5504-A5562",
+    "alias": [
+     "A5633-A5504-A5562",
+     "A5633",
+     "A5504",
+     "A5562",
+     "A5640"
+    ],
+    "nombre": "HIPER FREE SHOP · A5633 · A5504 · A5562 · A5640",
+    "cliente": "HIPER T Y N SRL",
+    "entrega": "HIPER FREE SHOP",
+    "carpeta": "HIPER-A5633-A5504-A5562-A5640-09DIC26",
+    "armo": "Sebastian",
+    "pallets": [
+     {
+      "p": "P11",
+      "bot": 720,
+      "items": [
+       [
+        "2552",
+        "VINO TOKAJI OREMUS MANDOLAS BLANCO 2023 750 ML",
+        420
+       ],
+       [
+        "2969",
+        "VINO MACAN CLASICO 2022 750 ML",
+        300
+       ]
+      ]
+     },
+     {
+      "p": "P12",
+      "bot": 540,
+      "items": [
+       [
+        "2834",
+        "VINO VEGA SICILIA VALBUENA 2021 750 ML",
+        120
+       ],
+       [
+        "2840",
+        "VINO ALION 2022 750 ML",
+        420
+       ]
+      ]
+     },
+     {
+      "p": "P13",
+      "bot": 420,
+      "items": [
+       [
+        "2772",
+        "VINO PRINCIPAL GRANDE RESERVA TINTO 2013 750ML",
+        120
+       ],
+       [
+        "2965",
+        "VINO MACAN 2021 750 ML",
+        300
+       ]
+      ]
+     },
+     {
+      "p": "P14",
+      "bot": 420,
+      "items": [
+       [
+        "2843",
+        "VINO PINTIA 2021 750 ML",
+        420
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "clave": "A5515",
+    "alias": [
+     "A5515"
+    ],
+    "nombre": "HIPER FREE SHOP · A5515",
+    "cliente": "HIPER T Y N SRL",
+    "entrega": "HIPER FREE SHOP",
+    "carpeta": "HIPER-A5515-08DIC26",
+    "armo": "Brian",
+    "pallets": [
+     {
+      "p": "P5",
+      "bot": 516,
+      "items": [
+       [
+        "3496",
+        "VINO CHATEAU TROPLONG MONDOT SAINT EMILION GRAND CRU 2019 750 ML",
+        12
+       ],
+       [
+        "3499",
+        "VINO CHATEAU PAVIE MACQUIN SAINT EMILION GRAND CRU 2018 750 ML",
+        12
+       ],
+       [
+        "3500",
+        "VINO CHATEAU LA FLEUR PETRUS POMEROL 2020 750 ML",
+        12
+       ],
+       [
+        "3508",
+        "VINO CHATEAU MONTROSE SAINT ESTEPHE 2011 750 ML",
+        60
+       ],
+       [
+        "3524",
+        "VINO CHATEAU LYNCH-BAGES PAUILLAC AOC ROUGE 2023 750 ML",
+        300
+       ],
+       [
+        "3526",
+        "VINO CHATEAU DARMAILHAC PAUILLAC 2023 750 ML",
+        60
+       ],
+       [
+        "3528",
+        "VINO CHATEAU MONTROSE SAINT ESTEPHE 2013 750 ML",
+        60
+       ]
+      ]
+     },
+     {
+      "p": "P6",
+      "bot": 462,
+      "items": [
+       [
+        "2144",
+        "VINO CHATEAU FIGEAC SAINT EMILION GRAND CRU 2021 750 ML",
+        48
+       ],
+       [
+        "2543",
+        "VINO CHATEAU POTENSAC MEDOC AOC ROUGE 2017 750 ML",
+        60
+       ],
+       [
+        "3491",
+        "VINO CHATEAU GLORIA SAINT JULIEN AOC ROUGE 2023 750 ML",
+        120
+       ],
+       [
+        "3497",
+        "VINO CHATEAU ANGELUS LE CARILLON DANGELUS 2019 750 ML",
+        12
+       ],
+       [
+        "3501",
+        "VINO BARON DE BRANE MARGAUX 2020 750 ML",
+        48
+       ],
+       [
+        "3512",
+        "VINO PAGODES DE COS SAINT ESTEPHE 2021 750 ML",
+        120
+       ],
+       [
+        "3523",
+        "VINO CHATEAU PICHON LONGUEVILLE COMTESSE DE LALANDE PAUILLAC 2017 750 ML",
+        18
+       ],
+       [
+        "3527",
+        "VINO CHATEAU TALBOT SAINT JULIEN 2023 750 ML",
+        36
+       ]
+      ]
+     },
+     {
+      "p": "P7",
+      "bot": 516,
+      "items": [
+       [
+        "3507",
+        "VINO CHATEAU PHELAN SEGUR SAINT ESTEPHE 2021 750 ML",
+        90
+       ],
+       [
+        "3509",
+        "VINO LA DAME DE MONTROSE SAINT ESTEPHE 2021 750 ML",
+        96
+       ],
+       [
+        "3518",
+        "VINO CHATEAU GLORIA 2021 750 ML",
+        300
+       ],
+       [
+        "3520",
+        "VINO CHATEAU DE PEZ SAINT ESTEPHE 2016 750 ML",
+        30
+       ]
+      ]
+     },
+     {
+      "p": "P8",
+      "bot": 390,
+      "items": [
+       [
+        "3519",
+        "VINO CHATEAU PONTET CANET 2021 750 ML",
+        390
+       ]
+      ]
+     },
+     {
+      "p": "P9",
+      "bot": 636,
+      "items": [
+       [
+        "2145",
+        "VINO CHATEAU PALMER MARGAUX AOC ROUGE 2017 750 ML",
+        12
+       ],
+       [
+        "3490",
+        "VINO CHATEAU DISSAN MARGAUX 2023 750 ML",
+        120
+       ],
+       [
+        "3493",
+        "VINO RESERVE DE LA COMTESSE PAUILLAC 2023 750 ML",
+        48
+       ],
+       [
+        "3495",
+        "VINO CHATEAU DU TERTRE MARGAUX 2023 750 ML",
+        18
+       ],
+       [
+        "3502",
+        "VINO LES FORTS DE LATOUR 2020 750 ML",
+        36
+       ],
+       [
+        "3504",
+        "VINO LE C DE CALON SEGUR SAINT ESTEPHE 2021 750 ML",
+        120
+       ],
+       [
+        "3519",
+        "VINO CHATEAU PONTET CANET 2021 750 ML",
+        90
+       ],
+       [
+        "3521",
+        "VINO BLASON DISSAN MARGAUX 2021 750 ML",
+        120
+       ],
+       [
+        "3525",
+        "VINO ECHO DE LYNCH-BAGES PAUILLAC 2023 750 ML",
+        24
+       ],
+       [
+        "3529",
+        "VINO CHATEAU LASCOMBES MARGAUX AOC ROUGE 2020 750 ML",
+        48
+       ]
+      ]
+     },
+     {
+      "p": "P10",
+      "bot": 486,
+      "items": [
+       [
+        "2604",
+        "VINO CHATEAU ANGELUS TEMPO 2023 750 ML",
+        240
+       ],
+       [
+        "2605",
+        "VINO CHATEAU ANGELUS Nº 3 2023 750 ML",
+        180
+       ],
+       [
+        "3492",
+        "VINO CHATEAU LATOUR 2012 750 ML",
+        6
+       ],
+       [
+        "3506",
+        "VINO CHATEAU LEOVILLE POYFERRE SAINT JULIEN 2021 750 ML",
+        60
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "clave": "A5568",
+    "alias": [
+     "A5568"
+    ],
+    "nombre": "HIPER FREE SHOP · A5568",
+    "cliente": "HIPER T Y N SRL",
+    "entrega": "HIPER FREE SHOP",
+    "carpeta": "HIPER-A5568-07DIC26",
+    "armo": "Brian",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 600,
+      "items": [
+       [
+        "3104",
+        "VINO LA RIOJA ALTA VIÑA ARDANZA RESERVA 2020 750 ML",
+        600
+       ]
+      ]
+     },
+     {
+      "p": "P2",
+      "bot": 492,
+      "items": [
+       [
+        "696",
+        "VINO LA RIOJA ALTA GRAN RESERVA 890 2011 750 ML",
+        24
+       ],
+       [
+        "2555",
+        "VINO LA RIOJA ALTA VIÑA ARANA GRAN RESERVA 2017 750 ML",
+        300
+       ],
+       [
+        "2789",
+        "VINO LA RIOJA ALTA GRAN RESERVA 904 2016 750 ML",
+        120
+       ],
+       [
+        "2790",
+        "VINO LA RIOJA ALTA ASTER FINCA EL OTERO 2021 750 ML",
+        24
+       ],
+       [
+        "2791",
+        "VINO LA RIOJA ALTA ASTER EL ESPINO 2021 750 ML",
+        12
+       ],
+       [
+        "3487",
+        "VINO PAZO DE SEOANE 2025 750 ML ",
+        12
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "clave": "A5613-A5614-A5615",
+    "alias": [
+     "A5613-A5614-A5615",
+     "A5613",
+     "A5614",
+     "A5615",
+     "A5616",
+     "A5617",
+     "A5620"
+    ],
+    "nombre": "HIPER FREE SHOP · A5613 · A5614 · A5615 · A5616 · A5617 · A5620",
+    "cliente": "HIPER T Y N SRL",
+    "entrega": "HIPER FREE SHOP",
+    "carpeta": "HIPER-A5613-A5614-A5615-07DIC26",
+    "armo": "Brian",
+    "pallets": [
+     {
+      "p": "P3",
+      "bot": 540,
+      "items": [
+       [
+        "1694",
+        "VINO MARQUES DE MURRIETA TINTO CON ESTUCHE 2020 1500 ML",
+        120
+       ],
+       [
+        "2726",
+        "VINO PAPALE ORO PRIMITIVO MANDURIA DOP 2021 750 ML",
+        120
+       ],
+       [
+        "2849",
+        "VINO OPUS ONE 2022 750 ML",
+        60
+       ],
+       [
+        "3350",
+        "VINO LOUIS JADOT CHABLIS 2025 750 ML",
+        240
+       ]
+      ]
+     },
+     {
+      "p": "P4",
+      "bot": 831,
+      "items": [
+       [
+        "1112",
+        "VINO GERARD BERTRAND COTE DES ROSES ROSE 2024 750 ML",
+        60
+       ],
+       [
+        "1839",
+        "VINO TOKAJI OREMUS ASZU 3 PUTTONYOS 2013 500 ML",
+        132
+       ],
+       [
+        "2092",
+        "VINO HARLAN ESTATE 2021 750 ML",
+        3
+       ],
+       [
+        "2259",
+        "VINO ARGIANO BRUNELLO DI MONTALCINO DOCG 2020 750 ML",
+        600
+       ],
+       [
+        "2454",
+        "VINO CORIMBO I 2018 750 ML",
+        12
+       ],
+       [
+        "3430",
+        "VINO GERARD BERTRAND COTE DES ROSES ROSE 2025 750 ML",
+        24
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "clave": "A5624-A5625",
+    "alias": [
+     "A5624-A5625",
+     "A5624",
+     "A5625"
+    ],
+    "nombre": "HIPER FREE SHOP · A5624 · A5625",
+    "cliente": "HIPER T Y N SRL",
+    "entrega": "HIPER FREE SHOP",
+    "carpeta": "HIPER-A5624-A5625-07DIC26",
+    "armo": "Brian",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 54,
+      "items": [
+       [
+        "2456",
+        "VINO BARISTA PINOTAGE 2024 750 ML",
+        24
+       ],
+       [
+        "3441",
+        "VINO ALVARO PALACIOS LES TERRASSES 2018 750 ML",
+        30
+       ]
+      ],
+      "dentro": "A5613-A5614-A5615|P3"
+     }
+    ]
+   },
+   {
+    "clave": "A5632",
+    "alias": [
+     "A5632"
+    ],
+    "nombre": "HIPER FREE SHOP · A5632",
+    "cliente": "HIPER T Y N SRL",
+    "entrega": "HIPER FREE SHOP",
+    "carpeta": "HIPER-A5632-08DIC26",
+    "armo": "Brian",
+    "pallets": [
+     {
+      "p": "P8",
+      "bot": 30,
+      "items": [
+       [
+        "2838",
+        "VINO VEGA SICILIA UNICO RESERVA ESPECIAL \"VENTA 2026\" 750 ML",
+        30
+       ]
+      ],
+      "dentro": "A5515|P8"
+     }
+    ]
+   }
+  ],
+  "cerrada": "2026-12-09T18:22:56.164Z",
+  "resultado": {
+   "matricula": "MTP5539",
+   "chofer": "Expreso Rutas",
+   "op": "Natalia",
+   "ok": 14,
+   "total": 14,
+   "faltan": [],
+   "motivo": "",
+   "fotos": [
+    "camion_1.jpg"
+   ],
+   "m": {
+    "A5633-A5504-A5562|P11": {
+     "on": true,
+     "at": 1796837903835,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5633-A5504-A5562|P12": {
+     "on": true,
+     "at": 1796838427552,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5633-A5504-A5562|P13": {
+     "on": true,
+     "at": 1796838329900,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5633-A5504-A5562|P14": {
+     "on": true,
+     "at": 1796838589384,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5515|P5": {
+     "on": true,
+     "at": 1796838831040,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5515|P6": {
+     "on": true,
+     "at": 1796838794487,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5515|P7": {
+     "on": true,
+     "at": 1796839025737,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5515|P8": {
+     "on": true,
+     "at": 1796839125975,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5515|P9": {
+     "on": true,
+     "at": 1796838725771,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5515|P10": {
+     "on": true,
+     "at": 1796838662914,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5568|P1": {
+     "on": true,
+     "at": 1796839894208,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5568|P2": {
+     "on": true,
+     "at": 1796840481229,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5613-A5614-A5615|P3": {
+     "on": true,
+     "at": 1796838967571,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5613-A5614-A5615|P4": {
+     "on": true,
+     "at": 1796838221057,
+     "op": "Natalia",
+     "via": "qr"
+    }
+   }
+  }
  }
 ]
