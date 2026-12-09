@@ -6012,15 +6012,6 @@
   "creado": "2026-12-08T12:22:49.397569+00:00"
  },
  {
-  "id": "A5629-q0of3ezq",
-  "titulo": "Factura A5629",
-  "cliente": "MARIO H VIDALES Y CIA SC",
-  "entrega": "MARIO FREE SHOP",
-  "lineas": 3,
-  "botellas": 600,
-  "creado": "2026-12-08T12:23:03.231762+00:00"
- },
- {
   "id": "A5515-0IraPHWn",
   "titulo": "Factura A5515",
   "cliente": "HIPER T Y N SRL",
@@ -6427,30 +6418,12 @@
   "creado": "2026-12-04T14:02:39.267981+00:00"
  },
  {
-  "id": "A5586-A5590-xDB2Haxd",
-  "titulo": "Facturas A5586 · A5590",
+  "id": "A5629-A5586-A5590-A5642-A5643-znc6TrjJ",
+  "titulo": "Facturas A5629 · A5586 · A5590 · A5642 · A5643",
   "cliente": "MARIO H VIDALES Y CIA SC",
   "entrega": "MARIO FREE SHOP",
-  "lineas": 4,
-  "botellas": 1818,
-  "creado": "2026-12-09T18:21:50.834023+00:00"
- },
- {
-  "id": "A5642-Hr4NB9Ij",
-  "titulo": "Factura A5642",
-  "cliente": "MARIO H VIDALES Y CIA SC",
-  "entrega": "MARIO FREE SHOP",
-  "lineas": 3,
-  "botellas": 1620,
-  "creado": "2026-12-09T18:30:00.581640+00:00"
- },
- {
-  "id": "A5643-LublxKeP",
-  "titulo": "Factura A5643",
-  "cliente": "MARIO H VIDALES Y CIA SC",
-  "entrega": "MARIO FREE SHOP",
-  "lineas": 2,
-  "botellas": 720,
-  "creado": "2026-12-09T18:32:53.537502+00:00"
+  "lineas": 12,
+  "botellas": 4758,
+  "creado": "2026-12-09T18:35:24.508013+00:00"
  }
 ]
