@@ -7248,5 +7248,32 @@
     "pallets": []
    }
   ]
+ },
+ {
+  "id": "SAL-PUERTO-BRANDARG-NEUTAX-A177",
+  "titulo": "BRANDARG · NEUTAX · 3 contenedores BW LATA 473",
+  "nota": "Venta Brandarg desde el puerto — pedido por Mario 10/12",
+  "fecha": "2026-12-09",
+  "creado": "2026-12-09T15:00:00.000Z",
+  "estado": "cerrada",
+  "cerrada": "2026-12-09T15:00:00.000Z",
+  "resultado": {
+   "op": "(desde el puerto)",
+   "matricula": "",
+   "chofer": ""
+  },
+  "grupos": [
+   {
+    "clave": "A177",
+    "alias": [
+     "A177"
+    ],
+    "nombre": "A177 · 3 contenedores BW LATA 473",
+    "cliente": "BRANDARG SAS",
+    "entrega": "NEUTAX",
+    "carpeta": "",
+    "pallets": []
+   }
+  ]
  }
 ]

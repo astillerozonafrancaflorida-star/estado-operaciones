@@ -1,6 +1,20 @@
 {
- "generado": "10/12 08:27",
+ "generado": "10/12 08:45",
  "sos": [
+  {
+   "so": "S00480",
+   "cliente": "BRANDARG SAS",
+   "entrega": "",
+   "fecha": "2026-12-10",
+   "lineas": 1,
+   "botellas": 6,
+   "parcial": false,
+   "falta": [],
+   "presupuesto": false,
+   "cerveza": false,
+   "destino": "SIX FREE SHOP",
+   "zona": "CHUY"
+  },
   {
    "so": "S00478",
    "cliente": "LUMIEN LTDA",

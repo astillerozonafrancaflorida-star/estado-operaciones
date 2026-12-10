@@ -6510,5 +6510,24 @@
    "ok": 1,
    "n": 1
   }
+ },
+ {
+  "id": "BRANDARG-NEUTAX-A177-puerto",
+  "titulo": "A177 · BRANDARG-NEUTAX · 3 contenedores BW LATA 473",
+  "cliente": "BRANDARG SAS",
+  "entrega": "NEUTAX",
+  "clave": "A177",
+  "lineas": 1,
+  "botellas": 141120,
+  "nota": "Venta de Brandarg desde el puerto (no pasa por Astillero)",
+  "puerto": true,
+  "listo": {
+   "fecha": "2026-12-09T15:00:00.000Z",
+   "pal": 0,
+   "bot": 141120,
+   "armo": "(desde el puerto)",
+   "ok": 1,
+   "n": 1
+  }
  }
 ]
