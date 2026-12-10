@@ -6629,7 +6629,7 @@
   "botellas": 2352,
   "creado": "2026-12-08T17:34:09.435398+00:00",
   "clave": "A5655",
-  "listo": {
+  "listo_anterior": {
    "carpeta": "PROMEDICO-A5630-09DIC26",
    "armo": "Brian",
    "fecha": "2026-12-10T15:49:54.680Z",
@@ -6907,6 +6907,8 @@
    "inicio_txt": "09/12 08:09",
    "fin_txt": "10/12 12:43",
    "activo_txt": "2 h 36 min"
-  }
+  },
+  "reabierto": "2026-12-10T15:49:54.680Z",
+  "nota": "Cambiar en el pallet 6 Monte Velho Blanco 2024 por 6 del 2025 [3411] y volver a subir el respaldo"
  }
 ]
