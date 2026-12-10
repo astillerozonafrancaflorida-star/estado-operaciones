@@ -6325,15 +6325,6 @@
   "nota": "Venta interna · autorizada a salir al terminar el armado"
  },
  {
-  "id": "S00445-QsnRs2Qv",
-  "titulo": "IBER COMPLEMENTO · S00445",
-  "cliente": "IBERPARK SA",
-  "entrega": "IBERPARK SA",
-  "lineas": 13,
-  "botellas": 484,
-  "creado": "2026-12-04T14:02:39.267981+00:00"
- },
- {
   "id": "A5629-A5586-A5590-A5642-A5643-znc6TrjJ",
   "titulo": "Facturas A5629 · A5586 · A5590 · A5642 · A5643",
   "cliente": "MARIO H VIDALES Y CIA SC",
@@ -6529,5 +6520,14 @@
    "ok": 1,
    "n": 1
   }
+ },
+ {
+  "id": "S00445-QsnRs2Qv",
+  "titulo": "IBER COMPLEMENTO · S00445",
+  "cliente": "IBERPARK SA",
+  "entrega": "IBERPARK SA",
+  "lineas": 13,
+  "botellas": 484,
+  "creado": "2026-12-04T14:02:39.267981+00:00"
  }
 ]
