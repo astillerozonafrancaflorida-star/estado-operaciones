@@ -1,13 +1,52 @@
 {
- "generado": "10/12 12:12",
+ "generado": "10/12 13:12",
  "sos": [
+  {
+   "so": "S00482",
+   "cliente": "PROMEDICO S.A.",
+   "entrega": "BARAO FREE SHOP",
+   "fecha": "2026-12-10",
+   "lineas": 2,
+   "botellas": 16128,
+   "parcial": false,
+   "falta": [
+    {
+     "code": "134",
+     "name": "CERVEZA BUDWEISER BOTELLA 355 ML",
+     "qty": 9408,
+     "hay": 0,
+     "llega": ""
+    },
+    {
+     "code": "161",
+     "name": "CERVEZA BUDWEISER LIGHT BOTELLA 355 ML",
+     "qty": 6720,
+     "hay": 0,
+     "llega": ""
+    }
+   ],
+   "presupuesto": false,
+   "cerveza": true
+  },
+  {
+   "so": "S00481",
+   "cliente": "PROMEDICO S.A.",
+   "entrega": "BARAO FREE SHOP",
+   "fecha": "2026-12-10",
+   "lineas": 4,
+   "botellas": 348,
+   "parcial": false,
+   "falta": [],
+   "presupuesto": false,
+   "cerveza": false
+  },
   {
    "so": "S00478",
    "cliente": "LUMIEN LTDA",
    "entrega": "YURYS FREE SHOP",
    "fecha": "2026-12-09",
    "lineas": 2,
-   "botellas": 32256,
+   "botellas": 25536,
    "parcial": true,
    "falta": [
     {
@@ -20,7 +59,7 @@
     {
      "code": "134",
      "name": "CERVEZA BUDWEISER BOTELLA 355 ML",
-     "qty": 16128,
+     "qty": 9408,
      "hay": 0,
      "llega": ""
     }
@@ -339,18 +378,10 @@
    "cliente": "PANTANAL FREESHOP",
    "entrega": "PANTANAL FREE SHOP",
    "fecha": "2026-11-17",
-   "lineas": 4,
-   "botellas": 3204,
+   "lineas": 3,
+   "botellas": 180,
    "parcial": false,
-   "falta": [
-    {
-     "code": "367",
-     "name": "CERVEZA BUDWEISER LIGHT BOTELLA 473 ML",
-     "qty": 3024,
-     "hay": 0,
-     "llega": ""
-    }
-   ],
+   "falta": [],
    "presupuesto": false,
    "cerveza": false
   },
@@ -372,13 +403,13 @@
    "entrega": "BRASIL FREE SHOP",
    "fecha": "2026-11-11",
    "lineas": 1,
-   "botellas": 15120,
+   "botellas": 7560,
    "parcial": true,
    "falta": [
     {
      "code": "367",
      "name": "CERVEZA BUDWEISER LIGHT BOTELLA 473 ML",
-     "qty": 15120,
+     "qty": 7560,
      "hay": 0,
      "llega": ""
     }
@@ -439,18 +470,10 @@
    "cliente": "BONNO FREE SHOP LTDA",
    "entrega": "BONNO FREE SHOP",
    "fecha": "2026-09-08",
-   "lineas": 2,
-   "botellas": 12072,
+   "lineas": 1,
+   "botellas": 3000,
    "parcial": true,
-   "falta": [
-    {
-     "code": "367",
-     "name": "CERVEZA BUDWEISER LIGHT BOTELLA 473 ML",
-     "qty": 9072,
-     "hay": 0,
-     "llega": ""
-    }
-   ],
+   "falta": [],
    "presupuesto": false,
    "cerveza": false
   },

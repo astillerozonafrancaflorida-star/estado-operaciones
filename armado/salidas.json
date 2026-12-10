@@ -7310,5 +7310,333 @@
     "sueltos": 0
    }
   ]
+ },
+ {
+  "id": "SAL-AUTO-A5630-SLW8Ghys",
+  "titulo": "PROMEDICO / BARAO · A5630 · 4 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "10/12",
+  "creado": "2026-12-10T13:12-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5630",
+    "alias": [
+     "A5630"
+    ],
+    "nombre": "BARAO FREE SHOP · A5630",
+    "cliente": "PROMEDICO S.A.",
+    "entrega": "BARAO FREE SHOP",
+    "carpeta": "PROMEDICO-A5630-09DIC26",
+    "armo": "Brian",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 468,
+      "items": [
+       [
+        "3344",
+        "VINO SAN MARZANO ANNIVERSARIO 62 PRIMITIVO MANDURIA 2020 750 ML",
+        120
+       ],
+       [
+        "2870",
+        "VINO VIÑA CUBILLO CRIANZA TINTO 2018 750 ML",
+        60
+       ],
+       [
+        "3349",
+        "VINO LOUIS JADOT BOURGOGNE CHARDONNAY 2024 750 ML",
+        60
+       ],
+       [
+        "2909",
+        "VINO PRUNOTTO OCCHETTI LANGHE NEBBIOLO 2023 750 ML",
+        48
+       ],
+       [
+        "2736",
+        "VINO JOSEPH DROUHIN BOURGOGNE ROUGE 2023 750 ML",
+        36
+       ],
+       [
+        "835",
+        "VINO CH BY CHOCAPALHA TINTO 750 ML",
+        30
+       ],
+       [
+        "2979",
+        "VINO MAISON SAINT AIX ROSE 2025 750 ML",
+        24
+       ],
+       [
+        "88",
+        "VINO OPORTO FERREIRA TAWNY 750 ML",
+        24
+       ],
+       [
+        "1118",
+        "VINO HUGEL RIESLING CLASSIC 2023 750 ML",
+        24
+       ],
+       [
+        "2676",
+        "VINO CRASTO ALTITUDE 430 DOURO TINTO 2022 750 ML",
+        12
+       ],
+       [
+        "2980",
+        "VINO MAISON SAINT AIX ROSE 2025 1500 ML",
+        12
+       ],
+       [
+        "2904",
+        "VINO PRUNOTTO BARBARESCO BRIC TUROT 2022 750 ML",
+        12
+       ],
+       [
+        "809",
+        "VINO PRUNOTTO BAROLO CERRETTA 2020 750 ML",
+        6
+       ]
+      ]
+     },
+     {
+      "p": "P2",
+      "bot": 642,
+      "items": [
+       [
+        "1656",
+        "VINO BARONESA P 2021 750 ML",
+        180
+       ],
+       [
+        "645",
+        "VINO MATEUS ORIGINAL ROSE 750 ML",
+        120
+       ],
+       [
+        "3408",
+        "VINO ESPORAO ALANDRA TINTO 2025 750 ML",
+        36
+       ],
+       [
+        "2398",
+        "VINO ERRAZURIZ ESTATE CARMENERE 2024 750 ML",
+        30
+       ],
+       [
+        "1389",
+        "VINO OPORTO TAYLOR`S FINE TAWNY 750ML",
+        30
+       ],
+       [
+        "1388",
+        "VINO OPORTO TAYLOR`S FINE RUBY 750 ML",
+        30
+       ],
+       [
+        "3407",
+        "VINO ESPORAO ALANDRA BLANCO 2025 750 ML",
+        24
+       ],
+       [
+        "2684",
+        "VINO FLOR DE CRASTO DOURO BLANCO 2024 750 ML",
+        24
+       ],
+       [
+        "87",
+        "VINO OPORTO FERREIRA RUBY 750 ML",
+        24
+       ],
+       [
+        "2685",
+        "VINO FLOR DE CRASTO DOURO TINTO 2023 750 ML",
+        24
+       ],
+       [
+        "3410",
+        "VINO ESPORAO BICO AMARELO BLANCO 2025 750 ML",
+        24
+       ],
+       [
+        "1394",
+        "VINO OPORTO TAYLOR`S 10 YEAR OLD TAWNY 750 ML",
+        12
+       ],
+       [
+        "1390",
+        "VINO OPORTO TAYLOR`S FINE WHITE 750 ML",
+        12
+       ],
+       [
+        "2295",
+        "VINO DEFESA DO ESPORAO BLANCO 2024 750 ML",
+        12
+       ],
+       [
+        "3412",
+        "VINO ESPORAO MONTE VELHO TINTO 2025 750 ML",
+        12
+       ],
+       [
+        "3421",
+        "VINO CRASTO SUPERIOR DOURO BLANCO 2025 750 ML",
+        12
+       ],
+       [
+        "3406",
+        "VINO DEFESA DO ESPORAO TINTO 2025 750 ML",
+        12
+       ],
+       [
+        "923",
+        "VERMOUTH ROSSO BOTTEGA 750 ML",
+        12
+       ],
+       [
+        "2681",
+        "VINO QUINTA DO CRASTO TOURIGA FRANCA 2021 750 ML",
+        6
+       ],
+       [
+        "1401",
+        "VINO OPORTO TAYLOR`S RESERVE TRAVEL EXCLUSIVE 750 ML",
+        6
+       ]
+      ]
+     },
+     {
+      "p": "P3",
+      "bot": 600,
+      "items": [
+       [
+        "2969",
+        "VINO MACAN CLASICO 2022 750 ML",
+        600
+       ]
+      ]
+     },
+     {
+      "p": "P4",
+      "bot": 638,
+      "items": [
+       [
+        "2974",
+        "VINO MARQUES DE MURRIETA TINTO 2022 750 ML",
+        300
+       ],
+       [
+        "2901",
+        "VINO ANTINORI VILLA ANTINORI BLANCO 2025 750 ML",
+        180
+       ],
+       [
+        "332",
+        "GIN PUERTO DE INDIAS CLASSIC 700 ML + COPA",
+        60
+       ],
+       [
+        "1694",
+        "VINO MARQUES DE MURRIETA TINTO CON ESTUCHE 2020 1500 ML",
+        30
+       ],
+       [
+        "1115",
+        "VINO GERARD BERTRAND CHATEAU L'HOSPITALET LA CAPLE 2022 750 ML",
+        24
+       ],
+       [
+        "3255",
+        "VINO RODA TINTO 2022 750 ML",
+        18
+       ],
+       [
+        "2300",
+        "VINO ESPORAO ASSOBIO TINTO DOURO 2023 750 ML",
+        12
+       ],
+       [
+        "2582",
+        "VINO OPORTO FERREIRA BLANCO 750 ML",
+        12
+       ],
+       [
+        "2298",
+        "VINO ESPORAO MONTE VELHO BLANCO 2024 750 ML",
+        2
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
+ },
+ {
+  "id": "SAL-AUTO-A5637-w28QhPjx",
+  "titulo": "BRANDARG / ANGRA (CHUY) · A5637 · 1 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "10/12",
+  "creado": "2026-12-10T13:12-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5637",
+    "alias": [
+     "A5637"
+    ],
+    "nombre": "ANGRA FREE SHOP (CHUY) · A5637",
+    "cliente": "BRANDARG SAS",
+    "entrega": "ANGRA FREE SHOP (CHUY)",
+    "carpeta": "BRANDARG-A5637-10DIC26",
+    "armo": "Joaquin",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 66,
+      "items": [
+       [
+        "1022",
+        "LICOR BOTTEGA PISTACHO 500 ML",
+        12
+       ],
+       [
+        "96",
+        "LICOR BOTTEGA CREMA DE LIMONCINO 500 ML",
+        12
+       ],
+       [
+        "32",
+        "LICOR BOTTEGA RASPBERRY 500 ML",
+        12
+       ],
+       [
+        "75",
+        "LICOR BOTTEGA LIMONCELLO 500 ML",
+        12
+       ],
+       [
+        "90",
+        "LICOR BOTTEGA MELONCINO 500 ML",
+        6
+       ],
+       [
+        "578",
+        "LICOR BOTTEGA TIRAMISU 500 ML",
+        6
+       ],
+       [
+        "34",
+        "LICOR BOTTEGA CARAMEL 500 ML",
+        6
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
  }
 ]

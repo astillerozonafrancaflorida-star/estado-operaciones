@@ -5016,7 +5016,7 @@
  },
  {
   "id": "S00428-QzzTbiM9",
-  "titulo": "Factura A5612 · S00428",
+  "titulo": "Factura A5612",
   "cliente": "BOREMIX TRADE S.A.",
   "entrega": "DFA",
   "lineas": 37,
@@ -6153,7 +6153,286 @@
   "entrega": "BARAO FREE SHOP",
   "lineas": 43,
   "botellas": 2352,
-  "creado": "2026-12-08T17:34:09.435398+00:00"
+  "creado": "2026-12-08T17:34:09.435398+00:00",
+  "listo": {
+   "carpeta": "PROMEDICO-A5630-09DIC26",
+   "armo": "Brian",
+   "fecha": "2026-12-10T15:49:54.680Z",
+   "ok": 42,
+   "n": 43,
+   "bot": 2348,
+   "lin": [
+    [
+     "2685",
+     "VINO FLOR DE CRASTO DOURO TINTO 2023 750 ML",
+     24,
+     24
+    ],
+    [
+     "1388",
+     "VINO OPORTO TAYLOR`S FINE RUBY 750 ML",
+     30,
+     30
+    ],
+    [
+     "2398",
+     "VINO ERRAZURIZ ESTATE CARMENERE 2024 750 ML",
+     30,
+     30
+    ],
+    [
+     "645",
+     "VINO MATEUS ORIGINAL ROSE 750 ML",
+     120,
+     120
+    ],
+    [
+     "332",
+     "GIN PUERTO DE INDIAS CLASSIC 700 ML + COPA",
+     60,
+     60
+    ],
+    [
+     "923",
+     "VERMOUTH ROSSO BOTTEGA 750 ML",
+     12,
+     12
+    ],
+    [
+     "3412",
+     "VINO ESPORAO MONTE VELHO TINTO 2025 750 ML",
+     12,
+     12
+    ],
+    [
+     "87",
+     "VINO OPORTO FERREIRA RUBY 750 ML",
+     24,
+     24
+    ],
+    [
+     "3406",
+     "VINO DEFESA DO ESPORAO TINTO 2025 750 ML",
+     12,
+     12
+    ],
+    [
+     "3410",
+     "VINO ESPORAO BICO AMARELO BLANCO 2025 750 ML",
+     24,
+     24
+    ],
+    [
+     "3407",
+     "VINO ESPORAO ALANDRA BLANCO 2025 750 ML",
+     24,
+     24
+    ],
+    [
+     "3408",
+     "VINO ESPORAO ALANDRA TINTO 2025 750 ML",
+     36,
+     36
+    ],
+    [
+     "2295",
+     "VINO DEFESA DO ESPORAO BLANCO 2024 750 ML",
+     12,
+     12
+    ],
+    [
+     "1389",
+     "VINO OPORTO TAYLOR`S FINE TAWNY 750ML",
+     30,
+     30
+    ],
+    [
+     "2901",
+     "VINO ANTINORI VILLA ANTINORI BLANCO 2025 750 ML",
+     180,
+     180
+    ],
+    [
+     "2969",
+     "VINO MACAN CLASICO 2022 750 ML",
+     600,
+     600
+    ],
+    [
+     "1115",
+     "VINO GERARD BERTRAND CHATEAU L'HOSPITALET LA CAPLE 2022 750 ML",
+     24,
+     24
+    ],
+    [
+     "2298",
+     "VINO ESPORAO MONTE VELHO BLANCO 2024 750 ML",
+     6,
+     2
+    ],
+    [
+     "2300",
+     "VINO ESPORAO ASSOBIO TINTO DOURO 2023 750 ML",
+     12,
+     12
+    ],
+    [
+     "2582",
+     "VINO OPORTO FERREIRA BLANCO 750 ML",
+     12,
+     12
+    ],
+    [
+     "2980",
+     "VINO MAISON SAINT AIX ROSE 2025 1500 ML",
+     12,
+     12
+    ],
+    [
+     "2904",
+     "VINO PRUNOTTO BARBARESCO BRIC TUROT 2022 750 ML",
+     12,
+     12
+    ],
+    [
+     "809",
+     "VINO PRUNOTTO BAROLO CERRETTA 2020 750 ML",
+     6,
+     6
+    ],
+    [
+     "1118",
+     "VINO HUGEL RIESLING CLASSIC 2023 750 ML",
+     24,
+     24
+    ],
+    [
+     "3255",
+     "VINO RODA TINTO 2022 750 ML",
+     18,
+     18
+    ],
+    [
+     "1694",
+     "VINO MARQUES DE MURRIETA TINTO CON ESTUCHE 2020 1500 ML",
+     30,
+     30
+    ],
+    [
+     "2974",
+     "VINO MARQUES DE MURRIETA TINTO 2022 750 ML",
+     300,
+     300
+    ],
+    [
+     "2909",
+     "VINO PRUNOTTO OCCHETTI LANGHE NEBBIOLO 2023 750 ML",
+     48,
+     48
+    ],
+    [
+     "2870",
+     "VINO VIÑA CUBILLO CRIANZA TINTO 2018 750 ML",
+     60,
+     60
+    ],
+    [
+     "1656",
+     "VINO BARONESA P 2021 750 ML",
+     180,
+     180
+    ],
+    [
+     "1390",
+     "VINO OPORTO TAYLOR`S FINE WHITE 750 ML",
+     12,
+     12
+    ],
+    [
+     "1394",
+     "VINO OPORTO TAYLOR`S 10 YEAR OLD TAWNY 750 ML",
+     12,
+     12
+    ],
+    [
+     "2736",
+     "VINO JOSEPH DROUHIN BOURGOGNE ROUGE 2023 750 ML",
+     36,
+     36
+    ],
+    [
+     "2979",
+     "VINO MAISON SAINT AIX ROSE 2025 750 ML",
+     24,
+     24
+    ],
+    [
+     "2676",
+     "VINO CRASTO ALTITUDE 430 DOURO TINTO 2022 750 ML",
+     12,
+     12
+    ],
+    [
+     "3344",
+     "VINO SAN MARZANO ANNIVERSARIO 62 PRIMITIVO MANDURIA 2020 750 ML",
+     120,
+     120
+    ],
+    [
+     "88",
+     "VINO OPORTO FERREIRA TAWNY 750 ML",
+     24,
+     24
+    ],
+    [
+     "835",
+     "VINO CH BY CHOCAPALHA TINTO 750 ML",
+     30,
+     30
+    ],
+    [
+     "1401",
+     "VINO OPORTO TAYLOR`S RESERVE TRAVEL EXCLUSIVE 750 ML",
+     6,
+     6
+    ],
+    [
+     "2681",
+     "VINO QUINTA DO CRASTO TOURIGA FRANCA 2021 750 ML",
+     6,
+     6
+    ],
+    [
+     "2684",
+     "VINO FLOR DE CRASTO DOURO BLANCO 2024 750 ML",
+     24,
+     24
+    ],
+    [
+     "3421",
+     "VINO CRASTO SUPERIOR DOURO BLANCO 2025 750 ML",
+     12,
+     12
+    ],
+    [
+     "3349",
+     "VINO LOUIS JADOT BOURGOGNE CHARDONNAY 2024 750 ML",
+     60,
+     60
+    ]
+   ],
+   "pal": 4,
+   "inicio": 1796814575190,
+   "fin": 1796917417491,
+   "activo_min": 156.1,
+   "lab_min": 814.0,
+   "lineas": 43,
+   "min_linea": 3.6,
+   "seg_bot": 4.0,
+   "inicio_txt": "09/12 08:09",
+   "fin_txt": "10/12 12:43",
+   "activo_txt": "2 h 36 min"
+  }
  },
  {
   "id": "A5632-4s95n4Wx",
@@ -6248,7 +6527,70 @@
   "entrega": "ANGRA FREE SHOP (CHUY)",
   "lineas": 7,
   "botellas": 66,
-  "creado": "2026-12-09T13:02:33.403496+00:00"
+  "creado": "2026-12-09T13:02:33.403496+00:00",
+  "listo": {
+   "carpeta": "BRANDARG-A5637-10DIC26",
+   "armo": "Joaquin",
+   "fecha": "2026-12-10T15:40:11.925Z",
+   "ok": 7,
+   "n": 7,
+   "bot": 66,
+   "lin": [
+    [
+     "90",
+     "LICOR BOTTEGA MELONCINO 500 ML",
+     6,
+     6
+    ],
+    [
+     "1022",
+     "LICOR BOTTEGA PISTACHO 500 ML",
+     12,
+     12
+    ],
+    [
+     "34",
+     "LICOR BOTTEGA CARAMEL 500 ML",
+     6,
+     6
+    ],
+    [
+     "32",
+     "LICOR BOTTEGA RASPBERRY 500 ML",
+     12,
+     12
+    ],
+    [
+     "578",
+     "LICOR BOTTEGA TIRAMISU 500 ML",
+     6,
+     6
+    ],
+    [
+     "96",
+     "LICOR BOTTEGA CREMA DE LIMONCINO 500 ML",
+     12,
+     12
+    ],
+    [
+     "75",
+     "LICOR BOTTEGA LIMONCELLO 500 ML",
+     12,
+     12
+    ]
+   ],
+   "pal": 1,
+   "inicio": 1796915315196,
+   "fin": 1796916639216,
+   "activo_min": 22.1,
+   "lab_min": 22.1,
+   "lineas": 7,
+   "min_linea": 3.2,
+   "seg_bot": 20.1,
+   "inicio_txt": "10/12 12:08",
+   "fin_txt": "10/12 12:30",
+   "activo_txt": "22 min"
+  }
  },
  {
   "id": "A5636-c0PlhjwB",
