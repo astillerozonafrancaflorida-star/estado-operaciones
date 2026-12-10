@@ -128,7 +128,7 @@ td.r,th.r{text-align:right}
 
 <script src="fotos_productos.js"></script><script src="catalogo.js"></script>
 <script>
-const D={"etq": {"cli": "IBERPARK SA", "clave": "A5611", "npal": 9, "desde": 1}, "sinCodigo": [], "nombres": ["A5611-EF"], "so": false, "cliente": "IBERPARK SA", "entrega": "IBERPARK SA", "fecha": "04/12/2026", "pedidos": ["A5611-EF: S00446", "A5626-EF: S00446"], "lineas": [{"code": "2152", "name": "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO 1000 ML", "qty": 4410, "upc": 6, "eans": ["8436544133874"], "ceans": [], "loc": "P11", "fac": "A5611"}, {"code": "2153", "name": "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO 500 ML", "qty": 2304, "upc": 6, "eans": [], "ceans": [], "loc": "P11", "fac": "A5611"}, {"code": "2523", "name": "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO 250 ML", "qty": 1960, "upc": 20, "eans": [], "ceans": [], "loc": "SIN UBICACIÓN", "fac": "A5626"}], "fotoLote": true, "recorrido": true, "id": "A5611-pxBxmSO7", "ver": "334e53a8f8"};
+const D={"etq": {"cli": "IBERPARK SA", "clave": "A5611", "npal": 10, "desde": 1}, "sinCodigo": [], "nombres": ["A5611-EF"], "so": false, "cliente": "IBERPARK SA", "entrega": "IBERPARK SA", "fecha": "04/12/2026", "pedidos": ["A5611-EF: S00446", "A5626-EF: S00446"], "lineas": [{"code": "2152", "name": "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO 1000 ML", "qty": 4410, "upc": 6, "eans": ["8436544133874"], "ceans": [], "loc": "P11", "fac": "A5611"}, {"code": "2153", "name": "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO 500 ML", "qty": 2304, "upc": 6, "eans": [], "ceans": [], "loc": "P11", "fac": "A5611"}, {"code": "2523", "name": "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO 250 ML", "qty": 1960, "upc": 20, "eans": [], "ceans": [], "loc": "SIN UBICACIÓN", "fac": "A5626"}], "fotoLote": true, "recorrido": true, "id": "A5611-pxBxmSO7", "ver": "334e53a8f8"};
 const CAT=window.CAT||{map:{},hermanos:{}};
 const FPR=window.FP||{};  // fotos del producto: botella, código de barras y caja (Mario 25/11)
 const TIPF=[['botella','🍾 Botella','la botella de frente, que se lea la etiqueta'],['codigo','▥ Código de barras','de cerca, el código de barras de la botella'],['caja','📦 Caja','la caja, con su etiqueta y código']];
@@ -147,6 +147,7 @@ function lsGet(k){try{return localStorage.getItem(k)}catch(e){return null}}
 function lsSet(k,v){try{localStorage.setItem(k,v)}catch(e){}}
 let S={ents:[],pal:{},last:null,op:'',nuevos:{}};
 try{const s=JSON.parse(lsGet(KEY)||'null');if(s)S=Object.assign(S,s)}catch(e){}
+setTimeout(()=>{try{aplicarDesde();if(typeof render==='function')render()}catch(e){}},0);
 if(!S.op)S.op=lsGet('arm_op')||'';
 if(!S.nuevos)S.nuevos={};
 if(!S.cajasN)S.cajasN={};
@@ -156,6 +157,10 @@ const palKeys=p=>(S.pal[p]||[]).filter(Boolean);
 const SUELTO='SUELTO';const isOrig=p=>/^O\d+$/.test(p);const nCaras=p=>isOrig(p)?1:4;const caraNom=(p,i)=>isOrig(p)?'Etiqueta':CARAS[i];
 // 07/12 (Mario, prueba): el número del primer pallet lo pone quien toma el pedido (no se sugiere desde el plan)
 function pdesde(){if(S.palDesde)return S.palDesde;if(pallets().some(p=>/^P\d+$/.test(p)))return (+D.palDesde)||1;let n=parseInt((prompt('¿Con qué número de pallet empezás este pedido?\n(el número que va en la etiqueta del primer pallet)')||'').trim());if(!(n>0))n=1;S.palDesde=n;save();return n}
+/* 09/12 Mario: la oficina puede fijar el n° del primer pallet (D.palDesde, ej. 11 si es continuación de otro pedido). Si cambia, se aplica en el celular y se renumeran los pallets ya cargados (P1→P11, P2→P12...). */
+function aplicarDesde(){const nd=+(D&&D.palDesde)||0;if(!nd||S.palDesdeSrv===nd)return;const od=+S.palDesde||1;
+  if(od!==nd){const mp=k=>{const m=/^P(\d+)$/.exec(k||'');return m?'P'+(+m[1]-od+nd):k};S.ents.forEach(e=>{e.pallet=mp(e.pallet)});const np={};Object.keys(S.pal).forEach(k=>{np[mp(k)]=S.pal[k]});S.pal=np}
+  S.palDesde=nd;S.palDesdeSrv=nd;save()}
 function nuevoNom(pre){const P=pallets();let n=(pre==='P'&&pdesde())||1;while(P.includes(pre+n))n++;return pre+n}
 function save(){lsSet(KEY,JSON.stringify(S))}
 

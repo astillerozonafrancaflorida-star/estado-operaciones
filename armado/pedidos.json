@@ -5852,15 +5852,6 @@
   "unida_a": "A5515-0IraPHWn"
  },
  {
-  "id": "A5611-pxBxmSO7",
-  "titulo": "Facturas A5611 · A5626",
-  "cliente": "IBERPARK SA",
-  "entrega": "IBERPARK SA",
-  "lineas": 3,
-  "botellas": 8674,
-  "creado": "2026-12-04T15:31:27.312149+00:00"
- },
- {
   "id": "A5624-A5625-ALv8HDMr",
   "titulo": "Facturas A5624 · A5625",
   "cliente": "HIPER T Y N SRL",
@@ -6529,5 +6520,14 @@
   "lineas": 13,
   "botellas": 484,
   "creado": "2026-12-04T14:02:39.267981+00:00"
+ },
+ {
+  "id": "A5611-pxBxmSO7",
+  "titulo": "Facturas A5611 · A5626",
+  "cliente": "IBERPARK SA",
+  "entrega": "IBERPARK SA",
+  "lineas": 3,
+  "botellas": 8674,
+  "creado": "2026-12-04T15:31:27.312149+00:00"
  }
 ]
