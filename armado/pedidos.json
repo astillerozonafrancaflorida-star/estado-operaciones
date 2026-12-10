@@ -6908,6 +6908,285 @@
    "inicio_txt": "09/12 08:09",
    "fin_txt": "10/12 12:43",
    "activo_txt": "2 h 36 min"
+  },
+  "listo": {
+   "carpeta": "PROMEDICO-A5630-09DIC26",
+   "armo": "Brian",
+   "fecha": "2026-12-10T18:34:39.965Z",
+   "ok": 43,
+   "n": 43,
+   "bot": 2354,
+   "lin": [
+    [
+     "2685",
+     "VINO FLOR DE CRASTO DOURO TINTO 2023 750 ML",
+     24,
+     24
+    ],
+    [
+     "1388",
+     "VINO OPORTO TAYLOR`S FINE RUBY 750 ML",
+     30,
+     30
+    ],
+    [
+     "2398",
+     "VINO ERRAZURIZ ESTATE CARMENERE 2024 750 ML",
+     30,
+     30
+    ],
+    [
+     "645",
+     "VINO MATEUS ORIGINAL ROSE 750 ML",
+     120,
+     120
+    ],
+    [
+     "332",
+     "GIN PUERTO DE INDIAS CLASSIC 700 ML + COPA",
+     60,
+     60
+    ],
+    [
+     "923",
+     "VERMOUTH ROSSO BOTTEGA 750 ML",
+     12,
+     12
+    ],
+    [
+     "3412",
+     "VINO ESPORAO MONTE VELHO TINTO 2025 750 ML",
+     12,
+     12
+    ],
+    [
+     "87",
+     "VINO OPORTO FERREIRA RUBY 750 ML",
+     24,
+     24
+    ],
+    [
+     "3406",
+     "VINO DEFESA DO ESPORAO TINTO 2025 750 ML",
+     12,
+     12
+    ],
+    [
+     "3410",
+     "VINO ESPORAO BICO AMARELO BLANCO 2025 750 ML",
+     24,
+     24
+    ],
+    [
+     "3407",
+     "VINO ESPORAO ALANDRA BLANCO 2025 750 ML",
+     24,
+     24
+    ],
+    [
+     "3408",
+     "VINO ESPORAO ALANDRA TINTO 2025 750 ML",
+     36,
+     36
+    ],
+    [
+     "2295",
+     "VINO DEFESA DO ESPORAO BLANCO 2024 750 ML",
+     12,
+     12
+    ],
+    [
+     "1389",
+     "VINO OPORTO TAYLOR`S FINE TAWNY 750ML",
+     30,
+     30
+    ],
+    [
+     "2901",
+     "VINO ANTINORI VILLA ANTINORI BLANCO 2025 750 ML",
+     180,
+     180
+    ],
+    [
+     "2969",
+     "VINO MACAN CLASICO 2022 750 ML",
+     600,
+     600
+    ],
+    [
+     "1115",
+     "VINO GERARD BERTRAND CHATEAU L'HOSPITALET LA CAPLE 2022 750 ML",
+     24,
+     24
+    ],
+    [
+     "3411",
+     "VINO ESPORAO MONTE VELHO BLANCO 2025 750 ML",
+     6,
+     6
+    ],
+    [
+     "2300",
+     "VINO ESPORAO ASSOBIO TINTO DOURO 2023 750 ML",
+     12,
+     12
+    ],
+    [
+     "2582",
+     "VINO OPORTO FERREIRA BLANCO 750 ML",
+     12,
+     12
+    ],
+    [
+     "2980",
+     "VINO MAISON SAINT AIX ROSE 2025 1500 ML",
+     12,
+     12
+    ],
+    [
+     "2904",
+     "VINO PRUNOTTO BARBARESCO BRIC TUROT 2022 750 ML",
+     12,
+     12
+    ],
+    [
+     "809",
+     "VINO PRUNOTTO BAROLO CERRETTA 2020 750 ML",
+     6,
+     6
+    ],
+    [
+     "1118",
+     "VINO HUGEL RIESLING CLASSIC 2023 750 ML",
+     24,
+     24
+    ],
+    [
+     "3255",
+     "VINO RODA TINTO 2022 750 ML",
+     18,
+     18
+    ],
+    [
+     "1694",
+     "VINO MARQUES DE MURRIETA TINTO CON ESTUCHE 2020 1500 ML",
+     30,
+     30
+    ],
+    [
+     "2974",
+     "VINO MARQUES DE MURRIETA TINTO 2022 750 ML",
+     300,
+     300
+    ],
+    [
+     "2909",
+     "VINO PRUNOTTO OCCHETTI LANGHE NEBBIOLO 2023 750 ML",
+     48,
+     48
+    ],
+    [
+     "2870",
+     "VINO VIÑA CUBILLO CRIANZA TINTO 2018 750 ML",
+     60,
+     60
+    ],
+    [
+     "1656",
+     "VINO BARONESA P 2021 750 ML",
+     180,
+     180
+    ],
+    [
+     "1390",
+     "VINO OPORTO TAYLOR`S FINE WHITE 750 ML",
+     12,
+     12
+    ],
+    [
+     "1394",
+     "VINO OPORTO TAYLOR`S 10 YEAR OLD TAWNY 750 ML",
+     12,
+     12
+    ],
+    [
+     "2736",
+     "VINO JOSEPH DROUHIN BOURGOGNE ROUGE 2023 750 ML",
+     36,
+     36
+    ],
+    [
+     "2979",
+     "VINO MAISON SAINT AIX ROSE 2025 750 ML",
+     24,
+     24
+    ],
+    [
+     "2676",
+     "VINO CRASTO ALTITUDE 430 DOURO TINTO 2022 750 ML",
+     12,
+     12
+    ],
+    [
+     "3344",
+     "VINO SAN MARZANO ANNIVERSARIO 62 PRIMITIVO MANDURIA 2020 750 ML",
+     120,
+     120
+    ],
+    [
+     "88",
+     "VINO OPORTO FERREIRA TAWNY 750 ML",
+     24,
+     24
+    ],
+    [
+     "835",
+     "VINO CH BY CHOCAPALHA TINTO 750 ML",
+     30,
+     30
+    ],
+    [
+     "1401",
+     "VINO OPORTO TAYLOR`S RESERVE TRAVEL EXCLUSIVE 750 ML",
+     6,
+     6
+    ],
+    [
+     "2681",
+     "VINO QUINTA DO CRASTO TOURIGA FRANCA 2021 750 ML",
+     6,
+     6
+    ],
+    [
+     "2684",
+     "VINO FLOR DE CRASTO DOURO BLANCO 2024 750 ML",
+     24,
+     24
+    ],
+    [
+     "3421",
+     "VINO CRASTO SUPERIOR DOURO BLANCO 2025 750 ML",
+     12,
+     12
+    ],
+    [
+     "3349",
+     "VINO LOUIS JADOT BOURGOGNE CHARDONNAY 2024 750 ML",
+     60,
+     60
+    ]
+   ],
+   "pal": 4,
+   "inicio": 1796814575190,
+   "fin": 1796927631261,
+   "activo_min": 156.1,
+   "lab_min": 924.3,
+   "lineas": 43,
+   "min_linea": 3.6,
+   "seg_bot": 4.0,
+   "inicio_txt": "09/12 08:09",
+   "fin_txt": "10/12 15:33",
+   "activo_txt": "2 h 36 min"
   }
  }
 ]
