@@ -7188,5 +7188,24 @@
    "fin_txt": "10/12 15:33",
    "activo_txt": "2 h 36 min"
   }
+ },
+ {
+  "id": "A2694-centillion-manual",
+  "titulo": "Factura A2694",
+  "cliente": "CENTILLION LTDA",
+  "entrega": "PARIS DUTY FREE",
+  "clave": "A2694",
+  "lineas": 65,
+  "botellas": 1894,
+  "nota": "Armado el 24/11, antes de la app · sigue en el depósito (\"cambia\")",
+  "manual": true,
+  "listo": {
+   "fecha": "2026-12-10T18:50:00.000Z",
+   "pal": 4,
+   "bot": 1894,
+   "armo": "(antes de la app)",
+   "ok": 65,
+   "n": 65
+  }
  }
 ]
