@@ -6491,5 +6491,24 @@
   "botellas": 3360,
   "creado": "2026-12-09T20:30:53.410994+00:00",
   "nota": "Cerveza · etiquetas aparte"
+ },
+ {
+  "id": "BRANDARG-NEUTAX-A174-puerto",
+  "titulo": "A174 · BRANDARG-NEUTAX · 1 contenedor BW LIGHT 355",
+  "cliente": "BRANDARG SAS",
+  "entrega": "NEUTAX",
+  "clave": "A174",
+  "lineas": 1,
+  "botellas": 37320,
+  "nota": "Venta de Brandarg desde el puerto (no pasa por Astillero)",
+  "puerto": true,
+  "listo": {
+   "fecha": "2026-12-10T11:23:51.000Z",
+   "pal": 0,
+   "bot": 37320,
+   "armo": "(desde el puerto)",
+   "ok": 1,
+   "n": 1
+  }
  }
 ]

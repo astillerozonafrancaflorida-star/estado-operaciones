@@ -7221,5 +7221,32 @@
     "sueltos": 0
    }
   ]
+ },
+ {
+  "id": "SAL-PUERTO-BRANDARG-NEUTAX-A174",
+  "titulo": "BRANDARG · NEUTAX · 1 contenedor BW LIGHT 355",
+  "nota": "Venta Brandarg desde el puerto — tarjeta pedida por Mario 10/12",
+  "fecha": "2026-12-10",
+  "creado": "2026-12-10T11:23:51.000Z",
+  "estado": "cerrada",
+  "cerrada": "2026-12-10T11:23:51.000Z",
+  "resultado": {
+   "op": "(desde el puerto)",
+   "matricula": "",
+   "chofer": ""
+  },
+  "grupos": [
+   {
+    "clave": "A174",
+    "alias": [
+     "A174"
+    ],
+    "nombre": "A174 · 1 contenedor BW LIGHT 355",
+    "cliente": "BRANDARG SAS",
+    "entrega": "NEUTAX",
+    "carpeta": "",
+    "pallets": []
+   }
+  ]
  }
 ]
