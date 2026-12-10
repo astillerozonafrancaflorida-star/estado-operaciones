@@ -1,20 +1,6 @@
 {
- "generado": "10/12 10:10",
+ "generado": "10/12 11:10",
  "sos": [
-  {
-   "so": "S00480",
-   "cliente": "BRANDARG SAS",
-   "entrega": "",
-   "fecha": "2026-12-10",
-   "lineas": 1,
-   "botellas": 6,
-   "parcial": false,
-   "falta": [],
-   "presupuesto": false,
-   "cerveza": false,
-   "destino": "SIX FREE SHOP",
-   "zona": "CHUY"
-  },
   {
    "so": "S00478",
    "cliente": "LUMIEN LTDA",
@@ -483,6 +469,15 @@
  ],
  "falta": {},
  "facturas": [
+  {
+   "fac": "A5654",
+   "cliente": "BRANDARG SAS",
+   "entrega": "",
+   "fecha": "2026-12-10",
+   "so": "S00480",
+   "destino": "SIX FREE SHOP",
+   "zona": "CHUY"
+  },
   {
    "fac": "A5653",
    "cliente": "CASA AMERICA S.A.",
