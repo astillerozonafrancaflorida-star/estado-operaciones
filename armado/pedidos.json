@@ -7207,5 +7207,24 @@
    "ok": 65,
    "n": 65
   }
+ },
+ {
+  "id": "A5237-A5257-iber-manual",
+  "titulo": "Facturas A5237 · A5257",
+  "cliente": "IBERPARK SA",
+  "entrega": "IBERPARK",
+  "clave": "A5237",
+  "lineas": 9,
+  "botellas": 1326,
+  "nota": "España 5257 / Portugal 5237 · armado antes de la app (pizarra HECHO) · pallets sin dato",
+  "manual": true,
+  "listo": {
+   "fecha": "2026-12-10T18:55:00.000Z",
+   "pal": 0,
+   "bot": 1326,
+   "armo": "(antes de la app)",
+   "ok": 9,
+   "n": 9
+  }
  }
 ]

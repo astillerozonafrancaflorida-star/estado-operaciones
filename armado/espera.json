@@ -1,5 +1,5 @@
 {
- "generado": "10/12 15:53",
+ "generado": "10/12 15:58",
  "sos": [
   {
    "so": "S00483",
@@ -590,6 +590,14 @@
    "entrega": "MARIO FREE SHOP",
    "fecha": "2026-11-24",
    "so": "S00368"
+  },
+  {
+   "fac": "A2665",
+   "cliente": "CENTILLION LTDA",
+   "entrega": "PARIS DUTY FREE",
+   "fecha": "2026-08-27",
+   "so": "S00104",
+   "nota": "15 PLT Bud Light 473 · cerveza todavía sin entregar (RESER/OUT/00009)"
   }
  ]
 }
