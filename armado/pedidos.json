@@ -5016,7 +5016,7 @@
  },
  {
   "id": "S00428-QzzTbiM9",
-  "titulo": "Factura A5612 · S00428",
+  "titulo": "Factura A5612",
   "cliente": "BOREMIX TRADE S.A.",
   "entrega": "DFA",
   "lineas": 37,
@@ -6212,7 +6212,34 @@
   "entrega": "SIX FREE SHOP (CHUY)",
   "lineas": 1,
   "botellas": 90,
-  "creado": "2026-12-09T13:02:17.201038+00:00"
+  "creado": "2026-12-09T13:02:17.201038+00:00",
+  "listo": {
+   "carpeta": "BRANDARG-A5638-10DIC26",
+   "armo": "Joaquin",
+   "fecha": "2026-12-10T15:03:02.736Z",
+   "ok": 1,
+   "n": 1,
+   "bot": 90,
+   "lin": [
+    [
+     "622",
+     "CHAMPAGNE VEUVE CLICQUOT BRUT CON ESTUCHE 750 ML",
+     90,
+     90
+    ]
+   ],
+   "pal": 1,
+   "inicio": 1796914134064,
+   "fin": 1796914593453,
+   "activo_min": 7.7,
+   "lab_min": 7.7,
+   "lineas": 1,
+   "min_linea": 7.7,
+   "seg_bot": 5.1,
+   "inicio_txt": "10/12 11:48",
+   "fin_txt": "10/12 11:56",
+   "activo_txt": "8 min"
+  }
  },
  {
   "id": "A5637-w28QhPjx",

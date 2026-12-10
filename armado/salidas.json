@@ -7275,5 +7275,40 @@
     "pallets": []
    }
   ]
+ },
+ {
+  "id": "SAL-AUTO-A5638-2ftBvv4H",
+  "titulo": "BRANDARG / SIX (CHUY) · A5638 · 1 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "10/12",
+  "creado": "2026-12-10T12:10-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5638",
+    "alias": [
+     "A5638"
+    ],
+    "nombre": "SIX FREE SHOP (CHUY) · A5638",
+    "cliente": "BRANDARG SAS",
+    "entrega": "SIX FREE SHOP (CHUY)",
+    "carpeta": "BRANDARG-A5638-10DIC26",
+    "armo": "Joaquin",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 90,
+      "items": [
+       [
+        "622",
+        "CHAMPAGNE VEUVE CLICQUOT BRUT CON ESTUCHE 750 ML",
+        90
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
  }
 ]
