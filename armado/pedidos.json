@@ -6898,5 +6898,14 @@
   "lineas": 3,
   "botellas": 8674,
   "creado": "2026-12-04T15:31:27.312149+00:00"
+ },
+ {
+  "id": "A5631-eppx7M7D",
+  "titulo": "Factura A5631",
+  "cliente": "PROMEDICO S.A.",
+  "entrega": "BARAO FREE SHOP",
+  "lineas": 8,
+  "botellas": 1977,
+  "creado": "2026-12-10T16:59:10.178865+00:00"
  }
 ]
