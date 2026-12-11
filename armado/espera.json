@@ -1,5 +1,5 @@
 {
- "generado": "11/12 14:32",
+ "generado": "11/12 15:06",
  "sos": [
   {
    "so": "S00487",
@@ -10,7 +10,7 @@
    "botellas": 422,
    "parcial": false,
    "falta": [],
-   "presupuesto": true,
+   "presupuesto": false,
    "cerveza": false
   },
   {
@@ -18,51 +18,12 @@
    "cliente": "CASA AMERICA S.A.",
    "entrega": "SHOPPING CHINA RIVERA",
    "fecha": "2026-12-11",
-   "lineas": 4,
-   "botellas": 542,
-   "parcial": false,
-   "falta": [],
-   "presupuesto": true,
-   "cerveza": false
-  },
-  {
-   "so": "S00484",
-   "cliente": "CASA AMERICA S.A.",
-   "entrega": "SHOPPING CHINA RIVERA",
-   "fecha": "2026-12-11",
    "lineas": 1,
-   "botellas": 1,
-   "parcial": false,
+   "botellas": 1728,
+   "parcial": true,
    "falta": [],
-   "presupuesto": true,
-   "cerveza": false
-  },
-  {
-   "so": "S00482",
-   "cliente": "PROMEDICO S.A.",
-   "entrega": "BARAO FREE SHOP",
-   "fecha": "2026-12-10",
-   "lineas": 2,
-   "botellas": 16128,
-   "parcial": false,
-   "falta": [
-    {
-     "code": "134",
-     "name": "CERVEZA BUDWEISER BOTELLA 355 ML",
-     "qty": 9408,
-     "hay": 0,
-     "llega": ""
-    },
-    {
-     "code": "161",
-     "name": "CERVEZA BUDWEISER LIGHT BOTELLA 355 ML",
-     "qty": 6720,
-     "hay": 0,
-     "llega": ""
-    }
-   ],
    "presupuesto": false,
-   "cerveza": true
+   "cerveza": false
   },
   {
    "so": "S00478",
@@ -98,18 +59,6 @@
    "fecha": "2026-12-09",
    "lineas": 3,
    "botellas": 348,
-   "parcial": true,
-   "falta": [],
-   "presupuesto": false,
-   "cerveza": false
-  },
-  {
-   "so": "S00462",
-   "cliente": "PROMEDICO S.A.",
-   "entrega": "BARAO FREE SHOP",
-   "fecha": "2026-12-08",
-   "lineas": 1,
-   "botellas": 120,
    "parcial": true,
    "falta": [],
    "presupuesto": false,
@@ -471,6 +420,27 @@
  ],
  "falta": {},
  "facturas": [
+  {
+   "fac": "A5663",
+   "cliente": "CASA AMERICA S.A.",
+   "entrega": "SHOPPING CHINA RIVERA",
+   "fecha": "2026-12-11",
+   "so": "S00486"
+  },
+  {
+   "fac": "A5662",
+   "cliente": "PROMEDICO S.A.",
+   "entrega": "BARAO FREE SHOP",
+   "fecha": "2026-12-11",
+   "so": "S00482"
+  },
+  {
+   "fac": "A5660",
+   "cliente": "PROMEDICO S.A.",
+   "entrega": "BARAO FREE SHOP",
+   "fecha": "2026-12-11",
+   "so": "S00462"
+  },
   {
    "fac": "A5656",
    "cliente": "MARIO H VIDALES Y CIA SC",
