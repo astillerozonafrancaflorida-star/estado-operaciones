@@ -6540,17 +6540,6 @@
   }
  },
  {
-  "id": "A5651-vVEwvoq4",
-  "titulo": "Factura A5651",
-  "cliente": "BRANDARG SAS",
-  "entrega": "SIX FREE SHOP (CHUY)",
-  "lineas": 1,
-  "botellas": 3360,
-  "creado": "2026-12-09T20:30:42.342397+00:00",
-  "nota": "Cerveza · etiquetas aparte",
-  "final": "BIAZUL FERNANDEZ"
- },
- {
   "id": "A5652-PyfOhtwB",
   "titulo": "Factura A5652",
   "cliente": "BRANDARG SAS",
@@ -7262,7 +7251,34 @@
   "entrega": "BARAO FREE SHOP",
   "lineas": 1,
   "botellas": 8400,
-  "creado": "2026-12-11T17:20:22.625118+00:00"
+  "creado": "2026-12-11T17:20:22.625118+00:00",
+  "listo": {
+   "carpeta": "PROMEDICO-A5659-11DIC26",
+   "armo": "Natalia",
+   "fecha": "2026-12-11T18:53:41.116Z",
+   "ok": 1,
+   "n": 1,
+   "bot": 8400,
+   "lin": [
+    [
+     "1014",
+     "CERVEZA BUDWEISER LATA 473 ML",
+     8400,
+     8400
+    ]
+   ],
+   "pal": 5,
+   "inicio": 1797011598397,
+   "fin": 1797012311147,
+   "activo_min": 11.9,
+   "lab_min": 11.9,
+   "lineas": 1,
+   "min_linea": 11.9,
+   "seg_bot": 0.1,
+   "inicio_txt": "11/12 14:53",
+   "fin_txt": "11/12 15:05",
+   "activo_txt": "12 min"
+  }
  },
  {
   "id": "A5653-QxsZQJxK",
@@ -7282,5 +7298,15 @@
   "botellas": 3360,
   "creado": "2026-12-09T20:30:25.517745+00:00",
   "final": "SILVIO FOSSATI"
+ },
+ {
+  "id": "A5651-vVEwvoq4",
+  "titulo": "Factura A5651",
+  "cliente": "BRANDARG SAS",
+  "entrega": "SIX FREE SHOP (CHUY)",
+  "lineas": 1,
+  "botellas": 3360,
+  "creado": "2026-12-09T20:30:42.342397+00:00",
+  "final": "BIAZUL FERNANDEZ"
  }
 ]

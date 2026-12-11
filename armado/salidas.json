@@ -7869,5 +7869,84 @@
     "pallets": []
    }
   ]
+ },
+ {
+  "id": "SAL-AUTO-A5659-4LhgIqPK",
+  "titulo": "PROMEDICO / BARAO · A5659 · 5 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "11/12",
+  "creado": "2026-12-11T15:53-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5659",
+    "alias": [
+     "A5659"
+    ],
+    "nombre": "BARAO FREE SHOP · A5659",
+    "cliente": "PROMEDICO S.A.",
+    "entrega": "BARAO FREE SHOP",
+    "carpeta": "PROMEDICO-A5659-11DIC26",
+    "armo": "Natalia",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 1680,
+      "items": [
+       [
+        "1014",
+        "CERVEZA BUDWEISER LATA 473 ML",
+        1680
+       ]
+      ]
+     },
+     {
+      "p": "P2",
+      "bot": 1680,
+      "items": [
+       [
+        "1014",
+        "CERVEZA BUDWEISER LATA 473 ML",
+        1680
+       ]
+      ]
+     },
+     {
+      "p": "P3",
+      "bot": 1680,
+      "items": [
+       [
+        "1014",
+        "CERVEZA BUDWEISER LATA 473 ML",
+        1680
+       ]
+      ]
+     },
+     {
+      "p": "P4",
+      "bot": 1680,
+      "items": [
+       [
+        "1014",
+        "CERVEZA BUDWEISER LATA 473 ML",
+        1680
+       ]
+      ]
+     },
+     {
+      "p": "P5",
+      "bot": 1680,
+      "items": [
+       [
+        "1014",
+        "CERVEZA BUDWEISER LATA 473 ML",
+        1680
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
  }
 ]
