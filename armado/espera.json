@@ -1,5 +1,5 @@
 {
- "generado": "11/12 15:48",
+ "generado": "11/12 15:50",
  "sos": [
   {
    "so": "S00487",
@@ -406,7 +406,16 @@
    "cerveza": false
   }
  ],
- "falta": {},
+ "falta": {
+  "A5639-BAKe5U7J": [
+   {
+    "code": "2563",
+    "name": "CHAMPAGNE BILLECART SALMON LE BLANC DE BLANCS 750 ML",
+    "qty": 18,
+    "llega": "26/00980 · llega 17/12"
+   }
+  ]
+ },
  "facturas": [
   {
    "fac": "A5662",
@@ -459,17 +468,6 @@
    "entrega": "YURYS FREE SHOP",
    "fecha": "2026-12-09",
    "so": "S00471"
-  },
-  {
-   "fac": "A5639",
-   "cliente": "PROMEDICO S.A.",
-   "entrega": "",
-   "fecha": "2026-12-09",
-   "so": "S00468",
-   "destino": "vía BRANDARG · BARAO FREE SHOP",
-   "zona": "",
-   "local": "BARAO FREE SHOP",
-   "via_brandarg": true
   },
   {
    "fac": "A5635",
