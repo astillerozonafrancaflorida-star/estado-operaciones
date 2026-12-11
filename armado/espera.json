@@ -1,5 +1,5 @@
 {
- "generado": "11/12 08:10",
+ "generado": "11/12 08:33",
  "sos": [
   {
    "so": "S00483",
@@ -102,8 +102,9 @@
    "falta": [],
    "presupuesto": false,
    "cerveza": true,
-   "destino": "NEPAL FREE SHOP",
-   "zona": "RIVERA"
+   "destino": "TIAME",
+   "zona": "RIVERA",
+   "local": "NEPAL FREE SHOP"
   },
   {
    "so": "S00441",
@@ -207,8 +208,9 @@
    ],
    "presupuesto": false,
    "cerveza": true,
-   "destino": "NATURAL FREE SHOP",
-   "zona": "CHUY"
+   "destino": "BONDEL",
+   "zona": "CHUY",
+   "local": "NATURAL FREE SHOP"
   },
   {
    "so": "S00366",
@@ -249,8 +251,9 @@
    ],
    "presupuesto": false,
    "cerveza": true,
-   "destino": "CONTINENTAL FREE SHOP",
-   "zona": "RIVERA"
+   "destino": "GRUPO FREE",
+   "zona": "RIVERA",
+   "local": "CONTINENTAL FREE SHOP"
   },
   {
    "so": "S00394",
@@ -271,8 +274,9 @@
    ],
    "presupuesto": false,
    "cerveza": true,
-   "destino": "ALFA FREE SHOP",
-   "zona": "RIVERA"
+   "destino": "ABRIL",
+   "zona": "RIVERA",
+   "local": "ALFA FREE SHOP"
   },
   {
    "so": "S00386",
@@ -300,8 +304,9 @@
    ],
    "presupuesto": false,
    "cerveza": true,
-   "destino": "ZEBRA FREE SHOP",
-   "zona": "RIVERA"
+   "destino": "DANIEL CHIRICO",
+   "zona": "RIVERA",
+   "local": "ZEBRA FREE SHOP"
   },
   {
    "so": "S00385",
@@ -322,8 +327,9 @@
    ],
    "presupuesto": false,
    "cerveza": true,
-   "destino": "MADRID FREE SHOP",
-   "zona": "RIVERA"
+   "destino": "IBAÑEZ TELESCA SERGIO",
+   "zona": "RIVERA",
+   "local": "MADRID FREE SHOP"
   },
   {
    "so": "S00377",
@@ -510,8 +516,9 @@
    "entrega": "",
    "fecha": "2026-12-10",
    "so": "S00480",
-   "destino": "SIX FREE SHOP",
-   "zona": "CHUY"
+   "destino": "BIAZUL FERNANDEZ",
+   "zona": "CHUY",
+   "local": "SIX FREE SHOP"
   },
   {
    "fac": "A5653",
@@ -547,8 +554,9 @@
    "entrega": "",
    "fecha": "2026-12-09",
    "so": "S00468",
-   "destino": "BARAO FREE SHOP",
-   "zona": "RIVERA"
+   "destino": "PROMEDICO",
+   "zona": "RIVERA",
+   "local": "BARAO FREE SHOP"
   },
   {
    "fac": "A5635",
@@ -556,8 +564,9 @@
    "entrega": "",
    "fecha": "2026-12-09",
    "so": "S00395",
-   "destino": "ALFA FREE SHOP",
-   "zona": "RIVERA"
+   "destino": "ABRIL",
+   "zona": "RIVERA",
+   "local": "ALFA FREE SHOP"
   },
   {
    "fac": "A5634",
@@ -565,8 +574,9 @@
    "entrega": "",
    "fecha": "2026-12-09",
    "so": "S00396",
-   "destino": "CONTINENTAL FREE SHOP",
-   "zona": "RIVERA"
+   "destino": "GRUPO FREE",
+   "zona": "RIVERA",
+   "local": "CONTINENTAL FREE SHOP"
   },
   {
    "fac": "A5595",
@@ -581,8 +591,9 @@
    "entrega": "",
    "fecha": "2026-11-24",
    "so": "S00397",
-   "destino": "MADRID FREE SHOP",
-   "zona": "RIVERA"
+   "destino": "IBAÑEZ TELESCA SERGIO",
+   "zona": "RIVERA",
+   "local": "MADRID FREE SHOP"
   },
   {
    "fac": "A5569",
