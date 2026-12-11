@@ -7638,5 +7638,207 @@
     "sueltos": 0
    }
   ]
+ },
+ {
+  "id": "SAL-DUA-835287",
+  "titulo": "DUA 835287 · LETRA L SRL · A2711 · S00364 · 4 PLT",
+  "nota": "Salida hecha desde el tablero",
+  "fecha": "2026-12-11",
+  "creado": "2026-12-11T15:13:58.389Z",
+  "estado": "cerrada",
+  "grupos": [
+   {
+    "clave": "S00364",
+    "alias": [
+     "S00364",
+     "A2711"
+    ],
+    "nombre": "LETRA L SRL · A2711 · S00364",
+    "cliente": "LETRA L SRL, LETRA L SRL",
+    "entrega": "LETRA L SRL",
+    "carpeta": "LETRA-S00364-25NOV26",
+    "armo": "Natalia",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 523,
+      "items": [
+       [
+        "696",
+        "VINO LA RIOJA ALTA GRAN RESERVA 890 2011 750 ML",
+        18
+       ],
+       [
+        "725",
+        "CHAMPAGNE POMMERY BLUE SKY CON ESTUCHE 750 ML",
+        36
+       ],
+       [
+        "731",
+        "CHAMPAGNE POMMERY BRUT ROYAL 1500 ML",
+        13
+       ],
+       [
+        "732",
+        "CHAMPAGNE POMMERY BRUT ROYAL 3000 ML",
+        2
+       ],
+       [
+        "745",
+        "CHAMPAGNE DELAMOTTE BRUT 750 ML",
+        48
+       ],
+       [
+        "1345",
+        "VINO CHATEAU RIEUSSEC 2016 750 ML",
+        12
+       ],
+       [
+        "2259",
+        "VINO ARGIANO BRUNELLO DI MONTALCINO DOCG 2020 750 ML",
+        24
+       ],
+       [
+        "2320",
+        "VINO TENUTA SAN GUIDO GUIDALBERTO 2023 3000 ML",
+        1
+       ],
+       [
+        "2590",
+        "CHAMPAGNE POMMERY ROSE CON ESTUCHE 750 ML",
+        48
+       ],
+       [
+        "2810",
+        "CHAMPAGNE LOUISE POMMERY 2006 PARCELLE 750 ML",
+        18
+       ],
+       [
+        "2897",
+        "VINO ANTINORI PIAN DELLE VIGNE BRUNELLO DI MONTALCINO 2021 750 ML",
+        24
+       ],
+       [
+        "2995",
+        "VINO BOUZA ALBARIÑO 2025 750 ML",
+        24
+       ],
+       [
+        "3143",
+        "VINO CLARENDELLE ROUGE 2018 750 ML",
+        60
+       ],
+       [
+        "3144",
+        "VINO CLARENDELLE PESSAC LEOGNAN ROUGE 2023 750 ML",
+        24
+       ],
+       [
+        "3145",
+        "VINO CLARENDELLE MEDOC ROUGE 2022 750 ML",
+        24
+       ],
+       [
+        "3386",
+        "VINO TENUTA SAN GUIDO GUIDALBERTO 2024 1500 ML",
+        3
+       ],
+       [
+        "3446",
+        "CHAMPAGNE DELAMOTTE BLANC DE BLANCS 750 ML",
+        24
+       ],
+       [
+        "3486",
+        "VINO LA RIOJA ALTA FINCA SAN MARTIN 2022 750 ML ",
+        120
+       ]
+      ]
+     },
+     {
+      "p": "P2",
+      "bot": 480,
+      "items": [
+       [
+        "721",
+        "CHAMPAGNE POMMERY BRUT ROYAL CON ESTUCHE 750 ML",
+        480
+       ]
+      ]
+     },
+     {
+      "p": "P3",
+      "bot": 480,
+      "items": [
+       [
+        "721",
+        "CHAMPAGNE POMMERY BRUT ROYAL CON ESTUCHE 750 ML",
+        480
+       ]
+      ]
+     },
+     {
+      "p": "P4",
+      "bot": 588,
+      "items": [
+       [
+        "721",
+        "CHAMPAGNE POMMERY BRUT ROYAL CON ESTUCHE 750 ML",
+        240
+       ],
+       [
+        "2602",
+        "VINO GERARD BERTRAND COTE DES ROSES BLANCO 2024 750 ML",
+        108
+       ],
+       [
+        "3430",
+        "VINO GERARD BERTRAND COTE DES ROSES ROSE 2025 750 ML",
+        240
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "cerrada": "2026-12-11T15:13:58.389Z",
+  "resultado": {
+   "matricula": "AA379AA",
+   "chofer": "Bernal",
+   "op": "Natalia",
+   "ok": 4,
+   "total": 4,
+   "faltan": [],
+   "motivo": "",
+   "fotos": [
+    "camion_1.jpg"
+   ],
+   "m": {
+    "S00364|P1": {
+     "on": true,
+     "at": 1797001023621,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "S00364|P2": {
+     "on": true,
+     "at": 1797001228913,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "S00364|P3": {
+     "on": true,
+     "at": 1797001480377,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "S00364|P4": {
+     "on": true,
+     "at": 1797001179059,
+     "op": "Natalia",
+     "via": "qr"
+    }
+   }
+  }
  }
 ]
