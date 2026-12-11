@@ -1,5 +1,5 @@
 {
- "generado": "11/12 14:00",
+ "generado": "11/12 14:10",
  "sos": [
   {
    "so": "S00487",
@@ -110,6 +110,18 @@
    "fecha": "2026-12-09",
    "lineas": 3,
    "botellas": 348,
+   "parcial": true,
+   "falta": [],
+   "presupuesto": false,
+   "cerveza": false
+  },
+  {
+   "so": "S00462",
+   "cliente": "PROMEDICO S.A.",
+   "entrega": "BARAO FREE SHOP",
+   "fecha": "2026-12-08",
+   "lineas": 1,
+   "botellas": 120,
    "parcial": true,
    "falta": [],
    "presupuesto": false,
@@ -483,6 +495,13 @@
  ],
  "falta": {},
  "facturas": [
+  {
+   "fac": "A5657",
+   "cliente": "PROMEDICO S.A.",
+   "entrega": "BARAO FREE SHOP",
+   "fecha": "2026-12-11",
+   "so": "S00462"
+  },
   {
    "fac": "A5656",
    "cliente": "MARIO H VIDALES Y CIA SC",
