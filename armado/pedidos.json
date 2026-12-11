@@ -7273,5 +7273,15 @@
   "lineas": 10,
   "botellas": 3024,
   "creado": "2026-12-11T18:04:36.106711+00:00"
+ },
+ {
+  "id": "A5639-BAKe5U7J",
+  "titulo": "Factura A5639",
+  "cliente": "BRANDARG SAS",
+  "entrega": "BRANDARG SAS",
+  "lineas": 1,
+  "botellas": 18,
+  "creado": "2026-12-11T18:49:24.518335+00:00",
+  "final": "PROMEDICO"
  }
 ]
