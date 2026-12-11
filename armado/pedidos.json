@@ -7334,5 +7334,14 @@
   "lineas": 5,
   "botellas": 1380,
   "creado": "2026-12-11T19:51:17.392452+00:00"
+ },
+ {
+  "id": "A5666-3zs00mgb",
+  "titulo": "Factura A5666",
+  "cliente": "HIPER T Y N SRL",
+  "entrega": "HIPER FREE SHOP",
+  "lineas": 19,
+  "botellas": 2659,
+  "creado": "2026-12-11T19:51:32.383071+00:00"
  }
 ]
