@@ -7238,15 +7238,6 @@
   }
  },
  {
-  "id": "A5653-QxsZQJxK",
-  "titulo": "Factura A5653",
-  "cliente": "CASA AMERICA S.A.",
-  "entrega": "SHOPPING CHINA RIVERA",
-  "lineas": 1,
-  "botellas": 25200,
-  "creado": "2026-12-11T12:51:20.451693+00:00"
- },
- {
   "id": "A5631-eppx7M7D",
   "titulo": "Facturas A5657 · A5658",
   "cliente": "PROMEDICO S.A.",
@@ -7283,5 +7274,14 @@
   "lineas": 1,
   "botellas": 8400,
   "creado": "2026-12-11T17:20:22.625118+00:00"
+ },
+ {
+  "id": "A5653-QxsZQJxK",
+  "titulo": "Factura A5653",
+  "cliente": "CASA AMERICA S.A.",
+  "entrega": "SHOPPING CHINA RIVERA",
+  "lineas": 1,
+  "botellas": 25200,
+  "creado": "2026-12-11T12:51:20.451693+00:00"
  }
 ]

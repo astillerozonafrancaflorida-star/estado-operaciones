@@ -153,8 +153,10 @@ if(!S.nuevos)S.nuevos={};
 if(!S.cajasN)S.cajasN={};
 for(const k in S.pal){if(S.pal[k]===true)S.pal[k]=['pal_'+k]}
 const CARAS=['Cara 1','Cara 2','Cara 3','Cara 4'];
+// 11/12 Mario: la CERVEZA con 1 sola cara alcanza (pedidos que son todo cerveza)
+const CERV=new Set(['134','161','367','1014']);if((D.lineas||[]).length&&(D.lineas||[]).every(l=>CERV.has(String(l.code))))CARAS.length=1;
 const palKeys=p=>(S.pal[p]||[]).filter(Boolean);
-const SUELTO='SUELTO';const isOrig=p=>/^O\d+$/.test(p);const nCaras=p=>isOrig(p)?1:4;const caraNom=(p,i)=>isOrig(p)?'Etiqueta':CARAS[i];
+const SUELTO='SUELTO';const isOrig=p=>/^O\d+$/.test(p);const nCaras=p=>isOrig(p)?1:CARAS.length;const caraNom=(p,i)=>isOrig(p)?'Etiqueta':CARAS[i];
 // 07/12 (Mario, prueba): el número del primer pallet lo pone quien toma el pedido (no se sugiere desde el plan)
 function pdesde(){if(S.palDesde)return S.palDesde;if(pallets().some(p=>/^P\d+$/.test(p)))return (+D.palDesde)||1;let n=parseInt((prompt('¿Con qué número de pallet empezás este pedido?\n(el número que va en la etiqueta del primer pallet)')||'').trim());if(!(n>0))n=1;S.palDesde=n;save();return n}
 /* 09/12 Mario: la oficina puede fijar el n° del primer pallet (D.palDesde, ej. 11 si es continuación de otro pedido). Si cambia, se aplica en el celular y se renumeran los pallets ya cargados (P1→P11, P2→P12...). */
@@ -246,7 +248,7 @@ function renderP(){
     return `<div class="card" style="display:flex;flex-direction:column;gap:8px"><div class="sh"><h2>${esc(p)}${isOrig(p)?' · de origen':''}</h2><span class="mu">${fmt(tu)} unid.</span></div>
     <div class="caras">${(isOrig(p)?['Etiqueta']:CARAS).map((c,i)=>{const kk=(S.pal[p]||[])[i];return `<button class="cara" data-palfoto="${esc(p)}" data-cara="${i}">${kk?`<img data-k="${kk}" alt="${c}">`:'<span>📷</span>'}<small>${kk?'✔ ':''}${c}</small></button>`}).join('')}</div>
     <table><thead><tr><th>Cód.</th><th>Producto</th><th class="r">Cant.</th></tr></thead><tbody>${Object.keys(R).map(c=>{const l=L.find(x=>x.code===c)||{name:c,upc:1};return `<tr><td class="mono">${esc(c)}</td><td>${esc(l.name)}</td><td class="r">${cj(l,R[c])}</td></tr>`}).join('')||'<tr><td colspan=3 class="mu">Vacío</td></tr>'}</tbody></table>
-    <div class="mu">${isOrig(p)?`Pallet de origen (sale tal cual llegó): ${palKeys(p).length}/1 foto de la etiqueta.`:`Fotos del pallet terminado: ${palKeys(p).length}/4 caras. Tocá una cara para sacar o cambiar la foto.`}</div></div>`}).join('')+suel;
+    <div class="mu">${isOrig(p)?`Pallet de origen (sale tal cual llegó): ${palKeys(p).length}/1 foto de la etiqueta.`:`Fotos del pallet terminado: ${palKeys(p).length}/${CARAS.length} cara${CARAS.length>1?'s':''}. Tocá una cara para sacar o cambiar la foto.`}</div></div>`}).join('')+suel;
   hydrate();filtP();
 }
 const nq=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
