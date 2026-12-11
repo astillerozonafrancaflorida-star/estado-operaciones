@@ -7316,5 +7316,14 @@
   "creado": "2026-12-09T20:30:53.410994+00:00",
   "final": "HESS ARIEL CORDOBA DA SILVA",
   "local": "CORDOBA FREE SHOP (RIVERA)"
+ },
+ {
+  "id": "A5664-nn8nWVny",
+  "titulo": "Factura A5664",
+  "cliente": "HIPER T Y N SRL",
+  "entrega": "HIPER FREE SHOP",
+  "lineas": 3,
+  "botellas": 348,
+  "creado": "2026-12-11T19:48:32.411730+00:00"
  }
 ]
