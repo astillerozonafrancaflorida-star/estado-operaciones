@@ -1,5 +1,5 @@
 {
- "generado": "11/12 14:10",
+ "generado": "11/12 14:19",
  "sos": [
   {
    "so": "S00487",
@@ -63,18 +63,6 @@
    ],
    "presupuesto": false,
    "cerveza": true
-  },
-  {
-   "so": "S00481",
-   "cliente": "PROMEDICO S.A.",
-   "entrega": "BARAO FREE SHOP",
-   "fecha": "2026-12-10",
-   "lineas": 4,
-   "botellas": 348,
-   "parcial": false,
-   "falta": [],
-   "presupuesto": false,
-   "cerveza": false
   },
   {
    "so": "S00478",
@@ -141,18 +129,6 @@
    "destino": "TIAME",
    "zona": "RIVERA",
    "local": "NEPAL FREE SHOP"
-  },
-  {
-   "so": "S00441",
-   "cliente": "PROMEDICO S.A.",
-   "entrega": "BARAO FREE SHOP",
-   "fecha": "2026-12-03",
-   "lineas": 1,
-   "botellas": 8400,
-   "parcial": false,
-   "falta": [],
-   "presupuesto": false,
-   "cerveza": true
   },
   {
    "so": "S00440",
@@ -496,11 +472,18 @@
  "falta": {},
  "facturas": [
   {
-   "fac": "A5657",
+   "fac": "A5659",
    "cliente": "PROMEDICO S.A.",
    "entrega": "BARAO FREE SHOP",
    "fecha": "2026-12-11",
-   "so": "S00462"
+   "so": "S00441"
+  },
+  {
+   "fac": "A5658",
+   "cliente": "PROMEDICO S.A.",
+   "entrega": "BARAO FREE SHOP",
+   "fecha": "2026-12-11",
+   "so": "S00481"
   },
   {
    "fac": "A5656",
