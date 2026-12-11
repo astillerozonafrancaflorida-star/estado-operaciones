@@ -7247,15 +7247,6 @@
   "creado": "2026-12-11T12:51:20.451693+00:00"
  },
  {
-  "id": "A5659-4LhgIqPK",
-  "titulo": "Factura A5659",
-  "cliente": "PROMEDICO S.A.",
-  "entrega": "BARAO FREE SHOP",
-  "lineas": 1,
-  "botellas": 8400,
-  "creado": "2026-12-11T17:20:22.625118+00:00"
- },
- {
   "id": "A5631-eppx7M7D",
   "titulo": "Facturas A5657 · A5658",
   "cliente": "PROMEDICO S.A.",
@@ -7283,5 +7274,14 @@
   "botellas": 18,
   "creado": "2026-12-11T18:49:24.518335+00:00",
   "final": "PROMEDICO"
+ },
+ {
+  "id": "A5659-4LhgIqPK",
+  "titulo": "Factura A5659",
+  "cliente": "PROMEDICO S.A.",
+  "entrega": "BARAO FREE SHOP",
+  "lineas": 1,
+  "botellas": 8400,
+  "creado": "2026-12-11T17:20:22.625118+00:00"
  }
 ]
