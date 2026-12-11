@@ -7255,5 +7255,14 @@
   "botellas": 2205,
   "creado": "2026-12-10T16:59:10.178865+00:00",
   "clave": "A5657"
+ },
+ {
+  "id": "A5661-eyPZPo4t",
+  "titulo": "Factura A5661",
+  "cliente": "CASA AMERICA S.A.",
+  "entrega": "SHOPPING CHINA RIVERA",
+  "lineas": 9,
+  "botellas": 1296,
+  "creado": "2026-12-11T18:04:36.106711+00:00"
  }
 ]
