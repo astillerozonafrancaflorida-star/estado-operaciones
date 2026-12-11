@@ -1,23 +1,11 @@
 {
- "generado": "11/12 10:22",
+ "generado": "11/12 11:10",
  "sos": [
   {
    "so": "S00484",
    "cliente": "CASA AMERICA S.A.",
    "entrega": "SHOPPING CHINA RIVERA",
    "fecha": "2026-12-11",
-   "lineas": 1,
-   "botellas": 1,
-   "parcial": false,
-   "falta": [],
-   "presupuesto": true,
-   "cerveza": false
-  },
-  {
-   "so": "S00483",
-   "cliente": "GEMISTER S.A",
-   "entrega": "BRASIL FREE SHOP",
-   "fecha": "2026-12-10",
    "lineas": 1,
    "botellas": 1,
    "parcial": false,
@@ -252,15 +240,7 @@
    "lineas": 1,
    "botellas": 3024,
    "parcial": true,
-   "falta": [
-    {
-     "code": "367",
-     "name": "CERVEZA BUDWEISER LIGHT BOTELLA 473 ML",
-     "qty": 3024,
-     "hay": 0,
-     "llega": ""
-    }
-   ],
+   "falta": [],
    "presupuesto": false,
    "cerveza": true,
    "destino": "GRUPO FREE",
@@ -300,13 +280,6 @@
    "parcial": false,
    "falta": [
     {
-     "code": "367",
-     "name": "CERVEZA BUDWEISER LIGHT BOTELLA 473 ML",
-     "qty": 1512,
-     "hay": 0,
-     "llega": ""
-    },
-    {
      "code": "134",
      "name": "CERVEZA BUDWEISER BOTELLA 355 ML",
      "qty": 1344,
@@ -328,15 +301,7 @@
    "lineas": 1,
    "botellas": 1512,
    "parcial": false,
-   "falta": [
-    {
-     "code": "367",
-     "name": "CERVEZA BUDWEISER LIGHT BOTELLA 473 ML",
-     "qty": 1512,
-     "hay": 0,
-     "llega": ""
-    }
-   ],
+   "falta": [],
    "presupuesto": false,
    "cerveza": true,
    "destino": "IBAÑEZ TELESCA SERGIO",
@@ -435,15 +400,7 @@
    "lineas": 1,
    "botellas": 7560,
    "parcial": true,
-   "falta": [
-    {
-     "code": "367",
-     "name": "CERVEZA BUDWEISER LIGHT BOTELLA 473 ML",
-     "qty": 7560,
-     "hay": 0,
-     "llega": ""
-    }
-   ],
+   "falta": [],
    "presupuesto": false,
    "cerveza": true
   },
