@@ -1,5 +1,5 @@
 {
- "generado": "11/12 15:06",
+ "generado": "11/12 15:10",
  "sos": [
   {
    "so": "S00487",
@@ -9,18 +9,6 @@
    "lineas": 1,
    "botellas": 422,
    "parcial": false,
-   "falta": [],
-   "presupuesto": false,
-   "cerveza": false
-  },
-  {
-   "so": "S00486",
-   "cliente": "CASA AMERICA S.A.",
-   "entrega": "SHOPPING CHINA RIVERA",
-   "fecha": "2026-12-11",
-   "lineas": 1,
-   "botellas": 1728,
-   "parcial": true,
    "falta": [],
    "presupuesto": false,
    "cerveza": false
