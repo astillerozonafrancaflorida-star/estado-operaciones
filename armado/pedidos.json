@@ -6540,17 +6540,6 @@
   }
  },
  {
-  "id": "A5650-JzdjRgpA",
-  "titulo": "Factura A5650",
-  "cliente": "BRANDARG SAS",
-  "entrega": "SHOPPING CHINA CHUY (CHUY)",
-  "lineas": 1,
-  "botellas": 3360,
-  "creado": "2026-12-09T20:30:25.517745+00:00",
-  "nota": "Cerveza · etiquetas aparte",
-  "final": "SILVIO FOSSATI"
- },
- {
   "id": "A5651-vVEwvoq4",
   "titulo": "Factura A5651",
   "cliente": "BRANDARG SAS",
@@ -7283,5 +7272,15 @@
   "lineas": 1,
   "botellas": 25200,
   "creado": "2026-12-11T12:51:20.451693+00:00"
+ },
+ {
+  "id": "A5650-JzdjRgpA",
+  "titulo": "Factura A5650",
+  "cliente": "BRANDARG SAS",
+  "entrega": "SHOPPING CHINA CHUY (CHUY)",
+  "lineas": 1,
+  "botellas": 3360,
+  "creado": "2026-12-09T20:30:25.517745+00:00",
+  "final": "SILVIO FOSSATI"
  }
 ]
