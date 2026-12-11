@@ -1,5 +1,5 @@
 {
- "generado": "11/12 15:39",
+ "generado": "11/12 15:48",
  "sos": [
   {
    "so": "S00487",
@@ -462,13 +462,14 @@
   },
   {
    "fac": "A5639",
-   "cliente": "BRANDARG SAS",
+   "cliente": "PROMEDICO S.A.",
    "entrega": "",
    "fecha": "2026-12-09",
    "so": "S00468",
-   "destino": "PROMEDICO",
-   "zona": "RIVERA",
-   "local": "BARAO FREE SHOP"
+   "destino": "vía BRANDARG · BARAO FREE SHOP",
+   "zona": "",
+   "local": "BARAO FREE SHOP",
+   "via_brandarg": true
   },
   {
    "fac": "A5635",
