@@ -59,7 +59,12 @@ async function tick(){
       const tq=L.reduce((a,l)=>a+l[2],0);
       document.getElementById('m').innerHTML=`<section class="card prog"><div><div class="n">${L.length}</div><div class="l">productos</div></div><div><div class="n">${fmt(tq)}</div><div class="l">botellas</div></div><div></div></section><section class="card"><b>📋 Qué pide</b><table><thead><tr><th>Producto</th><th>Ubic.</th><th class="r">Pide</th><th class="r">Cajas</th></tr></thead><tbody>`+L.map(l=>{const u=l[4]||1,c=Math.floor(l[2]/u),r=l[2]%u;return `<tr class="pen"><td><b>${esc(l[0])}</b> ${esc(l[1])}</td><td><span class="loc">${esc(l[3])}</span></td><td class="r">${fmt(l[2])}</td><td class="r">${u>1?(c?c+' x '+u:'')+(r?(c?' + ':'')+r+' sueltas':''):'—'}</td></tr>`}).join('')+`</tbody></table></section>`}
       catch(e){document.getElementById('s').textContent='Todavía no hay avance de este pedido (el celular tiene que tener el PIN puesto).'}return}
-    const L=d.lineas||[],cnt={ok:0,par:0,exc:0,pen:0};L.forEach(l=>cnt[l.st]++);const tot=L.reduce((a,l)=>a+l.q,0),ctl=L.reduce((a,l)=>a+l.s,0);
+    // 11/12 Mario: si la orden se cambió (refactura, unión), las líneas salen del plan publicado y el avance del celular se cruza por código
+    let L=d.lineas||[];try{const pl=await (await fetch('plan/'+encodeURIComponent(id)+'.json?t='+Date.now(),{cache:'no-store'})).json();const pj=await (await fetch('pedidos.json?t='+Date.now(),{cache:'no-store'})).json();const pe=pj.find(x=>x.id===id);if(pe&&pe.titulo)d.titulo=pe.titulo;
+      if(pl&&pl.lineas&&pl.lineas.length){const bc={};L.forEach(l=>bc[l.c]=l);const st=(s,q)=>!s?'pen':s===q?'ok':s<q?'par':'exc';
+        const N=pl.lineas.map(x=>{const g=bc[x[0]]||{},s=g.s||0;return {c:x[0],n:x[1],q:x[2],s,st:st(s,x[2]),loc:x[3]}});
+        L.forEach(l=>{if(!pl.lineas.some(x=>x[0]===l.c)&&l.s>0)N.push({c:l.c,n:l.n+' · ya no está en la factura: sacarlo',q:0,s:l.s,st:'exc',loc:l.loc})});L=N}}catch(e){}
+    const cnt={ok:0,par:0,exc:0,pen:0};L.forEach(l=>cnt[l.st]++);const tot=L.reduce((a,l)=>a+l.q,0),ctl=L.reduce((a,l)=>a+l.s,0);
     const ago=Math.round((Date.now()-d.recibido)/60000);
     document.getElementById('t').textContent=d.titulo||id;
     document.getElementById('s').innerHTML=`${esc(d.cliente)}${d.entrega?' · '+esc(d.entrega):''} · arma ${esc(d.op||'—')} · <span class="dot" style="background:${ago<5?'#2F7A3F':'#9A6400'}"></span>último cambio hace ${ago<1?'menos de 1':ago} min`;
