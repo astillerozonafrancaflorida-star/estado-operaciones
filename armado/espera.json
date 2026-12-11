@@ -1,5 +1,5 @@
 {
- "generado": "11/12 10:10",
+ "generado": "11/12 10:22",
  "sos": [
   {
    "so": "S00484",
@@ -494,18 +494,6 @@
    "falta": [],
    "presupuesto": false,
    "cerveza": true
-  },
-  {
-   "so": "S00161",
-   "cliente": "BONNO FREE SHOP LTDA",
-   "entrega": "BONNO FREE SHOP",
-   "fecha": "2026-09-08",
-   "lineas": 1,
-   "botellas": 3000,
-   "parcial": true,
-   "falta": [],
-   "presupuesto": false,
-   "cerveza": false
   },
   {
    "so": "S00103",
