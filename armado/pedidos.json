@@ -6540,17 +6540,6 @@
   }
  },
  {
-  "id": "A5652-PyfOhtwB",
-  "titulo": "Factura A5652",
-  "cliente": "BRANDARG SAS",
-  "entrega": "CORDOBA FREE SHOP (RIVERA)",
-  "lineas": 1,
-  "botellas": 3360,
-  "creado": "2026-12-09T20:30:53.410994+00:00",
-  "nota": "Cerveza · etiquetas aparte",
-  "final": "HESS ARIEL CORDOBA DA SILVA"
- },
- {
   "id": "BRANDARG-NEUTAX-A174-puerto",
   "titulo": "A174 · BRANDARG-NEUTAX · 1 contenedor BW LIGHT 355",
   "cliente": "BRANDARG SAS",
@@ -7308,5 +7297,15 @@
   "botellas": 3360,
   "creado": "2026-12-09T20:30:42.342397+00:00",
   "final": "BIAZUL FERNANDEZ"
+ },
+ {
+  "id": "A5652-PyfOhtwB",
+  "titulo": "Factura A5652",
+  "cliente": "BRANDARG SAS",
+  "entrega": "CORDOBA FREE SHOP (RIVERA)",
+  "lineas": 1,
+  "botellas": 3360,
+  "creado": "2026-12-09T20:30:53.410994+00:00",
+  "final": "HESS ARIEL CORDOBA DA SILVA"
  }
 ]
