@@ -6399,7 +6399,16 @@
   "botellas": 576,
   "creado": "2026-12-09T13:37:09.437053+00:00",
   "interna": true,
-  "nota": "Venta interna · autorizada a salir al terminar el armado"
+  "nota": "Venta interna · autorizada a salir al terminar el armado",
+  "clave": "A5641",
+  "listo": {
+   "fecha": "2026-12-11T18:38:35.000Z",
+   "pal": 1,
+   "bot": 576,
+   "armo": "(entregado · venta interna)",
+   "ok": 1,
+   "n": 1
+  }
  },
  {
   "id": "A5629-A5586-A5590-A5642-A5643-znc6TrjJ",

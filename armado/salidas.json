@@ -7840,5 +7840,34 @@
     }
    }
   }
+ },
+ {
+  "id": "SAL-INTERNA-GEMISTER-A5641",
+  "titulo": "GEMISTER · Venta interna A5641 · Sheridans 576",
+  "nota": "Venta interna, entregada — Mario 11/12",
+  "fecha": "2026-12-11",
+  "creado": "2026-12-11T18:38:35.000Z",
+  "estado": "cerrada",
+  "cerrada": "2026-12-11T18:38:35.000Z",
+  "dua": "VENTA INTERNA",
+  "interna": true,
+  "resultado": {
+   "op": "(venta interna)",
+   "matricula": "",
+   "chofer": ""
+  },
+  "grupos": [
+   {
+    "clave": "A5641",
+    "alias": [
+     "A5641"
+    ],
+    "nombre": "A5641 · Sheridans 576",
+    "cliente": "GEMISTER S.A",
+    "entrega": "BRASIL FREE SHOP",
+    "carpeta": "",
+    "pallets": []
+   }
+  ]
  }
 ]
