@@ -1,5 +1,5 @@
 {
- "generado": "11/12 09:50",
+ "generado": "11/12 09:53",
  "sos": [
   {
    "so": "S00483",
@@ -519,13 +519,6 @@
    "destino": "BIAZUL FERNANDEZ",
    "zona": "CHUY",
    "local": "SIX FREE SHOP"
-  },
-  {
-   "fac": "A5653",
-   "cliente": "CASA AMERICA S.A.",
-   "entrega": "SHOPPING CHINA RIVERA",
-   "fecha": "2026-12-09",
-   "so": "S00479"
   },
   {
    "fac": "A5649",
