@@ -1,5 +1,5 @@
 {
- "generado": "11/12 11:10",
+ "generado": "11/12 12:10",
  "sos": [
   {
    "so": "S00484",
@@ -114,15 +114,7 @@
    "lineas": 1,
    "botellas": 8400,
    "parcial": false,
-   "falta": [
-    {
-     "code": "1014",
-     "name": "CERVEZA BUDWEISER LATA 473 ML",
-     "qty": 8400,
-     "hay": 0,
-     "llega": ""
-    }
-   ],
+   "falta": [],
    "presupuesto": false,
    "cerveza": true
   },
@@ -467,6 +459,13 @@
  ],
  "falta": {},
  "facturas": [
+  {
+   "fac": "A5656",
+   "cliente": "MARIO H VIDALES Y CIA SC",
+   "entrega": "MARIO FREE SHOP",
+   "fecha": "2026-12-11",
+   "so": "S00485"
+  },
   {
    "fac": "A5654",
    "cliente": "BRANDARG SAS",
