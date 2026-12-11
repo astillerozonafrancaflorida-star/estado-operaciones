@@ -473,7 +473,8 @@
    "fin_txt": "17/11 16:45",
    "activo_txt": "5 min"
   },
-  "final": "HIPER T Y N"
+  "final": "HIPER T Y N",
+  "local": "HIPER FREE SHOP"
  },
  {
   "id": "A5544-Qc47g5JF",
@@ -4631,7 +4632,8 @@
    "fin_txt": "24/11",
    "activo_txt": "(armado a mano)"
   },
-  "final": "LUMIEN"
+  "final": "LUMIEN",
+  "local": "LUMIEN"
  },
  {
   "id": "A5571-LQRLxS0M",
@@ -6233,7 +6235,8 @@
    "fin_txt": "10/12 11:56",
    "activo_txt": "8 min"
   },
-  "final": "BIAZUL FERNANDEZ"
+  "final": "BIAZUL FERNANDEZ",
+  "local": "SIX FREE SHOP (CHUY)"
  },
  {
   "id": "A5637-w28QhPjx",
@@ -6306,7 +6309,8 @@
    "fin_txt": "10/12 12:30",
    "activo_txt": "22 min"
   },
-  "final": "ANGRA MALL"
+  "final": "ANGRA MALL",
+  "local": "ANGRA FREE SHOP (CHUY)"
  },
  {
   "id": "A5636-c0PlhjwB",
@@ -6316,7 +6320,8 @@
   "lineas": 43,
   "botellas": 2400,
   "creado": "2026-12-09T13:02:42.466663+00:00",
-  "final": "BONDEL"
+  "final": "BONDEL",
+  "local": "NATURAL FREE SHOP (CHUY)"
  },
  {
   "id": "A5633-A5504-A5562-XwMl2kW5",
@@ -7231,7 +7236,8 @@
   "lineas": 1,
   "botellas": 18,
   "creado": "2026-12-11T18:49:24.518335+00:00",
-  "final": "PROMEDICO"
+  "final": "PROMEDICO",
+  "local": "BARAO FREE SHOP"
  },
  {
   "id": "A5659-4LhgIqPK",
@@ -7286,7 +7292,8 @@
   "lineas": 1,
   "botellas": 3360,
   "creado": "2026-12-09T20:30:25.517745+00:00",
-  "final": "SILVIO FOSSATI"
+  "final": "SILVIO FOSSATI",
+  "local": "SHOPPING CHINA CHUY (CHUY)"
  },
  {
   "id": "A5651-vVEwvoq4",
@@ -7296,7 +7303,8 @@
   "lineas": 1,
   "botellas": 3360,
   "creado": "2026-12-09T20:30:42.342397+00:00",
-  "final": "BIAZUL FERNANDEZ"
+  "final": "BIAZUL FERNANDEZ",
+  "local": "SIX FREE SHOP (CHUY)"
  },
  {
   "id": "A5652-PyfOhtwB",
@@ -7306,6 +7314,7 @@
   "lineas": 1,
   "botellas": 3360,
   "creado": "2026-12-09T20:30:53.410994+00:00",
-  "final": "HESS ARIEL CORDOBA DA SILVA"
+  "final": "HESS ARIEL CORDOBA DA SILVA",
+  "local": "CORDOBA FREE SHOP (RIVERA)"
  }
 ]
