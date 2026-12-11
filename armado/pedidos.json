@@ -7325,5 +7325,14 @@
   "lineas": 3,
   "botellas": 348,
   "creado": "2026-12-11T19:48:32.411730+00:00"
+ },
+ {
+  "id": "A5665-6orEfNeX",
+  "titulo": "Factura A5665",
+  "cliente": "LUMIEN LTDA",
+  "entrega": "YURYS FREE SHOP",
+  "lineas": 5,
+  "botellas": 1380,
+  "creado": "2026-12-11T19:51:17.392452+00:00"
  }
 ]
