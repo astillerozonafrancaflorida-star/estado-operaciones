@@ -7246,5 +7246,14 @@
   "botellas": 1857,
   "creado": "2026-12-10T16:59:10.178865+00:00",
   "clave": "A5657"
+ },
+ {
+  "id": "A5658-f21qxqPT",
+  "titulo": "Factura A5658",
+  "cliente": "PROMEDICO S.A.",
+  "entrega": "BARAO FREE SHOP",
+  "lineas": 4,
+  "botellas": 348,
+  "creado": "2026-12-11T17:20:13.615744+00:00"
  }
 ]
