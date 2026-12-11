@@ -1,5 +1,5 @@
 {
- "generado": "11/12 16:10",
+ "generado": "11/12 16:45",
  "sos": [
   {
    "so": "S00487",
@@ -406,16 +406,7 @@
    "cerveza": false
   }
  ],
- "falta": {
-  "A5639-BAKe5U7J": [
-   {
-    "code": "2563",
-    "name": "CHAMPAGNE BILLECART SALMON LE BLANC DE BLANCS 750 ML",
-    "qty": 18,
-    "llega": "26/00980 · llega 17/12"
-   }
-  ]
- },
+ "falta": {},
  "facturas": [
   {
    "fac": "A5662",
