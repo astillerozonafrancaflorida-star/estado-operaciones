@@ -1,5 +1,5 @@
 {
- "generado": "11/12 16:45",
+ "generado": "11/12 16:50",
  "sos": [
   {
    "so": "S00487",
@@ -41,18 +41,6 @@
    "cerveza": true
   },
   {
-   "so": "S00474",
-   "cliente": "HIPER T Y N SRL",
-   "entrega": "HIPER FREE SHOP",
-   "fecha": "2026-12-09",
-   "lineas": 3,
-   "botellas": 348,
-   "parcial": true,
-   "falta": [],
-   "presupuesto": false,
-   "cerveza": false
-  },
-  {
    "so": "S00464",
    "cliente": "BRANDARG SAS",
    "entrega": "",
@@ -92,30 +80,6 @@
     }
    ],
    "presupuesto": true,
-   "cerveza": false
-  },
-  {
-   "so": "S00432",
-   "cliente": "LUMIEN LTDA",
-   "entrega": "YURYS FREE SHOP",
-   "fecha": "2026-11-28",
-   "lineas": 5,
-   "botellas": 1380,
-   "parcial": true,
-   "falta": [],
-   "presupuesto": false,
-   "cerveza": false
-  },
-  {
-   "so": "S00415",
-   "cliente": "HIPER T Y N SRL",
-   "entrega": "HIPER FREE SHOP",
-   "fecha": "2026-11-25",
-   "lineas": 19,
-   "botellas": 2659,
-   "parcial": false,
-   "falta": [],
-   "presupuesto": false,
    "cerveza": false
   },
   {
@@ -408,6 +372,20 @@
  ],
  "falta": {},
  "facturas": [
+  {
+   "fac": "A5666",
+   "cliente": "HIPER T Y N SRL",
+   "entrega": "HIPER FREE SHOP",
+   "fecha": "2026-12-11",
+   "so": "S00415"
+  },
+  {
+   "fac": "A5665",
+   "cliente": "LUMIEN LTDA",
+   "entrega": "YURYS FREE SHOP",
+   "fecha": "2026-12-11",
+   "so": "S00432"
+  },
   {
    "fac": "A5662",
    "cliente": "PROMEDICO S.A.",
