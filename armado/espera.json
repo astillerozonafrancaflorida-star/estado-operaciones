@@ -1,5 +1,5 @@
 {
- "generado": "11/12 16:50",
+ "generado": "11/12 16:53",
  "sos": [
   {
    "so": "S00487",
@@ -372,20 +372,6 @@
  ],
  "falta": {},
  "facturas": [
-  {
-   "fac": "A5666",
-   "cliente": "HIPER T Y N SRL",
-   "entrega": "HIPER FREE SHOP",
-   "fecha": "2026-12-11",
-   "so": "S00415"
-  },
-  {
-   "fac": "A5665",
-   "cliente": "LUMIEN LTDA",
-   "entrega": "YURYS FREE SHOP",
-   "fecha": "2026-12-11",
-   "so": "S00432"
-  },
   {
    "fac": "A5662",
    "cliente": "PROMEDICO S.A.",
