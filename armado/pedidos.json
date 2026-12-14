@@ -6576,15 +6576,6 @@
   "final": "NEUTAX"
  },
  {
-  "id": "A5611-pxBxmSO7",
-  "titulo": "Facturas A5611 · A5626",
-  "cliente": "IBERPARK SA",
-  "entrega": "IBERPARK SA",
-  "lineas": 3,
-  "botellas": 8674,
-  "creado": "2026-12-04T15:31:27.312149+00:00"
- },
- {
   "id": "A5630-SLW8Ghys",
   "titulo": "Factura A5655",
   "cliente": "PROMEDICO S.A.",
@@ -7352,5 +7343,14 @@
   "lineas": 1,
   "botellas": 360,
   "creado": "2026-12-07T17:10:20.045530+00:00"
+ },
+ {
+  "id": "A5611-pxBxmSO7",
+  "titulo": "Facturas A5611 · A5626",
+  "cliente": "IBERPARK SA",
+  "entrega": "IBERPARK SA",
+  "lineas": 3,
+  "botellas": 8674,
+  "creado": "2026-12-04T15:31:27.312149+00:00"
  }
 ]
