@@ -7333,7 +7333,106 @@
   "entrega": "IBERPARK SA",
   "lineas": 13,
   "botellas": 532,
-  "creado": "2026-12-04T14:02:39.267981+00:00"
+  "creado": "2026-12-04T14:02:39.267981+00:00",
+  "listo": {
+   "carpeta": "IBERPARK-S00445-10DIC26",
+   "armo": "Joaquin y Natalia",
+   "fecha": "2026-12-14T13:40:26.236Z",
+   "ok": 13,
+   "n": 13,
+   "bot": 532,
+   "lin": [
+    [
+     "327",
+     "ESPUMANTE BOTTEGA 0 WHITE  750 ML",
+     108,
+     108
+    ],
+    [
+     "2548",
+     "VINO ANTINORI SOLAIA 2022 750 ML",
+     2,
+     2
+    ],
+    [
+     "2901",
+     "VINO ANTINORI VILLA ANTINORI BLANCO 2025 750 ML",
+     60,
+     60
+    ],
+    [
+     "2897",
+     "VINO ANTINORI PIAN DELLE VIGNE BRUNELLO DI MONTALCINO 2021 750 ML",
+     60,
+     60
+    ],
+    [
+     "3393",
+     "VINO FRESCOBALDI CASTELGIOCONDO BRUNELLO DI MONTALCINO 2021 750 ML",
+     2,
+     2
+    ],
+    [
+     "2547",
+     "VINO ANTINORI VILLA ANTINORI ROSSO 2023 750 ML",
+     60,
+     60
+    ],
+    [
+     "2972",
+     "VINO MARQUES DE MURRIETA GRAN RESERVA TINTO 2018 750 ML",
+     2,
+     2
+    ],
+    [
+     "3180",
+     "VINO ANTINORI CHIANTI CLASSICO VILLA ANTINORI RISERVA 2023 750 ML",
+     60,
+     60
+    ],
+    [
+     "2341",
+     "VINO GAJA IDDA BLANCO 2024 750 ML",
+     24,
+     24
+    ],
+    [
+     "3189",
+     "VINO ANTINORI TIGNANELLO 2023 750 ML",
+     2,
+     2
+    ],
+    [
+     "2902",
+     "VINO MARCHESE ANTINORI RESERVA 2023 750 ML",
+     38,
+     38
+    ],
+    [
+     "3381",
+     "VINO TORMARESCA NEPRICA PRIMITIVO 2025 750 ML",
+     84,
+     84
+    ],
+    [
+     "379",
+     "COPA DE VINO ZALTO BORDEAUX X 1",
+     30,
+     30
+    ]
+   ],
+   "pal": 0,
+   "inicio": 1796902243547,
+   "fin": 1797255607936,
+   "activo_min": 26.7,
+   "lab_min": 1209.4,
+   "lineas": 13,
+   "min_linea": 2.1,
+   "seg_bot": 3.0,
+   "inicio_txt": "10/12 08:30",
+   "fin_txt": "14/12 10:40",
+   "activo_txt": "27 min"
+  }
  },
  {
   "id": "A5621-kmw63lI7",

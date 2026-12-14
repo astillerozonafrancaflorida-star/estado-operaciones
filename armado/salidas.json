@@ -7948,5 +7948,28 @@
     "sueltos": 0
    }
   ]
+ },
+ {
+  "id": "SAL-AUTO-S00445-QsnRs2Qv",
+  "titulo": "IBERPARK · S00445",
+  "nota": "Automática al terminar el armado",
+  "fecha": "14/12",
+  "creado": "2026-12-14T11:10-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "S00445",
+    "alias": [
+     "S00445"
+    ],
+    "nombre": "IBERPARK SA · S00445",
+    "cliente": "IBERPARK SA",
+    "entrega": "IBERPARK SA",
+    "carpeta": "IBERPARK-S00445-10DIC26",
+    "armo": "Joaquin y Natalia",
+    "pallets": [],
+    "sueltos": 532
+   }
+  ]
  }
 ]
