@@ -1,5 +1,5 @@
 {
- "generado": "14/12 08:08",
+ "generado": "14/12 09:10",
  "sos": [
   {
    "so": "S00489",
@@ -422,6 +422,16 @@
  "falta": {},
  "facturas": [
   {
+   "fac": "A5668",
+   "cliente": "BRANDARG SAS",
+   "entrega": "",
+   "fecha": "2026-12-14",
+   "so": "S00395",
+   "destino": "ABRIL",
+   "zona": "RIVERA",
+   "local": "ALFA FREE SHOP"
+  },
+  {
    "fac": "A5662",
    "cliente": "PROMEDICO S.A.",
    "entrega": "BARAO FREE SHOP",
@@ -465,16 +475,6 @@
    "entrega": "YURYS FREE SHOP",
    "fecha": "2026-12-09",
    "so": "S00471"
-  },
-  {
-   "fac": "A5635",
-   "cliente": "BRANDARG SAS",
-   "entrega": "",
-   "fecha": "2026-12-09",
-   "so": "S00395",
-   "destino": "ABRIL",
-   "zona": "RIVERA",
-   "local": "ALFA FREE SHOP"
   },
   {
    "fac": "A5634",
