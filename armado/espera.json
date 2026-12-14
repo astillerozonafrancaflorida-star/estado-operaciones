@@ -1,6 +1,55 @@
 {
- "generado": "11/12 18:10",
+ "generado": "14/12 08:08",
  "sos": [
+  {
+   "so": "S00489",
+   "cliente": "GEMISTER S.A",
+   "entrega": "BRASIL FREE SHOP",
+   "fecha": "2026-12-12",
+   "lineas": 10,
+   "botellas": 414,
+   "parcial": false,
+   "falta": [
+    {
+     "code": "1976",
+     "name": "WHISKY BRUICHLADDICH BLACK ART EDICIÓN 11 24 AÑOS 700 ML",
+     "qty": 24,
+     "hay": 0,
+     "llega": "OC P00158 (abierta)"
+    },
+    {
+     "code": "3613",
+     "name": "WHISKY BRUICHLADDICH GREENER STILL 700 ML",
+     "qty": 90,
+     "hay": 0,
+     "llega": "OC P00158 (abierta)"
+    },
+    {
+     "code": "3612",
+     "name": "WHISKY BRUICHLADDICH YELLOW SUB 700 ML",
+     "qty": 180,
+     "hay": 0,
+     "llega": "OC P00158 (abierta)"
+    }
+   ],
+   "presupuesto": true,
+   "cerveza": false
+  },
+  {
+   "so": "S00488",
+   "cliente": "BRANDARG SAS",
+   "entrega": "",
+   "fecha": "2026-12-12",
+   "lineas": 2,
+   "botellas": 600,
+   "parcial": false,
+   "falta": [],
+   "presupuesto": false,
+   "cerveza": false,
+   "destino": "TIAME",
+   "zona": "RIVERA",
+   "local": "NEPAL FREE SHOP"
+  },
   {
    "so": "S00487",
    "cliente": "HIPER T Y N SRL",
@@ -385,13 +434,6 @@
    "entrega": "BARAO FREE SHOP",
    "fecha": "2026-12-11",
    "so": "S00462"
-  },
-  {
-   "fac": "A5656",
-   "cliente": "MARIO H VIDALES Y CIA SC",
-   "entrega": "MARIO FREE SHOP",
-   "fecha": "2026-12-11",
-   "so": "S00485"
   },
   {
    "fac": "A5654",
