@@ -227,8 +227,9 @@
   "cerrada": "2026-12-14T16:01:37.000Z",
   "resultado": {
    "op": "(oficina · Mario)",
-   "matricula": "",
-   "chofer": ""
+   "matricula": "camión Iber 14/12",
+   "chofer": "",
+   "total": 2
   }
  },
  {
@@ -7980,8 +7981,9 @@
   "cerrada": "2026-12-14T16:01:37.000Z",
   "resultado": {
    "op": "(oficina · Mario)",
-   "matricula": "",
-   "chofer": ""
+   "matricula": "camión Iber 14/12",
+   "chofer": "",
+   "total": 1
   }
  },
  {
@@ -8121,8 +8123,9 @@
   "cerrada": "2026-12-14T16:01:37.000Z",
   "resultado": {
    "op": "(oficina · Mario)",
-   "matricula": "",
-   "chofer": ""
+   "matricula": "camión Iber 14/12",
+   "chofer": "",
+   "total": 10
   }
  },
  {
@@ -8135,8 +8138,9 @@
   "cerrada": "2026-12-14T16:01:37.000Z",
   "resultado": {
    "op": "(oficina · Mario)",
-   "matricula": "",
-   "chofer": ""
+   "matricula": "camión Iber 14/12",
+   "chofer": "",
+   "total": 1
   },
   "grupos": [
    {
