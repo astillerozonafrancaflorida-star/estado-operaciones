@@ -1,5 +1,5 @@
 {
- "generado": "14/12 16:10",
+ "generado": "14/12 16:54",
  "sos": [
   {
    "so": "S00489",
@@ -15,21 +15,21 @@
      "name": "WHISKY BRUICHLADDICH BLACK ART EDICIÓN 11 24 AÑOS 700 ML",
      "qty": 24,
      "hay": 0,
-     "llega": "26/00980 · llega 20/12"
+     "llega": "26/00980 · llega 22/12"
     },
     {
      "code": "3613",
      "name": "WHISKY BRUICHLADDICH GREENER STILL 700 ML",
      "qty": 90,
      "hay": 0,
-     "llega": "26/00980 · llega 20/12"
+     "llega": "26/00980 · llega 22/12"
     },
     {
      "code": "3612",
      "name": "WHISKY BRUICHLADDICH YELLOW SUB 700 ML",
      "qty": 180,
      "hay": 0,
-     "llega": "26/00980 · llega 20/12"
+     "llega": "26/00980 · llega 22/12"
     }
    ],
    "presupuesto": true,
@@ -177,7 +177,7 @@
      "name": "COGNAC REMY MARTIN LOUIS XIII 700 ML",
      "qty": 2,
      "hay": 0,
-     "llega": "26/00980 · llega 20/12"
+     "llega": "26/00980 · llega 22/12"
     }
    ],
    "presupuesto": false,
@@ -433,6 +433,13 @@
  ],
  "falta": {},
  "facturas": [
+  {
+   "fac": "A5670",
+   "cliente": "MARIO H VIDALES Y CIA SC",
+   "entrega": "MARIO FREE SHOP",
+   "fecha": "2026-12-14",
+   "so": "S00490"
+  },
   {
    "fac": "A5669",
    "cliente": "BRANDARG SAS",
