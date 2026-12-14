@@ -197,10 +197,10 @@
  {
   "id": "SAL-RECAHO-2PLT-2611-dc70",
   "titulo": "RECAHO 2PLT",
-  "nota": "Facturas A5592 · A5593 (S00422): Cointreau 600 + Limoncello 96",
+  "nota": "Facturas A5592 · A5593 (S00422): Cointreau 600 + Limoncello 96 · Carga Iber 12 PLT + Recaho 2 PLT (Mario 14/12)",
   "fecha": "26/11",
   "creado": "2026-11-26T11:27-03:00",
-  "estado": "abierta",
+  "estado": "cerrada",
   "grupos": [
    {
     "clave": "A5592-A5593",
@@ -223,7 +223,13 @@
     ],
     "manual": true
    }
-  ]
+  ],
+  "cerrada": "2026-12-14T16:01:37.000Z",
+  "resultado": {
+   "op": "(oficina · Mario)",
+   "matricula": "",
+   "chofer": ""
+  }
  },
  {
   "id": "SAL-CASA-AMERICA-SHOPPING-CH-0112-d422",
@@ -7952,10 +7958,10 @@
  {
   "id": "SAL-AUTO-S00445-QsnRs2Qv",
   "titulo": "IBERPARK · S00445",
-  "nota": "Automática al terminar el armado",
+  "nota": "Automática al terminar el armado · Carga Iber 12 PLT + Recaho 2 PLT (Mario 14/12)",
   "fecha": "14/12",
   "creado": "2026-12-14T11:10-03:00",
-  "estado": "abierta",
+  "estado": "cerrada",
   "grupos": [
    {
     "clave": "S00445",
@@ -7970,15 +7976,21 @@
     "pallets": [],
     "sueltos": 532
    }
-  ]
+  ],
+  "cerrada": "2026-12-14T16:01:37.000Z",
+  "resultado": {
+   "op": "(oficina · Mario)",
+   "matricula": "",
+   "chofer": ""
+  }
  },
  {
   "id": "SAL-AUTO-A5611-pxBxmSO7",
   "titulo": "IBERPARK · A5611 · A5626 · 10 PLT",
-  "nota": "Automática al terminar el armado",
+  "nota": "Automática al terminar el armado · Carga Iber 12 PLT + Recaho 2 PLT (Mario 14/12)",
   "fecha": "14/12",
   "creado": "2026-12-14T11:56-03:00",
-  "estado": "abierta",
+  "estado": "cerrada",
   "grupos": [
    {
     "clave": "A5611",
@@ -8104,6 +8116,40 @@
      }
     ],
     "sueltos": 0
+   }
+  ],
+  "cerrada": "2026-12-14T16:01:37.000Z",
+  "resultado": {
+   "op": "(oficina · Mario)",
+   "matricula": "",
+   "chofer": ""
+  }
+ },
+ {
+  "id": "SAL-IBER-A5237-A5257-1412",
+  "titulo": "IBERPARK · A5237 · A5257",
+  "nota": "Carga Iber 12 PLT + Recaho 2 PLT (Mario 14/12) · armado antes de la app",
+  "fecha": "2026-12-14",
+  "creado": "2026-12-14T16:01:37.000Z",
+  "estado": "cerrada",
+  "cerrada": "2026-12-14T16:01:37.000Z",
+  "resultado": {
+   "op": "(oficina · Mario)",
+   "matricula": "",
+   "chofer": ""
+  },
+  "grupos": [
+   {
+    "clave": "A5237",
+    "alias": [
+     "A5237",
+     "A5257"
+    ],
+    "nombre": "IBERPARK · A5237 · A5257",
+    "cliente": "IBERPARK SA",
+    "entrega": "IBERPARK",
+    "carpeta": "",
+    "pallets": []
    }
   ]
  }
