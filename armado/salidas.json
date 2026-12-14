@@ -8156,5 +8156,194 @@
     "pallets": []
    }
   ]
+ },
+ {
+  "id": "SAL-AUTO-A5653-QxsZQJxK",
+  "titulo": "CASA AMERICA / SHOPPING CHINA RIVERA · A5653 · 15 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "14/12",
+  "creado": "2026-12-14T16:10-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5653",
+    "alias": [
+     "A5653"
+    ],
+    "nombre": "SHOPPING CHINA RIVERA · A5653",
+    "cliente": "CASA AMERICA S.A.",
+    "entrega": "SHOPPING CHINA RIVERA",
+    "carpeta": "CASA-A5653-14DIC26",
+    "armo": "Brian",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 1680,
+      "items": [
+       [
+        "1014",
+        "CERVEZA BUDWEISER LATA 473 ML",
+        1680
+       ]
+      ]
+     },
+     {
+      "p": "P2",
+      "bot": 1680,
+      "items": [
+       [
+        "1014",
+        "CERVEZA BUDWEISER LATA 473 ML",
+        1680
+       ]
+      ]
+     },
+     {
+      "p": "P3",
+      "bot": 1680,
+      "items": [
+       [
+        "1014",
+        "CERVEZA BUDWEISER LATA 473 ML",
+        1680
+       ]
+      ]
+     },
+     {
+      "p": "P4",
+      "bot": 1680,
+      "items": [
+       [
+        "1014",
+        "CERVEZA BUDWEISER LATA 473 ML",
+        1680
+       ]
+      ]
+     },
+     {
+      "p": "P5",
+      "bot": 1680,
+      "items": [
+       [
+        "1014",
+        "CERVEZA BUDWEISER LATA 473 ML",
+        1680
+       ]
+      ]
+     },
+     {
+      "p": "P6",
+      "bot": 1680,
+      "items": [
+       [
+        "1014",
+        "CERVEZA BUDWEISER LATA 473 ML",
+        1680
+       ]
+      ]
+     },
+     {
+      "p": "P7",
+      "bot": 1680,
+      "items": [
+       [
+        "1014",
+        "CERVEZA BUDWEISER LATA 473 ML",
+        1680
+       ]
+      ]
+     },
+     {
+      "p": "P8",
+      "bot": 1680,
+      "items": [
+       [
+        "1014",
+        "CERVEZA BUDWEISER LATA 473 ML",
+        1680
+       ]
+      ]
+     },
+     {
+      "p": "P9",
+      "bot": 1680,
+      "items": [
+       [
+        "1014",
+        "CERVEZA BUDWEISER LATA 473 ML",
+        1680
+       ]
+      ]
+     },
+     {
+      "p": "P10",
+      "bot": 1680,
+      "items": [
+       [
+        "1014",
+        "CERVEZA BUDWEISER LATA 473 ML",
+        1680
+       ]
+      ]
+     },
+     {
+      "p": "P11",
+      "bot": 1680,
+      "items": [
+       [
+        "1014",
+        "CERVEZA BUDWEISER LATA 473 ML",
+        1680
+       ]
+      ]
+     },
+     {
+      "p": "P12",
+      "bot": 1680,
+      "items": [
+       [
+        "1014",
+        "CERVEZA BUDWEISER LATA 473 ML",
+        1680
+       ]
+      ]
+     },
+     {
+      "p": "P13",
+      "bot": 1680,
+      "items": [
+       [
+        "1014",
+        "CERVEZA BUDWEISER LATA 473 ML",
+        1680
+       ]
+      ]
+     },
+     {
+      "p": "P14",
+      "bot": 1680,
+      "items": [
+       [
+        "1014",
+        "CERVEZA BUDWEISER LATA 473 ML",
+        1680
+       ]
+      ]
+     },
+     {
+      "p": "P15",
+      "bot": 1680,
+      "items": [
+       [
+        "1014",
+        "CERVEZA BUDWEISER LATA 473 ML",
+        1680
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
  }
 ]

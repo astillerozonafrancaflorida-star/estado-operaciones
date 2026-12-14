@@ -7257,7 +7257,34 @@
   "entrega": "SHOPPING CHINA RIVERA",
   "lineas": 1,
   "botellas": 25200,
-  "creado": "2026-12-11T12:51:20.451693+00:00"
+  "creado": "2026-12-11T12:51:20.451693+00:00",
+  "listo": {
+   "carpeta": "CASA-A5653-14DIC26",
+   "armo": "Brian",
+   "fecha": "2026-12-14T18:16:16.581Z",
+   "ok": 1,
+   "n": 1,
+   "bot": 25200,
+   "lin": [
+    [
+     "1014",
+     "CERVEZA BUDWEISER LATA 473 ML",
+     25200,
+     25200
+    ]
+   ],
+   "pal": 15,
+   "inicio": 1797268753839,
+   "fin": 1797272131564,
+   "activo_min": 34.4,
+   "lab_min": 56.3,
+   "lineas": 1,
+   "min_linea": 34.4,
+   "seg_bot": 0.1,
+   "inicio_txt": "14/12 14:19",
+   "fin_txt": "14/12 15:15",
+   "activo_txt": "34 min"
+  }
  },
  {
   "id": "A5650-JzdjRgpA",
