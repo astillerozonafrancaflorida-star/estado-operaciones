@@ -1,5 +1,5 @@
 {
- "generado": "14/12 10:10",
+ "generado": "14/12 11:13",
  "sos": [
   {
    "so": "S00489",
@@ -15,40 +15,25 @@
      "name": "WHISKY BRUICHLADDICH BLACK ART EDICIÓN 11 24 AÑOS 700 ML",
      "qty": 24,
      "hay": 0,
-     "llega": "OC P00158 (abierta)"
+     "llega": "26/00980 · llega 20/12"
     },
     {
      "code": "3613",
      "name": "WHISKY BRUICHLADDICH GREENER STILL 700 ML",
      "qty": 90,
      "hay": 0,
-     "llega": "OC P00158 (abierta)"
+     "llega": "26/00980 · llega 20/12"
     },
     {
      "code": "3612",
      "name": "WHISKY BRUICHLADDICH YELLOW SUB 700 ML",
      "qty": 180,
      "hay": 0,
-     "llega": "OC P00158 (abierta)"
+     "llega": "26/00980 · llega 20/12"
     }
    ],
    "presupuesto": true,
    "cerveza": false
-  },
-  {
-   "so": "S00488",
-   "cliente": "BRANDARG SAS",
-   "entrega": "",
-   "fecha": "2026-12-12",
-   "lineas": 2,
-   "botellas": 600,
-   "parcial": false,
-   "falta": [],
-   "presupuesto": false,
-   "cerveza": false,
-   "destino": "TIAME · NEPAL FREE SHOP",
-   "zona": "RIVERA",
-   "local": "NEPAL FREE SHOP"
   },
   {
    "so": "S00487",
@@ -103,6 +88,18 @@
    "destino": "TIAME · NEPAL FREE SHOP",
    "zona": "RIVERA",
    "local": "NEPAL FREE SHOP"
+  },
+  {
+   "so": "S00445",
+   "cliente": "IBERPARK SA",
+   "entrega": "",
+   "fecha": "2026-12-04",
+   "lineas": 14,
+   "botellas": 532,
+   "parcial": false,
+   "falta": [],
+   "presupuesto": false,
+   "cerveza": false
   },
   {
    "so": "S00440",
@@ -180,7 +177,7 @@
      "name": "COGNAC REMY MARTIN LOUIS XIII 700 ML",
      "qty": 2,
      "hay": 0,
-     "llega": "OC P00158 (abierta)"
+     "llega": "26/00980 · llega 20/12"
     }
    ],
    "presupuesto": false,
@@ -436,6 +433,16 @@
  ],
  "falta": {},
  "facturas": [
+  {
+   "fac": "A5669",
+   "cliente": "BRANDARG SAS",
+   "entrega": "",
+   "fecha": "2026-12-14",
+   "so": "S00488",
+   "destino": "TIAME · NEPAL FREE SHOP",
+   "zona": "RIVERA",
+   "local": "NEPAL FREE SHOP"
+  },
   {
    "fac": "A5668",
    "cliente": "BRANDARG SAS",
