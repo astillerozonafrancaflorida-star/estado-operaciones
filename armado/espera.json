@@ -1,5 +1,5 @@
 {
- "generado": "14/12 09:10",
+ "generado": "14/12 09:16",
  "sos": [
   {
    "so": "S00489",
@@ -46,7 +46,7 @@
    "falta": [],
    "presupuesto": false,
    "cerveza": false,
-   "destino": "TIAME",
+   "destino": "TIAME · NEPAL FREE SHOP",
    "zona": "RIVERA",
    "local": "NEPAL FREE SHOP"
   },
@@ -100,7 +100,7 @@
    "falta": [],
    "presupuesto": false,
    "cerveza": true,
-   "destino": "TIAME",
+   "destino": "TIAME · NEPAL FREE SHOP",
    "zona": "RIVERA",
    "local": "NEPAL FREE SHOP"
   },
@@ -162,7 +162,7 @@
    ],
    "presupuesto": false,
    "cerveza": true,
-   "destino": "BONDEL",
+   "destino": "BONDEL · NATURAL FREE SHOP",
    "zona": "CHUY",
    "local": "NATURAL FREE SHOP"
   },
@@ -197,9 +197,24 @@
    "falta": [],
    "presupuesto": false,
    "cerveza": true,
-   "destino": "GRUPO FREE",
+   "destino": "GRUPO FREE · CONTINENTAL FREE SHOP",
    "zona": "RIVERA",
    "local": "CONTINENTAL FREE SHOP"
+  },
+  {
+   "so": "S00395",
+   "cliente": "BRANDARG SAS",
+   "entrega": "",
+   "fecha": "2026-11-19",
+   "lineas": 1,
+   "botellas": 480,
+   "parcial": true,
+   "falta": [],
+   "presupuesto": false,
+   "cerveza": true,
+   "destino": "ABRIL · ALFA FREE SHOP",
+   "zona": "RIVERA",
+   "local": "ALFA FREE SHOP"
   },
   {
    "so": "S00394",
@@ -220,7 +235,7 @@
    ],
    "presupuesto": false,
    "cerveza": true,
-   "destino": "ABRIL",
+   "destino": "ABRIL · ALFA FREE SHOP",
    "zona": "RIVERA",
    "local": "ALFA FREE SHOP"
   },
@@ -243,7 +258,7 @@
    ],
    "presupuesto": false,
    "cerveza": true,
-   "destino": "DANIEL CHIRICO",
+   "destino": "DANIEL CHIRICO · ZEBRA FREE SHOP",
    "zona": "RIVERA",
    "local": "ZEBRA FREE SHOP"
   },
@@ -258,7 +273,7 @@
    "falta": [],
    "presupuesto": false,
    "cerveza": true,
-   "destino": "IBAÑEZ TELESCA SERGIO",
+   "destino": "IBAÑEZ TELESCA SERGIO · MADRID FREE SHOP",
    "zona": "RIVERA",
    "local": "MADRID FREE SHOP"
   },
@@ -427,7 +442,7 @@
    "entrega": "",
    "fecha": "2026-12-14",
    "so": "S00395",
-   "destino": "ABRIL",
+   "destino": "ABRIL · ALFA FREE SHOP",
    "zona": "RIVERA",
    "local": "ALFA FREE SHOP"
   },
@@ -451,7 +466,7 @@
    "entrega": "",
    "fecha": "2026-12-10",
    "so": "S00480",
-   "destino": "BIAZUL FERNANDEZ",
+   "destino": "BIAZUL FERNANDEZ · SIX FREE SHOP",
    "zona": "CHUY",
    "local": "SIX FREE SHOP"
   },
@@ -482,7 +497,7 @@
    "entrega": "",
    "fecha": "2026-12-09",
    "so": "S00396",
-   "destino": "GRUPO FREE",
+   "destino": "GRUPO FREE · CONTINENTAL FREE SHOP",
    "zona": "RIVERA",
    "local": "CONTINENTAL FREE SHOP"
   },
@@ -499,7 +514,7 @@
    "entrega": "",
    "fecha": "2026-11-24",
    "so": "S00397",
-   "destino": "IBAÑEZ TELESCA SERGIO",
+   "destino": "IBAÑEZ TELESCA SERGIO · MADRID FREE SHOP",
    "zona": "RIVERA",
    "local": "MADRID FREE SHOP"
   },
