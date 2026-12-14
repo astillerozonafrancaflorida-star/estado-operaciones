@@ -329,7 +329,7 @@ function verifCode(raw,code,bot){
 function openLine(code,via,aviso,cajas0){
   const l=L.find(x=>x.code===code);if(!l)return;
   if(!S.inicio){S.inicio=Date.now();save()}
-  if(REC&&!(S.verif||{})[code]){F=null;S.openCode=null;return verifSheet(l)}
+  if(REC&&!(S.verif||{})[code]&&!sinCodF(l)){F=null;S.openCode=null;return verifSheet(l)}  // 14/12 Mario: sin código de barras (copas) no se pide confirmar escaneando
   const falta=Math.max(0,l.qty-sumC(code));
   const pals=pallets(),pa=pals.filter(x=>!isOrig(x));const p=S.last&&!isOrig(S.last)&&(pals.includes(S.last)||S.last===SUELTO)?S.last:(pa[pa.length-1]||('P'+pdesde()));
   const d=(S.drafts||{})[code];
