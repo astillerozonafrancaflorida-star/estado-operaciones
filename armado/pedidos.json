@@ -6585,15 +6585,6 @@
   "final": "NEUTAX"
  },
  {
-  "id": "S00445-QsnRs2Qv",
-  "titulo": "IBER COMPLEMENTO · S00445",
-  "cliente": "IBERPARK SA",
-  "entrega": "IBERPARK SA",
-  "lineas": 13,
-  "botellas": 484,
-  "creado": "2026-12-04T14:02:39.267981+00:00"
- },
- {
   "id": "A5611-pxBxmSO7",
   "titulo": "Facturas A5611 · A5626",
   "cliente": "IBERPARK SA",
@@ -7352,5 +7343,14 @@
   "lineas": 13,
   "botellas": 5958,
   "creado": "2026-12-14T11:06:03.107551+00:00"
+ },
+ {
+  "id": "S00445-QsnRs2Qv",
+  "titulo": "IBER COMPLEMENTO · S00445",
+  "cliente": "IBERPARK SA",
+  "entrega": "IBERPARK SA",
+  "lineas": 13,
+  "botellas": 532,
+  "creado": "2026-12-04T14:02:39.267981+00:00"
  }
 ]
