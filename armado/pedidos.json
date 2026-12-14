@@ -7161,7 +7161,8 @@
    "armo": "(antes de la app)",
    "ok": 65,
    "n": 65
-  }
+  },
+  "plan_key": "A2694-EF-EX"
  },
  {
   "id": "A5237-A5257-iber-manual",
@@ -7180,7 +7181,8 @@
    "armo": "(antes de la app)",
    "ok": 9,
    "n": 9
-  }
+  },
+  "plan_key": "A5237-EF_A5257-EF"
  },
  {
   "id": "A5631-eppx7M7D",
@@ -7450,6 +7452,45 @@
   "entrega": "IBERPARK SA",
   "lineas": 3,
   "botellas": 8674,
-  "creado": "2026-12-04T15:31:27.312149+00:00"
+  "creado": "2026-12-04T15:31:27.312149+00:00",
+  "listo": {
+   "carpeta": "IBERPARK-A5611-11DIC26",
+   "armo": "Natalia",
+   "fecha": "2026-12-14T14:33:32.264Z",
+   "ok": 1,
+   "n": 3,
+   "bot": 8636,
+   "lin": [
+    [
+     "2152",
+     "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO 1000 ML",
+     4410,
+     4409
+    ],
+    [
+     "2153",
+     "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO 500 ML",
+     2304,
+     2304
+    ],
+    [
+     "2523",
+     "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO 250 ML",
+     1960,
+     1923
+    ]
+   ],
+   "pal": 10,
+   "inicio": 1797014116202,
+   "fin": 1797258652363,
+   "activo_min": 53.6,
+   "lab_min": 355.6,
+   "lineas": 3,
+   "min_linea": 17.9,
+   "seg_bot": 0.4,
+   "inicio_txt": "11/12 15:35",
+   "fin_txt": "14/12 11:30",
+   "activo_txt": "54 min"
+  }
  }
 ]

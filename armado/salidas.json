@@ -7954,7 +7954,7 @@
   "titulo": "IBERPARK · S00445",
   "nota": "Automática al terminar el armado",
   "fecha": "14/12",
-  "creado": "2026-12-14T11:11-03:00",
+  "creado": "2026-12-14T11:10-03:00",
   "estado": "abierta",
   "grupos": [
    {
@@ -7969,6 +7969,141 @@
     "armo": "Joaquin y Natalia",
     "pallets": [],
     "sueltos": 532
+   }
+  ]
+ },
+ {
+  "id": "SAL-AUTO-A5611-pxBxmSO7",
+  "titulo": "IBERPARK · A5611 · A5626 · 10 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "14/12",
+  "creado": "2026-12-14T11:56-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5611",
+    "alias": [
+     "A5611",
+     "A5626"
+    ],
+    "nombre": "IBERPARK SA · A5611",
+    "cliente": "IBERPARK SA",
+    "entrega": "IBERPARK SA",
+    "carpeta": "IBERPARK-A5611-11DIC26",
+    "armo": "Natalia",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 630,
+      "items": [
+       [
+        "2152",
+        "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO 1000 ML",
+        630
+       ]
+      ]
+     },
+     {
+      "p": "P2",
+      "bot": 630,
+      "items": [
+       [
+        "2152",
+        "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO 1000 ML",
+        630
+       ]
+      ]
+     },
+     {
+      "p": "P3",
+      "bot": 630,
+      "items": [
+       [
+        "2152",
+        "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO 1000 ML",
+        630
+       ]
+      ]
+     },
+     {
+      "p": "P4",
+      "bot": 630,
+      "items": [
+       [
+        "2152",
+        "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO 1000 ML",
+        630
+       ]
+      ]
+     },
+     {
+      "p": "P5",
+      "bot": 630,
+      "items": [
+       [
+        "2152",
+        "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO 1000 ML",
+        630
+       ]
+      ]
+     },
+     {
+      "p": "P6",
+      "bot": 629,
+      "items": [
+       [
+        "2152",
+        "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO 1000 ML",
+        629
+       ]
+      ]
+     },
+     {
+      "p": "P7",
+      "bot": 630,
+      "items": [
+       [
+        "2152",
+        "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO 1000 ML",
+        630
+       ]
+      ]
+     },
+     {
+      "p": "P8",
+      "bot": 1923,
+      "items": [
+       [
+        "2523",
+        "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO 250 ML",
+        1923
+       ]
+      ]
+     },
+     {
+      "p": "P9",
+      "bot": 1152,
+      "items": [
+       [
+        "2153",
+        "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO 500 ML",
+        1152
+       ]
+      ]
+     },
+     {
+      "p": "P10",
+      "bot": 1152,
+      "items": [
+       [
+        "2153",
+        "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO 500 ML",
+        1152
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
    }
   ]
  }
