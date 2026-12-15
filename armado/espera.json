@@ -1,5 +1,5 @@
 {
- "generado": "15/12 10:43",
+ "generado": "15/12 10:48",
  "sos": [
   {
    "so": "S00491",
@@ -446,26 +446,6 @@
  "falta": {},
  "facturas": [
   {
-   "fac": "A5669",
-   "cliente": "BRANDARG SAS",
-   "entrega": "",
-   "fecha": "2026-12-14",
-   "so": "S00488",
-   "destino": "TIAME · NEPAL FREE SHOP",
-   "zona": "RIVERA",
-   "local": "NEPAL FREE SHOP"
-  },
-  {
-   "fac": "A5668",
-   "cliente": "BRANDARG SAS",
-   "entrega": "",
-   "fecha": "2026-12-14",
-   "so": "S00395",
-   "destino": "ABRIL · ALFA FREE SHOP",
-   "zona": "RIVERA",
-   "local": "ALFA FREE SHOP"
-  },
-  {
    "fac": "A5662",
    "cliente": "PROMEDICO S.A.",
    "entrega": "BARAO FREE SHOP",
@@ -492,16 +472,6 @@
    "entrega": "YURYS FREE SHOP",
    "fecha": "2026-12-09",
    "so": "S00471"
-  },
-  {
-   "fac": "A5634",
-   "cliente": "BRANDARG SAS",
-   "entrega": "",
-   "fecha": "2026-12-09",
-   "so": "S00396",
-   "destino": "GRUPO FREE · CONTINENTAL FREE SHOP",
-   "zona": "RIVERA",
-   "local": "CONTINENTAL FREE SHOP"
   },
   {
    "fac": "A5595",
