@@ -1,6 +1,18 @@
 {
- "generado": "15/12 14:03",
+ "generado": "15/12 14:10",
  "sos": [
+  {
+   "so": "S00493",
+   "cliente": "NEUTAX S.R.L.",
+   "entrega": "NEUTRAL FREE SHOP",
+   "fecha": "2026-12-15",
+   "lineas": 20,
+   "botellas": 2172,
+   "parcial": false,
+   "falta": [],
+   "presupuesto": true,
+   "cerveza": false
+  },
   {
    "so": "S00492",
    "cliente": "BRANDARG SAS",
@@ -372,6 +384,18 @@
    "falta": [],
    "presupuesto": false,
    "cerveza": true
+  },
+  {
+   "so": "S00292",
+   "cliente": "MARIO H VIDALES Y CIA SC",
+   "entrega": "MARIO FREE SHOP",
+   "fecha": "2026-10-20",
+   "lineas": 1,
+   "botellas": 6,
+   "parcial": true,
+   "falta": [],
+   "presupuesto": false,
+   "cerveza": false
   },
   {
    "so": "S00290",
