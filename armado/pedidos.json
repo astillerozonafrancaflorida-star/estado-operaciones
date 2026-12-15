@@ -7915,13 +7915,52 @@
  },
  {
   "id": "A5651-vVEwvoq4",
-  "titulo": "Facturas A5651 · A5654",
+  "titulo": "Facturas A5651 · A5654 · A5638",
   "cliente": "BRANDARG SAS",
   "entrega": "SIX FREE SHOP (CHUY)",
   "lineas": 3,
   "botellas": 3456,
   "creado": "2026-12-09T20:30:42.342397+00:00",
   "local": "SIX FREE SHOP (CHUY)",
-  "final": "BIAZUL FERNANDEZ"
+  "final": "BIAZUL FERNANDEZ",
+  "listo": {
+   "carpeta": "BRANDARG-A5651-A5654-A5638-15DIC26",
+   "armo": "Brian",
+   "fecha": "2026-12-15T12:35:30.063Z",
+   "ok": 3,
+   "n": 3,
+   "bot": 3456,
+   "lin": [
+    [
+     "1014",
+     "CERVEZA BUDWEISER LATA 473 ML",
+     3360,
+     3360
+    ],
+    [
+     "3564",
+     "CHAMPAGNE DOM PERIGNON BLANC 2018 CON ESTUCHE 750 ML",
+     6,
+     6
+    ],
+    [
+     "622",
+     "CHAMPAGNE VEUVE CLICQUOT BRUT CON ESTUCHE 750 ML",
+     90,
+     90
+    ]
+   ],
+   "pal": 2,
+   "inicio": 1797333995477,
+   "fin": 1797335410792,
+   "activo_min": 23.6,
+   "lab_min": 23.6,
+   "lineas": 3,
+   "min_linea": 7.9,
+   "seg_bot": 0.4,
+   "inicio_txt": "15/12 08:26",
+   "fin_txt": "15/12 08:50",
+   "activo_txt": "24 min"
+  }
  }
 ]
