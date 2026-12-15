@@ -8067,5 +8067,16 @@
   "creado": "2026-12-15T13:46:36.362865+00:00",
   "local": "NEPAL FREE SHOP",
   "final": "TIAME"
+ },
+ {
+  "id": "A5668-yROBx5tm",
+  "titulo": "Factura A5668",
+  "cliente": "BRANDARG SAS",
+  "entrega": "BRANDARG SAS",
+  "lineas": 17,
+  "botellas": 222,
+  "creado": "2026-12-15T13:46:58.654095+00:00",
+  "local": "ALFA FREE SHOP",
+  "final": "ABRIL"
  }
 ]
