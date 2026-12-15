@@ -6214,7 +6214,7 @@
      90
     ]
    ],
-   "pal": 1,
+   "pal": 0,
    "inicio": 1796914134064,
    "fin": 1796914593453,
    "activo_min": 7.7,
@@ -6228,7 +6228,8 @@
   },
   "final": "BIAZUL FERNANDEZ",
   "local": "SIX FREE SHOP (CHUY)",
-  "unida_a": "A5651-vVEwvoq4"
+  "unida_a": "A5651-vVEwvoq4",
+  "dentro_de": "A5651 P1"
  },
  {
   "id": "A5637-w28QhPjx",
@@ -6695,7 +6696,100 @@
   "entrega": "MARIO FREE SHOP",
   "lineas": 12,
   "botellas": 4758,
-  "creado": "2026-12-09T18:35:24.508013+00:00"
+  "creado": "2026-12-09T18:35:24.508013+00:00",
+  "listo": {
+   "carpeta": "MARIO-A5629-A5586-A5590-A5642-A5643-09DIC26",
+   "armo": "Sebastian y Denis Pecora",
+   "fecha": "2026-12-14T23:37:49.778Z",
+   "ok": 12,
+   "n": 12,
+   "bot": 4758,
+   "lin": [
+    [
+     "2520",
+     "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO CHILE MARASCA 250 ML",
+     60,
+     60
+    ],
+    [
+     "2152",
+     "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO 1000 ML",
+     1200,
+     1200
+    ],
+    [
+     "2153",
+     "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO 500 ML",
+     360,
+     360
+    ],
+    [
+     "3539",
+     "VINO ALMA VIVA 2024 1500 ML",
+     12,
+     12
+    ],
+    [
+     "3141",
+     "VINO MEMORIAS 2024 750 ML",
+     600,
+     600
+    ],
+    [
+     "3532",
+     "VINO ALMA VIVA 2024 750 ML ",
+     1800,
+     1800
+    ],
+    [
+     "3540",
+     "VINO ALMA VIVA 2024 3000 ML",
+     3,
+     3
+    ],
+    [
+     "3541",
+     "VINO ALMA VIVA 2024 6000 ML",
+     3,
+     3
+    ],
+    [
+     "3549",
+     "VINO GANDOLINI LAS 3 MARIAS VINEYARD CABERNET SAUVIGNON 2020 750 ML",
+     120,
+     120
+    ],
+    [
+     "2844",
+     "VINO PINTIA 2021 1500 ML",
+     60,
+     60
+    ],
+    [
+     "2965",
+     "VINO MACAN 2021 750 ML",
+     240,
+     240
+    ],
+    [
+     "2834",
+     "VINO VEGA SICILIA VALBUENA 2021 750 ML",
+     300,
+     300
+    ]
+   ],
+   "pal": 9,
+   "inicio": 1796841731553,
+   "fin": 1797290211766,
+   "activo_min": 5.7,
+   "lab_min": 1757.8,
+   "lineas": 12,
+   "min_linea": 0.5,
+   "seg_bot": 0.1,
+   "inicio_txt": "09/12 15:42",
+   "fin_txt": "14/12 20:16",
+   "activo_txt": "6 min"
+  }
  },
  {
   "id": "A5644-2ZIrTZh3",
@@ -7921,8 +8015,6 @@
   "lineas": 3,
   "botellas": 3456,
   "creado": "2026-12-09T20:30:42.342397+00:00",
-  "local": "SIX FREE SHOP (CHUY)",
-  "final": "BIAZUL FERNANDEZ",
   "listo": {
    "carpeta": "BRANDARG-A5651-A5654-A5638-15DIC26",
    "armo": "Brian",
@@ -7961,6 +8053,8 @@
    "inicio_txt": "15/12 08:26",
    "fin_txt": "15/12 08:50",
    "activo_txt": "24 min"
-  }
+  },
+  "local": "SIX FREE SHOP (CHUY)",
+  "final": "BIAZUL FERNANDEZ"
  }
 ]
