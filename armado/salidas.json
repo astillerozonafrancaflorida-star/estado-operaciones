@@ -9122,5 +9122,40 @@
     "sueltos": 0
    }
   ]
+ },
+ {
+  "id": "SAL-AUTO-A5673-bLInPlBK",
+  "titulo": "BRANDARG · A5673 · 1 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "15/12",
+  "creado": "2026-12-15T15:10-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5673",
+    "alias": [
+     "A5673"
+    ],
+    "nombre": "BRANDARG SAS · A5673",
+    "cliente": "BRANDARG SAS",
+    "entrega": "BRANDARG SAS",
+    "carpeta": "BRANDARG-A5673-15DIC26",
+    "armo": "Natalia",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 6,
+      "items": [
+       [
+        "3564",
+        "CHAMPAGNE DOM PERIGNON BLANC 2018 CON ESTUCHE 750 ML",
+        6
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
  }
 ]
