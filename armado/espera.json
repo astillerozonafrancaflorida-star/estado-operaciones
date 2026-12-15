@@ -1,15 +1,30 @@
 {
- "generado": "15/12 17:11",
+ "generado": "15/12 18:11",
  "sos": [
   {
-   "so": "S00497",
+   "so": "S00498",
    "cliente": "BRANDARG SAS",
    "entrega": "",
    "fecha": "2026-12-15",
-   "lineas": 28,
-   "botellas": 1692,
+   "lineas": 26,
+   "botellas": 1668,
    "parcial": false,
-   "falta": [],
+   "falta": [
+    {
+     "code": "1581",
+     "name": "LICOR BOTTEGA LIMONCELLO DI SORRENTO 500 ML",
+     "qty": 18,
+     "hay": 0,
+     "llega": ""
+    },
+    {
+     "code": "3273",
+     "name": "LICOR SHERIDANS 700 ML",
+     "qty": 1152,
+     "hay": 540,
+     "llega": "26/01006 · llega 04/01"
+    }
+   ],
    "presupuesto": false,
    "cerveza": false,
    "destino": "DUGOMMIER · VALENTINA FREE SHOP",
@@ -21,10 +36,25 @@
    "cliente": "BRANDARG SAS",
    "entrega": "",
    "fecha": "2026-12-15",
-   "lineas": 2,
-   "botellas": 4200,
+   "lineas": 3,
+   "botellas": 6888,
    "parcial": false,
-   "falta": [],
+   "falta": [
+    {
+     "code": "161",
+     "name": "CERVEZA BUDWEISER LIGHT BOTELLA 355 ML",
+     "qty": 2688,
+     "hay": 0,
+     "llega": ""
+    },
+    {
+     "code": "134",
+     "name": "CERVEZA BUDWEISER BOTELLA 355 ML",
+     "qty": 2688,
+     "hay": 0,
+     "llega": ""
+    }
+   ],
    "presupuesto": false,
    "cerveza": true,
    "destino": "DUGOMMIER · VALENTINA FREE SHOP",
@@ -91,6 +121,36 @@
    ],
    "presupuesto": false,
    "cerveza": true
+  },
+  {
+   "so": "S00467",
+   "cliente": "BRANDARG SAS",
+   "entrega": "",
+   "fecha": "2026-12-08",
+   "lineas": 2,
+   "botellas": 4032,
+   "parcial": true,
+   "falta": [
+    {
+     "code": "161",
+     "name": "CERVEZA BUDWEISER LIGHT BOTELLA 355 ML",
+     "qty": 1344,
+     "hay": 0,
+     "llega": ""
+    },
+    {
+     "code": "134",
+     "name": "CERVEZA BUDWEISER BOTELLA 355 ML",
+     "qty": 2688,
+     "hay": 0,
+     "llega": ""
+    }
+   ],
+   "presupuesto": false,
+   "cerveza": true,
+   "destino": "SILVIO FOSSATI · SHOPPING CHINA CHUY",
+   "zona": "CHUY",
+   "local": "SHOPPING CHINA CHUY"
   },
   {
    "so": "S00464",
@@ -164,13 +224,13 @@
    "entrega": "",
    "fecha": "2026-11-25",
    "lineas": 1,
-   "botellas": 8064,
+   "botellas": 4032,
    "parcial": true,
    "falta": [
     {
      "code": "134",
      "name": "CERVEZA BUDWEISER BOTELLA 355 ML",
-     "qty": 8064,
+     "qty": 4032,
      "hay": 0,
      "llega": ""
     }
@@ -237,13 +297,13 @@
    "entrega": "",
    "fecha": "2026-11-19",
    "lineas": 1,
-   "botellas": 5376,
+   "botellas": 2688,
    "parcial": false,
    "falta": [
     {
      "code": "134",
      "name": "CERVEZA BUDWEISER BOTELLA 355 ML",
-     "qty": 5376,
+     "qty": 2688,
      "hay": 0,
      "llega": ""
     }

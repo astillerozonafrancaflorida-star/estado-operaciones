@@ -8161,6 +8161,75 @@
    "inicio_txt": "15/12 11:50",
    "fin_txt": "15/12 12:20",
    "activo_txt": "3 min"
+  },
+  "listo": {
+   "carpeta": "HIPER-A5664-15DIC26",
+   "armo": "ASTILLERO zff",
+   "fecha": "2026-12-15T20:12:12.348Z",
+   "ok": 7,
+   "n": 8,
+   "bot": 1727,
+   "lin": [
+    [
+     "2007",
+     "VINO PERA VELHA GRAN RESERVA 2020 750 ML",
+     48,
+     45
+    ],
+    [
+     "2575",
+     "VINO CASA FERREIRINHA QUINTA DA LEDA 2022 750 ML",
+     180,
+     180
+    ],
+    [
+     "3157",
+     "VINO CASA FERREIRINHA CALLABRIGA 2023 750 ML",
+     120,
+     120
+    ],
+    [
+     "1",
+     "CHAMPAGNE VEUVE CLICQUOT BRUT SIN ESTUCHE 750 ML",
+     300,
+     300
+    ],
+    [
+     "15",
+     "CHAMPAGNE MOET CHANDON BRUT IMPERIAL SIN ESTUCHE 750 ML",
+     600,
+     600
+    ],
+    [
+     "3564",
+     "CHAMPAGNE DOM PERIGNON BLANC 2018 CON ESTUCHE 750 ML",
+     30,
+     30
+    ],
+    [
+     "3565",
+     "CHAMPAGNE DOM PERIGNON BLANC 2018 SIN ESTUCHE 750 ML",
+     30,
+     30
+    ],
+    [
+     "3017",
+     "VINO BARBI BRUNELLO DI MONTALCINO DOCG 2020 750 ML",
+     422,
+     422
+    ]
+   ],
+   "pal": 3,
+   "inicio": 1797346219501,
+   "fin": 1797364632453,
+   "activo_min": 15.3,
+   "lab_min": 246.9,
+   "lineas": 8,
+   "min_linea": 1.9,
+   "seg_bot": 0.5,
+   "inicio_txt": "15/12 11:50",
+   "fin_txt": "15/12 16:57",
+   "activo_txt": "15 min"
   }
  },
  {
