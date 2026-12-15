@@ -7191,7 +7191,7 @@
   "nota": "Automática al terminar el armado",
   "fecha": "09/12",
   "creado": "2026-12-09T18:10-03:00",
-  "estado": "abierta",
+  "estado": "cerrada",
   "grupos": [
    {
     "clave": "A5647",
@@ -7234,7 +7234,29 @@
     ],
     "sueltos": 0
    }
-  ]
+  ],
+  "cerrada": "2026-12-15T19:54:15.560Z",
+  "incluida_en": "SAL-DUA-838566",
+  "resultado": {
+   "matricula": "RTP4082",
+   "chofer": "Guia",
+   "op": "Natalia",
+   "ok": 1,
+   "total": 1,
+   "faltan": [],
+   "motivo": "",
+   "fotos": [
+    "camion_1.jpg"
+   ],
+   "m": {
+    "A5647|P2": {
+     "on": true,
+     "at": 1797363195372,
+     "op": "Natalia",
+     "via": "qr"
+    }
+   }
+  }
  },
  {
   "id": "SAL-PUERTO-BRANDARG-NEUTAX-A174",
@@ -9157,5 +9179,79 @@
     "sueltos": 0
    }
   ]
+ },
+ {
+  "id": "SAL-DUA-838566",
+  "titulo": "DUA 838566 · VESPA BERTONE Y AGUINSKY FERNANDEZ · A5647 · 1 PLT",
+  "nota": "Salida hecha desde el tablero",
+  "fecha": "2026-12-15",
+  "creado": "2026-12-15T19:54:15.560Z",
+  "estado": "cerrada",
+  "grupos": [
+   {
+    "clave": "A5647",
+    "alias": [
+     "A5647",
+     "A5623-A5628-1RA",
+     "A5623",
+     "A5628",
+     "1RA"
+    ],
+    "nombre": "LE CARROUSSEL FREE SHOP · A5647",
+    "cliente": "VESPA BERTONE Y AGUINSKY FERNANDEZ",
+    "entrega": "LE CARROUSSEL FREE SHOP",
+    "carpeta": "VESPA-A5647-09DIC26",
+    "armo": "Sebastian",
+    "pallets": [
+     {
+      "p": "P2",
+      "bot": 462,
+      "items": [
+       [
+        "2552",
+        "VINO TOKAJI OREMUS MANDOLAS BLANCO 2023 750 ML",
+        180
+       ],
+       [
+        "2553",
+        "VINO VIÑA GRAVONIA CRIANZA  BLANCO 2017 750 ML",
+        90
+       ],
+       [
+        "2843",
+        "VINO PINTIA 2021 750 ML",
+        180
+       ],
+       [
+        "3022",
+        "VINO SOLDERA CASE BASSE 2021 750 ML",
+        12
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "cerrada": "2026-12-15T19:54:15.560Z",
+  "resultado": {
+   "matricula": "RTP4082",
+   "chofer": "Guia",
+   "op": "Natalia",
+   "ok": 1,
+   "total": 1,
+   "faltan": [],
+   "motivo": "",
+   "fotos": [
+    "camion_1.jpg"
+   ],
+   "m": {
+    "A5647|P2": {
+     "on": true,
+     "at": 1797363195372,
+     "op": "Natalia",
+     "via": "qr"
+    }
+   }
+  }
  }
 ]
