@@ -8447,5 +8447,320 @@
    "matricula": "camión Casa América 15/12",
    "total": 5
   }
+ },
+ {
+  "id": "SAL-AUTO-A5636-c0PlhjwB",
+  "titulo": "BRANDARG / NATURAL (CHUY) · A5636 · 5 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "15/12",
+  "creado": "2026-12-15T09:21-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5636",
+    "alias": [
+     "A5636"
+    ],
+    "nombre": "NATURAL FREE SHOP (CHUY) · A5636",
+    "cliente": "BRANDARG SAS",
+    "entrega": "NATURAL FREE SHOP (CHUY)",
+    "carpeta": "BRANDARG-A5636-10DIC26",
+    "armo": "Denis Pecora",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 672,
+      "items": [
+       [
+        "1022",
+        "LICOR BOTTEGA PISTACHO 500 ML",
+        72
+       ],
+       [
+        "1018",
+        "LICOR BOTTEGA NERO 500 ML",
+        72
+       ],
+       [
+        "1581",
+        "LICOR BOTTEGA LIMONCELLO DI SORRENTO 500 ML",
+        72
+       ],
+       [
+        "1029",
+        "LICOR BOTTEGA LATTE MACCHIATO 500 ML",
+        60
+       ],
+       [
+        "1522",
+        "VERMOUTH QUITAPENAS 750 ML",
+        48
+       ],
+       [
+        "333",
+        "GIN PUERTO DE INDIAS STRAWBERRY 700 ML + COPA",
+        48
+       ],
+       [
+        "96",
+        "LICOR BOTTEGA CREMA DE LIMONCINO 500 ML",
+        36
+       ],
+       [
+        "90",
+        "LICOR BOTTEGA MELONCINO 500 ML",
+        36
+       ],
+       [
+        "577",
+        "LICOR BOTTEGA GIANDUIA FONDENTE 500 ML",
+        36
+       ],
+       [
+        "133",
+        "LICOR BOTTEGA PESCA 500 ML",
+        36
+       ],
+       [
+        "43",
+        "LICOR BOTTEGA ESPRESSO 500 ML",
+        36
+       ],
+       [
+        "394",
+        "LICOR BOTTEGA PANNA COTTA 500 ML",
+        36
+       ],
+       [
+        "2361",
+        "LICOR BOTTEGA CREMA DI MELONCINO 500 ML",
+        36
+       ],
+       [
+        "49",
+        "LICOR BOTTEGA CANNELLA 500 ML",
+        24
+       ],
+       [
+        "159",
+        "LICOR BOTTEGA GINGER 500 ML",
+        24
+       ]
+      ]
+     },
+     {
+      "p": "P2",
+      "bot": 480,
+      "items": [
+       [
+        "622",
+        "CHAMPAGNE VEUVE CLICQUOT BRUT CON ESTUCHE 750 ML",
+        480
+       ]
+      ]
+     },
+     {
+      "p": "P3",
+      "bot": 624,
+      "items": [
+       [
+        "327",
+        "ESPUMANTE BOTTEGA 0 WHITE  750 ML",
+        120
+       ],
+       [
+        "580",
+        "LICOR BOTTEGA CAPPUCCINO 500 ML",
+        72
+       ],
+       [
+        "1028",
+        "ESPUMANTE MILLESIMATO BOTTEGA BRUT 750 ML",
+        60
+       ],
+       [
+        "219",
+        "ESPUMANTE BOTTEGA 0 ROSE  750 ML",
+        48
+       ],
+       [
+        "92",
+        "LICOR BOTTEGA GIANDUIA 500 ML",
+        36
+       ],
+       [
+        "2154",
+        "LICOR CREMA TEQUILA PELIGRO CATRINA SANDIA 700 ML",
+        36
+       ],
+       [
+        "877",
+        "LICOR CREMA TEQUILA PELIGRO CATRINA FRESA 700 ML",
+        36
+       ],
+       [
+        "2156",
+        "LICOR CREMA TEQUILA PELIGRO CATRINA MELÓN 700 ML",
+        36
+       ],
+       [
+        "1742",
+        "GIN PUERTO DE INDIAS LEMONBERRY 700 ML + COPA",
+        36
+       ],
+       [
+        "1390",
+        "VINO OPORTO TAYLOR`S FINE WHITE 750 ML",
+        24
+       ],
+       [
+        "1389",
+        "VINO OPORTO TAYLOR`S FINE TAWNY 750ML",
+        24
+       ],
+       [
+        "2374",
+        "LICOR BEIRAO CON ESTUCHE 700 ML",
+        24
+       ],
+       [
+        "1067",
+        "VERMUT LUSTAU BLANCO 750 ML",
+        24
+       ],
+       [
+        "2590",
+        "CHAMPAGNE POMMERY ROSE CON ESTUCHE 750 ML",
+        24
+       ],
+       [
+        "724",
+        "CHAMPAGNE POMMERY BLUE SKY SIN ESTUCHE 750 ML",
+        24
+       ]
+      ]
+     },
+     {
+      "p": "P4",
+      "bot": 516,
+      "items": [
+       [
+        "966",
+        "LICOR COINTREAU 700 ML",
+        120
+       ],
+       [
+        "1442",
+        "PONCHE KUBA 700 ML",
+        120
+       ],
+       [
+        "334",
+        "GIN PUERTO DE INDIAS BLACK 700 ML + COPA",
+        48
+       ],
+       [
+        "393",
+        "LICOR BOTTEGA SAMBUCA 700 ML",
+        36
+       ],
+       [
+        "2157",
+        "CREMA DE WHISKY ANDALUSI 700 ML",
+        36
+       ],
+       [
+        "595",
+        "LICOR BOTTEGA NEGRONI  700 ML",
+        36
+       ],
+       [
+        "879",
+        "GIN PUERTO DE INDIAS BLACKBERRY 700 ML + COPA",
+        36
+       ],
+       [
+        "1741",
+        "GIN PUERTO DE INDIAS SWEET MELON 700 ML + COPA",
+        36
+       ],
+       [
+        "1388",
+        "VINO OPORTO TAYLOR`S FINE RUBY 750 ML",
+        24
+       ],
+       [
+        "968",
+        "BRANDY SAINT REMY VSOP 700 ML",
+        24
+       ]
+      ]
+     },
+     {
+      "p": "P5",
+      "bot": 108,
+      "items": [
+       [
+        "332",
+        "GIN PUERTO DE INDIAS CLASSIC 700 ML + COPA",
+        72
+       ],
+       [
+        "406",
+        "GIN PUERTO DE INDIAS PEACH & ORANGE 700 ML + COPA",
+        36
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
+ },
+ {
+  "id": "SAL-AUTO-A5650-JzdjRgpA",
+  "titulo": "BRANDARG / SHOPPING CHINA CHUY (CHUY) · A5650 · 2 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "15/12",
+  "creado": "2026-12-15T09:21-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5650",
+    "alias": [
+     "A5650"
+    ],
+    "nombre": "SHOPPING CHINA CHUY (CHUY) · A5650",
+    "cliente": "BRANDARG SAS",
+    "entrega": "SHOPPING CHINA CHUY (CHUY)",
+    "carpeta": "BRANDARG-A5650-15DIC26",
+    "armo": "Brian",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 1680,
+      "items": [
+       [
+        "1014",
+        "CERVEZA BUDWEISER LATA 473 ML",
+        1680
+       ]
+      ]
+     },
+     {
+      "p": "P2",
+      "bot": 1680,
+      "items": [
+       [
+        "1014",
+        "CERVEZA BUDWEISER LATA 473 ML",
+        1680
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
  }
 ]

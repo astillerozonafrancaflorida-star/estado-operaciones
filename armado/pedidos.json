@@ -6313,7 +6313,286 @@
   "botellas": 2400,
   "creado": "2026-12-09T13:02:42.466663+00:00",
   "final": "BONDEL",
-  "local": "NATURAL FREE SHOP (CHUY)"
+  "local": "NATURAL FREE SHOP (CHUY)",
+  "listo": {
+   "carpeta": "BRANDARG-A5636-10DIC26",
+   "armo": "Denis Pecora",
+   "fecha": "2026-12-14T22:15:04.414Z",
+   "ok": 43,
+   "n": 43,
+   "bot": 2400,
+   "lin": [
+    [
+     "49",
+     "LICOR BOTTEGA CANNELLA 500 ML",
+     24,
+     24
+    ],
+    [
+     "43",
+     "LICOR BOTTEGA ESPRESSO 500 ML",
+     36,
+     36
+    ],
+    [
+     "133",
+     "LICOR BOTTEGA PESCA 500 ML",
+     36,
+     36
+    ],
+    [
+     "90",
+     "LICOR BOTTEGA MELONCINO 500 ML",
+     36,
+     36
+    ],
+    [
+     "1581",
+     "LICOR BOTTEGA LIMONCELLO DI SORRENTO 500 ML",
+     72,
+     72
+    ],
+    [
+     "1022",
+     "LICOR BOTTEGA PISTACHO 500 ML",
+     72,
+     72
+    ],
+    [
+     "1388",
+     "VINO OPORTO TAYLOR`S FINE RUBY 750 ML",
+     24,
+     24
+    ],
+    [
+     "1741",
+     "GIN PUERTO DE INDIAS SWEET MELON 700 ML + COPA",
+     36,
+     36
+    ],
+    [
+     "393",
+     "LICOR BOTTEGA SAMBUCA 700 ML",
+     36,
+     36
+    ],
+    [
+     "879",
+     "GIN PUERTO DE INDIAS BLACKBERRY 700 ML + COPA",
+     36,
+     36
+    ],
+    [
+     "334",
+     "GIN PUERTO DE INDIAS BLACK 700 ML + COPA",
+     48,
+     48
+    ],
+    [
+     "1742",
+     "GIN PUERTO DE INDIAS LEMONBERRY 700 ML + COPA",
+     36,
+     36
+    ],
+    [
+     "595",
+     "LICOR BOTTEGA NEGRONI  700 ML",
+     36,
+     36
+    ],
+    [
+     "1522",
+     "VERMOUTH QUITAPENAS 750 ML",
+     48,
+     48
+    ],
+    [
+     "406",
+     "GIN PUERTO DE INDIAS PEACH & ORANGE 700 ML + COPA",
+     36,
+     36
+    ],
+    [
+     "2154",
+     "LICOR CREMA TEQUILA PELIGRO CATRINA SANDIA 700 ML",
+     36,
+     36
+    ],
+    [
+     "333",
+     "GIN PUERTO DE INDIAS STRAWBERRY 700 ML + COPA",
+     48,
+     48
+    ],
+    [
+     "2156",
+     "LICOR CREMA TEQUILA PELIGRO CATRINA MELÓN 700 ML",
+     36,
+     36
+    ],
+    [
+     "2157",
+     "CREMA DE WHISKY ANDALUSI 700 ML",
+     36,
+     36
+    ],
+    [
+     "877",
+     "LICOR CREMA TEQUILA PELIGRO CATRINA FRESA 700 ML",
+     36,
+     36
+    ],
+    [
+     "966",
+     "LICOR COINTREAU 700 ML",
+     120,
+     120
+    ],
+    [
+     "2590",
+     "CHAMPAGNE POMMERY ROSE CON ESTUCHE 750 ML",
+     24,
+     24
+    ],
+    [
+     "724",
+     "CHAMPAGNE POMMERY BLUE SKY SIN ESTUCHE 750 ML",
+     24,
+     24
+    ],
+    [
+     "332",
+     "GIN PUERTO DE INDIAS CLASSIC 700 ML + COPA",
+     72,
+     72
+    ],
+    [
+     "1442",
+     "PONCHE KUBA 700 ML",
+     120,
+     120
+    ],
+    [
+     "968",
+     "BRANDY SAINT REMY VSOP 700 ML",
+     24,
+     24
+    ],
+    [
+     "92",
+     "LICOR BOTTEGA GIANDUIA 500 ML",
+     36,
+     36
+    ],
+    [
+     "1067",
+     "VERMUT LUSTAU BLANCO 750 ML",
+     24,
+     24
+    ],
+    [
+     "580",
+     "LICOR BOTTEGA CAPPUCCINO 500 ML",
+     72,
+     72
+    ],
+    [
+     "2361",
+     "LICOR BOTTEGA CREMA DI MELONCINO 500 ML",
+     36,
+     36
+    ],
+    [
+     "1029",
+     "LICOR BOTTEGA LATTE MACCHIATO 500 ML",
+     60,
+     60
+    ],
+    [
+     "96",
+     "LICOR BOTTEGA CREMA DE LIMONCINO 500 ML",
+     36,
+     36
+    ],
+    [
+     "394",
+     "LICOR BOTTEGA PANNA COTTA 500 ML",
+     36,
+     36
+    ],
+    [
+     "1018",
+     "LICOR BOTTEGA NERO 500 ML",
+     72,
+     72
+    ],
+    [
+     "327",
+     "ESPUMANTE BOTTEGA 0 WHITE  750 ML",
+     120,
+     120
+    ],
+    [
+     "219",
+     "ESPUMANTE BOTTEGA 0 ROSE  750 ML",
+     48,
+     48
+    ],
+    [
+     "2374",
+     "LICOR BEIRAO CON ESTUCHE 700 ML",
+     24,
+     24
+    ],
+    [
+     "159",
+     "LICOR BOTTEGA GINGER 500 ML",
+     24,
+     24
+    ],
+    [
+     "1028",
+     "ESPUMANTE MILLESIMATO BOTTEGA BRUT 750 ML",
+     60,
+     60
+    ],
+    [
+     "1389",
+     "VINO OPORTO TAYLOR`S FINE TAWNY 750ML",
+     24,
+     24
+    ],
+    [
+     "622",
+     "CHAMPAGNE VEUVE CLICQUOT BRUT CON ESTUCHE 750 ML",
+     480,
+     480
+    ],
+    [
+     "577",
+     "LICOR BOTTEGA GIANDUIA FONDENTE 500 ML",
+     36,
+     36
+    ],
+    [
+     "1390",
+     "VINO OPORTO TAYLOR`S FINE WHITE 750 ML",
+     24,
+     24
+    ]
+   ],
+   "pal": 5,
+   "inicio": 1796865856726,
+   "fin": 1797284993607,
+   "activo_min": 0.0,
+   "lab_min": 1620.0,
+   "lineas": 43,
+   "min_linea": 0.0,
+   "seg_bot": 0.0,
+   "inicio_txt": "09/12 22:24",
+   "fin_txt": "14/12 18:49",
+   "activo_txt": "0 min"
+  }
  },
  {
   "id": "A5633-A5504-A5562-XwMl2kW5",
@@ -6409,11 +6688,11 @@
  },
  {
   "id": "A5629-A5586-A5590-A5642-A5643-znc6TrjJ",
-  "titulo": "Facturas A5629 · A5586 · A5590 · A5642 · A5643 · A5656",
+  "titulo": "Facturas A5629 · A5586 · A5590 · A5642 · A5643",
   "cliente": "MARIO H VIDALES Y CIA SC",
   "entrega": "MARIO FREE SHOP",
-  "lineas": 13,
-  "botellas": 5958,
+  "lineas": 12,
+  "botellas": 4758,
   "creado": "2026-12-09T18:35:24.508013+00:00"
  },
  {
@@ -7317,7 +7596,34 @@
   "botellas": 3360,
   "creado": "2026-12-09T20:30:25.517745+00:00",
   "final": "SILVIO FOSSATI",
-  "local": "SHOPPING CHINA CHUY (CHUY)"
+  "local": "SHOPPING CHINA CHUY (CHUY)",
+  "listo": {
+   "carpeta": "BRANDARG-A5650-15DIC26",
+   "armo": "Brian",
+   "fecha": "2026-12-15T12:19:21.733Z",
+   "ok": 1,
+   "n": 1,
+   "bot": 3360,
+   "lin": [
+    [
+     "1014",
+     "CERVEZA BUDWEISER LATA 473 ML",
+     3360,
+     3360
+    ]
+   ],
+   "pal": 2,
+   "inicio": 1797336975539,
+   "fin": 1797337006527,
+   "activo_min": 0.5,
+   "lab_min": 0.5,
+   "lineas": 1,
+   "min_linea": 0.5,
+   "seg_bot": 0.0,
+   "inicio_txt": "15/12 09:16",
+   "fin_txt": "15/12 09:16",
+   "activo_txt": "0 min"
+  }
  },
  {
   "id": "A5652-PyfOhtwB",
@@ -7356,15 +7662,6 @@
   "lineas": 19,
   "botellas": 2659,
   "creado": "2026-12-11T19:51:32.383071+00:00"
- },
- {
-  "id": "A5629-znc6TrjJ",
-  "titulo": "Factura A5629",
-  "cliente": "MARIO H VIDALES Y CIA SC",
-  "entrega": "MARIO FREE SHOP",
-  "lineas": 13,
-  "botellas": 5958,
-  "creado": "2026-12-14T11:06:03.107551+00:00"
  },
  {
   "id": "S00445-QsnRs2Qv",
@@ -7560,5 +7857,14 @@
   "lineas": 1,
   "botellas": 3360,
   "creado": "2026-12-15T11:43:18.230492+00:00"
+ },
+ {
+  "id": "A5629-znc6TrjJ",
+  "titulo": "Factura A5629",
+  "cliente": "MARIO H VIDALES Y CIA SC",
+  "entrega": "MARIO FREE SHOP",
+  "lineas": 12,
+  "botellas": 4758,
+  "creado": "2026-12-14T11:06:03.107551+00:00"
  }
 ]
