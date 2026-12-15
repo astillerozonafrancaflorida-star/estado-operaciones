@@ -1,5 +1,5 @@
 {
- "generado": "15/12 09:10",
+ "generado": "15/12 09:23",
  "sos": [
   {
    "so": "S00491",
@@ -10,7 +10,7 @@
    "botellas": 960,
    "parcial": false,
    "falta": [],
-   "presupuesto": true,
+   "presupuesto": false,
    "cerveza": false
   },
   {
@@ -445,13 +445,6 @@
  ],
  "falta": {},
  "facturas": [
-  {
-   "fac": "A5670",
-   "cliente": "MARIO H VIDALES Y CIA SC",
-   "entrega": "MARIO FREE SHOP",
-   "fecha": "2026-12-14",
-   "so": "S00490"
-  },
   {
    "fac": "A5669",
    "cliente": "BRANDARG SAS",
