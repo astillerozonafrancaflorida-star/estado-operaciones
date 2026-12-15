@@ -7324,7 +7324,7 @@
   "nota": "Automática al terminar el armado",
   "fecha": "10/12",
   "creado": "2026-12-10T13:12-03:00",
-  "estado": "abierta",
+  "estado": "cerrada",
   "grupos": [
    {
     "clave": "A5630",
@@ -7579,7 +7579,13 @@
     ],
     "sueltos": 0
    }
-  ]
+  ],
+  "cerrada": "2026-12-15T10:53:33.000Z",
+  "resultado": {
+   "op": "(oficina · Mario)",
+   "matricula": "camión Promedico 15/12",
+   "total": 4
+  }
  },
  {
   "id": "SAL-AUTO-A5637-w28QhPjx",
@@ -7883,7 +7889,7 @@
   "nota": "Automática al terminar el armado",
   "fecha": "11/12",
   "creado": "2026-12-11T15:53-03:00",
-  "estado": "abierta",
+  "estado": "cerrada",
   "grupos": [
    {
     "clave": "A5659",
@@ -7954,7 +7960,13 @@
     ],
     "sueltos": 0
    }
-  ]
+  ],
+  "cerrada": "2026-12-15T10:53:33.000Z",
+  "resultado": {
+   "op": "(oficina · Mario)",
+   "matricula": "camión Promedico 15/12",
+   "total": 5
+  }
  },
  {
   "id": "SAL-AUTO-S00445-QsnRs2Qv",
@@ -8163,7 +8175,7 @@
   "nota": "Automática al terminar el armado",
   "fecha": "14/12",
   "creado": "2026-12-14T16:10-03:00",
-  "estado": "abierta",
+  "estado": "cerrada",
   "grupos": [
    {
     "clave": "A5653",
@@ -8344,6 +8356,95 @@
     ],
     "sueltos": 0
    }
-  ]
+  ],
+  "cerrada": "2026-12-15T10:53:33.000Z",
+  "resultado": {
+   "op": "(oficina · Mario)",
+   "matricula": "camión Casa América 15/12",
+   "total": 15
+  }
+ },
+ {
+  "id": "SAL-PROMEDICO-A5657-A5658-1512",
+  "titulo": "PROMEDICO / BARAO · A5657 · A5658 · 4 PLT",
+  "nota": "Mario 15/12",
+  "fecha": "2026-12-15",
+  "creado": "2026-12-15T10:53:33.000Z",
+  "grupos": [
+   {
+    "clave": "A5657",
+    "alias": [
+     "A5657",
+     "A5658"
+    ],
+    "nombre": "PROMEDICO / BARAO · A5657 · A5658 · 4 PLT",
+    "cliente": "PROMEDICO S.A.",
+    "entrega": "BARAO FREE SHOP",
+    "carpeta": "",
+    "pallets": []
+   }
+  ],
+  "estado": "cerrada",
+  "cerrada": "2026-12-15T10:53:33.000Z",
+  "resultado": {
+   "op": "(oficina · Mario)",
+   "matricula": "camión Promedico 15/12",
+   "total": 4
+  }
+ },
+ {
+  "id": "SAL-BRANDARG-PROMEDICO-A5639-1512",
+  "titulo": "BRANDARG · PROMEDICO / BARAO · A5639 · 1 PLT",
+  "nota": "Mario 15/12",
+  "fecha": "2026-12-15",
+  "creado": "2026-12-15T10:53:33.000Z",
+  "grupos": [
+   {
+    "clave": "A5639",
+    "alias": [
+     "A5639"
+    ],
+    "nombre": "BRANDARG · PROMEDICO / BARAO · A5639 · 1 PLT",
+    "cliente": "BRANDARG SAS",
+    "entrega": "BARAO FREE SHOP",
+    "carpeta": "",
+    "pallets": []
+   }
+  ],
+  "estado": "cerrada",
+  "cerrada": "2026-12-15T10:53:33.000Z",
+  "resultado": {
+   "op": "(oficina · Mario)",
+   "matricula": "camión Promedico 15/12",
+   "total": 1
+  }
+ },
+ {
+  "id": "SAL-CASAAMERICA-A5661-A5663-1512",
+  "titulo": "CASA AMERICA / SHOPPING CHINA RIVERA · A5661 · A5663 · 5 PLT",
+  "nota": "Mario 15/12",
+  "fecha": "2026-12-15",
+  "creado": "2026-12-15T10:53:33.000Z",
+  "grupos": [
+   {
+    "clave": "A5661",
+    "alias": [
+     "A5661",
+     "A5663"
+    ],
+    "nombre": "CASA AMERICA / SHOPPING CHINA RIVERA · A5661 · A5663 · 5 PLT",
+    "cliente": "CASA AMERICA S.A.",
+    "entrega": "SHOPPING CHINA RIVERA",
+    "carpeta": "",
+    "pallets": []
+   }
+  ],
+  "estado": "cerrada",
+  "cerrada": "2026-12-15T10:53:33.000Z",
+  "resultado": {
+   "op": "(oficina · Mario)",
+   "matricula": "camión Casa América 15/12",
+   "total": 5
+  }
  }
 ]
