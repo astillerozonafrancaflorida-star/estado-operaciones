@@ -4413,10 +4413,10 @@
  {
   "id": "SAL-AUTO-A5622-mRTEwOHo",
   "titulo": "IBERPARK · A5622 · 2 PLT",
-  "nota": "Automática al terminar el armado",
+  "nota": "Salió con la carga de Iber del 14/12 (Mario 15/12)",
   "fecha": "07/12",
   "creado": "2026-12-07T15:02-03:00",
-  "estado": "abierta",
+  "estado": "cerrada",
   "grupos": [
    {
     "clave": "A5622",
@@ -4459,7 +4459,14 @@
     ],
     "sueltos": 0
    }
-  ]
+  ],
+  "cerrada": "2026-12-14T16:01:37.000Z",
+  "dua": "252035",
+  "resultado": {
+   "op": "(oficina · Mario)",
+   "matricula": "camión Iber 14/12",
+   "total": 2
+  }
  },
  {
   "id": "SAL-AUTO-A5618-EedTnEHI",
@@ -7996,7 +8003,7 @@
    "op": "(oficina · Mario)",
    "matricula": "camión Iber 14/12",
    "chofer": "",
-   "total": 1
+   "total": 0
   }
  },
  {
@@ -8153,7 +8160,7 @@
    "op": "(oficina · Mario)",
    "matricula": "camión Iber 14/12",
    "chofer": "",
-   "total": 1
+   "total": 0
   },
   "grupos": [
    {

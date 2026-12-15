@@ -7458,7 +7458,7 @@
   "manual": true,
   "listo": {
    "fecha": "2026-12-10T18:55:00.000Z",
-   "pal": 1,
+   "pal": 0,
    "bot": 1326,
    "armo": "(antes de la app)",
    "ok": 9,
@@ -7788,7 +7788,7 @@
      30
     ]
    ],
-   "pal": 1,
+   "pal": 0,
    "inicio": 1796902243547,
    "fin": 1797255607936,
    "activo_min": 26.7,
