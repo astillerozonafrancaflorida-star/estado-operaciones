@@ -8808,5 +8808,51 @@
     "sueltos": 0
    }
   ]
+ },
+ {
+  "id": "SAL-AUTO-A5652-PyfOhtwB",
+  "titulo": "BRANDARG / CORDOBA (RIVERA) · A5652 · 2 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "15/12",
+  "creado": "2026-12-15T10:11-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5652",
+    "alias": [
+     "A5652"
+    ],
+    "nombre": "CORDOBA FREE SHOP (RIVERA) · A5652",
+    "cliente": "BRANDARG SAS",
+    "entrega": "CORDOBA FREE SHOP (RIVERA)",
+    "carpeta": "BRANDARG-A5652-15DIC26",
+    "armo": "Brian",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 1680,
+      "items": [
+       [
+        "1014",
+        "CERVEZA BUDWEISER LATA 473 ML",
+        1680
+       ]
+      ]
+     },
+     {
+      "p": "P2",
+      "bot": 1680,
+      "items": [
+       [
+        "1014",
+        "CERVEZA BUDWEISER LATA 473 ML",
+        1680
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
  }
 ]
