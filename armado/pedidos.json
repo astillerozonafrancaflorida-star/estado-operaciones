@@ -7551,5 +7551,14 @@
   "creado": "2026-12-09T20:30:42.342397+00:00",
   "local": "SIX FREE SHOP (CHUY)",
   "final": "BIAZUL FERNANDEZ"
+ },
+ {
+  "id": "A5649-rbnTtFNp",
+  "titulo": "Factura A5649",
+  "cliente": "LUMIEN LTDA",
+  "entrega": "YURYS FREE SHOP",
+  "lineas": 1,
+  "botellas": 3360,
+  "creado": "2026-12-15T11:43:18.230492+00:00"
  }
 ]
