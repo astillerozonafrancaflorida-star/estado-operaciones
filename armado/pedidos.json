@@ -8005,7 +8005,40 @@
   "entrega": "MARIO FREE SHOP",
   "lineas": 2,
   "botellas": 1206,
-  "creado": "2026-12-15T12:22:06.656288+00:00"
+  "creado": "2026-12-15T12:22:06.656288+00:00",
+  "listo": {
+   "carpeta": "MARIO-A5656-A5670-15DIC26",
+   "armo": "ASTILLERO zff",
+   "fecha": "2026-12-15T14:01:49.166Z",
+   "ok": 2,
+   "n": 2,
+   "bot": 1206,
+   "lin": [
+    [
+     "2148",
+     "CHAMPAGNE POL ROGER BLANC DE BLANCS CON ESTUCHE 2016 750 ML",
+     6,
+     6
+    ],
+    [
+     "3350",
+     "VINO LOUIS JADOT CHABLIS 2025 750 ML",
+     1200,
+     1200
+    ]
+   ],
+   "pal": 2,
+   "inicio": 1797342454042,
+   "fin": 1797342596785,
+   "activo_min": 2.4,
+   "lab_min": 2.4,
+   "lineas": 2,
+   "min_linea": 1.2,
+   "seg_bot": 0.1,
+   "inicio_txt": "15/12 10:47",
+   "fin_txt": "15/12 10:49",
+   "activo_txt": "2 min"
+  }
  },
  {
   "id": "A5651-vVEwvoq4",

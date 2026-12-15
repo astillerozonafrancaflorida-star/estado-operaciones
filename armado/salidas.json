@@ -9024,5 +9024,58 @@
     "sueltos": 0
    }
   ]
+ },
+ {
+  "id": "SAL-AUTO-A5656-A5670-opECQZ6y",
+  "titulo": "MARIO H VIDALES · A5656 · A5670 · 2 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "15/12",
+  "creado": "2026-12-15T11:11-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5656-A5670",
+    "alias": [
+     "A5656",
+     "A5656-A5670",
+     "A5670"
+    ],
+    "nombre": "MARIO FREE SHOP · A5656 · A5670",
+    "cliente": "MARIO H VIDALES Y CIA SC",
+    "entrega": "MARIO FREE SHOP",
+    "carpeta": "MARIO-A5656-A5670-15DIC26",
+    "armo": "ASTILLERO zff",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 720,
+      "items": [
+       [
+        "3350",
+        "VINO LOUIS JADOT CHABLIS 2025 750 ML",
+        720
+       ]
+      ]
+     },
+     {
+      "p": "P2",
+      "bot": 486,
+      "items": [
+       [
+        "3350",
+        "VINO LOUIS JADOT CHABLIS 2025 750 ML",
+        480
+       ],
+       [
+        "2148",
+        "CHAMPAGNE POL ROGER BLANC DE BLANCS CON ESTUCHE 2016 750 ML",
+        6
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
  }
 ]
