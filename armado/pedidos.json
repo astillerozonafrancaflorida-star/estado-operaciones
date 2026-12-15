@@ -8162,5 +8162,16 @@
    "fin_txt": "15/12 12:20",
    "activo_txt": "3 min"
   }
+ },
+ {
+  "id": "A5673-bLInPlBK",
+  "titulo": "Factura A5673",
+  "cliente": "BRANDARG SAS",
+  "entrega": "BRANDARG SAS",
+  "lineas": 1,
+  "botellas": 6,
+  "creado": "2026-12-15T17:34:52.715965+00:00",
+  "local": "SIX FREE SHOP",
+  "final": "BIAZUL FERNANDEZ"
  }
 ]
