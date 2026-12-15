@@ -1,6 +1,21 @@
 {
- "generado": "15/12 13:10",
+ "generado": "15/12 14:03",
  "sos": [
+  {
+   "so": "S00492",
+   "cliente": "BRANDARG SAS",
+   "entrega": "",
+   "fecha": "2026-12-15",
+   "lineas": 1,
+   "botellas": 6,
+   "parcial": false,
+   "falta": [],
+   "presupuesto": false,
+   "cerveza": false,
+   "destino": "BIAZUL FERNANDEZ · SIX FREE SHOP",
+   "zona": "CHUY",
+   "local": "SIX FREE SHOP"
+  },
   {
    "so": "S00489",
    "cliente": "GEMISTER S.A",
@@ -421,20 +436,6 @@
  ],
  "falta": {},
  "facturas": [
-  {
-   "fac": "A5672",
-   "cliente": "HIPER T Y N SRL",
-   "entrega": "HIPER FREE SHOP",
-   "fecha": "2026-12-15",
-   "so": "S00487"
-  },
-  {
-   "fac": "A5671",
-   "cliente": "HIPER T Y N SRL",
-   "entrega": "HIPER FREE SHOP",
-   "fecha": "2026-12-15",
-   "so": "S00491"
-  },
   {
    "fac": "A5662",
    "cliente": "PROMEDICO S.A.",
