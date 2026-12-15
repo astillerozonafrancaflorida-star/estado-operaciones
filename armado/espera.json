@@ -1,6 +1,18 @@
 {
- "generado": "15/12 08:10",
+ "generado": "15/12 08:45",
  "sos": [
+  {
+   "so": "S00491",
+   "cliente": "HIPER T Y N SRL",
+   "entrega": "HIPER FREE SHOP",
+   "fecha": "2026-12-15",
+   "lineas": 4,
+   "botellas": 960,
+   "parcial": false,
+   "falta": [],
+   "presupuesto": true,
+   "cerveza": false
+  },
   {
    "so": "S00489",
    "cliente": "GEMISTER S.A",
@@ -473,13 +485,6 @@
    "entrega": "BARAO FREE SHOP",
    "fecha": "2026-12-11",
    "so": "S00462"
-  },
-  {
-   "fac": "A5649",
-   "cliente": "LUMIEN LTDA",
-   "entrega": "YURYS FREE SHOP",
-   "fecha": "2026-12-09",
-   "so": "S00478"
   },
   {
    "fac": "A5646",
