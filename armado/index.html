@@ -68,7 +68,8 @@ const faltaTxt=f=>f.slice(0,2).map(z=>`<div class="mu">• <b style="display:inl
 function renderEsp(ESP,q){
   $('cE').innerHTML=ESP.length?ESP.map(([p,m])=>`<div class="card esp">${stkHTML(p)}<b>${esc(p.titulo)}</b><div class="mu">${esc(cliTxt(p))} · ${p.lineas} líneas · ${fmt(p.botellas)} bot.</div>${p.nota?`<div style="margin-top:4px;padding:3px 7px;border-radius:6px;background:#FFF4CC;color:#7A5A00;font-size:12px;font-weight:600;display:inline-block">📌 ${esc(p.nota)}</div>`:''}<span class="mot ${m.manual?'':'r'}">${esc(m.txt)}</span>${m.manual&&m.por?`<div class="mu">${esc(m.por)} · ${ago(m.at)}</div>`:''}${m.f?faltaTxt(m.f):''}<div class="btns"><button class="btn sm" data-lib="${esc(p.id)}">▶ Liberar</button><a class="btn sm" href="vivo.html?p=${encodeURIComponent(p.id)}&t=${Date.now()}">Ver</a><a class="btn sm" href="etiquetas.html?p=${encodeURIComponent(p.id)}">🖨 Etiquetas</a></div></div>`).join(''):'';
   const fq=t=>!q||t.toLowerCase().includes(q);
-  const S=(AU.sos||[]).filter(s=>fq(s.so+' '+s.cliente+' '+s.entrega)),FC=(AU.facturas||[]).filter(f=>fq(f.fac+' '+f.so+' '+f.cliente+' '+f.entrega));
+  const xt=z=>' '+(z.destino||'')+' '+(z.local||'')+' '+(z.zona||'')+' '+((z.falta||[]).map(f=>f.code+' '+f.name).join(' '));  // 15/12 Mario: buscar también por free shop / empresa / ciudad / producto
+  const S=(AU.sos||[]).filter(s=>fq(s.so+' '+s.cliente+' '+s.entrega+xt(s))),FC=(AU.facturas||[]).filter(f=>fq(f.fac+' '+f.so+' '+f.cliente+' '+f.entrega+xt(f)));
   const G={};const gg=(c,e)=>{const g=G[c]=G[c]||{cli:c,ent:new Set(),L:[],F:[]};if(e)g.ent.add(e);return g};
   S.forEach(s=>gg(s.cliente,s.entrega).L.push(s));FC.forEach(f=>gg(f.cliente,f.entrega).F.push(f));
   const GL=Object.values(G).sort((a,b)=>a.cli.localeCompare(b.cli));
