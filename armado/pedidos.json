@@ -7532,17 +7532,6 @@
   }
  },
  {
-  "id": "A5651-vVEwvoq4",
-  "titulo": "Facturas A5651 · A5654 · A5638",
-  "cliente": "BRANDARG SAS",
-  "entrega": "SIX FREE SHOP (CHUY)",
-  "lineas": 2,
-  "botellas": 3366,
-  "creado": "2026-12-09T20:30:42.342397+00:00",
-  "local": "SIX FREE SHOP (CHUY)",
-  "final": "BIAZUL FERNANDEZ"
- },
- {
   "id": "ubicar-portugal-26-00932-gc2Lyrvr",
   "tipo": "ubicar",
   "titulo": "📥 Ubicar · Ingreso contenedor Portugal 26/00932",
@@ -7551,5 +7540,16 @@
   "lineas": 29,
   "botellas": 9465,
   "creado": "2026-12-15T10:59:35.584482+00:00"
+ },
+ {
+  "id": "A5651-vVEwvoq4",
+  "titulo": "Facturas A5651 · A5654",
+  "cliente": "BRANDARG SAS",
+  "entrega": "SIX FREE SHOP (CHUY)",
+  "lineas": 3,
+  "botellas": 3456,
+  "creado": "2026-12-09T20:30:42.342397+00:00",
+  "local": "SIX FREE SHOP (CHUY)",
+  "final": "BIAZUL FERNANDEZ"
  }
 ]
