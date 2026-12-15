@@ -8056,5 +8056,16 @@
   },
   "local": "SIX FREE SHOP (CHUY)",
   "final": "BIAZUL FERNANDEZ"
+ },
+ {
+  "id": "A5669-DYKA7myU",
+  "titulo": "Factura A5669",
+  "cliente": "BRANDARG SAS",
+  "entrega": "BRANDARG SAS",
+  "lineas": 2,
+  "botellas": 600,
+  "creado": "2026-12-15T13:46:36.362865+00:00",
+  "local": "NEPAL FREE SHOP",
+  "final": "TIAME"
  }
 ]
