@@ -128,7 +128,7 @@ td.r,th.r{text-align:right}
 
 <script src="fotos_productos.js"></script><script src="catalogo.js"></script>
 <script>
-const D={"etq": {"cli": "BRANDARG · SIX FREE SHOP (CHUY) · CERVEZA", "clave": "A5651", "npal": 2, "desde": 1}, "sinCodigo": [], "nombres": ["A5651-EF"], "so": false, "cliente": "BRANDARG SAS", "entrega": "SIX FREE SHOP (CHUY)", "fecha": "09/12/2026", "pedidos": ["A5651-EF: S00466"], "lineas": [{"code": "1014", "name": "CERVEZA BUDWEISER LATA 473 ML", "qty": 3360, "upc": 24, "eans": ["1801828"], "ceans": ["18200110436"], "loc": "CONTENEDOR 2", "fac": "A5651"}], "id": "A5651-vVEwvoq4", "ver": "aca91febfb"};
+const D={"etq": {"cli": "BRANDARG · SIX FREE SHOP (CHUY)", "clave": "A5651", "npal": 3, "desde": 1}, "sinCodigo": [], "nombres": ["A5651-EF", "A5654-EF"], "so": false, "cliente": "BRANDARG SAS", "entrega": "SIX FREE SHOP (CHUY)", "fecha": "09/12/2026", "pedidos": ["A5651-EF: S00466"], "lineas": [{"code": "1014", "name": "CERVEZA BUDWEISER LATA 473 ML", "qty": 3360, "upc": 24, "eans": ["1801828"], "ceans": ["18200110436"], "loc": "CONTENEDOR 2", "fac": "A5651"}, {"code": "3564", "name": "CHAMPAGNE DOM PERIGNON BLANC 2018 CON ESTUCHE 750 ML", "qty": 6, "upc": 6, "eans": ["3185370819746"], "ceans": [], "loc": "CAM 11 (6)", "fac": "A5654"}], "id": "A5651-vVEwvoq4", "ver": "06d3441321"};
 const CAT=window.CAT||{map:{},hermanos:{}};
 const FPR=window.FP||{};  // fotos del producto: botella, código de barras y caja (Mario 25/11)
 const TIPF=[['botella','🍾 Botella','la botella de frente, que se lea la etiqueta'],['codigo','▥ Código de barras','de cerca, el código de barras de la botella'],['caja','📦 Caja','la caja, con su etiqueta y código']];
@@ -329,7 +329,7 @@ function verifCode(raw,code,bot){
 function openLine(code,via,aviso,cajas0){
   const l=L.find(x=>x.code===code);if(!l)return;
   if(!S.inicio){S.inicio=Date.now();save()}
-  if(REC&&!(S.verif||{})[code]){F=null;S.openCode=null;return verifSheet(l)}
+  if(REC&&!(S.verif||{})[code]&&!sinCodF(l)){F=null;S.openCode=null;return verifSheet(l)}  // 14/12 Mario: sin código de barras (copas) no se pide confirmar escaneando
   const falta=Math.max(0,l.qty-sumC(code));
   const pals=pallets(),pa=pals.filter(x=>!isOrig(x));const p=S.last&&!isOrig(S.last)&&(pals.includes(S.last)||S.last===SUELTO)?S.last:(pa[pa.length-1]||('P'+pdesde()));
   const d=(S.drafts||{})[code];

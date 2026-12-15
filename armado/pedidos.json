@@ -6227,7 +6227,8 @@
    "activo_txt": "8 min"
   },
   "final": "BIAZUL FERNANDEZ",
-  "local": "SIX FREE SHOP (CHUY)"
+  "local": "SIX FREE SHOP (CHUY)",
+  "unida_a": "A5651-vVEwvoq4"
  },
  {
   "id": "A5637-w28QhPjx",
@@ -7319,17 +7320,6 @@
   "local": "SHOPPING CHINA CHUY (CHUY)"
  },
  {
-  "id": "A5651-vVEwvoq4",
-  "titulo": "Factura A5651",
-  "cliente": "BRANDARG SAS",
-  "entrega": "SIX FREE SHOP (CHUY)",
-  "lineas": 1,
-  "botellas": 3360,
-  "creado": "2026-12-09T20:30:42.342397+00:00",
-  "final": "BIAZUL FERNANDEZ",
-  "local": "SIX FREE SHOP (CHUY)"
- },
- {
   "id": "A5652-PyfOhtwB",
   "titulo": "Factura A5652",
   "cliente": "BRANDARG SAS",
@@ -7540,5 +7530,16 @@
    "fin_txt": "14/12 11:30",
    "activo_txt": "54 min"
   }
+ },
+ {
+  "id": "A5651-vVEwvoq4",
+  "titulo": "Facturas A5651 · A5654 · A5638",
+  "cliente": "BRANDARG SAS",
+  "entrega": "SIX FREE SHOP (CHUY)",
+  "lineas": 2,
+  "botellas": 3366,
+  "creado": "2026-12-09T20:30:42.342397+00:00",
+  "local": "SIX FREE SHOP (CHUY)",
+  "final": "BIAZUL FERNANDEZ"
  }
 ]
