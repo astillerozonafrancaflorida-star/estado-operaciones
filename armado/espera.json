@@ -1,18 +1,6 @@
 {
- "generado": "15/12 11:10",
+ "generado": "15/12 12:10",
  "sos": [
-  {
-   "so": "S00491",
-   "cliente": "HIPER T Y N SRL",
-   "entrega": "HIPER FREE SHOP",
-   "fecha": "2026-12-15",
-   "lineas": 4,
-   "botellas": 960,
-   "parcial": false,
-   "falta": [],
-   "presupuesto": false,
-   "cerveza": false
-  },
   {
    "so": "S00489",
    "cliente": "GEMISTER S.A",
@@ -45,18 +33,6 @@
     }
    ],
    "presupuesto": true,
-   "cerveza": false
-  },
-  {
-   "so": "S00487",
-   "cliente": "HIPER T Y N SRL",
-   "entrega": "HIPER FREE SHOP",
-   "fecha": "2026-12-11",
-   "lineas": 1,
-   "botellas": 422,
-   "parcial": false,
-   "falta": [],
-   "presupuesto": false,
    "cerveza": false
   },
   {
@@ -445,6 +421,20 @@
  ],
  "falta": {},
  "facturas": [
+  {
+   "fac": "A5672",
+   "cliente": "HIPER T Y N SRL",
+   "entrega": "HIPER FREE SHOP",
+   "fecha": "2026-12-15",
+   "so": "S00487"
+  },
+  {
+   "fac": "A5671",
+   "cliente": "HIPER T Y N SRL",
+   "entrega": "HIPER FREE SHOP",
+   "fecha": "2026-12-15",
+   "so": "S00491"
+  },
   {
    "fac": "A5662",
    "cliente": "PROMEDICO S.A.",
