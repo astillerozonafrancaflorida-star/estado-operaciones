@@ -7856,16 +7856,34 @@
   "entrega": "YURYS FREE SHOP",
   "lineas": 1,
   "botellas": 3360,
-  "creado": "2026-12-15T11:43:18.230492+00:00"
- },
- {
-  "id": "A5629-znc6TrjJ",
-  "titulo": "Factura A5629",
-  "cliente": "MARIO H VIDALES Y CIA SC",
-  "entrega": "MARIO FREE SHOP",
-  "lineas": 12,
-  "botellas": 4758,
-  "creado": "2026-12-14T11:06:03.107551+00:00"
+  "creado": "2026-12-15T11:43:18.230492+00:00",
+  "listo": {
+   "carpeta": "LUMIEN-A5649-15DIC26",
+   "armo": "Brian",
+   "fecha": "2026-12-15T12:23:27.483Z",
+   "ok": 1,
+   "n": 1,
+   "bot": 3360,
+   "lin": [
+    [
+     "1014",
+     "CERVEZA BUDWEISER LATA 473 ML",
+     3360,
+     3360
+    ]
+   ],
+   "pal": 2,
+   "inicio": 1797337242958,
+   "fin": 1797337302281,
+   "activo_min": 1.0,
+   "lab_min": 1.0,
+   "lineas": 1,
+   "min_linea": 1.0,
+   "seg_bot": 0.0,
+   "inicio_txt": "15/12 09:20",
+   "fin_txt": "15/12 09:21",
+   "activo_txt": "1 min"
+  }
  },
  {
   "id": "A5656-A5670-opECQZ6y",

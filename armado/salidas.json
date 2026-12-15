@@ -8762,5 +8762,51 @@
     "sueltos": 0
    }
   ]
+ },
+ {
+  "id": "SAL-AUTO-A5649-rbnTtFNp",
+  "titulo": "LUMIEN / YURYS · A5649 · 2 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "15/12",
+  "creado": "2026-12-15T09:25-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5649",
+    "alias": [
+     "A5649"
+    ],
+    "nombre": "YURYS FREE SHOP · A5649",
+    "cliente": "LUMIEN LTDA",
+    "entrega": "YURYS FREE SHOP",
+    "carpeta": "LUMIEN-A5649-15DIC26",
+    "armo": "Brian",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 1680,
+      "items": [
+       [
+        "1014",
+        "CERVEZA BUDWEISER LATA 473 ML",
+        1680
+       ]
+      ]
+     },
+     {
+      "p": "P2",
+      "bot": 1680,
+      "items": [
+       [
+        "1014",
+        "CERVEZA BUDWEISER LATA 473 ML",
+        1680
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
  }
 ]
