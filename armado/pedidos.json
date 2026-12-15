@@ -6302,7 +6302,8 @@
    "activo_txt": "22 min"
   },
   "final": "ANGRA MALL",
-  "local": "ANGRA FREE SHOP (CHUY)"
+  "local": "ANGRA FREE SHOP (CHUY)",
+  "unida_a": "A5651-vVEwvoq4"
  },
  {
   "id": "A5636-c0PlhjwB",
@@ -6592,7 +6593,8 @@
    "inicio_txt": "09/12 22:24",
    "fin_txt": "14/12 18:49",
    "activo_txt": "0 min"
-  }
+  },
+  "unida_a": "A5651-vVEwvoq4"
  },
  {
   "id": "A5633-A5504-A5562-XwMl2kW5",
@@ -7623,7 +7625,8 @@
    "inicio_txt": "15/12 09:16",
    "fin_txt": "15/12 09:16",
    "activo_txt": "0 min"
-  }
+  },
+  "unida_a": "A5651-vVEwvoq4"
  },
  {
   "id": "A5652-PyfOhtwB",
@@ -7866,17 +7869,6 @@
   "creado": "2026-12-15T10:59:35.584482+00:00"
  },
  {
-  "id": "A5651-vVEwvoq4",
-  "titulo": "Facturas A5651 · A5654",
-  "cliente": "BRANDARG SAS",
-  "entrega": "SIX FREE SHOP (CHUY)",
-  "lineas": 3,
-  "botellas": 3456,
-  "creado": "2026-12-09T20:30:42.342397+00:00",
-  "local": "SIX FREE SHOP (CHUY)",
-  "final": "BIAZUL FERNANDEZ"
- },
- {
   "id": "A5649-rbnTtFNp",
   "titulo": "Factura A5649",
   "cliente": "LUMIEN LTDA",
@@ -7920,5 +7912,16 @@
   "lineas": 2,
   "botellas": 1206,
   "creado": "2026-12-15T12:22:06.656288+00:00"
+ },
+ {
+  "id": "A5651-vVEwvoq4",
+  "titulo": "Facturas A5651 · A5654",
+  "cliente": "BRANDARG SAS",
+  "entrega": "SIX FREE SHOP (CHUY)",
+  "lineas": 3,
+  "botellas": 3456,
+  "creado": "2026-12-09T20:30:42.342397+00:00",
+  "local": "SIX FREE SHOP (CHUY)",
+  "final": "BIAZUL FERNANDEZ"
  }
 ]
