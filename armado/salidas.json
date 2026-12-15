@@ -9077,5 +9077,50 @@
     "sueltos": 0
    }
   ]
+ },
+ {
+  "id": "SAL-AUTO-A5664-nn8nWVny",
+  "titulo": "HIPER T Y N · A5664 · 1 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "15/12",
+  "creado": "2026-12-15T13:10-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5664",
+    "alias": [
+     "A5664"
+    ],
+    "nombre": "HIPER FREE SHOP · A5664",
+    "cliente": "HIPER T Y N SRL",
+    "entrega": "HIPER FREE SHOP",
+    "carpeta": "HIPER-A5664-15DIC26",
+    "armo": "ASTILLERO zff",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 345,
+      "items": [
+       [
+        "2575",
+        "VINO CASA FERREIRINHA QUINTA DA LEDA 2022 750 ML",
+        180
+       ],
+       [
+        "3157",
+        "VINO CASA FERREIRINHA CALLABRIGA 2023 750 ML",
+        120
+       ],
+       [
+        "2007",
+        "VINO PERA VELHA GRAN RESERVA 2020 750 ML",
+        45
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
  }
 ]

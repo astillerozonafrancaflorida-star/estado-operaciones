@@ -7767,7 +7767,46 @@
   "entrega": "HIPER FREE SHOP",
   "lineas": 3,
   "botellas": 348,
-  "creado": "2026-12-11T19:48:32.411730+00:00"
+  "creado": "2026-12-11T19:48:32.411730+00:00",
+  "listo": {
+   "carpeta": "HIPER-A5664-15DIC26",
+   "armo": "ASTILLERO zff",
+   "fecha": "2026-12-15T15:35:01.801Z",
+   "ok": 2,
+   "n": 3,
+   "bot": 345,
+   "lin": [
+    [
+     "2007",
+     "VINO PERA VELHA GRAN RESERVA 2020 750 ML",
+     48,
+     45
+    ],
+    [
+     "2575",
+     "VINO CASA FERREIRINHA QUINTA DA LEDA 2022 750 ML",
+     180,
+     180
+    ],
+    [
+     "3157",
+     "VINO CASA FERREIRINHA CALLABRIGA 2023 750 ML",
+     120,
+     120
+    ]
+   ],
+   "pal": 1,
+   "inicio": 1797346219501,
+   "fin": 1797348037764,
+   "activo_min": 2.7,
+   "lab_min": 30.3,
+   "lineas": 3,
+   "min_linea": 0.9,
+   "seg_bot": 0.5,
+   "inicio_txt": "15/12 11:50",
+   "fin_txt": "15/12 12:20",
+   "activo_txt": "3 min"
+  }
  },
  {
   "id": "A5665-6orEfNeX",
