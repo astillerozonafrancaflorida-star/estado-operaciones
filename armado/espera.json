@@ -1,5 +1,5 @@
 {
- "generado": "15/12 07:55",
+ "generado": "15/12 07:58",
  "sos": [
   {
    "so": "S00489",
@@ -473,16 +473,6 @@
    "entrega": "BARAO FREE SHOP",
    "fecha": "2026-12-11",
    "so": "S00462"
-  },
-  {
-   "fac": "A5654",
-   "cliente": "BRANDARG SAS",
-   "entrega": "",
-   "fecha": "2026-12-10",
-   "so": "S00480",
-   "destino": "BIAZUL FERNANDEZ · SIX FREE SHOP",
-   "zona": "CHUY",
-   "local": "SIX FREE SHOP"
   },
   {
    "fac": "A5649",
