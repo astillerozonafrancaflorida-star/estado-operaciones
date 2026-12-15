@@ -8078,5 +8078,16 @@
   "creado": "2026-12-15T13:46:58.654095+00:00",
   "local": "ALFA FREE SHOP",
   "final": "ABRIL"
+ },
+ {
+  "id": "A5634-naEsOimh",
+  "titulo": "Factura A5634",
+  "cliente": "BRANDARG SAS",
+  "entrega": "BRANDARG SAS",
+  "lineas": 6,
+  "botellas": 1860,
+  "creado": "2026-12-15T13:47:14.731331+00:00",
+  "local": "CONTINENTAL FREE SHOP",
+  "final": "GRUPO FREE"
  }
 ]
