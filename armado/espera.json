@@ -1,11 +1,23 @@
 {
- "generado": "16/12 08:10",
+ "generado": "16/12 09:10",
  "sos": [
   {
-   "so": "S00498",
+   "so": "S00500",
+   "cliente": "HIPER T Y N SRL",
+   "entrega": "HIPER FREE SHOP",
+   "fecha": "2026-12-16",
+   "lineas": 1,
+   "botellas": 240,
+   "parcial": false,
+   "falta": [],
+   "presupuesto": true,
+   "cerveza": false
+  },
+  {
+   "so": "S00499",
    "cliente": "BRANDARG SAS",
    "entrega": "",
-   "fecha": "2026-12-15",
+   "fecha": "2026-12-16",
    "lineas": 26,
    "botellas": 1668,
    "parcial": false,
@@ -16,13 +28,6 @@
      "qty": 18,
      "hay": 0,
      "llega": ""
-    },
-    {
-     "code": "3273",
-     "name": "LICOR SHERIDANS 700 ML",
-     "qty": 1152,
-     "hay": 540,
-     "llega": "26/01006 · llega 04/01"
     }
    ],
    "presupuesto": false,
@@ -160,7 +165,22 @@
    "lineas": 3,
    "botellas": 8400,
    "parcial": false,
-   "falta": [],
+   "falta": [
+    {
+     "code": "134",
+     "name": "CERVEZA BUDWEISER BOTELLA 355 ML",
+     "qty": 2688,
+     "hay": 0,
+     "llega": ""
+    },
+    {
+     "code": "161",
+     "name": "CERVEZA BUDWEISER LIGHT BOTELLA 355 ML",
+     "qty": 2688,
+     "hay": 0,
+     "llega": ""
+    }
+   ],
    "presupuesto": false,
    "cerveza": true,
    "destino": "TIAME · NEPAL FREE SHOP",
