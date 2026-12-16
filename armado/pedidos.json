@@ -7812,7 +7812,58 @@
   "entrega": "YURYS FREE SHOP",
   "lineas": 5,
   "botellas": 1380,
-  "creado": "2026-12-11T19:51:17.392452+00:00"
+  "creado": "2026-12-11T19:51:17.392452+00:00",
+  "listo": {
+   "carpeta": "LUMIEN-A5665-16DIC26",
+   "armo": "Denis",
+   "fecha": "2026-12-16T18:10:41.611Z",
+   "ok": 5,
+   "n": 5,
+   "bot": 1380,
+   "lin": [
+    [
+     "721",
+     "CHAMPAGNE POMMERY BRUT ROYAL CON ESTUCHE 750 ML",
+     360,
+     360
+    ],
+    [
+     "3141",
+     "VINO MEMORIAS 2024 750 ML",
+     240,
+     240
+    ],
+    [
+     "3532",
+     "VINO ALMA VIVA 2024 750 ML ",
+     360,
+     360
+    ],
+    [
+     "2761",
+     "VINO SEÑA 2023 750 ML",
+     120,
+     120
+    ],
+    [
+     "3549",
+     "VINO GANDOLINI LAS 3 MARIAS VINEYARD CABERNET SAUVIGNON 2020 750 ML",
+     300,
+     300
+    ]
+   ],
+   "pal": 3,
+   "inicio": 1797433997541,
+   "fin": 1797444587359,
+   "activo_min": 24.6,
+   "lab_min": 116.5,
+   "lineas": 5,
+   "min_linea": 4.9,
+   "seg_bot": 1.1,
+   "inicio_txt": "16/12 12:13",
+   "fin_txt": "16/12 15:09",
+   "activo_txt": "25 min"
+  }
  },
  {
   "id": "A5666-3zs00mgb",
