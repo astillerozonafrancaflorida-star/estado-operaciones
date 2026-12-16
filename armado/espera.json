@@ -1,6 +1,40 @@
 {
- "generado": "16/12 12:11",
+ "generado": "16/12 13:10",
  "sos": [
+  {
+   "so": "S00489",
+   "cliente": "GEMISTER S.A",
+   "entrega": "BRASIL FREE SHOP",
+   "fecha": "2026-12-16",
+   "lineas": 10,
+   "botellas": 414,
+   "parcial": false,
+   "falta": [
+    {
+     "code": "1976",
+     "name": "WHISKY BRUICHLADDICH BLACK ART EDICIÓN 11 24 AÑOS 700 ML",
+     "qty": 24,
+     "hay": 0,
+     "llega": "26/00980 · llega 22/12"
+    },
+    {
+     "code": "3613",
+     "name": "WHISKY BRUICHLADDICH GREENER STILL 700 ML",
+     "qty": 90,
+     "hay": 0,
+     "llega": "26/00980 · llega 22/12"
+    },
+    {
+     "code": "3612",
+     "name": "WHISKY BRUICHLADDICH YELLOW SUB 700 ML",
+     "qty": 180,
+     "hay": 0,
+     "llega": "26/00980 · llega 22/12"
+    }
+   ],
+   "presupuesto": false,
+   "cerveza": false
+  },
   {
    "so": "S00499",
    "cliente": "BRANDARG SAS",
@@ -29,8 +63,8 @@
    "cliente": "BRANDARG SAS",
    "entrega": "",
    "fecha": "2026-12-15",
-   "lineas": 26,
-   "botellas": 1668,
+   "lineas": 1,
+   "botellas": 6,
    "parcial": true,
    "falta": [],
    "presupuesto": false,
@@ -69,37 +103,15 @@
    "local": "VALENTINA FREE SHOP"
   },
   {
-   "so": "S00489",
-   "cliente": "GEMISTER S.A",
-   "entrega": "BRASIL FREE SHOP",
-   "fecha": "2026-12-12",
-   "lineas": 10,
-   "botellas": 414,
-   "parcial": false,
-   "falta": [
-    {
-     "code": "1976",
-     "name": "WHISKY BRUICHLADDICH BLACK ART EDICIÓN 11 24 AÑOS 700 ML",
-     "qty": 24,
-     "hay": 0,
-     "llega": "26/00980 · llega 22/12"
-    },
-    {
-     "code": "3613",
-     "name": "WHISKY BRUICHLADDICH GREENER STILL 700 ML",
-     "qty": 90,
-     "hay": 0,
-     "llega": "26/00980 · llega 22/12"
-    },
-    {
-     "code": "3612",
-     "name": "WHISKY BRUICHLADDICH YELLOW SUB 700 ML",
-     "qty": 180,
-     "hay": 0,
-     "llega": "26/00980 · llega 22/12"
-    }
-   ],
-   "presupuesto": true,
+   "so": "S00491",
+   "cliente": "HIPER T Y N SRL",
+   "entrega": "HIPER FREE SHOP",
+   "fecha": "2026-12-15",
+   "lineas": 4,
+   "botellas": 960,
+   "parcial": true,
+   "falta": [],
+   "presupuesto": false,
    "cerveza": false
   },
   {
@@ -521,6 +533,15 @@
  ],
  "falta": {},
  "facturas": [
+  {
+   "fac": "A5677",
+   "cliente": "BRANDARG SAS",
+   "entrega": "BRANDARG",
+   "fecha": "2026-12-16",
+   "so": "",
+   "destino": "",
+   "zona": "SIN DESTINO"
+  },
   {
    "fac": "A5662",
    "cliente": "PROMEDICO S.A.",
