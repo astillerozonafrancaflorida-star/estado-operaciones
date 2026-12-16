@@ -8280,15 +8280,6 @@
   "creado": "2026-12-16T11:01:16.364813+00:00"
  },
  {
-  "id": "A5675-WV6BoLAm",
-  "titulo": "Factura A5675",
-  "cliente": "BRANDARG SAS",
-  "entrega": "BRANDARG SAS",
-  "lineas": 26,
-  "botellas": 1668,
-  "creado": "2026-12-16T11:01:53.890909+00:00"
- },
- {
   "id": "A5574-PnN7C25V",
   "titulo": "Factura A5574",
   "cliente": "BRANDARG SAS",
@@ -8298,5 +8289,14 @@
   "creado": "2026-12-16T11:02:19.973158+00:00",
   "local": "MADRID FREE SHOP",
   "final": "IBAÑEZ TELESCA SERGIO"
+ },
+ {
+  "id": "A5675-WV6BoLAm",
+  "titulo": "Factura A5675",
+  "cliente": "BRANDARG SAS",
+  "entrega": "BRANDARG SAS",
+  "lineas": 26,
+  "botellas": 1668,
+  "creado": "2026-12-16T11:01:53.890909+00:00"
  }
 ]
