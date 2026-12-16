@@ -8991,5 +8991,14 @@
   "lineas": 4,
   "botellas": 180,
   "creado": "2026-12-16T18:21:32.506980+00:00"
+ },
+ {
+  "id": "A5678-0S5uj05p",
+  "titulo": "Factura A5678",
+  "cliente": "MARIO H VIDALES Y CIA SC",
+  "entrega": "MARIO FREE SHOP",
+  "lineas": 1,
+  "botellas": 60,
+  "creado": "2026-12-16T18:23:44.932266+00:00"
  }
 ]
