@@ -1,5 +1,5 @@
 {
- "generado": "15/12 18:11",
+ "generado": "16/12 08:05",
  "sos": [
   {
    "so": "S00498",
@@ -512,22 +512,6 @@
  "falta": {},
  "facturas": [
   {
-   "fac": "A5675",
-   "cliente": "BRANDARG SAS",
-   "entrega": "",
-   "fecha": "2026-12-15",
-   "so": "S00496",
-   "destino": "",
-   "zona": "SIN DESTINO"
-  },
-  {
-   "fac": "A5674",
-   "cliente": "NEUTAX S.R.L.",
-   "entrega": "NEUTRAL FREE SHOP",
-   "fecha": "2026-12-15",
-   "so": "S00493"
-  },
-  {
    "fac": "A5662",
    "cliente": "PROMEDICO S.A.",
    "entrega": "BARAO FREE SHOP",
@@ -561,16 +545,6 @@
    "entrega": "BARAO FREE SHOP",
    "fecha": "2026-11-26",
    "so": "S00424"
-  },
-  {
-   "fac": "A5574",
-   "cliente": "BRANDARG SAS",
-   "entrega": "",
-   "fecha": "2026-11-24",
-   "so": "S00397",
-   "destino": "IBAÑEZ TELESCA SERGIO · MADRID FREE SHOP",
-   "zona": "RIVERA",
-   "local": "MADRID FREE SHOP"
   },
   {
    "fac": "A5569",
