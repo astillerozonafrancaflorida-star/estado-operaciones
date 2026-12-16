@@ -9552,5 +9552,61 @@
     "sueltos": 0
    }
   ]
+ },
+ {
+  "id": "SAL-AUTO-A5574-PnN7C25V",
+  "titulo": "BRANDARG · A5574 · 2 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "16/12",
+  "creado": "2026-12-16T11:11-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5574",
+    "alias": [
+     "A5574"
+    ],
+    "nombre": "BRANDARG SAS · A5574",
+    "cliente": "BRANDARG SAS",
+    "entrega": "BRANDARG SAS",
+    "carpeta": "BRANDARG-A5574-16DIC26",
+    "armo": "Brian",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 648,
+      "items": [
+       [
+        "3104",
+        "VINO LA RIOJA ALTA VIÑA ARDANZA RESERVA 2020 750 ML",
+        648
+       ]
+      ]
+     },
+     {
+      "p": "P2",
+      "bot": 396,
+      "items": [
+       [
+        "3486",
+        "VINO LA RIOJA ALTA FINCA SAN MARTIN 2022 750 ML ",
+        240
+       ],
+       [
+        "3485",
+        "VINO LA RIOJA ALTA FINCA MARTELO 2021 750 ML ",
+        84
+       ],
+       [
+        "3104",
+        "VINO LA RIOJA ALTA VIÑA ARDANZA RESERVA 2020 750 ML",
+        72
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
  }
 ]

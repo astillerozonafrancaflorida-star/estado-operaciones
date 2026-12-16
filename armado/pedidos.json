@@ -8546,7 +8546,46 @@
   "botellas": 1044,
   "creado": "2026-12-16T11:02:19.973158+00:00",
   "local": "MADRID FREE SHOP",
-  "final": "IBAÑEZ TELESCA SERGIO"
+  "final": "IBAÑEZ TELESCA SERGIO",
+  "listo": {
+   "carpeta": "BRANDARG-A5574-16DIC26",
+   "armo": "Brian",
+   "fecha": "2026-12-16T13:13:07.384Z",
+   "ok": 3,
+   "n": 3,
+   "bot": 1044,
+   "lin": [
+    [
+     "3486",
+     "VINO LA RIOJA ALTA FINCA SAN MARTIN 2022 750 ML ",
+     240,
+     240
+    ],
+    [
+     "3485",
+     "VINO LA RIOJA ALTA FINCA MARTELO 2021 750 ML ",
+     84,
+     84
+    ],
+    [
+     "3104",
+     "VINO LA RIOJA ALTA VIÑA ARDANZA RESERVA 2020 750 ML",
+     720,
+     720
+    ]
+   ],
+   "pal": 2,
+   "inicio": 1797424607095,
+   "fin": 1797426419173,
+   "activo_min": 5.1,
+   "lab_min": 30.2,
+   "lineas": 3,
+   "min_linea": 1.7,
+   "seg_bot": 0.3,
+   "inicio_txt": "16/12 09:36",
+   "fin_txt": "16/12 10:06",
+   "activo_txt": "5 min"
+  }
  },
  {
   "id": "A5675-WV6BoLAm",
