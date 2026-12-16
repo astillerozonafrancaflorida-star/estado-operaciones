@@ -1,6 +1,29 @@
 {
- "generado": "16/12 17:11",
+ "generado": "16/12 18:10",
  "sos": [
+  {
+   "so": "S00503",
+   "cliente": "BRANDARG SAS",
+   "entrega": "",
+   "fecha": "2026-12-16",
+   "lineas": 26,
+   "botellas": 1662,
+   "parcial": false,
+   "falta": [
+    {
+     "code": "1581",
+     "name": "LICOR BOTTEGA LIMONCELLO DI SORRENTO 500 ML",
+     "qty": 12,
+     "hay": 6,
+     "llega": ""
+    }
+   ],
+   "presupuesto": false,
+   "cerveza": false,
+   "destino": "DUGOMMIER · VALENTINA FREE SHOP",
+   "zona": "RIVERA",
+   "local": "VALENTINA FREE SHOP"
+  },
   {
    "so": "S00489",
    "cliente": "GEMISTER S.A",
@@ -34,29 +57,6 @@
    ],
    "presupuesto": false,
    "cerveza": false
-  },
-  {
-   "so": "S00499",
-   "cliente": "BRANDARG SAS",
-   "entrega": "",
-   "fecha": "2026-12-16",
-   "lineas": 26,
-   "botellas": 1668,
-   "parcial": false,
-   "falta": [
-    {
-     "code": "1581",
-     "name": "LICOR BOTTEGA LIMONCELLO DI SORRENTO 500 ML",
-     "qty": 18,
-     "hay": 0,
-     "llega": ""
-    }
-   ],
-   "presupuesto": false,
-   "cerveza": false,
-   "destino": "DUGOMMIER · VALENTINA FREE SHOP",
-   "zona": "RIVERA",
-   "local": "VALENTINA FREE SHOP"
   },
   {
    "so": "S00494",
