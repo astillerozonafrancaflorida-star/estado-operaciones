@@ -9608,5 +9608,259 @@
     "sueltos": 0
    }
   ]
+ },
+ {
+  "id": "SAL-AUTO-A5634-naEsOimh",
+  "titulo": "BRANDARG · A5634 · 3 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "16/12",
+  "creado": "2026-12-16T12:11-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5634",
+    "alias": [
+     "A5634"
+    ],
+    "nombre": "BRANDARG SAS · A5634",
+    "cliente": "BRANDARG SAS",
+    "entrega": "BRANDARG SAS",
+    "carpeta": "BRANDARG-A5634-16DIC26",
+    "armo": "Brian",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 660,
+      "items": [
+       [
+        "1442",
+        "PONCHE KUBA 700 ML",
+        240
+       ],
+       [
+        "966",
+        "LICOR COINTREAU 700 ML",
+        240
+       ],
+       [
+        "622",
+        "CHAMPAGNE VEUVE CLICQUOT BRUT CON ESTUCHE 750 ML",
+        60
+       ],
+       [
+        "2234",
+        "CHAMPAGNE VEUVE CLICQUOT RICH ON ICE 750 ML",
+        60
+       ],
+       [
+        "3",
+        "CHAMPAGNE VEUVE CLICQUOT RICH ROSE ON ICE 750 ML",
+        60
+       ]
+      ]
+     },
+     {
+      "p": "P2",
+      "bot": 600,
+      "items": [
+       [
+        "3273",
+        "LICOR SHERIDANS 700 ML",
+        600
+       ]
+      ]
+     },
+     {
+      "p": "P3",
+      "bot": 600,
+      "items": [
+       [
+        "3273",
+        "LICOR SHERIDANS 700 ML",
+        600
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
+ },
+ {
+  "id": "SAL-AUTO-A5675-WV6BoLAm",
+  "titulo": "BRANDARG · A5675 · 3 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "16/12",
+  "creado": "2026-12-16T12:11-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5675",
+    "alias": [
+     "A5675"
+    ],
+    "nombre": "BRANDARG SAS · A5675",
+    "cliente": "BRANDARG SAS",
+    "entrega": "BRANDARG SAS",
+    "carpeta": "BRANDARG-A5675-16DIC26",
+    "armo": "Denis",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 510,
+      "items": [
+       [
+        "2",
+        "MOSCATO BOTTEGA PETALO AMORE 750 ML",
+        60
+       ],
+       [
+        "219",
+        "ESPUMANTE BOTTEGA 0 ROSE  750 ML",
+        36
+       ],
+       [
+        "327",
+        "ESPUMANTE BOTTEGA 0 WHITE  750 ML",
+        36
+       ],
+       [
+        "1028",
+        "ESPUMANTE MILLESIMATO BOTTEGA BRUT 750 ML",
+        24
+       ],
+       [
+        "160",
+        "POETI PROSECCO DOC BOTTEGA 750 ML",
+        24
+       ],
+       [
+        "736",
+        "LICOR GABRIEL BOUDIER CREME DE CASSIS DE DIJON 500 ML",
+        24
+       ],
+       [
+        "32",
+        "LICOR BOTTEGA RASPBERRY 500 ML",
+        18
+       ],
+       [
+        "577",
+        "LICOR BOTTEGA GIANDUIA FONDENTE 500 ML",
+        18
+       ],
+       [
+        "394",
+        "LICOR BOTTEGA PANNA COTTA 500 ML",
+        18
+       ],
+       [
+        "92",
+        "LICOR BOTTEGA GIANDUIA 500 ML",
+        18
+       ],
+       [
+        "580",
+        "LICOR BOTTEGA CAPPUCCINO 500 ML",
+        18
+       ],
+       [
+        "133",
+        "LICOR BOTTEGA PESCA 500 ML",
+        18
+       ],
+       [
+        "43",
+        "LICOR BOTTEGA ESPRESSO 500 ML",
+        18
+       ],
+       [
+        "2361",
+        "LICOR BOTTEGA CREMA DI MELONCINO 500 ML",
+        18
+       ],
+       [
+        "90",
+        "LICOR BOTTEGA MELONCINO 500 ML",
+        18
+       ],
+       [
+        "1018",
+        "LICOR BOTTEGA NERO 500 ML",
+        18
+       ],
+       [
+        "49",
+        "LICOR BOTTEGA CANNELLA 500 ML",
+        18
+       ],
+       [
+        "579",
+        "LICOR BOTTEGA POMEGRANATE 500 ML",
+        18
+       ],
+       [
+        "96",
+        "LICOR BOTTEGA CREMA DE LIMONCINO 500 ML",
+        18
+       ],
+       [
+        "721",
+        "CHAMPAGNE POMMERY BRUT ROYAL CON ESTUCHE 750 ML",
+        18
+       ],
+       [
+        "578",
+        "LICOR BOTTEGA TIRAMISU 500 ML",
+        12
+       ],
+       [
+        "393",
+        "LICOR BOTTEGA SAMBUCA 700 ML",
+        12
+       ],
+       [
+        "88",
+        "VINO OPORTO FERREIRA TAWNY 750 ML",
+        12
+       ],
+       [
+        "1581",
+        "LICOR BOTTEGA LIMONCELLO DI SORRENTO 500 ML",
+        12
+       ],
+       [
+        "2593",
+        "CHAMPAGNE POMMERY GRAND CRU 2015 CON ESTUCHE 750 ML",
+        6
+       ]
+      ]
+     },
+     {
+      "p": "P2",
+      "bot": 576,
+      "items": [
+       [
+        "3273",
+        "LICOR SHERIDANS 700 ML",
+        576
+       ]
+      ]
+     },
+     {
+      "p": "P3",
+      "bot": 576,
+      "items": [
+       [
+        "3273",
+        "LICOR SHERIDANS 700 ML",
+        576
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
  }
 ]

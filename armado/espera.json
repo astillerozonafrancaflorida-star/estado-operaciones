@@ -1,5 +1,5 @@
 {
- "generado": "16/12 11:10",
+ "generado": "16/12 12:10",
  "sos": [
   {
    "so": "S00499",
@@ -23,6 +23,20 @@
    "destino": "DUGOMMIER · VALENTINA FREE SHOP",
    "zona": "RIVERA",
    "local": "VALENTINA FREE SHOP"
+  },
+  {
+   "so": "S00496",
+   "cliente": "BRANDARG SAS",
+   "entrega": "",
+   "fecha": "2026-12-15",
+   "lineas": 26,
+   "botellas": 1668,
+   "parcial": true,
+   "falta": [],
+   "presupuesto": false,
+   "cerveza": false,
+   "destino": "",
+   "zona": "SIN DESTINO"
   },
   {
    "so": "S00494",

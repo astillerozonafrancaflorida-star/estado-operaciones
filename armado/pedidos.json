@@ -8370,7 +8370,64 @@
   "botellas": 1860,
   "creado": "2026-12-15T13:47:14.731331+00:00",
   "local": "CONTINENTAL FREE SHOP",
-  "final": "GRUPO FREE"
+  "final": "GRUPO FREE",
+  "listo": {
+   "carpeta": "BRANDARG-A5634-16DIC26",
+   "armo": "Brian",
+   "fecha": "2026-12-16T15:01:25.940Z",
+   "ok": 6,
+   "n": 6,
+   "bot": 1860,
+   "lin": [
+    [
+     "622",
+     "CHAMPAGNE VEUVE CLICQUOT BRUT CON ESTUCHE 750 ML",
+     60,
+     60
+    ],
+    [
+     "2234",
+     "CHAMPAGNE VEUVE CLICQUOT RICH ON ICE 750 ML",
+     60,
+     60
+    ],
+    [
+     "966",
+     "LICOR COINTREAU 700 ML",
+     240,
+     240
+    ],
+    [
+     "1442",
+     "PONCHE KUBA 700 ML",
+     240,
+     240
+    ],
+    [
+     "3",
+     "CHAMPAGNE VEUVE CLICQUOT RICH ROSE ON ICE 750 ML",
+     60,
+     60
+    ],
+    [
+     "3273",
+     "LICOR SHERIDANS 700 ML",
+     1200,
+     1200
+    ]
+   ],
+   "pal": 3,
+   "inicio": 1797430614096,
+   "fin": 1797432312887,
+   "activo_min": 6.6,
+   "lab_min": 28.3,
+   "lineas": 6,
+   "min_linea": 1.1,
+   "seg_bot": 0.2,
+   "inicio_txt": "16/12 11:16",
+   "fin_txt": "16/12 11:45",
+   "activo_txt": "7 min"
+  }
  },
  {
   "id": "A5664-nn8nWVny",
@@ -8596,7 +8653,184 @@
   "botellas": 1668,
   "creado": "2026-12-16T11:01:53.890909+00:00",
   "local": "VALENTINA FREE SHOP",
-  "final": "DUGOMMIER"
+  "final": "DUGOMMIER",
+  "listo": {
+   "carpeta": "BRANDARG-A5675-16DIC26",
+   "armo": "Denis",
+   "fecha": "2026-12-16T15:04:43.356Z",
+   "ok": 25,
+   "n": 26,
+   "bot": 1662,
+   "lin": [
+    [
+     "49",
+     "LICOR BOTTEGA CANNELLA 500 ML",
+     18,
+     18
+    ],
+    [
+     "43",
+     "LICOR BOTTEGA ESPRESSO 500 ML",
+     18,
+     18
+    ],
+    [
+     "1581",
+     "LICOR BOTTEGA LIMONCELLO DI SORRENTO 500 ML",
+     18,
+     12
+    ],
+    [
+     "90",
+     "LICOR BOTTEGA MELONCINO 500 ML",
+     18,
+     18
+    ],
+    [
+     "133",
+     "LICOR BOTTEGA PESCA 500 ML",
+     18,
+     18
+    ],
+    [
+     "736",
+     "LICOR GABRIEL BOUDIER CREME DE CASSIS DE DIJON 500 ML",
+     24,
+     24
+    ],
+    [
+     "393",
+     "LICOR BOTTEGA SAMBUCA 700 ML",
+     12,
+     12
+    ],
+    [
+     "2593",
+     "CHAMPAGNE POMMERY GRAND CRU 2015 CON ESTUCHE 750 ML",
+     6,
+     6
+    ],
+    [
+     "721",
+     "CHAMPAGNE POMMERY BRUT ROYAL CON ESTUCHE 750 ML",
+     18,
+     18
+    ],
+    [
+     "92",
+     "LICOR BOTTEGA GIANDUIA 500 ML",
+     18,
+     18
+    ],
+    [
+     "580",
+     "LICOR BOTTEGA CAPPUCCINO 500 ML",
+     18,
+     18
+    ],
+    [
+     "32",
+     "LICOR BOTTEGA RASPBERRY 500 ML",
+     18,
+     18
+    ],
+    [
+     "2361",
+     "LICOR BOTTEGA CREMA DI MELONCINO 500 ML",
+     18,
+     18
+    ],
+    [
+     "578",
+     "LICOR BOTTEGA TIRAMISU 500 ML",
+     12,
+     12
+    ],
+    [
+     "160",
+     "POETI PROSECCO DOC BOTTEGA 750 ML",
+     24,
+     24
+    ],
+    [
+     "96",
+     "LICOR BOTTEGA CREMA DE LIMONCINO 500 ML",
+     18,
+     18
+    ],
+    [
+     "1018",
+     "LICOR BOTTEGA NERO 500 ML",
+     18,
+     18
+    ],
+    [
+     "394",
+     "LICOR BOTTEGA PANNA COTTA 500 ML",
+     18,
+     18
+    ],
+    [
+     "2",
+     "MOSCATO BOTTEGA PETALO AMORE 750 ML",
+     60,
+     60
+    ],
+    [
+     "327",
+     "ESPUMANTE BOTTEGA 0 WHITE  750 ML",
+     36,
+     36
+    ],
+    [
+     "219",
+     "ESPUMANTE BOTTEGA 0 ROSE  750 ML",
+     36,
+     36
+    ],
+    [
+     "1028",
+     "ESPUMANTE MILLESIMATO BOTTEGA BRUT 750 ML",
+     24,
+     24
+    ],
+    [
+     "577",
+     "LICOR BOTTEGA GIANDUIA FONDENTE 500 ML",
+     18,
+     18
+    ],
+    [
+     "3273",
+     "LICOR SHERIDANS 700 ML",
+     1152,
+     1152
+    ],
+    [
+     "88",
+     "VINO OPORTO FERREIRA TAWNY 750 ML",
+     12,
+     12
+    ],
+    [
+     "579",
+     "LICOR BOTTEGA POMEGRANATE 500 ML",
+     18,
+     18
+    ]
+   ],
+   "pal": 3,
+   "inicio": 1797426109233,
+   "fin": 1797432929874,
+   "activo_min": 69.2,
+   "lab_min": 113.7,
+   "lineas": 26,
+   "min_linea": 2.7,
+   "seg_bot": 2.5,
+   "inicio_txt": "16/12 10:01",
+   "fin_txt": "16/12 11:55",
+   "activo_txt": "1 h 09 min"
+  }
  },
  {
   "id": "A5676-Sm0vZtob",
