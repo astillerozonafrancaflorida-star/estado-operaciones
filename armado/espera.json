@@ -1,6 +1,18 @@
 {
- "generado": "16/12 14:10",
+ "generado": "16/12 15:10",
  "sos": [
+  {
+   "so": "S00502",
+   "cliente": "DUFRY URUGUAY CARRASCO",
+   "entrega": "",
+   "fecha": "2026-12-16",
+   "lineas": 4,
+   "botellas": 180,
+   "parcial": false,
+   "falta": [],
+   "presupuesto": false,
+   "cerveza": false
+  },
   {
    "so": "S00489",
    "cliente": "GEMISTER S.A",
@@ -483,18 +495,6 @@
    "cerveza": false
   },
   {
-   "so": "S00274",
-   "cliente": "DUFRY URUGUAY PUNTA DEL ESTE",
-   "entrega": "",
-   "fecha": "2026-10-15",
-   "lineas": 1,
-   "botellas": 120,
-   "parcial": true,
-   "falta": [],
-   "presupuesto": false,
-   "cerveza": false
-  },
-  {
    "so": "S00270",
    "cliente": "IBERPARK SA",
    "entrega": "",
@@ -533,6 +533,13 @@
  ],
  "falta": {},
  "facturas": [
+  {
+   "fac": "A5678",
+   "cliente": "MARIO H VIDALES Y CIA SC",
+   "entrega": "MARIO FREE SHOP",
+   "fecha": "2026-12-16",
+   "so": "S00501"
+  },
   {
    "fac": "A5677",
    "cliente": "BRANDARG SAS",

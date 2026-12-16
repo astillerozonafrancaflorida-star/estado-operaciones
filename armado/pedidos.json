@@ -5909,7 +5909,52 @@
   "entrega": "YURYS FREE SHOP",
   "lineas": 4,
   "botellas": 1856,
-  "creado": "2026-12-08T12:22:29.876964+00:00"
+  "creado": "2026-12-08T12:22:29.876964+00:00",
+  "listo": {
+   "carpeta": "LUMIEN-A5627-16DIC26",
+   "armo": "Brian",
+   "fecha": "2026-12-16T17:55:18.067Z",
+   "ok": 4,
+   "n": 4,
+   "bot": 1856,
+   "lin": [
+    [
+     "2840",
+     "VINO ALION 2022 750 ML",
+     600,
+     600
+    ],
+    [
+     "2843",
+     "VINO PINTIA 2021 750 ML",
+     600,
+     600
+    ],
+    [
+     "2552",
+     "VINO TOKAJI OREMUS MANDOLAS BLANCO 2023 750 ML",
+     600,
+     600
+    ],
+    [
+     "2844",
+     "VINO PINTIA 2021 1500 ML",
+     56,
+     56
+    ]
+   ],
+   "pal": 3,
+   "inicio": 1797435939844,
+   "fin": 1797442759435,
+   "activo_min": 18.3,
+   "lab_min": 53.7,
+   "lineas": 4,
+   "min_linea": 4.6,
+   "seg_bot": 0.6,
+   "inicio_txt": "16/12 12:45",
+   "fin_txt": "16/12 14:39",
+   "activo_txt": "18 min"
+  }
  },
  {
   "id": "A5515-0IraPHWn",

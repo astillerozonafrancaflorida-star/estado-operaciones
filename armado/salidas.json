@@ -9862,5 +9862,77 @@
     "sueltos": 0
    }
   ]
+ },
+ {
+  "id": "SAL-AUTO-A5627-FFmhx9vq",
+  "titulo": "LUMIEN / YURYS · A5627 · 3 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "16/12",
+  "creado": "2026-12-16T15:10-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5627",
+    "alias": [
+     "A5627"
+    ],
+    "nombre": "YURYS FREE SHOP · A5627",
+    "cliente": "LUMIEN LTDA",
+    "entrega": "YURYS FREE SHOP",
+    "carpeta": "LUMIEN-A5627-16DIC26",
+    "armo": "Brian",
+    "pallets": [
+     {
+      "p": "P4",
+      "bot": 619,
+      "items": [
+       [
+        "2843",
+        "VINO PINTIA 2021 750 ML",
+        600
+       ],
+       [
+        "2844",
+        "VINO PINTIA 2021 1500 ML",
+        19
+       ]
+      ]
+     },
+     {
+      "p": "P5",
+      "bot": 619,
+      "items": [
+       [
+        "2840",
+        "VINO ALION 2022 750 ML",
+        600
+       ],
+       [
+        "2844",
+        "VINO PINTIA 2021 1500 ML",
+        19
+       ]
+      ]
+     },
+     {
+      "p": "P6",
+      "bot": 618,
+      "items": [
+       [
+        "2552",
+        "VINO TOKAJI OREMUS MANDOLAS BLANCO 2023 750 ML",
+        600
+       ],
+       [
+        "2844",
+        "VINO PINTIA 2021 1500 ML",
+        18
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
  }
 ]
