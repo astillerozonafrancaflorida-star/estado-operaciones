@@ -7776,7 +7776,142 @@
   "entrega": "HIPER FREE SHOP",
   "lineas": 19,
   "botellas": 2659,
-  "creado": "2026-12-11T19:51:32.383071+00:00"
+  "creado": "2026-12-11T19:51:32.383071+00:00",
+  "listo": {
+   "carpeta": "HIPER-A5666-15DIC26",
+   "armo": "Denis",
+   "fecha": "2026-12-16T12:12:24.244Z",
+   "ok": 19,
+   "n": 19,
+   "bot": 2659,
+   "lin": [
+    [
+     "2416",
+     "VINO CHATEAU LOS BOLDOS TRADICION RESERVA MERLOT 2024 750 ML",
+     240,
+     240
+    ],
+    [
+     "3556",
+     "VINO UNDURRAGA EXTINTO CARMENERE 2024 750 ML",
+     60,
+     60
+    ],
+    [
+     "3557",
+     "VINO UNDURRAGA FOUNDER´S COLLECTION CABERNET SAUVIGNON 2023 750 ML",
+     60,
+     60
+    ],
+    [
+     "3558",
+     "VINO UNDURRAGA FOUNDER´S COLLECTION CARMENERE 2023 750 ML",
+     60,
+     60
+    ],
+    [
+     "3559",
+     "VINO UNDURRAGA T.H. CABERNET SAUVIGNON MAIPO 2023 750 ML",
+     60,
+     60
+    ],
+    [
+     "3141",
+     "VINO MEMORIAS 2024 750 ML",
+     600,
+     600
+    ],
+    [
+     "3532",
+     "VINO ALMA VIVA 2024 750 ML ",
+     120,
+     120
+    ],
+    [
+     "3543",
+     "VINO CHATEAU LOS BOLDOS TRADICION RESERVA CABERNET 2024 750 ML",
+     240,
+     240
+    ],
+    [
+     "3542",
+     "VINO CHATEAU LOS BOLDOS TRADICION RESERVA CARMENERE 2025 750 ML",
+     240,
+     240
+    ],
+    [
+     "3555",
+     "VINO UNDURRAGA ALTAZOR 2024 750 ML",
+     180,
+     180
+    ],
+    [
+     "3549",
+     "VINO GANDOLINI LAS 3 MARIAS VINEYARD CABERNET SAUVIGNON 2020 750 ML",
+     120,
+     120
+    ],
+    [
+     "3544",
+     "VINO CHATEAU LOS BOLDOS TRADICION RESERVA CHARDONNAY 2026 750 ML",
+     120,
+     120
+    ],
+    [
+     "3545",
+     "VINO CHATEAU LOS BOLDOS TRADICION RESERVA SAUVIGNON BLANC 2026 750 ML",
+     120,
+     120
+    ],
+    [
+     "3397",
+     "VINO ERRAZURIZ DON MAXIMIANO FOUNDER'S RESERVE 2022 750 ML",
+     48,
+     48
+    ],
+    [
+     "2703",
+     "VINO EL PRINCIPAL 2022 1500 ML",
+     10,
+     10
+    ],
+    [
+     "2355",
+     "VINO GARCES SILVA AMAYNA PINOT NOIR 2023 750 ML",
+     120,
+     120
+    ],
+    [
+     "1813",
+     "VINO ROCAS DE SEÑA 2022 750 ML",
+     138,
+     138
+    ],
+    [
+     "387",
+     "VINO CHATEAU LOS BOLDOS VIEILLES VIGNES CABERNET 750 ML",
+     3,
+     3
+    ],
+    [
+     "3431",
+     "VINO EL PRINCIPAL 2022 750 ML",
+     120,
+     120
+    ]
+   ],
+   "pal": 5,
+   "inicio": 1797346899725,
+   "fin": 1797422539500,
+   "activo_min": 105.4,
+   "lab_min": 360.7,
+   "lineas": 19,
+   "min_linea": 5.5,
+   "seg_bot": 2.4,
+   "inicio_txt": "15/12 12:01",
+   "fin_txt": "16/12 09:02",
+   "activo_txt": "1 h 45 min"
+  }
  },
  {
   "id": "S00445-QsnRs2Qv",
@@ -8101,7 +8236,130 @@
   "botellas": 222,
   "creado": "2026-12-15T13:46:58.654095+00:00",
   "local": "ALFA FREE SHOP",
-  "final": "ABRIL"
+  "final": "ABRIL",
+  "listo": {
+   "carpeta": "BRANDARG-A5668-16DIC26",
+   "armo": "Brian",
+   "fecha": "2026-12-16T12:17:38.101Z",
+   "ok": 17,
+   "n": 17,
+   "bot": 222,
+   "lin": [
+    [
+     "1022",
+     "LICOR BOTTEGA PISTACHO 500 ML",
+     12,
+     12
+    ],
+    [
+     "133",
+     "LICOR BOTTEGA PESCA 500 ML",
+     6,
+     6
+    ],
+    [
+     "1581",
+     "LICOR BOTTEGA LIMONCELLO DI SORRENTO 500 ML",
+     6,
+     6
+    ],
+    [
+     "43",
+     "LICOR BOTTEGA ESPRESSO 500 ML",
+     6,
+     6
+    ],
+    [
+     "393",
+     "LICOR BOTTEGA SAMBUCA 700 ML",
+     6,
+     6
+    ],
+    [
+     "1442",
+     "PONCHE KUBA 700 ML",
+     6,
+     6
+    ],
+    [
+     "1533",
+     "LICOR BOTTEGA LIMONCINO 0.0 500 ML",
+     6,
+     6
+    ],
+    [
+     "32",
+     "LICOR BOTTEGA RASPBERRY 500 ML",
+     6,
+     6
+    ],
+    [
+     "34",
+     "LICOR BOTTEGA CARAMEL 500 ML",
+     6,
+     6
+    ],
+    [
+     "2361",
+     "LICOR BOTTEGA CREMA DI MELONCINO 500 ML",
+     6,
+     6
+    ],
+    [
+     "1029",
+     "LICOR BOTTEGA LATTE MACCHIATO 500 ML",
+     6,
+     6
+    ],
+    [
+     "96",
+     "LICOR BOTTEGA CREMA DE LIMONCINO 500 ML",
+     6,
+     6
+    ],
+    [
+     "1030",
+     "LICOR BOTTEGA FIOR DI LATTE 500 ML",
+     6,
+     6
+    ],
+    [
+     "394",
+     "LICOR BOTTEGA PANNA COTTA 500 ML",
+     6,
+     6
+    ],
+    [
+     "159",
+     "LICOR BOTTEGA GINGER 500 ML",
+     6,
+     6
+    ],
+    [
+     "577",
+     "LICOR BOTTEGA GIANDUIA FONDENTE 500 ML",
+     6,
+     6
+    ],
+    [
+     "3273",
+     "LICOR SHERIDANS 700 ML",
+     120,
+     120
+    ]
+   ],
+   "pal": 1,
+   "inicio": 1797419626683,
+   "fin": 1797422674158,
+   "activo_min": 24.9,
+   "lab_min": 50.8,
+   "lineas": 17,
+   "min_linea": 1.5,
+   "seg_bot": 6.7,
+   "inicio_txt": "16/12 08:13",
+   "fin_txt": "16/12 09:04",
+   "activo_txt": "25 min"
+  }
  },
  {
   "id": "A5634-naEsOimh",
@@ -8300,5 +8558,14 @@
   "creado": "2026-12-16T11:01:53.890909+00:00",
   "local": "VALENTINA FREE SHOP",
   "final": "DUGOMMIER"
+ },
+ {
+  "id": "A5676-Sm0vZtob",
+  "titulo": "Factura A5676",
+  "cliente": "HIPER T Y N SRL",
+  "entrega": "HIPER FREE SHOP",
+  "lineas": 1,
+  "botellas": 240,
+  "creado": "2026-12-16T12:20:21.635405+00:00"
  }
 ]

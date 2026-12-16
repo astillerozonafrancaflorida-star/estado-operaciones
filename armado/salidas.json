@@ -9253,5 +9253,269 @@
     }
    }
   }
+ },
+ {
+  "id": "SAL-AUTO-A5666-3zs00mgb",
+  "titulo": "HIPER T Y N · A5666 · 5 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "16/12",
+  "creado": "2026-12-16T09:20-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5666",
+    "alias": [
+     "A5666"
+    ],
+    "nombre": "HIPER FREE SHOP · A5666",
+    "cliente": "HIPER T Y N SRL",
+    "entrega": "HIPER FREE SHOP",
+    "carpeta": "HIPER-A5666-15DIC26",
+    "armo": "Denis",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 600,
+      "items": [
+       [
+        "3141",
+        "VINO MEMORIAS 2024 750 ML",
+        600
+       ]
+      ]
+     },
+     {
+      "p": "P2",
+      "bot": 540,
+      "items": [
+       [
+        "3532",
+        "VINO ALMA VIVA 2024 750 ML ",
+        120
+       ],
+       [
+        "3549",
+        "VINO GANDOLINI LAS 3 MARIAS VINEYARD CABERNET SAUVIGNON 2020 750 ML",
+        120
+       ],
+       [
+        "3431",
+        "VINO EL PRINCIPAL 2022 750 ML",
+        120
+       ],
+       [
+        "3544",
+        "VINO CHATEAU LOS BOLDOS TRADICION RESERVA CHARDONNAY 2026 750 ML",
+        120
+       ],
+       [
+        "3559",
+        "VINO UNDURRAGA T.H. CABERNET SAUVIGNON MAIPO 2023 750 ML",
+        60
+       ]
+      ]
+     },
+     {
+      "p": "P3",
+      "bot": 780,
+      "items": [
+       [
+        "3543",
+        "VINO CHATEAU LOS BOLDOS TRADICION RESERVA CABERNET 2024 750 ML",
+        240
+       ],
+       [
+        "3542",
+        "VINO CHATEAU LOS BOLDOS TRADICION RESERVA CARMENERE 2025 750 ML",
+        240
+       ],
+       [
+        "3545",
+        "VINO CHATEAU LOS BOLDOS TRADICION RESERVA SAUVIGNON BLANC 2026 750 ML",
+        120
+       ],
+       [
+        "3556",
+        "VINO UNDURRAGA EXTINTO CARMENERE 2024 750 ML",
+        60
+       ],
+       [
+        "3558",
+        "VINO UNDURRAGA FOUNDER´S COLLECTION CARMENERE 2023 750 ML",
+        60
+       ],
+       [
+        "3557",
+        "VINO UNDURRAGA FOUNDER´S COLLECTION CABERNET SAUVIGNON 2023 750 ML",
+        60
+       ]
+      ]
+     },
+     {
+      "p": "P4",
+      "bot": 420,
+      "items": [
+       [
+        "2416",
+        "VINO CHATEAU LOS BOLDOS TRADICION RESERVA MERLOT 2024 750 ML",
+        240
+       ],
+       [
+        "3555",
+        "VINO UNDURRAGA ALTAZOR 2024 750 ML",
+        180
+       ]
+      ]
+     },
+     {
+      "p": "P5",
+      "bot": 319,
+      "items": [
+       [
+        "1813",
+        "VINO ROCAS DE SEÑA 2022 750 ML",
+        138
+       ],
+       [
+        "2355",
+        "VINO GARCES SILVA AMAYNA PINOT NOIR 2023 750 ML",
+        120
+       ],
+       [
+        "3397",
+        "VINO ERRAZURIZ DON MAXIMIANO FOUNDER'S RESERVE 2022 750 ML",
+        48
+       ],
+       [
+        "2703",
+        "VINO EL PRINCIPAL 2022 1500 ML",
+        10
+       ],
+       [
+        "387",
+        "VINO CHATEAU LOS BOLDOS VIEILLES VIGNES CABERNET 750 ML",
+        3
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
+ },
+ {
+  "id": "SAL-AUTO-A5668-yROBx5tm",
+  "titulo": "BRANDARG · A5668 · 1 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "16/12",
+  "creado": "2026-12-16T09:20-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5668",
+    "alias": [
+     "A5668"
+    ],
+    "nombre": "BRANDARG SAS · A5668",
+    "cliente": "BRANDARG SAS",
+    "entrega": "BRANDARG SAS",
+    "carpeta": "BRANDARG-A5668-16DIC26",
+    "armo": "Brian",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 222,
+      "items": [
+       [
+        "3273",
+        "LICOR SHERIDANS 700 ML",
+        120
+       ],
+       [
+        "1022",
+        "LICOR BOTTEGA PISTACHO 500 ML",
+        12
+       ],
+       [
+        "1029",
+        "LICOR BOTTEGA LATTE MACCHIATO 500 ML",
+        6
+       ],
+       [
+        "2361",
+        "LICOR BOTTEGA CREMA DI MELONCINO 500 ML",
+        6
+       ],
+       [
+        "393",
+        "LICOR BOTTEGA SAMBUCA 700 ML",
+        6
+       ],
+       [
+        "1581",
+        "LICOR BOTTEGA LIMONCELLO DI SORRENTO 500 ML",
+        6
+       ],
+       [
+        "32",
+        "LICOR BOTTEGA RASPBERRY 500 ML",
+        6
+       ],
+       [
+        "133",
+        "LICOR BOTTEGA PESCA 500 ML",
+        6
+       ],
+       [
+        "1030",
+        "LICOR BOTTEGA FIOR DI LATTE 500 ML",
+        6
+       ],
+       [
+        "394",
+        "LICOR BOTTEGA PANNA COTTA 500 ML",
+        6
+       ],
+       [
+        "577",
+        "LICOR BOTTEGA GIANDUIA FONDENTE 500 ML",
+        6
+       ],
+       [
+        "43",
+        "LICOR BOTTEGA ESPRESSO 500 ML",
+        6
+       ],
+       [
+        "34",
+        "LICOR BOTTEGA CARAMEL 500 ML",
+        6
+       ],
+       [
+        "1533",
+        "LICOR BOTTEGA LIMONCINO 0.0 500 ML",
+        6
+       ],
+       [
+        "1442",
+        "PONCHE KUBA 700 ML",
+        6
+       ],
+       [
+        "96",
+        "LICOR BOTTEGA CREMA DE LIMONCINO 500 ML",
+        6
+       ],
+       [
+        "159",
+        "LICOR BOTTEGA GINGER 500 ML",
+        6
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
  }
 ]
