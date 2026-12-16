@@ -7815,8 +7815,8 @@
   "creado": "2026-12-11T19:51:17.392452+00:00",
   "listo": {
    "carpeta": "LUMIEN-A5665-16DIC26",
-   "armo": "Denis",
-   "fecha": "2026-12-16T18:10:41.611Z",
+   "armo": "Denis y Brian",
+   "fecha": "2026-12-16T18:20:26.318Z",
    "ok": 5,
    "n": 5,
    "bot": 1380,
@@ -7852,16 +7852,16 @@
      300
     ]
    ],
-   "pal": 3,
+   "pal": 2,
    "inicio": 1797433997541,
-   "fin": 1797444587359,
+   "fin": 1797444329619,
    "activo_min": 24.6,
-   "lab_min": 116.5,
+   "lab_min": 112.2,
    "lineas": 5,
    "min_linea": 4.9,
    "seg_bot": 1.1,
    "inicio_txt": "16/12 12:13",
-   "fin_txt": "16/12 15:09",
+   "fin_txt": "16/12 15:05",
    "activo_txt": "25 min"
   }
  },
@@ -8982,5 +8982,14 @@
   "lineas": 1,
   "botellas": 1092,
   "creado": "2026-12-16T12:59:02.928269+00:00"
+ },
+ {
+  "id": "S00502-fv64d7o8",
+  "titulo": "Pedido S00502",
+  "cliente": "DUFRY URUGUAY CARRASCO",
+  "entrega": "DUFRY URUGUAY CARRASCO",
+  "lineas": 4,
+  "botellas": 180,
+  "creado": "2026-12-16T18:21:32.506980+00:00"
  }
 ]
