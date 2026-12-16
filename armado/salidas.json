@@ -8798,7 +8798,7 @@
   "nota": "Automática al terminar el armado",
   "fecha": "15/12",
   "creado": "2026-12-15T09:25-03:00",
-  "estado": "abierta",
+  "estado": "cerrada",
   "grupos": [
    {
     "clave": "A5649",
@@ -8836,7 +8836,71 @@
     ],
     "sueltos": 0
    }
-  ]
+  ],
+  "cerrada": "2026-12-16T19:26:09.416Z",
+  "incluida_en": "SAL-DUA-838953",
+  "resultado": {
+   "matricula": "RTP3033",
+   "chofer": "Guia",
+   "op": "Natalia",
+   "ok": 8,
+   "total": 8,
+   "faltan": [],
+   "motivo": "",
+   "fotos": [
+    "camion_1.jpg"
+   ],
+   "m": {
+    "A5665|P1": {
+     "on": true,
+     "at": 1797446577023,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5665|P2": {
+     "on": true,
+     "at": 1797446581896,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5665|P3": {
+     "on": true,
+     "at": 1797446117740,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5627|P4": {
+     "on": true,
+     "at": 1797445363342,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5627|P5": {
+     "on": true,
+     "at": 1797445418659,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5627|P6": {
+     "on": true,
+     "at": 1797445411186,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5649|P1": {
+     "on": true,
+     "at": 1797447088994,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5649|P2": {
+     "on": true,
+     "at": 1797448917716,
+     "op": "Natalia",
+     "via": "qr"
+    }
+   }
+  }
  },
  {
   "id": "SAL-AUTO-A5652-PyfOhtwB",
@@ -9869,7 +9933,7 @@
   "nota": "Automática al terminar el armado",
   "fecha": "16/12",
   "creado": "2026-12-16T15:10-03:00",
-  "estado": "abierta",
+  "estado": "cerrada",
   "grupos": [
    {
     "clave": "A5627",
@@ -9933,7 +9997,71 @@
     ],
     "sueltos": 0
    }
-  ]
+  ],
+  "cerrada": "2026-12-16T19:26:09.416Z",
+  "incluida_en": "SAL-DUA-838953",
+  "resultado": {
+   "matricula": "RTP3033",
+   "chofer": "Guia",
+   "op": "Natalia",
+   "ok": 8,
+   "total": 8,
+   "faltan": [],
+   "motivo": "",
+   "fotos": [
+    "camion_1.jpg"
+   ],
+   "m": {
+    "A5665|P1": {
+     "on": true,
+     "at": 1797446577023,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5665|P2": {
+     "on": true,
+     "at": 1797446581896,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5665|P3": {
+     "on": true,
+     "at": 1797446117740,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5627|P4": {
+     "on": true,
+     "at": 1797445363342,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5627|P5": {
+     "on": true,
+     "at": 1797445418659,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5627|P6": {
+     "on": true,
+     "at": 1797445411186,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5649|P1": {
+     "on": true,
+     "at": 1797447088994,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5649|P2": {
+     "on": true,
+     "at": 1797448917716,
+     "op": "Natalia",
+     "via": "qr"
+    }
+   }
+  }
  },
  {
   "id": "SAL-AUTO-A5665-6orEfNeX",
@@ -9941,7 +10069,7 @@
   "nota": "Automática al terminar el armado",
   "fecha": "16/12",
   "creado": "2026-12-16T15:20-03:00",
-  "estado": "abierta",
+  "estado": "cerrada",
   "grupos": [
    {
     "clave": "A5665",
@@ -10000,6 +10128,295 @@
     ],
     "sueltos": 0
    }
-  ]
+  ],
+  "cerrada": "2026-12-16T19:26:09.416Z",
+  "incluida_en": "SAL-DUA-838953",
+  "resultado": {
+   "matricula": "RTP3033",
+   "chofer": "Guia",
+   "op": "Natalia",
+   "ok": 8,
+   "total": 8,
+   "faltan": [],
+   "motivo": "",
+   "fotos": [
+    "camion_1.jpg"
+   ],
+   "m": {
+    "A5665|P1": {
+     "on": true,
+     "at": 1797446577023,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5665|P2": {
+     "on": true,
+     "at": 1797446581896,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5665|P3": {
+     "on": true,
+     "at": 1797446117740,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5627|P4": {
+     "on": true,
+     "at": 1797445363342,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5627|P5": {
+     "on": true,
+     "at": 1797445418659,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5627|P6": {
+     "on": true,
+     "at": 1797445411186,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5649|P1": {
+     "on": true,
+     "at": 1797447088994,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5649|P2": {
+     "on": true,
+     "at": 1797448917716,
+     "op": "Natalia",
+     "via": "qr"
+    }
+   }
+  }
+ },
+ {
+  "id": "SAL-DUA-838953",
+  "titulo": "DUA 838953 · LUMIEN LTDA · A5665 · A5627 · A5649 · 8 PLT",
+  "nota": "Salida hecha desde el tablero",
+  "fecha": "2026-12-16",
+  "creado": "2026-12-16T19:26:09.416Z",
+  "estado": "cerrada",
+  "grupos": [
+   {
+    "clave": "A5665",
+    "alias": [
+     "A5665"
+    ],
+    "nombre": "YURYS FREE SHOP · A5665",
+    "cliente": "LUMIEN LTDA",
+    "entrega": "YURYS FREE SHOP",
+    "carpeta": "LUMIEN-A5665-16DIC26",
+    "armo": "Denis y Brian",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 540,
+      "items": [
+       [
+        "3141",
+        "VINO MEMORIAS 2024 750 ML",
+        240
+       ],
+       [
+        "3549",
+        "VINO GANDOLINI LAS 3 MARIAS VINEYARD CABERNET SAUVIGNON 2020 750 ML",
+        300
+       ]
+      ]
+     },
+     {
+      "p": "P2",
+      "bot": 480,
+      "items": [
+       [
+        "2761",
+        "VINO SEÑA 2023 750 ML",
+        120
+       ],
+       [
+        "3532",
+        "VINO ALMA VIVA 2024 750 ML ",
+        360
+       ]
+      ]
+     },
+     {
+      "p": "P3",
+      "bot": 360,
+      "items": [
+       [
+        "721",
+        "CHAMPAGNE POMMERY BRUT ROYAL CON ESTUCHE 750 ML",
+        360
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "clave": "A5627",
+    "alias": [
+     "A5627"
+    ],
+    "nombre": "YURYS FREE SHOP · A5627",
+    "cliente": "LUMIEN LTDA",
+    "entrega": "YURYS FREE SHOP",
+    "carpeta": "LUMIEN-A5627-16DIC26",
+    "armo": "Brian",
+    "pallets": [
+     {
+      "p": "P4",
+      "bot": 619,
+      "items": [
+       [
+        "2843",
+        "VINO PINTIA 2021 750 ML",
+        600
+       ],
+       [
+        "2844",
+        "VINO PINTIA 2021 1500 ML",
+        19
+       ]
+      ]
+     },
+     {
+      "p": "P5",
+      "bot": 619,
+      "items": [
+       [
+        "2840",
+        "VINO ALION 2022 750 ML",
+        600
+       ],
+       [
+        "2844",
+        "VINO PINTIA 2021 1500 ML",
+        19
+       ]
+      ]
+     },
+     {
+      "p": "P6",
+      "bot": 618,
+      "items": [
+       [
+        "2552",
+        "VINO TOKAJI OREMUS MANDOLAS BLANCO 2023 750 ML",
+        600
+       ],
+       [
+        "2844",
+        "VINO PINTIA 2021 1500 ML",
+        18
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "clave": "A5649",
+    "alias": [
+     "A5649"
+    ],
+    "nombre": "YURYS FREE SHOP · A5649",
+    "cliente": "LUMIEN LTDA",
+    "entrega": "YURYS FREE SHOP",
+    "carpeta": "LUMIEN-A5649-15DIC26",
+    "armo": "Brian",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 1680,
+      "items": [
+       [
+        "1014",
+        "CERVEZA BUDWEISER LATA 473 ML",
+        1680
+       ]
+      ]
+     },
+     {
+      "p": "P2",
+      "bot": 1680,
+      "items": [
+       [
+        "1014",
+        "CERVEZA BUDWEISER LATA 473 ML",
+        1680
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "cerrada": "2026-12-16T19:26:09.416Z",
+  "resultado": {
+   "matricula": "RTP3033",
+   "chofer": "Guia",
+   "op": "Natalia",
+   "ok": 8,
+   "total": 8,
+   "faltan": [],
+   "motivo": "",
+   "fotos": [
+    "camion_1.jpg"
+   ],
+   "m": {
+    "A5665|P1": {
+     "on": true,
+     "at": 1797446577023,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5665|P2": {
+     "on": true,
+     "at": 1797446581896,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5665|P3": {
+     "on": true,
+     "at": 1797446117740,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5627|P4": {
+     "on": true,
+     "at": 1797445363342,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5627|P5": {
+     "on": true,
+     "at": 1797445418659,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5627|P6": {
+     "on": true,
+     "at": 1797445411186,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5649|P1": {
+     "on": true,
+     "at": 1797447088994,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5649|P2": {
+     "on": true,
+     "at": 1797448917716,
+     "op": "Natalia",
+     "via": "qr"
+    }
+   }
+  }
  }
 ]
