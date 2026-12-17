@@ -8646,7 +8646,12 @@
    "fin_txt": "15/12 16:57",
    "activo_txt": "15 min"
   },
-  "nota": "A5671 → A5679 → A5681 (NC A3568 y A3570). Los QR de pallet siguen siendo A5664"
+  "nota": "A5671 → A5679 → A5681 (NC A3568 y A3570). Los QR de pallet siguen siendo A5664",
+  "pal_nombre": {
+   "P1": "P6",
+   "P2": "P7",
+   "P3": "P8"
+  }
  },
  {
   "id": "A5673-bLInPlBK",

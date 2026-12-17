@@ -285,6 +285,7 @@ async function grupoDe(p){
   if(!pal.length){let e=null;try{e=await (await fetch(API+'/progreso/'+encodeURIComponent(p.id),{cache:'no-store'})).json()}catch(x){}
     const pz=(e&&e.pallets)||{},nom={};((e&&e.lineas)||[]).forEach(l=>nom[l.c]=l.n);armo=(e&&e.op)||armo;
     pal=Object.keys(pz).filter(k=>/^P\d+$/i.test(k)).sort((a,b)=>a.localeCompare(b,'es',{numeric:true})).map(k=>({p:k,bot:pz[k].u,items:Object.entries(pz[k].c||{}).map(([c,q])=>[c,nom[c]||c,q])}))}
+  pal.forEach(z=>{if((p.pal_nombre||{})[z.p])z.p=p.pal_nombre[z.p]});  // 17/12 (Mario): etiquetas impresas con otra numeración que la del armado (ej. A5664 armado P1-P3, etiquetas P6-P8)
   pal.forEach(z=>{if((p.dentro||{})[z.p])z.dentro=p.dentro[z.p]});
   return {clave,alias:[...new Set([clave,base,...nums,...base.split('-')])],nombre:(ent||cli)+' · '+nums.join(' · '),cliente:p.cliente,entrega:p.entrega,carpeta:car,armo,pallets:pal,sueltos:0,pedido:p.id,_cli:cli,_nums:nums}}
 async function salidaDePedido(sid){const pid=sid.replace(/^SAL-AUTO-/,'');const p=(await pedidos()).find(x=>x.id===pid);if(!p)return null;
