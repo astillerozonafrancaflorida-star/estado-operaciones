@@ -1,5 +1,5 @@
 {
- "generado": "17/12 09:10",
+ "generado": "17/12 09:24",
  "sos": [
   {
    "so": "S00503",
@@ -435,6 +435,13 @@
  ],
  "falta": {},
  "facturas": [
+  {
+   "fac": "A5681",
+   "cliente": "HIPER T Y N SRL",
+   "entrega": "HIPER FREE SHOP",
+   "fecha": "2026-12-17",
+   "so": "S00491"
+  },
   {
    "fac": "A5677",
    "cliente": "BRANDARG SAS",
