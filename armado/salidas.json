@@ -7318,7 +7318,7 @@
   "nota": "Automática al terminar el armado",
   "fecha": "10/12",
   "creado": "2026-12-10T12:10-03:00",
-  "estado": "abierta",
+  "estado": "cerrada",
   "grupos": [
    {
     "clave": "A5638",
@@ -7345,7 +7345,89 @@
     ],
     "sueltos": 0
    }
-  ]
+  ],
+  "cerrada": "2026-12-17T18:51:16.898Z",
+  "incluida_en": "SAL-DUA-838777",
+  "resultado": {
+   "matricula": "OTP4603",
+   "chofer": "RM",
+   "op": "Natalia",
+   "ok": 11,
+   "total": 11,
+   "faltan": [],
+   "motivo": "",
+   "fotos": [
+    "camion_1.jpg"
+   ],
+   "m": {
+    "A5673|P1": {
+     "on": true,
+     "at": 1797531324695,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5651|P1": {
+     "on": true,
+     "at": 1797531153055,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5651|P2": {
+     "on": true,
+     "at": 1797531101272,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5637|P1": {
+     "on": true,
+     "at": 1797532542774,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5636|P1": {
+     "on": true,
+     "at": 1797532093946,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5636|P2": {
+     "on": true,
+     "at": 1797532492810,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5636|P3": {
+     "on": true,
+     "at": 1797532278760,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5636|P4": {
+     "on": true,
+     "at": 1797532472413,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5636|P5": {
+     "on": true,
+     "at": 1797532334366,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5650|P1": {
+     "on": true,
+     "at": 1797531620956,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5650|P2": {
+     "on": true,
+     "at": 1797531634556,
+     "op": "Natalia",
+     "via": "foto"
+    }
+   }
+  }
  },
  {
   "id": "SAL-AUTO-A5630-SLW8Ghys",
@@ -7623,7 +7705,7 @@
   "nota": "Automática al terminar el armado",
   "fecha": "10/12",
   "creado": "2026-12-10T13:12-03:00",
-  "estado": "abierta",
+  "estado": "cerrada",
   "grupos": [
    {
     "clave": "A5637",
@@ -7680,7 +7762,89 @@
     ],
     "sueltos": 0
    }
-  ]
+  ],
+  "cerrada": "2026-12-17T18:51:16.898Z",
+  "incluida_en": "SAL-DUA-838777",
+  "resultado": {
+   "matricula": "OTP4603",
+   "chofer": "RM",
+   "op": "Natalia",
+   "ok": 11,
+   "total": 11,
+   "faltan": [],
+   "motivo": "",
+   "fotos": [
+    "camion_1.jpg"
+   ],
+   "m": {
+    "A5673|P1": {
+     "on": true,
+     "at": 1797531324695,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5651|P1": {
+     "on": true,
+     "at": 1797531153055,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5651|P2": {
+     "on": true,
+     "at": 1797531101272,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5637|P1": {
+     "on": true,
+     "at": 1797532542774,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5636|P1": {
+     "on": true,
+     "at": 1797532093946,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5636|P2": {
+     "on": true,
+     "at": 1797532492810,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5636|P3": {
+     "on": true,
+     "at": 1797532278760,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5636|P4": {
+     "on": true,
+     "at": 1797532472413,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5636|P5": {
+     "on": true,
+     "at": 1797532334366,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5650|P1": {
+     "on": true,
+     "at": 1797531620956,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5650|P2": {
+     "on": true,
+     "at": 1797531634556,
+     "op": "Natalia",
+     "via": "foto"
+    }
+   }
+  }
  },
  {
   "id": "SAL-DUA-835287",
@@ -8483,7 +8647,7 @@
   "nota": "Automática al terminar el armado",
   "fecha": "15/12",
   "creado": "2026-12-15T09:21-03:00",
-  "estado": "abierta",
+  "estado": "cerrada",
   "grupos": [
    {
     "clave": "A5636",
@@ -8744,7 +8908,89 @@
     ],
     "sueltos": 0
    }
-  ]
+  ],
+  "cerrada": "2026-12-17T18:51:16.898Z",
+  "incluida_en": "SAL-DUA-838777",
+  "resultado": {
+   "matricula": "OTP4603",
+   "chofer": "RM",
+   "op": "Natalia",
+   "ok": 11,
+   "total": 11,
+   "faltan": [],
+   "motivo": "",
+   "fotos": [
+    "camion_1.jpg"
+   ],
+   "m": {
+    "A5673|P1": {
+     "on": true,
+     "at": 1797531324695,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5651|P1": {
+     "on": true,
+     "at": 1797531153055,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5651|P2": {
+     "on": true,
+     "at": 1797531101272,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5637|P1": {
+     "on": true,
+     "at": 1797532542774,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5636|P1": {
+     "on": true,
+     "at": 1797532093946,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5636|P2": {
+     "on": true,
+     "at": 1797532492810,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5636|P3": {
+     "on": true,
+     "at": 1797532278760,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5636|P4": {
+     "on": true,
+     "at": 1797532472413,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5636|P5": {
+     "on": true,
+     "at": 1797532334366,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5650|P1": {
+     "on": true,
+     "at": 1797531620956,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5650|P2": {
+     "on": true,
+     "at": 1797531634556,
+     "op": "Natalia",
+     "via": "foto"
+    }
+   }
+  }
  },
  {
   "id": "SAL-AUTO-A5650-JzdjRgpA",
@@ -8752,7 +8998,7 @@
   "nota": "Automática al terminar el armado",
   "fecha": "15/12",
   "creado": "2026-12-15T09:21-03:00",
-  "estado": "abierta",
+  "estado": "cerrada",
   "grupos": [
    {
     "clave": "A5650",
@@ -8790,7 +9036,89 @@
     ],
     "sueltos": 0
    }
-  ]
+  ],
+  "cerrada": "2026-12-17T18:51:16.898Z",
+  "incluida_en": "SAL-DUA-838777",
+  "resultado": {
+   "matricula": "OTP4603",
+   "chofer": "RM",
+   "op": "Natalia",
+   "ok": 11,
+   "total": 11,
+   "faltan": [],
+   "motivo": "",
+   "fotos": [
+    "camion_1.jpg"
+   ],
+   "m": {
+    "A5673|P1": {
+     "on": true,
+     "at": 1797531324695,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5651|P1": {
+     "on": true,
+     "at": 1797531153055,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5651|P2": {
+     "on": true,
+     "at": 1797531101272,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5637|P1": {
+     "on": true,
+     "at": 1797532542774,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5636|P1": {
+     "on": true,
+     "at": 1797532093946,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5636|P2": {
+     "on": true,
+     "at": 1797532492810,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5636|P3": {
+     "on": true,
+     "at": 1797532278760,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5636|P4": {
+     "on": true,
+     "at": 1797532472413,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5636|P5": {
+     "on": true,
+     "at": 1797532334366,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5650|P1": {
+     "on": true,
+     "at": 1797531620956,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5650|P2": {
+     "on": true,
+     "at": 1797531634556,
+     "op": "Natalia",
+     "via": "foto"
+    }
+   }
+  }
  },
  {
   "id": "SAL-AUTO-A5649-rbnTtFNp",
@@ -9243,7 +9571,7 @@
   "nota": "Automática al terminar el armado",
   "fecha": "15/12",
   "creado": "2026-12-15T15:10-03:00",
-  "estado": "abierta",
+  "estado": "cerrada",
   "grupos": [
    {
     "clave": "A5673",
@@ -9270,7 +9598,89 @@
     ],
     "sueltos": 0
    }
-  ]
+  ],
+  "cerrada": "2026-12-17T18:51:16.898Z",
+  "incluida_en": "SAL-DUA-838777",
+  "resultado": {
+   "matricula": "OTP4603",
+   "chofer": "RM",
+   "op": "Natalia",
+   "ok": 11,
+   "total": 11,
+   "faltan": [],
+   "motivo": "",
+   "fotos": [
+    "camion_1.jpg"
+   ],
+   "m": {
+    "A5673|P1": {
+     "on": true,
+     "at": 1797531324695,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5651|P1": {
+     "on": true,
+     "at": 1797531153055,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5651|P2": {
+     "on": true,
+     "at": 1797531101272,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5637|P1": {
+     "on": true,
+     "at": 1797532542774,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5636|P1": {
+     "on": true,
+     "at": 1797532093946,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5636|P2": {
+     "on": true,
+     "at": 1797532492810,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5636|P3": {
+     "on": true,
+     "at": 1797532278760,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5636|P4": {
+     "on": true,
+     "at": 1797532472413,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5636|P5": {
+     "on": true,
+     "at": 1797532334366,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5650|P1": {
+     "on": true,
+     "at": 1797531620956,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5650|P2": {
+     "on": true,
+     "at": 1797531634556,
+     "op": "Natalia",
+     "via": "foto"
+    }
+   }
+  }
  },
  {
   "id": "SAL-DUA-838566",
@@ -11031,5 +11441,548 @@
     "sueltos": 0
    }
   ]
+ },
+ {
+  "id": "SAL-DUA-838777",
+  "titulo": "DUA 838777 · BRANDARG SAS · A5673 · A5651 · A5654 · A5638 · A5650 · A5637 · A5636 · A5673 · A5638 · A5637 · A5636 · A5650 · 11 PLT",
+  "nota": "Salida hecha desde el tablero",
+  "fecha": "2026-12-17",
+  "creado": "2026-12-17T18:51:16.898Z",
+  "estado": "cerrada",
+  "grupos": [
+   {
+    "clave": "A5673",
+    "alias": [
+     "A5673"
+    ],
+    "nombre": "BRANDARG SAS · A5673",
+    "cliente": "BRANDARG SAS",
+    "entrega": "BRANDARG SAS",
+    "carpeta": "BRANDARG-A5673-15DIC26",
+    "armo": "Natalia",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 6,
+      "items": [
+       [
+        "3564",
+        "CHAMPAGNE DOM PERIGNON BLANC 2018 CON ESTUCHE 750 ML",
+        6
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "clave": "A5651",
+    "alias": [
+     "A5651",
+     "A5654",
+     "A5638",
+     "A5650",
+     "A5637",
+     "A5636",
+     "A5673"
+    ],
+    "nombre": "SIX FREE SHOP (CHUY) · A5651 · A5654 · A5638 · A5650 · A5637 · A5636 · A5673",
+    "cliente": "BRANDARG SAS",
+    "entrega": "SIX FREE SHOP (CHUY)",
+    "carpeta": "BRANDARG-A5651-A5654-A5638-15DIC26",
+    "armo": "Brian",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 1752,
+      "items": [
+       [
+        "622",
+        "CHAMPAGNE VEUVE CLICQUOT BRUT CON ESTUCHE 750 ML",
+        66
+       ],
+       [
+        "1014",
+        "CERVEZA BUDWEISER LATA 473 ML",
+        1680
+       ],
+       [
+        "3564",
+        "CHAMPAGNE DOM PERIGNON BLANC 2018 CON ESTUCHE 750 ML",
+        6
+       ]
+      ]
+     },
+     {
+      "p": "P2",
+      "bot": 1704,
+      "items": [
+       [
+        "622",
+        "CHAMPAGNE VEUVE CLICQUOT BRUT CON ESTUCHE 750 ML",
+        24
+       ],
+       [
+        "1014",
+        "CERVEZA BUDWEISER LATA 473 ML",
+        1680
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "clave": "A5638",
+    "alias": [
+     "A5638"
+    ],
+    "nombre": "SIX FREE SHOP (CHUY) · A5638",
+    "cliente": "BRANDARG SAS",
+    "entrega": "SIX FREE SHOP (CHUY)",
+    "carpeta": "BRANDARG-A5638-10DIC26",
+    "armo": "Joaquin",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 90,
+      "items": [
+       [
+        "622",
+        "CHAMPAGNE VEUVE CLICQUOT BRUT CON ESTUCHE 750 ML",
+        90
+       ]
+      ],
+      "dentro": "A5651|P1"
+     }
+    ]
+   },
+   {
+    "clave": "A5637",
+    "alias": [
+     "A5637"
+    ],
+    "nombre": "ANGRA FREE SHOP (CHUY) · A5637",
+    "cliente": "BRANDARG SAS",
+    "entrega": "ANGRA FREE SHOP (CHUY)",
+    "carpeta": "BRANDARG-A5637-10DIC26",
+    "armo": "Joaquin",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 66,
+      "items": [
+       [
+        "32",
+        "LICOR BOTTEGA RASPBERRY 500 ML",
+        12
+       ],
+       [
+        "34",
+        "LICOR BOTTEGA CARAMEL 500 ML",
+        6
+       ],
+       [
+        "75",
+        "LICOR BOTTEGA LIMONCELLO 500 ML",
+        12
+       ],
+       [
+        "90",
+        "LICOR BOTTEGA MELONCINO 500 ML",
+        6
+       ],
+       [
+        "96",
+        "LICOR BOTTEGA CREMA DE LIMONCINO 500 ML",
+        12
+       ],
+       [
+        "578",
+        "LICOR BOTTEGA TIRAMISU 500 ML",
+        6
+       ],
+       [
+        "1022",
+        "LICOR BOTTEGA PISTACHO 500 ML",
+        12
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "clave": "A5636",
+    "alias": [
+     "A5636"
+    ],
+    "nombre": "NATURAL FREE SHOP (CHUY) · A5636",
+    "cliente": "BRANDARG SAS",
+    "entrega": "NATURAL FREE SHOP (CHUY)",
+    "carpeta": "BRANDARG-A5636-10DIC26",
+    "armo": "Denis Pecora",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 672,
+      "items": [
+       [
+        "43",
+        "LICOR BOTTEGA ESPRESSO 500 ML",
+        36
+       ],
+       [
+        "49",
+        "LICOR BOTTEGA CANNELLA 500 ML",
+        24
+       ],
+       [
+        "90",
+        "LICOR BOTTEGA MELONCINO 500 ML",
+        36
+       ],
+       [
+        "96",
+        "LICOR BOTTEGA CREMA DE LIMONCINO 500 ML",
+        36
+       ],
+       [
+        "133",
+        "LICOR BOTTEGA PESCA 500 ML",
+        36
+       ],
+       [
+        "159",
+        "LICOR BOTTEGA GINGER 500 ML",
+        24
+       ],
+       [
+        "333",
+        "GIN PUERTO DE INDIAS STRAWBERRY 700 ML + COPA",
+        48
+       ],
+       [
+        "394",
+        "LICOR BOTTEGA PANNA COTTA 500 ML",
+        36
+       ],
+       [
+        "577",
+        "LICOR BOTTEGA GIANDUIA FONDENTE 500 ML",
+        36
+       ],
+       [
+        "1018",
+        "LICOR BOTTEGA NERO 500 ML",
+        72
+       ],
+       [
+        "1022",
+        "LICOR BOTTEGA PISTACHO 500 ML",
+        72
+       ],
+       [
+        "1029",
+        "LICOR BOTTEGA LATTE MACCHIATO 500 ML",
+        60
+       ],
+       [
+        "1522",
+        "VERMOUTH QUITAPENAS 750 ML",
+        48
+       ],
+       [
+        "1581",
+        "LICOR BOTTEGA LIMONCELLO DI SORRENTO 500 ML",
+        72
+       ],
+       [
+        "2361",
+        "LICOR BOTTEGA CREMA DI MELONCINO 500 ML",
+        36
+       ]
+      ]
+     },
+     {
+      "p": "P2",
+      "bot": 480,
+      "items": [
+       [
+        "622",
+        "CHAMPAGNE VEUVE CLICQUOT BRUT CON ESTUCHE 750 ML",
+        480
+       ]
+      ]
+     },
+     {
+      "p": "P3",
+      "bot": 624,
+      "items": [
+       [
+        "92",
+        "LICOR BOTTEGA GIANDUIA 500 ML",
+        36
+       ],
+       [
+        "219",
+        "ESPUMANTE BOTTEGA 0 ROSE  750 ML",
+        48
+       ],
+       [
+        "327",
+        "ESPUMANTE BOTTEGA 0 WHITE  750 ML",
+        120
+       ],
+       [
+        "580",
+        "LICOR BOTTEGA CAPPUCCINO 500 ML",
+        72
+       ],
+       [
+        "724",
+        "CHAMPAGNE POMMERY BLUE SKY SIN ESTUCHE 750 ML",
+        24
+       ],
+       [
+        "877",
+        "LICOR CREMA TEQUILA PELIGRO CATRINA FRESA 700 ML",
+        36
+       ],
+       [
+        "1028",
+        "ESPUMANTE MILLESIMATO BOTTEGA BRUT 750 ML",
+        60
+       ],
+       [
+        "1067",
+        "VERMUT LUSTAU BLANCO 750 ML",
+        24
+       ],
+       [
+        "1389",
+        "VINO OPORTO TAYLOR`S FINE TAWNY 750ML",
+        24
+       ],
+       [
+        "1390",
+        "VINO OPORTO TAYLOR`S FINE WHITE 750 ML",
+        24
+       ],
+       [
+        "1742",
+        "GIN PUERTO DE INDIAS LEMONBERRY 700 ML + COPA",
+        36
+       ],
+       [
+        "2154",
+        "LICOR CREMA TEQUILA PELIGRO CATRINA SANDIA 700 ML",
+        36
+       ],
+       [
+        "2156",
+        "LICOR CREMA TEQUILA PELIGRO CATRINA MELÓN 700 ML",
+        36
+       ],
+       [
+        "2374",
+        "LICOR BEIRAO CON ESTUCHE 700 ML",
+        24
+       ],
+       [
+        "2590",
+        "CHAMPAGNE POMMERY ROSE CON ESTUCHE 750 ML",
+        24
+       ]
+      ]
+     },
+     {
+      "p": "P4",
+      "bot": 516,
+      "items": [
+       [
+        "334",
+        "GIN PUERTO DE INDIAS BLACK 700 ML + COPA",
+        48
+       ],
+       [
+        "393",
+        "LICOR BOTTEGA SAMBUCA 700 ML",
+        36
+       ],
+       [
+        "595",
+        "LICOR BOTTEGA NEGRONI  700 ML",
+        36
+       ],
+       [
+        "879",
+        "GIN PUERTO DE INDIAS BLACKBERRY 700 ML + COPA",
+        36
+       ],
+       [
+        "966",
+        "LICOR COINTREAU 700 ML",
+        120
+       ],
+       [
+        "968",
+        "BRANDY SAINT REMY VSOP 700 ML",
+        24
+       ],
+       [
+        "1388",
+        "VINO OPORTO TAYLOR`S FINE RUBY 750 ML",
+        24
+       ],
+       [
+        "1442",
+        "PONCHE KUBA 700 ML",
+        120
+       ],
+       [
+        "1741",
+        "GIN PUERTO DE INDIAS SWEET MELON 700 ML + COPA",
+        36
+       ],
+       [
+        "2157",
+        "CREMA DE WHISKY ANDALUSI 700 ML",
+        36
+       ]
+      ]
+     },
+     {
+      "p": "P5",
+      "bot": 108,
+      "items": [
+       [
+        "332",
+        "GIN PUERTO DE INDIAS CLASSIC 700 ML + COPA",
+        72
+       ],
+       [
+        "406",
+        "GIN PUERTO DE INDIAS PEACH & ORANGE 700 ML + COPA",
+        36
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "clave": "A5650",
+    "alias": [
+     "A5650"
+    ],
+    "nombre": "SHOPPING CHINA CHUY (CHUY) · A5650",
+    "cliente": "BRANDARG SAS",
+    "entrega": "SHOPPING CHINA CHUY (CHUY)",
+    "carpeta": "BRANDARG-A5650-15DIC26",
+    "armo": "Brian",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 1680,
+      "items": [
+       [
+        "1014",
+        "CERVEZA BUDWEISER LATA 473 ML",
+        1680
+       ]
+      ]
+     },
+     {
+      "p": "P2",
+      "bot": 1680,
+      "items": [
+       [
+        "1014",
+        "CERVEZA BUDWEISER LATA 473 ML",
+        1680
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "cerrada": "2026-12-17T18:51:16.898Z",
+  "resultado": {
+   "matricula": "OTP4603",
+   "chofer": "RM",
+   "op": "Natalia",
+   "ok": 11,
+   "total": 11,
+   "faltan": [],
+   "motivo": "",
+   "fotos": [
+    "camion_1.jpg"
+   ],
+   "m": {
+    "A5673|P1": {
+     "on": true,
+     "at": 1797531324695,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5651|P1": {
+     "on": true,
+     "at": 1797531153055,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5651|P2": {
+     "on": true,
+     "at": 1797531101272,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5637|P1": {
+     "on": true,
+     "at": 1797532542774,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5636|P1": {
+     "on": true,
+     "at": 1797532093946,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5636|P2": {
+     "on": true,
+     "at": 1797532492810,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5636|P3": {
+     "on": true,
+     "at": 1797532278760,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5636|P4": {
+     "on": true,
+     "at": 1797532472413,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5636|P5": {
+     "on": true,
+     "at": 1797532334366,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5650|P1": {
+     "on": true,
+     "at": 1797531620956,
+     "op": "Natalia",
+     "via": "foto"
+    },
+    "A5650|P2": {
+     "on": true,
+     "at": 1797531634556,
+     "op": "Natalia",
+     "via": "foto"
+    }
+   }
+  }
  }
 ]
