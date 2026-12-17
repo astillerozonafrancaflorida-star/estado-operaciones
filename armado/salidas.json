@@ -9583,41 +9583,6 @@
   ]
  },
  {
-  "id": "SAL-AUTO-A5676-Sm0vZtob",
-  "titulo": "HIPER T Y N · A5676 · 1 PLT",
-  "nota": "Automática al terminar el armado",
-  "fecha": "16/12",
-  "creado": "2026-12-16T09:58-03:00",
-  "estado": "abierta",
-  "grupos": [
-   {
-    "clave": "A5676",
-    "alias": [
-     "A5676"
-    ],
-    "nombre": "HIPER FREE SHOP · A5676",
-    "cliente": "HIPER T Y N SRL",
-    "entrega": "HIPER FREE SHOP",
-    "carpeta": "HIPER-A5676-16DIC26",
-    "armo": "Denis",
-    "pallets": [
-     {
-      "p": "P9",
-      "bot": 240,
-      "items": [
-       [
-        "2834",
-        "VINO VEGA SICILIA VALBUENA 2021 750 ML",
-        240
-       ]
-      ]
-     }
-    ],
-    "sueltos": 0
-   }
-  ]
- },
- {
   "id": "SAL-AUTO-A5574-PnN7C25V",
   "titulo": "BRANDARG · A5574 · 2 PLT",
   "nota": "Automática al terminar el armado",

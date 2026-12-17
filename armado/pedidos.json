@@ -8932,42 +8932,6 @@
   }
  },
  {
-  "id": "A5676-Sm0vZtob",
-  "titulo": "Factura A5676",
-  "cliente": "HIPER T Y N SRL",
-  "entrega": "HIPER FREE SHOP",
-  "lineas": 1,
-  "botellas": 240,
-  "creado": "2026-12-16T12:20:21.635405+00:00",
-  "listo": {
-   "carpeta": "HIPER-A5676-16DIC26",
-   "armo": "Denis",
-   "fecha": "2026-12-16T12:42:56.097Z",
-   "ok": 1,
-   "n": 1,
-   "bot": 240,
-   "lin": [
-    [
-     "2834",
-     "VINO VEGA SICILIA VALBUENA 2021 750 ML",
-     240,
-     240
-    ]
-   ],
-   "pal": 1,
-   "inicio": 1797424705114,
-   "fin": 1797424731412,
-   "activo_min": 0.4,
-   "lab_min": 0.4,
-   "lineas": 1,
-   "min_linea": 0.4,
-   "seg_bot": 0.1,
-   "inicio_txt": "16/12 09:38",
-   "fin_txt": "16/12 09:38",
-   "activo_txt": "0 min"
-  }
- },
- {
   "id": "A5645-9W9JVwkl",
   "titulo": "Factura A5645",
   "cliente": "LUMIEN LTDA",
@@ -9002,5 +8966,14 @@
   "lineas": 1,
   "botellas": 60,
   "creado": "2026-12-16T18:23:44.932266+00:00"
+ },
+ {
+  "id": "A5680-QyyGMMyc",
+  "titulo": "Factura A5680",
+  "cliente": "HIPER T Y N SRL",
+  "entrega": "HIPER FREE SHOP",
+  "lineas": 1,
+  "botellas": 180,
+  "creado": "2026-12-17T11:44:33.905990+00:00"
  }
 ]
