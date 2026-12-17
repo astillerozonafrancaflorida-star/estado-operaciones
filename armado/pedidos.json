@@ -8957,7 +8957,34 @@
   "entrega": "MARIO FREE SHOP",
   "lineas": 1,
   "botellas": 60,
-  "creado": "2026-12-16T18:23:44.932266+00:00"
+  "creado": "2026-12-16T18:23:44.932266+00:00",
+  "listo": {
+   "carpeta": "MARIO-A5678-17DIC26",
+   "armo": "Denis",
+   "fecha": "2026-12-17T17:11:49.747Z",
+   "ok": 1,
+   "n": 1,
+   "bot": 60,
+   "lin": [
+    [
+     "2548",
+     "VINO ANTINORI SOLAIA 2022 750 ML",
+     60,
+     60
+    ]
+   ],
+   "pal": 1,
+   "inicio": 1797521805312,
+   "fin": 1797521870421,
+   "activo_min": 1.1,
+   "lab_min": 1.1,
+   "lineas": 1,
+   "min_linea": 1.1,
+   "seg_bot": 1.1,
+   "inicio_txt": "17/12 12:36",
+   "fin_txt": "17/12 12:37",
+   "activo_txt": "1 min"
+  }
  },
  {
   "id": "A5680-QyyGMMyc",
