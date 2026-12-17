@@ -8684,15 +8684,6 @@
   "unida_a": "A5651-vVEwvoq4"
  },
  {
-  "id": "A5674-LcsPQx3T",
-  "titulo": "Factura A5674",
-  "cliente": "NEUTAX S.R.L.",
-  "entrega": "NEUTRAL FREE SHOP",
-  "lineas": 20,
-  "botellas": 2172,
-  "creado": "2026-12-16T11:01:16.364813+00:00"
- },
- {
   "id": "A5574-PnN7C25V",
   "titulo": "Factura A5574",
   "cliente": "BRANDARG SAS",
@@ -8975,5 +8966,14 @@
   "lineas": 1,
   "botellas": 180,
   "creado": "2026-12-17T11:44:33.905990+00:00"
+ },
+ {
+  "id": "A5674-LcsPQx3T",
+  "titulo": "Factura A5674",
+  "cliente": "NEUTAX S.R.L.",
+  "entrega": "NEUTRAL FREE SHOP",
+  "lineas": 20,
+  "botellas": 2172,
+  "creado": "2026-12-16T11:01:16.364813+00:00"
  }
 ]
