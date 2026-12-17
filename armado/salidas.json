@@ -9117,7 +9117,7 @@
   "nota": "Automática al terminar el armado",
   "fecha": "15/12",
   "creado": "2026-12-15T11:11-03:00",
-  "estado": "abierta",
+  "estado": "cerrada",
   "grupos": [
    {
     "clave": "A5656-A5670",
@@ -9162,7 +9162,35 @@
     ],
     "sueltos": 0
    }
-  ]
+  ],
+  "cerrada": "2026-12-17T15:14:05.934Z",
+  "incluida_en": "SAL-DUA-839222",
+  "resultado": {
+   "matricula": "OTP3811",
+   "chofer": "De Maria",
+   "op": "Natalia",
+   "ok": 2,
+   "total": 2,
+   "faltan": [],
+   "motivo": "",
+   "fotos": [
+    "camion_1.jpg"
+   ],
+   "m": {
+    "A5656-A5670|P1": {
+     "on": true,
+     "at": 1797520314248,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5656-A5670|P2": {
+     "on": true,
+     "at": 1797520310010,
+     "op": "Natalia",
+     "via": "qr"
+    }
+   }
+  }
  },
  {
   "id": "SAL-AUTO-A5664-nn8nWVny",
@@ -10889,5 +10917,84 @@
     "sueltos": 0
    }
   ]
+ },
+ {
+  "id": "SAL-DUA-839222",
+  "titulo": "DUA 839222 · MARIO H VIDALES Y CIA SC · A5656 · A5670 · 2 PLT",
+  "nota": "Salida hecha desde el tablero",
+  "fecha": "2026-12-17",
+  "creado": "2026-12-17T15:14:05.934Z",
+  "estado": "cerrada",
+  "grupos": [
+   {
+    "clave": "A5656-A5670",
+    "alias": [
+     "A5656-A5670",
+     "A5656",
+     "A5670"
+    ],
+    "nombre": "MARIO FREE SHOP · A5656 · A5670",
+    "cliente": "MARIO H VIDALES Y CIA SC",
+    "entrega": "MARIO FREE SHOP",
+    "carpeta": "MARIO-A5656-A5670-15DIC26",
+    "armo": "ASTILLERO zff",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 720,
+      "items": [
+       [
+        "3350",
+        "VINO LOUIS JADOT CHABLIS 2025 750 ML",
+        720
+       ]
+      ]
+     },
+     {
+      "p": "P2",
+      "bot": 486,
+      "items": [
+       [
+        "2148",
+        "CHAMPAGNE POL ROGER BLANC DE BLANCS CON ESTUCHE 2016 750 ML",
+        6
+       ],
+       [
+        "3350",
+        "VINO LOUIS JADOT CHABLIS 2025 750 ML",
+        480
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "cerrada": "2026-12-17T15:14:05.934Z",
+  "resultado": {
+   "matricula": "OTP3811",
+   "chofer": "De Maria",
+   "op": "Natalia",
+   "ok": 2,
+   "total": 2,
+   "faltan": [],
+   "motivo": "",
+   "fotos": [
+    "camion_1.jpg"
+   ],
+   "m": {
+    "A5656-A5670|P1": {
+     "on": true,
+     "at": 1797520314248,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5656-A5670|P2": {
+     "on": true,
+     "at": 1797520310010,
+     "op": "Natalia",
+     "via": "qr"
+    }
+   }
+  }
  }
 ]
