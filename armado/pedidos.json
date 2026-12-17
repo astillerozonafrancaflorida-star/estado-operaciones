@@ -6274,7 +6274,10 @@
   "final": "BIAZUL FERNANDEZ",
   "local": "SIX FREE SHOP (CHUY)",
   "unida_a": "A5651-vVEwvoq4",
-  "dentro_de": "A5651 P1"
+  "dentro_de": "A5651 P1",
+  "dentro": {
+   "P1": "A5651|P1"
+  }
  },
  {
   "id": "A5637-w28QhPjx",
