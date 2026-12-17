@@ -86,7 +86,8 @@ const sid=new URLSearchParams(location.search).get('s');
 // 08/12 (Mario): pallet de un pedido que va DENTRO de un pallet de otro pedido (ej. A5624·A5625 en el P3 de A5613…): no cuenta como pallet aparte; se marca solo al marcar el de afuera
 const hostDe=d=>{if(!SAL||!d)return null;const [c,pp]=String(d).toUpperCase().split('|');const g=SAL.grupos.find(g=>(g.alias||[g.clave]).map(a=>String(a).toUpperCase()).includes(c));const z=g&&g.pallets.find(z=>z.p===pp);return z?{g,p:z,k:g.clave+'|'+z.p}:null};
 const pals=()=>SAL?SAL.grupos.flatMap(g=>g.pallets.filter(p=>!hostDe(p.dentro)).map(p=>({g,p,k:g.clave+'|'+p.p}))):[];
-const marcado=k=>!!(M[k]&&M[k].on);
+const marcado=k=>{if(M[k]&&M[k].on)return true;if(!SAL)return false;  // 17/12 (Mario): pallet que va DENTRO de otro → marcado si el de afuera ya está marcado (aunque se haya marcado antes)
+  const i=k.lastIndexOf('|'),g=SAL.grupos.find(g=>g.clave===k.slice(0,i)),z=g&&g.pallets.find(z=>z.p===k.slice(i+1)),h=z&&hostDe(z.dentro);return !!(h&&h.k!==k&&M[h.k]&&M[h.k].on)};
 const nOk=()=>pals().filter(x=>marcado(x.k)).length;
 function guardar(){lsSet(KEY,JSON.stringify({M,CER}))}
 function mergeM(a,b){const o={...a};for(const [k,v] of Object.entries(b||{})){if(!o[k]||(v.at||0)>(o[k].at||0))o[k]=v}return o}
@@ -224,8 +225,8 @@ function render(soft){
   ${SAL.grupos.map((g,gi)=>{const gok=g.pallets.filter(p=>marcado(g.clave+'|'+p.p)).length;return `<div class="grp"><div class="gh"><h2>${esc(g.nombre)}</h2><span class="mu"><b>${gok}/${g.pallets.length}</b></span></div>
     ${g.cliente?`<div class="mu" style="margin-top:-6px">${esc(g.cliente)}</div>`:''}
     ${g.libre&&!CER?`<div class="mu">Sin armado terminado en la app: cada pallet se suma al escanear su etiqueta${esMio()?` o <button class="ver" data-addpal="${gi}">➕ agregar pallet a mano</button>`:''}.</div>`:''}
-    ${g.pallets.map((p,pi)=>{const k=g.clave+'|'+p.p,m=M[k],on=marcado(k);return `<button class="pal${on?' on':''}" data-g="${gi}" data-p="${pi}"><div class="ck">${on?'✓':''}</div>
-      <div><div class="pn">${esc(p.p)}</div><div class="mu">${p.bot?fmt(p.bot)+' bot · ':''}${(p.items||[]).length} artículo${(p.items||[]).length===1?'':'s'}${p.desc?' · '+esc(p.desc):''}</div></div>
+    ${g.pallets.map((p,pi)=>{const k=g.clave+'|'+p.p,on=marcado(k),hd=hostDe(p.dentro),m=(M[k]&&M[k].on)?M[k]:(on&&hd?{...M[hd.k],via:'dentro de '+hd.k}:M[k]);return `<button class="pal${on?' on':''}" data-g="${gi}" data-p="${pi}"><div class="ck">${on?'✓':''}</div>
+      <div><div class="pn">${esc(p.p)}</div><div class="mu">${p.bot?fmt(p.bot)+' bot · ':''}${(p.items||[]).length} artículo${(p.items||[]).length===1?'':'s'}${p.desc?' · '+esc(p.desc):''}${p.dentro?'<br><b>va dentro del '+esc(String(p.dentro).split('|')[1]||'')+' de '+esc(String(p.dentro).split('|')[0])+'</b>':''}</div></div>
       <div class="r">${on?`${new Date(m.at).toTimeString().slice(0,5)}<br>${esc(m.op||'')}${m.via==='mano'?'<br>a mano':''}${m.via==='foto'?'<br>📷 con foto':''}`:'falta'}</div></button>
       ${m&&m.foto?`<div class="items"><a class="ver" href="${FB}SALIDA-${SAL.id.toUpperCase()}/${m.foto}" target="_blank">ver foto de respaldo</a></div>`:''}
       ${(p.items||[]).length?`<div class="items"><button class="ver" data-ver="${gi}-${pi}">ver contenido</button><div id="v${gi}-${pi}" hidden>${p.items.map(i=>`${esc(i[0])} · ${esc(i[1])} · <b>${fmt(i[2])}</b>`).join('<br>')}</div></div>`:''}`}).join('')}</div>`}).join('')}
