@@ -1,6 +1,75 @@
 {
- "generado": "17/12 10:10",
+ "generado": "17/12 11:07",
  "sos": [
+  {
+   "so": "S00507",
+   "cliente": "BRANDARG SAS",
+   "entrega": "",
+   "fecha": "2026-12-17",
+   "lineas": 1,
+   "botellas": 2688,
+   "parcial": false,
+   "falta": [
+    {
+     "code": "161",
+     "name": "CERVEZA BUDWEISER LIGHT BOTELLA 355 ML",
+     "qty": 2688,
+     "hay": 0,
+     "llega": ""
+    }
+   ],
+   "presupuesto": false,
+   "cerveza": true,
+   "destino": "HUGO ROBERTO CASTILLO · MANTRA FREE SHOP",
+   "zona": "RIVERA",
+   "local": "MANTRA FREE SHOP"
+  },
+  {
+   "so": "S00506",
+   "cliente": "BRANDARG SAS",
+   "entrega": "",
+   "fecha": "2026-12-17",
+   "lineas": 1,
+   "botellas": 1344,
+   "parcial": false,
+   "falta": [
+    {
+     "code": "161",
+     "name": "CERVEZA BUDWEISER LIGHT BOTELLA 355 ML",
+     "qty": 1344,
+     "hay": 0,
+     "llega": ""
+    }
+   ],
+   "presupuesto": false,
+   "cerveza": true,
+   "destino": "HESS ARIEL CORDOBA DA SILVA · CORDOBA FREE SHOP",
+   "zona": "RIVERA",
+   "local": "CORDOBA FREE SHOP"
+  },
+  {
+   "so": "S00505",
+   "cliente": "BRANDARG SAS",
+   "entrega": "",
+   "fecha": "2026-12-17",
+   "lineas": 1,
+   "botellas": 1344,
+   "parcial": false,
+   "falta": [
+    {
+     "code": "161",
+     "name": "CERVEZA BUDWEISER LIGHT BOTELLA 355 ML",
+     "qty": 1344,
+     "hay": 0,
+     "llega": ""
+    }
+   ],
+   "presupuesto": false,
+   "cerveza": true,
+   "destino": "DANIEL CHIRICO · ZEBRA FREE SHOP",
+   "zona": "RIVERA",
+   "local": "ZEBRA FREE SHOP"
+  },
   {
    "so": "S00503",
    "cliente": "BRANDARG SAS",

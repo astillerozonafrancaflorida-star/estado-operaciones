@@ -199,7 +199,10 @@ async function lista(){
   // 04/12: solo se muestran las órdenes de salida con DUA abiertas (las salidas sin DUA no se pueden cargar)
   const D=await duas(),cerr=new Set(LIST.filter(s=>s.estado==='cerrada').map(s=>String(s.id).toUpperCase()));
   for(const d of D){const id='SAL-DUA-'+d.n;if(cerr.has(id.toUpperCase())||LIST.some(s=>s.id===id))continue;const s=await salidaDeDua(id);if(s)LIST.push(s)}
-  const ab=LIST.filter(s=>s.estado!=='cerrada'&&/^SAL-DUA-/i.test(s.id));let prog={};
+  /* 17/12 (Mario): una DUA cuyas facturas ya salieron por otra salida (o se pasaron a ENVIADO a mano) no se muestra más */
+  const envSet=new Set(LIST.filter(x=>x.estado==='cerrada').flatMap(x=>(x.grupos||[]).flatMap(g=>(g.alias||[g.clave]).map(a=>String(a).toUpperCase()))));
+  const yaEnv=s=>(s.grupos||[]).length>0&&s.grupos.every(g=>[g.clave,...(g.alias||[])].some(a=>envSet.has(String(a).toUpperCase())));
+  const ab=LIST.filter(s=>s.estado!=='cerrada'&&/^SAL-DUA-/i.test(s.id)&&!yaEnv(s));let prog={};
   $('root').innerHTML=`<a href="../app/" class="mu">← Inicio</a><div class="eb">Astillero · Depósito</div><h1>🚚 Salida de mercadería</h1>${quien()}<div id="ls" class="grp"><div class="mu">Cargando…</div></div>`;bindQuien();
   if(ab.length){try{prog=await getJ('/tablero?ids='+ab.map(s=>encodeURIComponent(s.id)).join(','))}catch(e){}}
   const card=s=>{const tot=s.grupos.reduce((a,g)=>a+g.pallets.length,0),pr=(prog[s.id]||{}).prog,ok=pr?pr.ok:0;

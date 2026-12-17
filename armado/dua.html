@@ -44,7 +44,9 @@ const cli=p=>String(p.cliente||p.entrega||'').split(', ')[0];
 
 let P=[],SL=[],DU=[],SEL=new Set((new URLSearchParams(location.search).get('p')||'').split(',').filter(Boolean)),PROG={};
 const cerradaDe=p=>SL.find(s=>s.estado==='cerrada'&&(s.grupos||[]).some(g=>(g.alias||[g.clave]).some(a=>keys(p).includes(String(a).toUpperCase()))));
-const cerradaDua=d=>SL.some(s=>s.estado==='cerrada'&&String(s.id).toUpperCase()==='SAL-DUA-'+String(d.n).toUpperCase())||((PROG['SAL-DUA-'+d.n]||{}).cerrada);
+const cerradaDua=d=>SL.some(s=>s.estado==='cerrada'&&String(s.id).toUpperCase()==='SAL-DUA-'+String(d.n).toUpperCase())||((PROG['SAL-DUA-'+d.n]||{}).cerrada)||envTodo(d);
+/* 17/12 (Mario): si todos los pedidos de la DUA ya pasaron a ENVIADO (por otra salida o a mano), la DUA deja de figurar como abierta */
+const envTodo=d=>(d.pedidos||[]).length>0&&!(d.facturas||[]).length&&d.pedidos.every(id=>{const p=P.find(x=>x.id===id);return p&&cerradaDe(p)});
 /* 08/12 (Mario): pedidos UNIDOS (p.unida_a = id del pedido principal): se muestran dentro del principal */
 function unir(P){const H={};P.forEach(p=>H[p.id]=p);P.forEach(c=>{const h=c.unida_a&&H[c.unida_a];if(!h)return;h._hijos=(h._hijos||[]).concat(c.id);
   {const nv=((String(c.titulo).match(/\b[AS]\d{3,}\b/g))||[c.id]).filter(n=>!String(h.titulo).includes(n));if(nv.length)h.titulo=String(h.titulo)+' · '+nv.join(' · ')}h.lineas=(+h.lineas||0)+(+c.lineas||0);if(h.listo&&c.listo)h.listo={...h.listo,ok:(+h.listo.ok||0)+(+c.listo.ok||0),n:(+h.listo.n||0)+(+c.listo.n||0)};h.botellas=(+h.botellas||0)+(+c.botellas||0);
