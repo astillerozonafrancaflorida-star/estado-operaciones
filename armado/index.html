@@ -152,12 +152,12 @@ function render(){
     ${p.tipo==="ubicar"?`<a class="btn sm" href="${esc(p.id)}.html?v=${Date.now()}">Ver</a>`:`<a class="btn sm" href="vivo.html?p=${encodeURIComponent(p.id)}&t=${Date.now()}">${p.listo?"Ver detalle":"Ver en vivo"}</a>`}${p.tipo!=="ubicar"?`<a class="btn sm" href="etiquetas.html?p=${encodeURIComponent(p.id)}${p.grupo?'&g=1':''}">🖨 Etiquetas${p.grupo?' por free shop':''}</a>`:""}${i===1&&mio&&!t.auto?`<button class="btn sm" data-soltar="${esc(p.id)}">Soltar</button>`:''}</div></div>`}).join(''):'<div class="empty">—</div>'});
 }
 /* 17/12 (Mario): tarjeta de grupo (p.grupo, ej. BRANDARG CHUY): lista cada free shop con sus pallets */
-function grupoHTML(p){const L=[p,...(p._hc||[])].map(x=>{const n=String(x.local||x.entrega||'').replace(/\s*\(.*\)$/,'');const pal=Math.max(0,(+((x.listo||{}).pal)||0)-Object.keys(x.dentro||{}).length);return [((x.final?x.final+' · ':'')+n)||x.titulo,pal]});const M={};L.forEach(([n,c])=>{M[n]=(M[n]||0)+c});
+function grupoHTML(p){const L=[p,...(p._hc||[])].map(x=>{const n=String(x.local||x.entrega||'').replace(/\s*\(.*\)$/,'');const pal=x===p&&p._pal0!==undefined?p._pal0:Math.max(0,(+((x.listo||{}).pal)||0)-Object.keys(x.dentro||{}).length);return [((x.final?x.final+' · ':'')+n)||x.titulo,pal]});const M={};L.forEach(([n,c])=>{M[n]=(M[n]||0)+c});
   return '<div style="margin:3px 0 2px">'+Object.entries(M).map(([n,c])=>`<span style="display:inline-block;margin:2px 4px 0 0;padding:2px 7px;border-radius:6px;background:#EEF2F8;color:#1F3864;font-size:12px;font-weight:700">${esc(n)}${c?' · '+c+' plt':''}</span>`).join('')+'</div>'}
 /* 08/12 (Mario): pedidos UNIDOS (p.unida_a = id del pedido principal): se muestran dentro del principal */
 function unir(P){const H={};P.forEach(p=>H[p.id]=p);P.forEach(c=>{const h=c.unida_a&&H[c.unida_a];if(!h)return;h._hijos=(h._hijos||[]).concat(c.id);h._hc=(h._hc||[]).concat(c);
   {const nv=((String(c.titulo).match(/\b[AS]\d{3,}\b/g))||[c.id]).filter(n=>!String(h.titulo).includes(n));if(nv.length)h.titulo=String(h.titulo)+' · '+nv.join(' · ')}h.lineas=(+h.lineas||0)+(+c.lineas||0);if(h.listo&&c.listo)h.listo={...h.listo,ok:(+h.listo.ok||0)+(+c.listo.ok||0),n:(+h.listo.n||0)+(+c.listo.n||0)};h.botellas=(+h.botellas||0)+(+c.botellas||0);
-    const pv=x=>Math.max(0,(+((x.listo||{}).pal)||0)-Object.keys(x.dentro||{}).length);if(h._palh===undefined)h._palh=pv(h);h._palh+=pv(c)});
+    const pv=x=>Math.max(0,(+((x.listo||{}).pal)||0)-Object.keys(x.dentro||{}).length);if(h._palh===undefined){h._palh=pv(h);h._pal0=h._palh}h._palh+=pv(c)});
   P.forEach(h=>{if(h._palh!==undefined&&h.listo){h.listo={...h.listo,pal:(h.pal_fijo!=null?+h.pal_fijo:h._palh)};h.dentro={}}});   // 09/12: pallets de los unidos se suman (o pal_fijo)
   return P.filter(c=>!(c.unida_a&&H[c.unida_a]))}
 async function cargar(){
