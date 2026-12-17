@@ -9152,6 +9152,39 @@
   "entrega": "HIPER FREE SHOP",
   "lineas": 2,
   "botellas": 540,
-  "creado": "2026-12-17T13:18:49.508881+00:00"
+  "creado": "2026-12-17T13:18:49.508881+00:00",
+  "listo": {
+   "carpeta": "HIPER-A5682-17DIC26",
+   "armo": "Denis",
+   "fecha": "2026-12-17T15:36:11.594Z",
+   "ok": 2,
+   "n": 2,
+   "bot": 540,
+   "lin": [
+    [
+     "2936",
+     "VINO ESPUMOSO DECOY SPARKLING BRUT CUVEE 750 ML",
+     180,
+     180
+    ],
+    [
+     "3469",
+     "VINO DUCKHORN NAPA VALLEY CABERNET SAUVIGNON 2023 750 ML",
+     360,
+     360
+    ]
+   ],
+   "pal": 1,
+   "inicio": 1797516956860,
+   "fin": 1797520911857,
+   "activo_min": 1.1,
+   "lab_min": 65.9,
+   "lineas": 2,
+   "min_linea": 0.5,
+   "seg_bot": 0.1,
+   "inicio_txt": "17/12 11:15",
+   "fin_txt": "17/12 12:21",
+   "activo_txt": "1 min"
+  }
  }
 ]
