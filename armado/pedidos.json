@@ -8965,7 +8965,34 @@
   "entrega": "HIPER FREE SHOP",
   "lineas": 1,
   "botellas": 180,
-  "creado": "2026-12-17T11:44:33.905990+00:00"
+  "creado": "2026-12-17T11:44:33.905990+00:00",
+  "listo": {
+   "carpeta": "HIPER-A5680-17DIC26",
+   "armo": "Denis",
+   "fecha": "2026-12-17T11:57:50.608Z",
+   "ok": 1,
+   "n": 1,
+   "bot": 180,
+   "lin": [
+    [
+     "2834",
+     "VINO VEGA SICILIA VALBUENA 2021 750 ML",
+     180,
+     180
+    ]
+   ],
+   "pal": 1,
+   "inicio": 1797508501868,
+   "fin": 1797508518238,
+   "activo_min": 0.3,
+   "lab_min": 0.3,
+   "lineas": 1,
+   "min_linea": 0.3,
+   "seg_bot": 0.1,
+   "inicio_txt": "17/12 08:55",
+   "fin_txt": "17/12 08:55",
+   "activo_txt": "0 min"
+  }
  },
  {
   "id": "A5674-LcsPQx3T",

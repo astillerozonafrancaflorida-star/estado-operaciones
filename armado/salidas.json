@@ -10383,5 +10383,40 @@
     }
    }
   }
+ },
+ {
+  "id": "SAL-AUTO-A5680-QyyGMMyc",
+  "titulo": "HIPER T Y N · A5680 · 1 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "17/12",
+  "creado": "2026-12-17T09:10-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5680",
+    "alias": [
+     "A5680"
+    ],
+    "nombre": "HIPER FREE SHOP · A5680",
+    "cliente": "HIPER T Y N SRL",
+    "entrega": "HIPER FREE SHOP",
+    "carpeta": "HIPER-A5680-17DIC26",
+    "armo": "Denis",
+    "pallets": [
+     {
+      "p": "P9",
+      "bot": 180,
+      "items": [
+       [
+        "2834",
+        "VINO VEGA SICILIA VALBUENA 2021 750 ML",
+        180
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
  }
 ]
