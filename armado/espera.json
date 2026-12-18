@@ -1,6 +1,30 @@
 {
- "generado": "18/12 10:53",
+ "generado": "18/12 11:11",
  "sos": [
+  {
+   "so": "S00511",
+   "cliente": "PROMEDICO S.A.",
+   "entrega": "BARAO FREE SHOP",
+   "fecha": "2026-12-18",
+   "lineas": 5,
+   "botellas": 4335,
+   "parcial": false,
+   "falta": [],
+   "presupuesto": false,
+   "cerveza": false
+  },
+  {
+   "so": "S00440",
+   "cliente": "MARIO H VIDALES Y CIA SC",
+   "entrega": "MARIO FREE SHOP",
+   "fecha": "2026-12-18",
+   "lineas": 2,
+   "botellas": 1500,
+   "parcial": false,
+   "falta": [],
+   "presupuesto": false,
+   "cerveza": false
+  },
   {
    "so": "S00509",
    "cliente": "BRANDARG SAS",
@@ -270,33 +294,6 @@
    "destino": "TIAME · NEPAL FREE SHOP",
    "zona": "RIVERA",
    "local": "NEPAL FREE SHOP"
-  },
-  {
-   "so": "S00440",
-   "cliente": "MARIO H VIDALES Y CIA SC",
-   "entrega": "MARIO FREE SHOP",
-   "fecha": "2026-12-02",
-   "lineas": 2,
-   "botellas": 1500,
-   "parcial": false,
-   "falta": [
-    {
-     "code": "2911",
-     "name": "VINO JACOPO BIONDI SANTI SASSOALLORO 2024 750 ML",
-     "qty": 1200,
-     "hay": 0,
-     "llega": "26/00945 · llega 27/12"
-    },
-    {
-     "code": "3023",
-     "name": "VINO JACOPO BIONDI SANTI SASSOALLORO ORO 2022 750 ML",
-     "qty": 300,
-     "hay": 0,
-     "llega": "26/00945 · llega 27/12"
-    }
-   ],
-   "presupuesto": true,
-   "cerveza": false
   },
   {
    "so": "S00414",
