@@ -1,6 +1,21 @@
 {
- "generado": "17/12 18:11",
+ "generado": "18/12 08:13",
  "sos": [
+  {
+   "so": "S00509",
+   "cliente": "BRANDARG SAS",
+   "entrega": "",
+   "fecha": "2026-12-17",
+   "lineas": 1,
+   "botellas": 60,
+   "parcial": false,
+   "falta": [],
+   "presupuesto": false,
+   "cerveza": false,
+   "destino": "DANIEL CHIRICO · ZEBRA FREE SHOP",
+   "zona": "RIVERA",
+   "local": "ZEBRA FREE SHOP"
+  },
   {
    "so": "S00507",
    "cliente": "BRANDARG SAS",
@@ -502,7 +517,16 @@
    "cerveza": false
   }
  ],
- "falta": {},
+ "falta": {
+  "A5569-5tQ6VBsG": [
+   {
+    "code": "1478",
+    "name": "VINO MARQUES DE MURRIETA CASTILLO YGAY TINTO 2012 750 ML",
+    "qty": 120,
+    "llega": "26/00967 · llega 16/12"
+   }
+  ]
+ },
  "facturas": [
   {
    "fac": "A5677",
@@ -533,14 +557,6 @@
    "entrega": "BARAO FREE SHOP",
    "fecha": "2026-11-26",
    "so": "S00424"
-  },
-  {
-   "fac": "A5569",
-   "cliente": "MARIO H VIDALES Y CIA SC",
-   "entrega": "MARIO FREE SHOP",
-   "fecha": "2026-11-24",
-   "so": "S00368",
-   "nota": "120 YGAY"
   },
   {
    "fac": "A2665",
