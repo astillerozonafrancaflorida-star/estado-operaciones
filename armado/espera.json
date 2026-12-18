@@ -1,13 +1,68 @@
 {
- "generado": "18/12 11:54",
+ "generado": "18/12 12:11",
  "sos": [
+  {
+   "so": "S00515",
+   "cliente": "RAGAMAR SA",
+   "entrega": "MARIO FREE SHOP",
+   "fecha": "2026-12-18",
+   "lineas": 8,
+   "botellas": 1328,
+   "parcial": false,
+   "falta": [
+    {
+     "code": "2564",
+     "name": "CHAMPAGNE BILLECART SALMON LOUIS SALMON 2013 750 ML",
+     "qty": 12,
+     "hay": 2,
+     "llega": "26/00980 · llega 22/12"
+    },
+    {
+     "code": "2556",
+     "name": "CHAMPAGNE BILLECART SALMON LE RESERVE 750 ML",
+     "qty": 120,
+     "hay": 0,
+     "llega": "26/00980 · llega 22/12"
+    },
+    {
+     "code": "2557",
+     "name": "CHAMPAGNE BILLECART SALMON LE RESERVE 1500 ML",
+     "qty": 2,
+     "hay": 0,
+     "llega": "26/00980 · llega 22/12"
+    },
+    {
+     "code": "3606",
+     "name": "CHAMPAGNE BILLECART SALMON BRUT INSPIRATION 1818 750 ML",
+     "qty": 12,
+     "hay": 0,
+     "llega": "26/00980 · llega 22/12"
+    },
+    {
+     "code": "3580",
+     "name": "VINO AALTO 2024 750 ML",
+     "qty": 900,
+     "hay": 0,
+     "llega": "26/00967 · llega 16/12"
+    },
+    {
+     "code": "3579",
+     "name": "VINO AALTO PS 2024 750 ML",
+     "qty": 240,
+     "hay": 0,
+     "llega": "26/00967 · llega 16/12"
+    }
+   ],
+   "presupuesto": true,
+   "cerveza": false
+  },
   {
    "so": "S00513",
    "cliente": "MARIO H VIDALES Y CIA SC",
    "entrega": "MARIO FREE SHOP",
    "fecha": "2026-12-18",
-   "lineas": 25,
-   "botellas": 2076,
+   "lineas": 18,
+   "botellas": 760,
    "parcial": false,
    "falta": [
     {
@@ -39,34 +94,6 @@
      "llega": "26/00967 · llega 16/12"
     },
     {
-     "code": "2564",
-     "name": "CHAMPAGNE BILLECART SALMON LOUIS SALMON 2013 750 ML",
-     "qty": 12,
-     "hay": 2,
-     "llega": "26/00980 · llega 22/12"
-    },
-    {
-     "code": "2556",
-     "name": "CHAMPAGNE BILLECART SALMON LE RESERVE 750 ML",
-     "qty": 120,
-     "hay": 0,
-     "llega": "26/00980 · llega 22/12"
-    },
-    {
-     "code": "2557",
-     "name": "CHAMPAGNE BILLECART SALMON LE RESERVE 1500 ML",
-     "qty": 2,
-     "hay": 0,
-     "llega": "26/00980 · llega 22/12"
-    },
-    {
-     "code": "3606",
-     "name": "CHAMPAGNE BILLECART SALMON BRUT INSPIRATION 1818 750 ML",
-     "qty": 12,
-     "hay": 0,
-     "llega": "26/00980 · llega 22/12"
-    },
-    {
      "code": "616",
      "name": "VINO CHATEAU DE FERRAND GRAND CRU 2014 750 ML",
      "qty": 300,
@@ -88,18 +115,11 @@
      "llega": "26/00967 · llega 16/12"
     },
     {
-     "code": "3580",
-     "name": "VINO AALTO 2024 750 ML",
-     "qty": 900,
+     "code": "3614",
+     "name": "LICOR COINTREAU SPICY 700 ML",
+     "qty": 12,
      "hay": 0,
-     "llega": "26/00967 · llega 16/12"
-    },
-    {
-     "code": "3579",
-     "name": "VINO AALTO PS 2024 750 ML",
-     "qty": 240,
-     "hay": 0,
-     "llega": "26/00967 · llega 16/12"
+     "llega": "26/00980 · llega 22/12"
     }
    ],
    "presupuesto": true,
@@ -143,6 +163,40 @@
    "destino": "DANIEL CHIRICO · ZEBRA FREE SHOP",
    "zona": "RIVERA",
    "local": "ZEBRA FREE SHOP"
+  },
+  {
+   "so": "S00508",
+   "cliente": "IBERPARK SA",
+   "entrega": "",
+   "fecha": "2026-12-17",
+   "lineas": 9,
+   "botellas": 23,
+   "parcial": false,
+   "falta": [
+    {
+     "code": "3628",
+     "name": "VINO ANTINORI PIAN DELLE VIGNE BRUNELLO DI MONTALCINO 2005 3",
+     "qty": 1,
+     "hay": 0,
+     "llega": "26/00989 · llega 21/12"
+    },
+    {
+     "code": "3629",
+     "name": "VINO ANTINORI PIAN DELLE VIGNE BRUNELLO DI MONTALCINO 2008 3",
+     "qty": 1,
+     "hay": 0,
+     "llega": "26/00989 · llega 21/12"
+    },
+    {
+     "code": "3632",
+     "name": "VINO ANTINORI PINOT NERO DELLA SALA 2000 1500 ML",
+     "qty": 1,
+     "hay": 0,
+     "llega": "26/00989 · llega 21/12"
+    }
+   ],
+   "presupuesto": false,
+   "cerveza": false
   },
   {
    "so": "S00507",
