@@ -1,13 +1,117 @@
 {
- "generado": "18/12 11:11",
+ "generado": "18/12 11:54",
  "sos": [
+  {
+   "so": "S00513",
+   "cliente": "MARIO H VIDALES Y CIA SC",
+   "entrega": "MARIO FREE SHOP",
+   "fecha": "2026-12-18",
+   "lineas": 25,
+   "botellas": 2076,
+   "parcial": false,
+   "falta": [
+    {
+     "code": "2972",
+     "name": "VINO MARQUES DE MURRIETA GRAN RESERVA TINTO 2018 750 ML",
+     "qty": 60,
+     "hay": 16,
+     "llega": "26/00967 · llega 16/12"
+    },
+    {
+     "code": "1693",
+     "name": "VINO MARQUES DE MURRIETA CASTILLO YGAY TINTO 2012 3000 ML",
+     "qty": 1,
+     "hay": 0,
+     "llega": "26/00967 · llega 16/12"
+    },
+    {
+     "code": "1478",
+     "name": "VINO MARQUES DE MURRIETA CASTILLO YGAY TINTO 2012 750 ML",
+     "qty": 180,
+     "hay": 6,
+     "llega": "26/00967 · llega 16/12"
+    },
+    {
+     "code": "3582",
+     "name": "VINO MARQUES DE MURRIETA TINTO 2021 6000 ML",
+     "qty": 2,
+     "hay": 0,
+     "llega": "26/00967 · llega 16/12"
+    },
+    {
+     "code": "2564",
+     "name": "CHAMPAGNE BILLECART SALMON LOUIS SALMON 2013 750 ML",
+     "qty": 12,
+     "hay": 2,
+     "llega": "26/00980 · llega 22/12"
+    },
+    {
+     "code": "2556",
+     "name": "CHAMPAGNE BILLECART SALMON LE RESERVE 750 ML",
+     "qty": 120,
+     "hay": 0,
+     "llega": "26/00980 · llega 22/12"
+    },
+    {
+     "code": "2557",
+     "name": "CHAMPAGNE BILLECART SALMON LE RESERVE 1500 ML",
+     "qty": 2,
+     "hay": 0,
+     "llega": "26/00980 · llega 22/12"
+    },
+    {
+     "code": "3606",
+     "name": "CHAMPAGNE BILLECART SALMON BRUT INSPIRATION 1818 750 ML",
+     "qty": 12,
+     "hay": 0,
+     "llega": "26/00980 · llega 22/12"
+    },
+    {
+     "code": "616",
+     "name": "VINO CHATEAU DE FERRAND GRAND CRU 2014 750 ML",
+     "qty": 300,
+     "hay": 0,
+     "llega": "26/00980 · llega 22/12"
+    },
+    {
+     "code": "2964",
+     "name": "WHISKY BRUICHLADDICH OLD SKOOL 10 AÑOS 700 ML",
+     "qty": 18,
+     "hay": 0,
+     "llega": "26/00980 · llega 22/12"
+    },
+    {
+     "code": "3585",
+     "name": "VINO MALLEOLUS 2023 750 ML",
+     "qty": 12,
+     "hay": 0,
+     "llega": "26/00967 · llega 16/12"
+    },
+    {
+     "code": "3580",
+     "name": "VINO AALTO 2024 750 ML",
+     "qty": 900,
+     "hay": 0,
+     "llega": "26/00967 · llega 16/12"
+    },
+    {
+     "code": "3579",
+     "name": "VINO AALTO PS 2024 750 ML",
+     "qty": 240,
+     "hay": 0,
+     "llega": "26/00967 · llega 16/12"
+    }
+   ],
+   "presupuesto": true,
+   "cerveza": false
+  },
   {
    "so": "S00511",
    "cliente": "PROMEDICO S.A.",
    "entrega": "BARAO FREE SHOP",
    "fecha": "2026-12-18",
-   "lineas": 5,
-   "botellas": 4335,
+   "lineas": 6,
+   "botellas": 4635,
    "parcial": false,
    "falta": [],
    "presupuesto": false,
@@ -131,18 +235,6 @@
    "destino": "DUGOMMIER · VALENTINA FREE SHOP",
    "zona": "RIVERA",
    "local": "VALENTINA FREE SHOP"
-  },
-  {
-   "so": "S00502",
-   "cliente": "DUFRY URUGUAY CARRASCO",
-   "entrega": "",
-   "fecha": "2026-12-16",
-   "lineas": 4,
-   "botellas": 180,
-   "parcial": false,
-   "falta": [],
-   "presupuesto": false,
-   "cerveza": false
   },
   {
    "so": "S00489",
@@ -294,18 +386,6 @@
    "destino": "TIAME · NEPAL FREE SHOP",
    "zona": "RIVERA",
    "local": "NEPAL FREE SHOP"
-  },
-  {
-   "so": "S00414",
-   "cliente": "PROMEDICO S.A.",
-   "entrega": "BARAO FREE SHOP",
-   "fecha": "2026-11-25",
-   "lineas": 5,
-   "botellas": 108,
-   "parcial": false,
-   "falta": [],
-   "presupuesto": true,
-   "cerveza": false
   },
   {
    "so": "S00410",
@@ -522,6 +602,13 @@
   ]
  },
  "facturas": [
+  {
+   "fac": "A5685",
+   "cliente": "PROMEDICO S.A.",
+   "entrega": "BARAO FREE SHOP",
+   "fecha": "2026-12-18",
+   "so": "S00414"
+  },
   {
    "fac": "A5677",
    "cliente": "BRANDARG SAS",

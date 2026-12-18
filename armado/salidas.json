@@ -12640,7 +12640,7 @@
  },
  {
   "id": "SAL-AUTO-S00502-fv64d7o8",
-  "titulo": "DUFRY URUGUAY CARRASCO · S00502 · 1 PLT",
+  "titulo": "DUFRY URUGUAY CARRASCO · A5684 · S00502 · 1 PLT",
   "nota": "Automática al terminar el armado",
   "fecha": "18/12",
   "creado": "2026-12-18T10:11-03:00",
@@ -12649,9 +12649,10 @@
    {
     "clave": "S00502",
     "alias": [
-     "S00502"
+     "S00502",
+     "A5684"
     ],
-    "nombre": "DUFRY URUGUAY CARRASCO · S00502",
+    "nombre": "DUFRY URUGUAY CARRASCO · A5684 · S00502",
     "cliente": "DUFRY URUGUAY CARRASCO",
     "entrega": "DUFRY URUGUAY CARRASCO",
     "carpeta": "DUFRY-S00502-18DIC26",
@@ -12685,6 +12686,29 @@
      }
     ],
     "sueltos": 0
+   }
+  ]
+ },
+ {
+  "id": "SAL-AUTO-S00508-jyKgccoA",
+  "titulo": "IBERPARK · S00508",
+  "nota": "Automática al terminar el armado",
+  "fecha": "18/12",
+  "creado": "2026-12-18T11:54-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "S00508",
+    "alias": [
+     "S00508"
+    ],
+    "nombre": "IBERPARK SA · S00508",
+    "cliente": "IBERPARK SA",
+    "entrega": "IBERPARK SA",
+    "carpeta": "IBERPARK-S00508-18DIC26",
+    "armo": "Denis",
+    "pallets": [],
+    "sueltos": 20
    }
   ]
  }

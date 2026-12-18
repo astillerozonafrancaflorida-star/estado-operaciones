@@ -8923,7 +8923,7 @@
  },
  {
   "id": "S00502-fv64d7o8",
-  "titulo": "Pedido S00502",
+  "titulo": "Factura A5684 · S00502",
   "cliente": "DUFRY URUGUAY CARRASCO",
   "entrega": "DUFRY URUGUAY CARRASCO",
   "lineas": 4,
@@ -9246,7 +9246,64 @@
   "entrega": "IBERPARK SA",
   "lineas": 6,
   "botellas": 20,
-  "creado": "2026-12-17T19:20:42.704446+00:00"
+  "creado": "2026-12-17T19:20:42.704446+00:00",
+  "listo": {
+   "carpeta": "IBERPARK-S00508-18DIC26",
+   "armo": "Denis",
+   "fecha": "2026-12-18T14:17:12.236Z",
+   "ok": 6,
+   "n": 6,
+   "bot": 20,
+   "lin": [
+    [
+     "453",
+     "CHAMPAGNE MOET CHANDON BRUT IMPERIAL 1500 ML",
+     5,
+     5
+    ],
+    [
+     "1722",
+     "CHAMPAGNE VEUVE CLICQUOT BRUT 1500 ML",
+     3,
+     3
+    ],
+    [
+     "15",
+     "CHAMPAGNE MOET CHANDON BRUT IMPERIAL SIN ESTUCHE 750 ML",
+     6,
+     6
+    ],
+    [
+     "2785",
+     "CHAMPAGNE LA GRANDE DAME BLANC 2018 750 ML",
+     2,
+     2
+    ],
+    [
+     "2784",
+     "CHAMPAGNE KRUG GRANDE CUVEE 173 EDITION CON ESTUCHE 750 ML",
+     2,
+     2
+    ],
+    [
+     "3567",
+     "CHAMPAGNE KRUG ROSE 29 EDITION 750 ML",
+     2,
+     2
+    ]
+   ],
+   "pal": 0,
+   "inicio": 1797594860757,
+   "fin": 1797596032441,
+   "activo_min": 19.5,
+   "lab_min": 19.5,
+   "lineas": 6,
+   "min_linea": 3.3,
+   "seg_bot": 58.6,
+   "inicio_txt": "18/12 08:54",
+   "fin_txt": "18/12 09:13",
+   "activo_txt": "20 min"
+  }
  },
  {
   "id": "A5644-A5645-A5646-hBGFMO4S",
