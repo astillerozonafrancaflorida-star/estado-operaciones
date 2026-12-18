@@ -1,5 +1,5 @@
 {
- "generado": "18/12 17:14",
+ "generado": "18/12 18:10",
  "sos": [
   {
    "so": "S00516",
@@ -584,6 +584,13 @@
  ],
  "falta": {},
  "facturas": [
+  {
+   "fac": "A5687",
+   "cliente": "MARIO H VIDALES Y CIA SC",
+   "entrega": "MARIO FREE SHOP",
+   "fecha": "2026-12-18",
+   "so": "S00517"
+  },
   {
    "fac": "A5686",
    "cliente": "PROMEDICO S.A.",
