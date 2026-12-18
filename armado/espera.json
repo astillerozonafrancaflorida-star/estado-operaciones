@@ -1,5 +1,5 @@
 {
- "generado": "18/12 08:13",
+ "generado": "18/12 09:10",
  "sos": [
   {
    "so": "S00509",
@@ -340,21 +340,6 @@
    ],
    "presupuesto": false,
    "cerveza": false
-  },
-  {
-   "so": "S00396",
-   "cliente": "BRANDARG SAS",
-   "entrega": "",
-   "fecha": "2026-11-19",
-   "lineas": 1,
-   "botellas": 3024,
-   "parcial": true,
-   "falta": [],
-   "presupuesto": false,
-   "cerveza": true,
-   "destino": "GRUPO FREE · CONTINENTAL FREE SHOP",
-   "zona": "RIVERA",
-   "local": "CONTINENTAL FREE SHOP"
   },
   {
    "so": "S00395",
