@@ -1,5 +1,5 @@
 {
- "generado": "18/12 10:10",
+ "generado": "18/12 10:53",
  "sos": [
   {
    "so": "S00509",
@@ -107,6 +107,18 @@
    "destino": "DUGOMMIER · VALENTINA FREE SHOP",
    "zona": "RIVERA",
    "local": "VALENTINA FREE SHOP"
+  },
+  {
+   "so": "S00502",
+   "cliente": "DUFRY URUGUAY CARRASCO",
+   "entrega": "",
+   "fecha": "2026-12-16",
+   "lineas": 4,
+   "botellas": 180,
+   "parcial": false,
+   "falta": [],
+   "presupuesto": false,
+   "cerveza": false
   },
   {
    "so": "S00489",
@@ -503,7 +515,7 @@
   }
  ],
  "falta": {
-  "A5569-5tQ6VBsG": [
+  "A5683-A5569-e2lmazIn": [
    {
     "code": "1478",
     "name": "VINO MARQUES DE MURRIETA CASTILLO YGAY TINTO 2012 750 ML",
