@@ -8928,7 +8928,52 @@
   "entrega": "DUFRY URUGUAY CARRASCO",
   "lineas": 4,
   "botellas": 180,
-  "creado": "2026-12-16T18:21:32.506980+00:00"
+  "creado": "2026-12-16T18:21:32.506980+00:00",
+  "listo": {
+   "carpeta": "DUFRY-S00502-18DIC26",
+   "armo": "Denis",
+   "fecha": "2026-12-18T12:59:27.468Z",
+   "ok": 4,
+   "n": 4,
+   "bot": 180,
+   "lin": [
+    [
+     "3532",
+     "VINO ALMA VIVA 2024 750 ML ",
+     120,
+     120
+    ],
+    [
+     "1894",
+     "VINO VEGA SICILIA UNICO 2015 750 ML",
+     12,
+     12
+    ],
+    [
+     "3189",
+     "VINO ANTINORI TIGNANELLO 2023 750 ML",
+     24,
+     24
+    ],
+    [
+     "2621",
+     "VINO NIEPOORT VERTENTE 2022 750 ML",
+     24,
+     24
+    ]
+   ],
+   "pal": 1,
+   "inicio": 1797598136425,
+   "fin": 1797598412998,
+   "activo_min": 4.6,
+   "lab_min": 4.6,
+   "lineas": 4,
+   "min_linea": 1.2,
+   "seg_bot": 1.5,
+   "inicio_txt": "18/12 09:48",
+   "fin_txt": "18/12 09:53",
+   "activo_txt": "5 min"
+  }
  },
  {
   "id": "A5678-0S5uj05p",

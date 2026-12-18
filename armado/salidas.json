@@ -12637,5 +12637,55 @@
     }
    }
   }
+ },
+ {
+  "id": "SAL-AUTO-S00502-fv64d7o8",
+  "titulo": "DUFRY URUGUAY CARRASCO · S00502 · 1 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "18/12",
+  "creado": "2026-12-18T10:11-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "S00502",
+    "alias": [
+     "S00502"
+    ],
+    "nombre": "DUFRY URUGUAY CARRASCO · S00502",
+    "cliente": "DUFRY URUGUAY CARRASCO",
+    "entrega": "DUFRY URUGUAY CARRASCO",
+    "carpeta": "DUFRY-S00502-18DIC26",
+    "armo": "Denis",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 180,
+      "items": [
+       [
+        "3532",
+        "VINO ALMA VIVA 2024 750 ML ",
+        120
+       ],
+       [
+        "3189",
+        "VINO ANTINORI TIGNANELLO 2023 750 ML",
+        24
+       ],
+       [
+        "2621",
+        "VINO NIEPOORT VERTENTE 2022 750 ML",
+        24
+       ],
+       [
+        "1894",
+        "VINO VEGA SICILIA UNICO 2015 750 ML",
+        12
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
  }
 ]
