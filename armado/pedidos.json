@@ -9267,5 +9267,14 @@
   "botellas": 120,
   "creado": "2026-12-18T11:11:55.663469+00:00",
   "nota": "120 YGAY"
+ },
+ {
+  "id": "A5683-B1avKEIJ",
+  "titulo": "Factura A5683",
+  "cliente": "MARIO H VIDALES Y CIA SC",
+  "entrega": "MARIO FREE SHOP",
+  "lineas": 2,
+  "botellas": 720,
+  "creado": "2026-12-18T13:50:15.233741+00:00"
  }
 ]
