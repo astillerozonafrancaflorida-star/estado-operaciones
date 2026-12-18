@@ -6840,16 +6840,6 @@
   }
  },
  {
-  "id": "A5644-2ZIrTZh3",
-  "titulo": "Factura A5644",
-  "cliente": "LUMIEN LTDA",
-  "entrega": "YURYS FREE SHOP",
-  "lineas": 7,
-  "botellas": 726,
-  "creado": "2026-12-09T18:48:20.870912+00:00",
-  "nota": "semana del 21"
- },
- {
   "id": "A5623-A5628-1RA-oAYd8UVB",
   "titulo": "Factura A5647 · Vespa 2ª entrega",
   "cliente": "VESPA BERTONE Y AGUINSKY FERNANDEZ",
@@ -8932,24 +8922,6 @@
   }
  },
  {
-  "id": "A5645-9W9JVwkl",
-  "titulo": "Factura A5645",
-  "cliente": "LUMIEN LTDA",
-  "entrega": "YURYS FREE SHOP",
-  "lineas": 6,
-  "botellas": 816,
-  "creado": "2026-12-16T12:58:38.964824+00:00"
- },
- {
-  "id": "A5646-9vPEpHtk",
-  "titulo": "Factura A5646",
-  "cliente": "LUMIEN LTDA",
-  "entrega": "YURYS FREE SHOP",
-  "lineas": 1,
-  "botellas": 1092,
-  "creado": "2026-12-16T12:59:02.928269+00:00"
- },
- {
   "id": "S00502-fv64d7o8",
   "titulo": "Pedido S00502",
   "cliente": "DUFRY URUGUAY CARRASCO",
@@ -9238,6 +9210,16 @@
   "entrega": "YURYS FREE SHOP",
   "lineas": 14,
   "botellas": 2634,
-  "creado": "2026-12-18T11:10:55.506172+00:00"
+  "creado": "2026-12-18T11:10:55.506172+00:00",
+  "nota": "semana del 21"
+ },
+ {
+  "id": "A5569-5tQ6VBsG",
+  "titulo": "Factura A5569",
+  "cliente": "MARIO H VIDALES Y CIA SC",
+  "entrega": "MARIO FREE SHOP",
+  "lineas": 1,
+  "botellas": 120,
+  "creado": "2026-12-18T11:11:55.663469+00:00"
  }
 ]
