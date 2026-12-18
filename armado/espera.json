@@ -1,5 +1,5 @@
 {
- "generado": "18/12 15:10",
+ "generado": "18/12 15:47",
  "sos": [
   {
    "so": "S00515",
@@ -23,34 +23,6 @@
    "parcial": false,
    "falta": [
     {
-     "code": "2972",
-     "name": "VINO MARQUES DE MURRIETA GRAN RESERVA TINTO 2018 750 ML",
-     "qty": 60,
-     "hay": 16,
-     "llega": "26/00967 · llega 16/12"
-    },
-    {
-     "code": "1693",
-     "name": "VINO MARQUES DE MURRIETA CASTILLO YGAY TINTO 2012 3000 ML",
-     "qty": 1,
-     "hay": 0,
-     "llega": "26/00967 · llega 16/12"
-    },
-    {
-     "code": "1478",
-     "name": "VINO MARQUES DE MURRIETA CASTILLO YGAY TINTO 2012 750 ML",
-     "qty": 180,
-     "hay": 6,
-     "llega": "26/00967 · llega 16/12"
-    },
-    {
-     "code": "3582",
-     "name": "VINO MARQUES DE MURRIETA TINTO 2021 6000 ML",
-     "qty": 2,
-     "hay": 0,
-     "llega": "26/00967 · llega 16/12"
-    },
-    {
      "code": "616",
      "name": "VINO CHATEAU DE FERRAND GRAND CRU 2014 750 ML",
      "qty": 300,
@@ -63,13 +35,6 @@
      "qty": 18,
      "hay": 0,
      "llega": "26/00980 · llega 22/12"
-    },
-    {
-     "code": "3585",
-     "name": "VINO MALLEOLUS 2023 750 ML",
-     "qty": 12,
-     "hay": 0,
-     "llega": "26/00967 · llega 16/12"
     },
     {
      "code": "3614",
@@ -590,16 +555,7 @@
    "cerveza": false
   }
  ],
- "falta": {
-  "A5683-A5569-e2lmazIn": [
-   {
-    "code": "1478",
-    "name": "VINO MARQUES DE MURRIETA CASTILLO YGAY TINTO 2012 750 ML",
-    "qty": 120,
-    "llega": "26/00967 · llega 16/12"
-   }
-  ]
- },
+ "falta": {},
  "facturas": [
   {
    "fac": "A5686",
