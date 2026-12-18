@@ -1,0 +1,34 @@
+/* ==UserStyle==
+@name           Brandarg barra verde
+@namespace      astillero
+@version        1.0.0
+@description    Barra superior de Odoo Brandarg en verde (solo en esta PC)
+@author         Astillero
+==/UserStyle== */
+@-moz-document domain("brandarg.uy") {
+.o_main_navbar {
+  --NavBar-entry-backgroundColor: transparent;
+  --NavBar-entry-backgroundColor--hover: #2F7049;
+  --NavBar-entry-backgroundColor--active: #2F7049;
+  --NavBar-entry-backgroundColor--focus: #2F7049;
+  background-color: #3A8B5C !important;
+  border-bottom-color: #2F7049 !important;
+}
+.o_main_navbar > *,
+.o_main_navbar .o_menu_brand,
+.o_main_navbar .o_menu_toggle,
+.o_main_navbar .o_menu_sections,
+.o_main_navbar .o_menu_sections > *,
+.o_main_navbar .o_menu_sections .o_nav_entry,
+.o_main_navbar .o_menu_sections .dropdown-toggle,
+.o_main_navbar .o_menu_systray {
+  background-color: transparent !important;
+}
+.o_main_navbar .o_nav_entry:hover,
+.o_main_navbar .dropdown-toggle:hover,
+.o_main_navbar .show > .dropdown-toggle,
+.o_main_navbar .o_menu_brand:hover,
+.o_main_navbar .o_menu_toggle:hover {
+  background-color: #2F7049 !important;
+}
+}
