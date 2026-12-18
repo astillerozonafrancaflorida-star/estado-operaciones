@@ -1,5 +1,5 @@
 {
- "generado": "18/12 12:11",
+ "generado": "18/12 13:11",
  "sos": [
   {
    "so": "S00515",
@@ -9,51 +9,8 @@
    "lineas": 8,
    "botellas": 1328,
    "parcial": false,
-   "falta": [
-    {
-     "code": "2564",
-     "name": "CHAMPAGNE BILLECART SALMON LOUIS SALMON 2013 750 ML",
-     "qty": 12,
-     "hay": 2,
-     "llega": "26/00980 · llega 22/12"
-    },
-    {
-     "code": "2556",
-     "name": "CHAMPAGNE BILLECART SALMON LE RESERVE 750 ML",
-     "qty": 120,
-     "hay": 0,
-     "llega": "26/00980 · llega 22/12"
-    },
-    {
-     "code": "2557",
-     "name": "CHAMPAGNE BILLECART SALMON LE RESERVE 1500 ML",
-     "qty": 2,
-     "hay": 0,
-     "llega": "26/00980 · llega 22/12"
-    },
-    {
-     "code": "3606",
-     "name": "CHAMPAGNE BILLECART SALMON BRUT INSPIRATION 1818 750 ML",
-     "qty": 12,
-     "hay": 0,
-     "llega": "26/00980 · llega 22/12"
-    },
-    {
-     "code": "3580",
-     "name": "VINO AALTO 2024 750 ML",
-     "qty": 900,
-     "hay": 0,
-     "llega": "26/00967 · llega 16/12"
-    },
-    {
-     "code": "3579",
-     "name": "VINO AALTO PS 2024 750 ML",
-     "qty": 240,
-     "hay": 0,
-     "llega": "26/00967 · llega 16/12"
-    }
-   ],
-   "presupuesto": true,
+   "falta": [],
+   "presupuesto": false,
    "cerveza": false
   },
   {
@@ -123,18 +80,6 @@
     }
    ],
    "presupuesto": true,
-   "cerveza": false
-  },
-  {
-   "so": "S00511",
-   "cliente": "PROMEDICO S.A.",
-   "entrega": "BARAO FREE SHOP",
-   "fecha": "2026-12-18",
-   "lineas": 6,
-   "botellas": 4635,
-   "parcial": false,
-   "falta": [],
-   "presupuesto": false,
    "cerveza": false
   },
   {
@@ -656,6 +601,13 @@
   ]
  },
  "facturas": [
+  {
+   "fac": "A5686",
+   "cliente": "PROMEDICO S.A.",
+   "entrega": "BARAO FREE SHOP",
+   "fecha": "2026-12-18",
+   "so": "S00511"
+  },
   {
    "fac": "A5685",
    "cliente": "PROMEDICO S.A.",

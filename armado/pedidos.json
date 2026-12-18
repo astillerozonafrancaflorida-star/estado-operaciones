@@ -8315,7 +8315,40 @@
   "botellas": 600,
   "creado": "2026-12-15T13:46:36.362865+00:00",
   "local": "NEPAL FREE SHOP",
-  "final": "TIAME"
+  "final": "TIAME",
+  "listo": {
+   "carpeta": "BRANDARG-A5669-16DIC26",
+   "armo": "Denis",
+   "fecha": "2026-12-18T15:47:31.488Z",
+   "ok": 2,
+   "n": 2,
+   "bot": 600,
+   "lin": [
+    [
+     "966",
+     "LICOR COINTREAU 700 ML",
+     300,
+     300
+    ],
+    [
+     "3273",
+     "LICOR SHERIDANS 700 ML",
+     300,
+     300
+    ]
+   ],
+   "pal": 1,
+   "inicio": 1797449370598,
+   "fin": 1797608414210,
+   "activo_min": 0.7,
+   "lab_min": 910.7,
+   "lineas": 2,
+   "min_linea": 0.3,
+   "seg_bot": 0.1,
+   "inicio_txt": "16/12 16:29",
+   "fin_txt": "18/12 12:40",
+   "activo_txt": "1 min"
+  }
  },
  {
   "id": "A5668-yROBx5tm",
@@ -9313,7 +9346,112 @@
   "lineas": 14,
   "botellas": 2634,
   "creado": "2026-12-18T11:10:55.506172+00:00",
-  "nota": "semana del 21"
+  "nota": "semana del 21",
+  "listo": {
+   "carpeta": "LUMIEN-A5644-A5645-A5646-18DIC26",
+   "armo": "Denis",
+   "fecha": "2026-12-18T15:36:30.517Z",
+   "ok": 14,
+   "n": 14,
+   "bot": 2634,
+   "lin": [
+    [
+     "2153",
+     "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO 500 ML",
+     36,
+     36
+    ],
+    [
+     "2152",
+     "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO 1000 ML",
+     36,
+     36
+    ],
+    [
+     "3239",
+     "VODKA EXCLUSIV 3 RASPBERRY 37% 0.200",
+     240,
+     240
+    ],
+    [
+     "3237",
+     "VODKA EXCLUSIV 2 CITRON 40% 0.200",
+     240,
+     240
+    ],
+    [
+     "3241",
+     "VODKA EXCLUSIV 4 PEACH 35% 0.200",
+     240,
+     240
+    ],
+    [
+     "2766",
+     "VINO VALDIVIESO CABALLO LOCO SAGRADA FAMILIA ETIQUETA VERDE 2023 750 ML",
+     72,
+     72
+    ],
+    [
+     "3131",
+     "VINO VALDIVIESO CABALLO LOCO PIRQUE 2024 750 ML",
+     60,
+     60
+    ],
+    [
+     "2764",
+     "VINO VALDIVIESO CABALLO LOCO LIMARI AMARILLO 2023 750 ML",
+     90,
+     90
+    ],
+    [
+     "2765",
+     "VINO VALDIVIESO CABALLO LOCO MAIPO ROJO 2023 750 ML",
+     180,
+     180
+    ],
+    [
+     "2259",
+     "VINO ARGIANO BRUNELLO DI MONTALCINO DOCG 2020 750 ML",
+     24,
+     24
+    ],
+    [
+     "2978",
+     "VINO PINTIA 2021 375 ML",
+     1092,
+     1092
+    ],
+    [
+     "3400",
+     "VINO VALDIVIESO CABALLO LOCO GRAND CRU NORTE VERDE 750 ML",
+     84,
+     84
+    ],
+    [
+     "2052",
+     "VINO VALDIVIESO CABALLO LOCO EXPERIMENTAL GRANITICO 2018 750 ML",
+     60,
+     60
+    ],
+    [
+     "202",
+     "VINO VALDIVIESO CABALLO LOCO APALTA ETIQUETA AZUL 2023 750 ML",
+     180,
+     180
+    ]
+   ],
+   "pal": 4,
+   "inicio": 1797601523972,
+   "fin": 1797607817730,
+   "activo_min": 62.8,
+   "lab_min": 104.9,
+   "lineas": 14,
+   "min_linea": 4.5,
+   "seg_bot": 1.4,
+   "inicio_txt": "18/12 10:45",
+   "fin_txt": "18/12 12:30",
+   "activo_txt": "1 h 03 min"
+  }
  },
  {
   "id": "A5683-A5569-e2lmazIn",

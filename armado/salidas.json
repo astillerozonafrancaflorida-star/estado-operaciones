@@ -12711,5 +12711,171 @@
     "sueltos": 20
    }
   ]
+ },
+ {
+  "id": "SAL-AUTO-A5669-DYKA7myU",
+  "titulo": "BRANDARG · A5669 · 1 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "18/12",
+  "creado": "2026-12-18T13:11-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5669",
+    "alias": [
+     "A5669"
+    ],
+    "nombre": "BRANDARG SAS · A5669",
+    "cliente": "BRANDARG SAS",
+    "entrega": "BRANDARG SAS",
+    "carpeta": "BRANDARG-A5669-16DIC26",
+    "armo": "Denis",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 600,
+      "items": [
+       [
+        "966",
+        "LICOR COINTREAU 700 ML",
+        300
+       ],
+       [
+        "3273",
+        "LICOR SHERIDANS 700 ML",
+        300
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
+ },
+ {
+  "id": "SAL-AUTO-A5644-A5645-A5646-hBGFMO4S",
+  "titulo": "LUMIEN / YURYS · A5644 · A5645 · A5646 · 4 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "18/12",
+  "creado": "2026-12-18T13:11-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5644-A5645-A5646",
+    "alias": [
+     "A5644",
+     "A5644-A5645-A5646",
+     "A5645",
+     "A5646"
+    ],
+    "nombre": "YURYS FREE SHOP · A5644 · A5645 · A5646",
+    "cliente": "LUMIEN LTDA",
+    "entrega": "YURYS FREE SHOP",
+    "carpeta": "LUMIEN-A5644-A5645-A5646-18DIC26",
+    "armo": "Denis",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 582,
+      "items": [
+       [
+        "2765",
+        "VINO VALDIVIESO CABALLO LOCO MAIPO ROJO 2023 750 ML",
+        180
+       ],
+       [
+        "202",
+        "VINO VALDIVIESO CABALLO LOCO APALTA ETIQUETA AZUL 2023 750 ML",
+        180
+       ],
+       [
+        "2764",
+        "VINO VALDIVIESO CABALLO LOCO LIMARI AMARILLO 2023 750 ML",
+        90
+       ],
+       [
+        "2766",
+        "VINO VALDIVIESO CABALLO LOCO SAGRADA FAMILIA ETIQUETA VERDE 2023 750 ML",
+        72
+       ],
+       [
+        "3131",
+        "VINO VALDIVIESO CABALLO LOCO PIRQUE 2024 750 ML",
+        60
+       ]
+      ]
+     },
+     {
+      "p": "P2",
+      "bot": 960,
+      "items": [
+       [
+        "3241",
+        "VODKA EXCLUSIV 4 PEACH 35% 0.200",
+        240
+       ],
+       [
+        "3237",
+        "VODKA EXCLUSIV 2 CITRON 40% 0.200",
+        240
+       ],
+       [
+        "3239",
+        "VODKA EXCLUSIV 3 RASPBERRY 37% 0.200",
+        240
+       ],
+       [
+        "3400",
+        "VINO VALDIVIESO CABALLO LOCO GRAND CRU NORTE VERDE 750 ML",
+        84
+       ],
+       [
+        "2052",
+        "VINO VALDIVIESO CABALLO LOCO EXPERIMENTAL GRANITICO 2018 750 ML",
+        60
+       ],
+       [
+        "2152",
+        "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO 1000 ML",
+        36
+       ],
+       [
+        "2153",
+        "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO 500 ML",
+        36
+       ],
+       [
+        "2259",
+        "VINO ARGIANO BRUNELLO DI MONTALCINO DOCG 2020 750 ML",
+        24
+       ]
+      ]
+     },
+     {
+      "p": "P3",
+      "bot": 372,
+      "items": [
+       [
+        "2978",
+        "VINO PINTIA 2021 375 ML",
+        372
+       ]
+      ]
+     },
+     {
+      "p": "P4",
+      "bot": 720,
+      "items": [
+       [
+        "2978",
+        "VINO PINTIA 2021 375 ML",
+        720
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
  }
 ]
