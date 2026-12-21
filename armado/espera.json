@@ -1,5 +1,5 @@
 {
- "generado": "21/12 08:10",
+ "generado": "21/12 08:13",
  "sos": [
   {
    "so": "S00519",
@@ -15,35 +15,35 @@
      "name": "VINO MASI COSTASERA AMARONE DELLA VALPOLICELLA CLASICO 2021 ",
      "qty": 240,
      "hay": 0,
-     "llega": "26/00945 · llega 27/12"
+     "llega": "26/00945 · llega 28/12"
     },
     {
      "code": "1036",
      "name": "VINO MASI COSTASERA AMARONE 1500 ML",
      "qty": 3,
      "hay": 0,
-     "llega": "26/00945 · llega 27/12"
+     "llega": "26/00945 · llega 28/12"
     },
     {
      "code": "3636",
      "name": "VINO GIANNI GAGLIARDO BAROLO GG 2021 750 ML",
      "qty": 240,
      "hay": 0,
-     "llega": "26/00945 · llega 27/12"
+     "llega": "26/00945 · llega 28/12"
     },
     {
      "code": "3638",
      "name": "VINO GIANNI GAGLIARDO DABATIE LANGHE NEBBIOLO 2023 750 ML",
      "qty": 30,
      "hay": 0,
-     "llega": "26/00945 · llega 27/12"
+     "llega": "26/00945 · llega 28/12"
     },
     {
      "code": "3017",
      "name": "VINO BARBI BRUNELLO DI MONTALCINO DOCG 2020 750 ML",
      "qty": 300,
      "hay": 0,
-     "llega": "26/00945 · llega 27/12"
+     "llega": "26/00945 · llega 28/12"
     }
    ],
    "presupuesto": true,
@@ -63,14 +63,14 @@
      "name": "LICOR COINTREAU NOIR 700 ML",
      "qty": 60,
      "hay": 24,
-     "llega": "26/00980 · llega 22/12"
+     "llega": "26/00980 · llega 23/12"
     },
     {
      "code": "3614",
      "name": "LICOR COINTREAU SPICY 700 ML",
      "qty": 60,
      "hay": 0,
-     "llega": "26/00980 · llega 22/12"
+     "llega": "26/00980 · llega 23/12"
     }
    ],
    "presupuesto": true,
@@ -102,21 +102,21 @@
      "name": "VINO CHATEAU DE FERRAND GRAND CRU 2014 750 ML",
      "qty": 300,
      "hay": 0,
-     "llega": "26/00980 · llega 22/12"
+     "llega": "26/00980 · llega 23/12"
     },
     {
      "code": "2964",
      "name": "WHISKY BRUICHLADDICH OLD SKOOL 10 AÑOS 700 ML",
      "qty": 18,
      "hay": 0,
-     "llega": "26/00980 · llega 22/12"
+     "llega": "26/00980 · llega 23/12"
     },
     {
      "code": "3614",
      "name": "LICOR COINTREAU SPICY 700 ML",
      "qty": 12,
      "hay": 0,
-     "llega": "26/00980 · llega 22/12"
+     "llega": "26/00980 · llega 23/12"
     }
    ],
    "presupuesto": true,
@@ -163,21 +163,21 @@
      "name": "VINO ANTINORI PIAN DELLE VIGNE BRUNELLO DI MONTALCINO 2005 3",
      "qty": 1,
      "hay": 0,
-     "llega": "26/00989 · llega 21/12"
+     "llega": "26/00989 · llega 24/12"
     },
     {
      "code": "3629",
      "name": "VINO ANTINORI PIAN DELLE VIGNE BRUNELLO DI MONTALCINO 2008 3",
      "qty": 1,
      "hay": 0,
-     "llega": "26/00989 · llega 21/12"
+     "llega": "26/00989 · llega 24/12"
     },
     {
      "code": "3632",
      "name": "VINO ANTINORI PINOT NERO DELLA SALA 2000 1500 ML",
      "qty": 1,
      "hay": 0,
-     "llega": "26/00989 · llega 21/12"
+     "llega": "26/00989 · llega 24/12"
     }
    ],
    "presupuesto": false,
@@ -289,21 +289,21 @@
      "name": "WHISKY BRUICHLADDICH BLACK ART EDICIÓN 11 24 AÑOS 700 ML",
      "qty": 24,
      "hay": 0,
-     "llega": "26/00980 · llega 22/12"
+     "llega": "26/00980 · llega 23/12"
     },
     {
      "code": "3613",
      "name": "WHISKY BRUICHLADDICH GREENER STILL 700 ML",
      "qty": 90,
      "hay": 0,
-     "llega": "26/00980 · llega 22/12"
+     "llega": "26/00980 · llega 23/12"
     },
     {
      "code": "3612",
      "name": "WHISKY BRUICHLADDICH YELLOW SUB 700 ML",
      "qty": 180,
      "hay": 0,
-     "llega": "26/00980 · llega 22/12"
+     "llega": "26/00980 · llega 23/12"
     }
    ],
    "presupuesto": false,
@@ -463,7 +463,7 @@
      "name": "COGNAC REMY MARTIN LOUIS XIII 700 ML",
      "qty": 2,
      "hay": 0,
-     "llega": "26/00980 · llega 22/12"
+     "llega": "26/00980 · llega 23/12"
     }
    ],
    "presupuesto": false,
