@@ -9472,5 +9472,14 @@
   "lineas": 55,
   "botellas": 4892,
   "creado": "2026-12-21T11:26:45.007676+00:00"
+ },
+ {
+  "id": "A5691-IzPpfNYP",
+  "titulo": "Factura A5691",
+  "cliente": "BARIDER SA",
+  "entrega": "COLONIA EXPRESS",
+  "lineas": 12,
+  "botellas": 1404,
+  "creado": "2026-12-21T11:39:21.389972+00:00"
  }
 ]
