@@ -10353,16 +10353,6 @@
   }
  },
  {
-  "id": "A5683-A5569-e2lmazIn",
-  "titulo": "Facturas A5683 · A5569",
-  "cliente": "MARIO H VIDALES Y CIA SC",
-  "entrega": "MARIO FREE SHOP",
-  "lineas": 3,
-  "botellas": 840,
-  "creado": "2026-12-18T13:52:37.768565+00:00",
-  "nota": "120 YGAY"
- },
- {
   "id": "ubicar-espana-26-00967-M7RMefUl",
   "tipo": "ubicar",
   "titulo": "📥 Ubicar · Ingreso contenedor España 26/00967",
@@ -11000,5 +10990,14 @@
   "lineas": 1,
   "botellas": 360,
   "creado": "2026-12-07T17:10:20.045530+00:00"
+ },
+ {
+  "id": "A5683-A5569-e2lmazIn",
+  "titulo": "Facturas A5683 · A5569",
+  "cliente": "MARIO H VIDALES Y CIA SC",
+  "entrega": "MARIO FREE SHOP",
+  "lineas": 3,
+  "botellas": 840,
+  "creado": "2026-12-18T13:52:37.768565+00:00"
  }
 ]
