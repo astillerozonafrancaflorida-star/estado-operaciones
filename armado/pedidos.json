@@ -8168,16 +8168,6 @@
   }
  },
  {
-  "id": "ubicar-portugal-26-00932-gc2Lyrvr",
-  "tipo": "ubicar",
-  "titulo": "📥 Ubicar · Ingreso contenedor Portugal 26/00932",
-  "cliente": "SOGRAPE · WINE & SOUL · PERA GRAVE",
-  "entrega": "",
-  "lineas": 29,
-  "botellas": 9465,
-  "creado": "2026-12-15T10:59:35.584482+00:00"
- },
- {
   "id": "A5649-rbnTtFNp",
   "titulo": "Factura A5649",
   "cliente": "LUMIEN LTDA",
@@ -9491,5 +9481,15 @@
   "lineas": 33,
   "botellas": 9685,
   "creado": "2026-12-21T11:53:18.130302+00:00"
+ },
+ {
+  "id": "ubicar-portugal-26-00932-gc2Lyrvr",
+  "tipo": "ubicar",
+  "titulo": "📥 Ubicar · Ingreso contenedor Portugal 26/00932",
+  "cliente": "SOGRAPE · WINE & SOUL · PERA GRAVE",
+  "entrega": "",
+  "lineas": 29,
+  "botellas": 9465,
+  "creado": "2026-12-15T10:59:35.584482+00:00"
  }
 ]
