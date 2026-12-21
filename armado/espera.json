@@ -1,6 +1,54 @@
 {
- "generado": "18/12 18:10",
+ "generado": "21/12 08:10",
  "sos": [
+  {
+   "so": "S00519",
+   "cliente": "MARIO H VIDALES Y CIA SC",
+   "entrega": "MARIO FREE SHOP",
+   "fecha": "2026-12-18",
+   "lineas": 8,
+   "botellas": 849,
+   "parcial": false,
+   "falta": [
+    {
+     "code": "3175",
+     "name": "VINO MASI COSTASERA AMARONE DELLA VALPOLICELLA CLASICO 2021 ",
+     "qty": 240,
+     "hay": 0,
+     "llega": "26/00945 · llega 27/12"
+    },
+    {
+     "code": "1036",
+     "name": "VINO MASI COSTASERA AMARONE 1500 ML",
+     "qty": 3,
+     "hay": 0,
+     "llega": "26/00945 · llega 27/12"
+    },
+    {
+     "code": "3636",
+     "name": "VINO GIANNI GAGLIARDO BAROLO GG 2021 750 ML",
+     "qty": 240,
+     "hay": 0,
+     "llega": "26/00945 · llega 27/12"
+    },
+    {
+     "code": "3638",
+     "name": "VINO GIANNI GAGLIARDO DABATIE LANGHE NEBBIOLO 2023 750 ML",
+     "qty": 30,
+     "hay": 0,
+     "llega": "26/00945 · llega 27/12"
+    },
+    {
+     "code": "3017",
+     "name": "VINO BARBI BRUNELLO DI MONTALCINO DOCG 2020 750 ML",
+     "qty": 300,
+     "hay": 0,
+     "llega": "26/00945 · llega 27/12"
+    }
+   ],
+   "presupuesto": true,
+   "cerveza": false
+  },
   {
    "so": "S00516",
    "cliente": "BARIDER SA",
@@ -585,7 +633,21 @@
  "falta": {},
  "facturas": [
   {
-   "fac": "A5687",
+   "fac": "A5690",
+   "cliente": "MARIO H VIDALES Y CIA SC",
+   "entrega": "MARIO FREE SHOP",
+   "fecha": "2026-12-19",
+   "so": "S00521"
+  },
+  {
+   "fac": "A5689",
+   "cliente": "MARIO H VIDALES Y CIA SC",
+   "entrega": "MARIO FREE SHOP",
+   "fecha": "2026-12-18",
+   "so": "S00517"
+  },
+  {
+   "fac": "A5688",
    "cliente": "MARIO H VIDALES Y CIA SC",
    "entrega": "MARIO FREE SHOP",
    "fecha": "2026-12-18",
