@@ -1,52 +1,6 @@
 {
- "generado": "21/12 10:11",
+ "generado": "21/12 11:11",
  "sos": [
-  {
-   "so": "S00513",
-   "cliente": "MARIO H VIDALES Y CIA SC",
-   "entrega": "MARIO FREE SHOP",
-   "fecha": "2026-12-21",
-   "lineas": 18,
-   "botellas": 760,
-   "parcial": false,
-   "falta": [
-    {
-     "code": "616",
-     "name": "VINO CHATEAU DE FERRAND GRAND CRU 2014 750 ML",
-     "qty": 300,
-     "hay": 0,
-     "llega": "26/00980 · llega 23/12"
-    },
-    {
-     "code": "2964",
-     "name": "WHISKY BRUICHLADDICH OLD SKOOL 10 AÑOS 700 ML",
-     "qty": 18,
-     "hay": 0,
-     "llega": "26/00980 · llega 23/12"
-    },
-    {
-     "code": "3614",
-     "name": "LICOR COINTREAU SPICY 700 ML",
-     "qty": 12,
-     "hay": 0,
-     "llega": "26/00980 · llega 23/12"
-    }
-   ],
-   "presupuesto": false,
-   "cerveza": false
-  },
-  {
-   "so": "S00440",
-   "cliente": "MARIO H VIDALES Y CIA SC",
-   "entrega": "MARIO FREE SHOP",
-   "fecha": "2026-12-18",
-   "lineas": 2,
-   "botellas": 1500,
-   "parcial": false,
-   "falta": [],
-   "presupuesto": false,
-   "cerveza": false
-  },
   {
    "so": "S00509",
    "cliente": "BRANDARG SAS",
@@ -527,6 +481,41 @@
   ]
  },
  "facturas": [
+  {
+   "fac": "A5700",
+   "cliente": "LUMIEN LTDA",
+   "entrega": "YURYS FREE SHOP",
+   "fecha": "2026-12-21",
+   "so": "S00523"
+  },
+  {
+   "fac": "A5699",
+   "cliente": "MARIO H VIDALES Y CIA SC",
+   "entrega": "MARIO FREE SHOP",
+   "fecha": "2026-12-21",
+   "so": "S00440"
+  },
+  {
+   "fac": "A5698",
+   "cliente": "MARIO H VIDALES Y CIA SC",
+   "entrega": "MARIO FREE SHOP",
+   "fecha": "2026-12-21",
+   "so": "S00513"
+  },
+  {
+   "fac": "A5697",
+   "cliente": "MARIO H VIDALES Y CIA SC",
+   "entrega": "MARIO FREE SHOP",
+   "fecha": "2026-12-21",
+   "so": "S00513"
+  },
+  {
+   "fac": "A5696",
+   "cliente": "MARIO H VIDALES Y CIA SC",
+   "entrega": "MARIO FREE SHOP",
+   "fecha": "2026-12-21",
+   "so": "S00513"
+  },
   {
    "fac": "A5694",
    "cliente": "MARIO H VIDALES Y CIA SC",
