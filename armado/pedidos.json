@@ -4578,7 +4578,279 @@
   "entrega": "",
   "lineas": 54,
   "botellas": 4830,
-  "creado": "2026-12-04T11:05:16.373285+00:00"
+  "creado": "2026-12-04T11:05:16.373285+00:00",
+  "items": [
+   [
+    "3501",
+    "VINO BARON DE BRANE MARGAUX 2020 750 ML",
+    48
+   ],
+   [
+    "3521",
+    "VINO BLASON DISSAN MARGAUX 2021 750 ML",
+    120
+   ],
+   [
+    "3149",
+    "VINO CHAPELLE DE LA MISSION HAUT BRION 2014 750 ML",
+    300
+   ],
+   [
+    "3497",
+    "VINO CHATEAU ANGELUS LE CARILLON DANGELUS 2019 750 ML",
+    12
+   ],
+   [
+    "2605",
+    "VINO CHATEAU ANGELUS Nº 3 2023 750 ML",
+    180
+   ],
+   [
+    "3091",
+    "VINO CHATEAU ANGELUS SAINT EMILION GRAND CRU 2019 750 ML",
+    24
+   ],
+   [
+    "3503",
+    "VINO CHATEAU ANGELUS SAINT EMILION GRAND CRU 2023 750 ML",
+    24
+   ],
+   [
+    "2604",
+    "VINO CHATEAU ANGELUS TEMPO 2023 750 ML",
+    240
+   ],
+   [
+    "3505",
+    "VINO CHATEAU CALON SEGUR SAINT ESTEPHE 2021 750 ML",
+    54
+   ],
+   [
+    "3510",
+    "VINO CHATEAU CHEVAL BLANC SAINT EMILION 1ER GRAND CRU CLASSE 2011 750 ML",
+    24
+   ],
+   [
+    "3494",
+    "VINO CHATEAU COS D ESTOURNEL SAINT ESTEPHE 2021 750 ML",
+    72
+   ],
+   [
+    "3526",
+    "VINO CHATEAU DARMAILHAC PAUILLAC 2023 750 ML",
+    60
+   ],
+   [
+    "3520",
+    "VINO CHATEAU DE PEZ SAINT ESTEPHE 2016 750 ML",
+    30
+   ],
+   [
+    "3490",
+    "VINO CHATEAU DISSAN MARGAUX 2023 750 ML",
+    120
+   ],
+   [
+    "3495",
+    "VINO CHATEAU DU TERTRE MARGAUX 2023 750 ML",
+    18
+   ],
+   [
+    "3090",
+    "VINO CHATEAU DUCRU-BEAUCAILLOU SAINT JULIEN AOC ROUGE 2023 750 ML",
+    60
+   ],
+   [
+    "2144",
+    "VINO CHATEAU FIGEAC SAINT EMILION GRAND CRU 2021 750 ML",
+    48
+   ],
+   [
+    "3518",
+    "VINO CHATEAU GLORIA 2021 750 ML",
+    300
+   ],
+   [
+    "3491",
+    "VINO CHATEAU GLORIA SAINT JULIEN AOC ROUGE 2023 750 ML",
+    300
+   ],
+   [
+    "3500",
+    "VINO CHATEAU LA FLEUR PETRUS POMEROL 2020 750 ML",
+    12
+   ],
+   [
+    "2546",
+    "VINO CHATEAU LA MISSION HAUT BRION PESSAC LEOGNAN ROUGE 2014 750 ML",
+    60
+   ],
+   [
+    "3529",
+    "VINO CHATEAU LASCOMBES MARGAUX AOC ROUGE 2020 750 ML",
+    48
+   ],
+   [
+    "3492",
+    "VINO CHATEAU LATOUR 2012 750 ML",
+    36
+   ],
+   [
+    "3147",
+    "VINO CHATEAU LE CLARENCE HAUT BRION PESSAC-LEOGNAN ROUGE 2015 750 ML",
+    36
+   ],
+   [
+    "3506",
+    "VINO CHATEAU LEOVILLE POYFERRE SAINT JULIEN 2021 750 ML",
+    60
+   ],
+   [
+    "3524",
+    "VINO CHATEAU LYNCH-BAGES PAUILLAC AOC ROUGE 2023 750 ML",
+    300
+   ],
+   [
+    "3508",
+    "VINO CHATEAU MONTROSE SAINT ESTEPHE 2011 750 ML",
+    60
+   ],
+   [
+    "3528",
+    "VINO CHATEAU MONTROSE SAINT ESTEPHE 2013 750 ML",
+    60
+   ],
+   [
+    "2145",
+    "VINO CHATEAU PALMER MARGAUX AOC ROUGE 2017 750 ML",
+    36
+   ],
+   [
+    "1597",
+    "VINO CHATEAU PAVIE 2021 750 ML",
+    30
+   ],
+   [
+    "3499",
+    "VINO CHATEAU PAVIE MACQUIN SAINT EMILION GRAND CRU 2018 750 ML",
+    12
+   ],
+   [
+    "3507",
+    "VINO CHATEAU PHELAN SEGUR SAINT ESTEPHE 2021 750 ML",
+    90
+   ],
+   [
+    "3523",
+    "VINO CHATEAU PICHON LONGUEVILLE COMTESSE DE LALANDE PAUILLAC 2017 750 ML",
+    18
+   ],
+   [
+    "3519",
+    "VINO CHATEAU PONTET CANET 2021 750 ML",
+    480
+   ],
+   [
+    "2543",
+    "VINO CHATEAU POTENSAC MEDOC AOC ROUGE 2017 750 ML",
+    60
+   ],
+   [
+    "3511",
+    "VINO CHATEAU RAUZAN SEGLA MARGAUX 2021 750 ML",
+    30
+   ],
+   [
+    "3527",
+    "VINO CHATEAU TALBOT SAINT JULIEN 2023 750 ML",
+    36
+   ],
+   [
+    "3496",
+    "VINO CHATEAU TROPLONG MONDOT SAINT EMILION GRAND CRU 2019 750 ML",
+    12
+   ],
+   [
+    "3145",
+    "VINO CLARENDELLE MEDOC ROUGE 2022 750 ML",
+    96
+   ],
+   [
+    "3144",
+    "VINO CLARENDELLE PESSAC LEOGNAN ROUGE 2023 750 ML",
+    96
+   ],
+   [
+    "3143",
+    "VINO CLARENDELLE ROUGE 2018 750 ML",
+    120
+   ],
+   [
+    "3514",
+    "VINO DOMAINE ROLET ARBOIS BLANC CHARDONNAY 2024 750 ML",
+    126
+   ],
+   [
+    "3513",
+    "VINO DOMAINE ROLET ARBOIS ROUGE TRADITION 2024 750 ML",
+    126
+   ],
+   [
+    "3516",
+    "VINO DOMAINE ROLET ARBOIS VIN JAUNE 2018 620 ML",
+    126
+   ],
+   [
+    "3515",
+    "VINO DOMAINE ROLET COTES DU JURA BLANC TRADITION 2019 750 ML",
+    126
+   ],
+   [
+    "3525",
+    "VINO ECHO DE LYNCH-BAGES PAUILLAC 2023 750 ML",
+    24
+   ],
+   [
+    "3509",
+    "VINO LA DAME DE MONTROSE SAINT ESTEPHE 2021 750 ML",
+    96
+   ],
+   [
+    "3504",
+    "VINO LE C DE CALON SEGUR SAINT ESTEPHE 2021 750 ML",
+    120
+   ],
+   [
+    "3502",
+    "VINO LES FORTS DE LATOUR 2020 750 ML",
+    36
+   ],
+   [
+    "3512",
+    "VINO PAGODES DE COS SAINT ESTEPHE 2021 750 ML",
+    120
+   ],
+   [
+    "3493",
+    "VINO RESERVE DE LA COMTESSE PAUILLAC 2023 750 ML",
+    48
+   ],
+   [
+    "1484",
+    "VINO VEGA SICILIA UNICO 2014 750 ML",
+    24
+   ],
+   [
+    "1894",
+    "VINO VEGA SICILIA UNICO 2015 750 ML",
+    24
+   ],
+   [
+    "2833",
+    "VINO VEGA SICILIA UNICO 2016 750 ML",
+    12
+   ]
+  ]
  },
  {
   "id": "ubicar-italia-26-00862-hywYSmXt",
@@ -4588,7 +4860,79 @@
   "entrega": "",
   "lineas": 14,
   "botellas": 6395,
-  "creado": "2026-11-26T11:15:11.114591+00:00"
+  "creado": "2026-11-26T11:15:11.114591+00:00",
+  "items": [
+   [
+    "3531",
+    "VINO PRIMITIVO DEL SALENTO IGP 12 E MEZZO 2024 750 ML",
+    690
+   ],
+   [
+    "2726",
+    "VINO PAPALE ORO PRIMITIVO MANDURIA DOP 2021 750 ML",
+    1056
+   ],
+   [
+    "3533",
+    "VINO DAL FORNO AMARONE DELLA VALPOLICELLA 2011 750 ML",
+    96
+   ],
+   [
+    "3534",
+    "VINO DAL FORNO VALPOLICELLA SUPERIORE 2019 750 ML",
+    276
+   ],
+   [
+    "3535",
+    "VINO DAL FORNO VALPOLICELLA SUPERIORE 2016 1500 ML",
+    12
+   ],
+   [
+    "3536",
+    "VINO DAL FORNO AMARONE DELLA VALPOLICELLA 2016 1500 ML",
+    3
+   ],
+   [
+    "3537",
+    "VINO DAL FORNO VALPOLICELLA SUPERIORE 2016 3000 ML",
+    4
+   ],
+   [
+    "3530",
+    "VINO BOTTEGA BRUNELLO DI MONTALCINO 2020 750 ML",
+    240
+   ],
+   [
+    "2259",
+    "VINO ARGIANO BRUNELLO DI MONTALCINO DOCG 2020 750 ML",
+    2760
+   ],
+   [
+    "2260",
+    "VINO ARGIANO BRUNELLO DI MONTALCINO DOCG 2020 1500 ML",
+    26
+   ],
+   [
+    "2261",
+    "VINO ARGIANO BRUNELLO DI MONTALCINO DOCG 2020 3000 ML",
+    6
+   ],
+   [
+    "3488",
+    "VINO ARGIANO BRUNELLO DI MONTALCINO DOCG BIOLOGICO 2021 750 ML",
+    600
+   ],
+   [
+    "2697",
+    "VINO ARGIANO ROSSO DI MONTALCINO DOC 2024 750 ML",
+    600
+   ],
+   [
+    "3489",
+    "GRAPPA ARGIANO DI BRUNELLO 500 ML",
+    26
+   ]
+  ]
  },
  {
   "id": "ubicar-s00229-mwOYH2en",
@@ -4598,7 +4942,379 @@
   "entrega": "",
   "lineas": 74,
   "botellas": 2274,
-  "creado": "2026-11-23T21:07:48.205367+00:00"
+  "creado": "2026-11-23T21:07:48.205367+00:00",
+  "items": [
+   [
+    "1615",
+    "VINO LEITZ EINS ZWEI ZERO CHARDONNAY 750 ML",
+    30
+   ],
+   [
+    "94",
+    "VINO OPORTO SANDEMAN FINE TAWNY 750 ML",
+    54
+   ],
+   [
+    "2354",
+    "VINO GARCES SILVA AMAYNA SAUVIGNON BLANC 2025 750 ML",
+    12
+   ],
+   [
+    "3134",
+    "VINO ERRAZURIZ MAX RESERVA CABERNET SAUVIGNON 2022 750 ML",
+    12
+   ],
+   [
+    "2897",
+    "VINO ANTINORI PIAN DELLE VIGNE BRUNELLO DI MONTALCINO 2021 750 ML",
+    18
+   ],
+   [
+    "2766",
+    "VINO VALDIVIESO CABALLO LOCO SAGRADA FAMILIA ETIQUETA VERDE 2023 750 ML",
+    42
+   ],
+   [
+    "1682",
+    "VINO GRATTAMACCO ROSSO BOLGHERI DOC 2020 750 ML",
+    6
+   ],
+   [
+    "3252",
+    "VINO VIÑA TONDONIA RESERVA TINTO 2014 750 ML",
+    18
+   ],
+   [
+    "3336",
+    "VINO LA RIOJA ALTA VIÑA ALBERDI RESERVA 2021 750 ML",
+    12
+   ],
+   [
+    "1478",
+    "VINO MARQUES DE MURRIETA CASTILLO YGAY TINTO 2012 750 ML",
+    6
+   ],
+   [
+    "2776",
+    "VINO PLANETA ETNA BIANCO BIO 2023 750 ML",
+    24
+   ],
+   [
+    "1617",
+    "VINO LEITZ ZERO POINT FIVE PINOT NOIR 750 ML",
+    24
+   ],
+   [
+    "2765",
+    "VINO VALDIVIESO CABALLO LOCO MAIPO ROJO 2023 750 ML",
+    6
+   ],
+   [
+    "2972",
+    "VINO MARQUES DE MURRIETA GRAN RESERVA TINTO 2018 750 ML",
+    6
+   ],
+   [
+    "2757",
+    "VINO RATTI LANGHE DOC NEBBIOLO OCHETTI 2023 750 ML",
+    24
+   ],
+   [
+    "228",
+    "VINO TOKAJI OREMUS ASZU 5 PUTTONYOS 2017 500 ML",
+    6
+   ],
+   [
+    "3179",
+    "VINO ALLEGRINI PALAZZO DELLA TORRE 2023 750 ML",
+    6
+   ],
+   [
+    "2790",
+    "VINO LA RIOJA ALTA ASTER FINCA EL OTERO 2021 750 ML",
+    12
+   ],
+   [
+    "1824",
+    "VINO MARQUES DE MURRIETA PRIMER ROSE CON ESTUCHE 2023 750 ML",
+    6
+   ],
+   [
+    "1114",
+    "VINO GERARD BERTRAND HERITAGE LANGUEDOC 2021 750 ML",
+    24
+   ],
+   [
+    "1903",
+    "VINO ARTADI VIÑA DE GAIN TINTO 2022 750 ML",
+    3
+   ],
+   [
+    "2343",
+    "VINO PLANETA PLUMBAGO ROSSO 2022 750 ML",
+    12
+   ],
+   [
+    "541",
+    "VINO LA CHABLISIENNE GRAND CRU CHATEAU GRENOUILLE 2022 750 ML",
+    6
+   ],
+   [
+    "3176",
+    "VINO MASI CAMPOFIORIN ROSSO VERONA 2023 750 ML",
+    6
+   ],
+   [
+    "770",
+    "VINO IL BORRO 2020 750 ML",
+    6
+   ],
+   [
+    "1614",
+    "VINO LEITZ EINS ZWEI ZERO RIESLING 750 ML",
+    24
+   ],
+   [
+    "3136",
+    "VINO ERRAZURIZ MAX RESERVA CHARDONNAY 2024 750 ML",
+    18
+   ],
+   [
+    "1616",
+    "VINO LEITZ ZERO POINT FIVE CABERNET SAUVIGNON 750 ML",
+    24
+   ],
+   [
+    "1118",
+    "VINO HUGEL RIESLING CLASSIC 2023 750 ML",
+    6
+   ],
+   [
+    "2895",
+    "VINO ANTINORI GUADO AL TASSO 2023 750 ML",
+    18
+   ],
+   [
+    "2341",
+    "VINO GAJA IDDA BLANCO 2024 750 ML",
+    6
+   ],
+   [
+    "2255",
+    "VINO DAL FORNO AMARONE DELLA VALPOLICELLA 2018 750 ML",
+    6
+   ],
+   [
+    "3279",
+    "VINO CASANOVA DI NERI BRUNELLO DI MONTALCINO 2020 750 ML",
+    36
+   ],
+   [
+    "3189",
+    "VINO ANTINORI TIGNANELLO 2023 750 ML",
+    600
+   ],
+   [
+    "2456",
+    "VINO BARISTA PINOTAGE 2024 750 ML",
+    24
+   ],
+   [
+    "2730",
+    "VINO VALDUERO UNA CEPA 2020 750 ML",
+    6
+   ],
+   [
+    "3431",
+    "VINO EL PRINCIPAL 2022 750 ML",
+    30
+   ],
+   [
+    "2225",
+    "VINO MASI MASIANCO PINOT GRIGIO 2024 750 ML",
+    36
+   ],
+   [
+    "2355",
+    "VINO GARCES SILVA AMAYNA PINOT NOIR 2023 750 ML",
+    24
+   ],
+   [
+    "3246",
+    "VINO CUNE IMPERIAL RESERVA 2020 750 ML",
+    12
+   ],
+   [
+    "2552",
+    "VINO TOKAJI OREMUS MANDOLAS BLANCO 2023 750 ML",
+    6
+   ],
+   [
+    "839",
+    "VINO OPORTO NIEPOORT RUBY 750 ML",
+    12
+   ],
+   [
+    "1839",
+    "VINO TOKAJI OREMUS ASZU 3 PUTTONYOS 2013 500 ML",
+    12
+   ],
+   [
+    "2621",
+    "VINO NIEPOORT VERTENTE 2022 750 ML",
+    6
+   ],
+   [
+    "3344",
+    "VINO SAN MARZANO ANNIVERSARIO 62 PRIMITIVO MANDURIA 2020 750 ML",
+    18
+   ],
+   [
+    "2684",
+    "VINO FLOR DE CRASTO DOURO BLANCO 2024 750 ML",
+    12
+   ],
+   [
+    "3153",
+    "VINO CASA FERREIRINHA ESTEVA DOURO 2024 750 ML",
+    60
+   ],
+   [
+    "3178",
+    "VINO ALLEGRINI AMARONE DELLA VALPOLICELLA CLASSICO 2021 750 ML",
+    6
+   ],
+   [
+    "2446",
+    "VINO VALDUERO RESERVA 6 AÑOS 2016 750 ML",
+    6
+   ],
+   [
+    "2685",
+    "VINO FLOR DE CRASTO DOURO TINTO 2023 750 ML",
+    72
+   ],
+   [
+    "2525",
+    "ACEITE DE OLIVA EXTRA VIRGEN AIRES DE JAEN OLEO MARTOS 500 ML",
+    156
+   ],
+   [
+    "1388",
+    "VINO OPORTO TAYLOR`S FINE RUBY 750 ML",
+    6
+   ],
+   [
+    "1022",
+    "LICOR BOTTEGA PISTACHO 500 ML",
+    12
+   ],
+   [
+    "2527",
+    "ACEITE DE OLIVA E.V. AIRES DE JAEN OLEO MARTOS LATA 5000 ML",
+    48
+   ],
+   [
+    "2556",
+    "CHAMPAGNE BILLECART SALMON LE RESERVE 750 ML",
+    120
+   ],
+   [
+    "820",
+    "VERMUT YZAGUIRRE BLANCO 1 LITRO",
+    30
+   ],
+   [
+    "818",
+    "VERMUT YZAGUIRRE ROJO 1 LITRO",
+    30
+   ],
+   [
+    "2461",
+    "VINO ROBERTSON WINERY CHENIN BLANC 2025 750 ML",
+    4
+   ],
+   [
+    "2398",
+    "VINO ERRAZURIZ ESTATE CARMENERE 2024 750 ML",
+    12
+   ],
+   [
+    "595",
+    "LICOR BOTTEGA NEGRONI  700 ML",
+    12
+   ],
+   [
+    "1522",
+    "VERMOUTH QUITAPENAS 750 ML",
+    24
+   ],
+   [
+    "2465",
+    "VINO WOLFTRAP RED 2024 750 ML",
+    18
+   ],
+   [
+    "75",
+    "LICOR BOTTEGA LIMONCELLO 500 ML",
+    108
+   ],
+   [
+    "2389",
+    "VINO HARAS DE PIRQUE HUSSONET CABERNET SAUVIGNON 2021 750 ML",
+    96
+   ],
+   [
+    "96",
+    "LICOR BOTTEGA CREMA DE LIMONCINO 500 ML",
+    18
+   ],
+   [
+    "332",
+    "GIN PUERTO DE INDIAS CLASSIC 700 ML + COPA",
+    18
+   ],
+   [
+    "2558",
+    "CHAMPAGNE BILLECART SALMON LE RESERVE 3000 ML",
+    1
+   ],
+   [
+    "2560",
+    "CHAMPAGNE BILLECART SALMON LE ROSE 750 ML",
+    6
+   ],
+   [
+    "2566",
+    "CHAMPAGNE BILLECART SALMON CLOS ST HILAIRE 2009 750 ML",
+    6
+   ],
+   [
+    "2565",
+    "CHAMPAGNE BILLECART SALMON LE SOUS BOIS 750 ML",
+    12
+   ],
+   [
+    "2557",
+    "CHAMPAGNE BILLECART SALMON LE RESERVE 1500 ML",
+    4
+   ],
+   [
+    "91",
+    "LICOR BOTTEGA BOCCA DI ROSA ROSOLIO 500 ML",
+    18
+   ],
+   [
+    "3419",
+    "VINO CRASTO DOURO TINTO 2023 750 ML",
+    36
+   ],
+   [
+    "579",
+    "LICOR BOTTEGA POMEGRANATE 500 ML",
+    18
+   ]
+  ]
  },
  {
   "id": "ubicar-usa-26-00595-6RpXfRkH",
@@ -4608,7 +5324,84 @@
   "entrega": "",
   "lineas": 15,
   "botellas": 4194,
-  "creado": "2026-11-24T13:18:09.389972+00:00"
+  "creado": "2026-11-24T13:18:09.389972+00:00",
+  "items": [
+   [
+    "2097",
+    "VINO BELLE GLOS CLARK & TELEPHONE PINOT NOIR  2024 750 ML",
+    180
+   ],
+   [
+    "3480",
+    "VINO BELLE GLOS DAIRYMAN PINOT NOIR 2024 750 ML ",
+    180
+   ],
+   [
+    "3472",
+    "VINO BELLE GLOS LAS ALTURAS PINOT NOIR 2024 750 ML",
+    180
+   ],
+   [
+    "3482",
+    "VINO DUCKHORN 50TH ANNIV THREE PALMS MERLOT 2023 750 ML ",
+    6
+   ],
+   [
+    "3469",
+    "VINO DUCKHORN NAPA VALLEY CABERNET SAUVIGNON 2023 750 ML",
+    420
+   ],
+   [
+    "3470",
+    "VINO DUCKHORN NAPA VALLEY MERLOT 2022 750 ML",
+    1284
+   ],
+   [
+    "2850",
+    "VINO OPUS ONE 2022 1500 ML",
+    30
+   ],
+   [
+    "2849",
+    "VINO OPUS ONE 2022 750 ML",
+    636
+   ],
+   [
+    "3477",
+    "VINO PAUL HOBBS COOMBSVILLE NAPA VALLEY CABERNET SAUVIGNON 2022 750 ML ",
+    126
+   ],
+   [
+    "1273",
+    "VINO PAUL HOBBS CROSSBARN NAPA VALLEY CABERNET SAUVIGNON 2021 750 ML",
+    252
+   ],
+   [
+    "3478",
+    "VINO PAUL HOBBS CROSSBARN SONOMA COAST CHARDONNAY 2024 750 ML ",
+    84
+   ],
+   [
+    "3479",
+    "VINO PAUL HOBBS RUSSIAN RIVER VALLEY  SONOMA COUNTY PINOT NOIR  2023 750 ML ",
+    72
+   ],
+   [
+    "3474",
+    "VINO SILVER OAK ALEXANDER VALLEY CABERNET SAUVIGNON 2021 750 ML ",
+    492
+   ],
+   [
+    "3475",
+    "VINO SILVER OAK NAPA VALLEY CABERNET SAUVIGNON 2021 750 ML ",
+    180
+   ],
+   [
+    "3568",
+    "VINO YACOUBIAN HOBBS ARENI 2022 750 ML",
+    72
+   ]
+  ]
  },
  {
   "id": "A5517-uBcbObxU",
@@ -5900,7 +6693,19 @@
   "entrega": "",
   "lineas": 2,
   "botellas": 360,
-  "creado": "2026-12-08T12:18:33.130623+00:00"
+  "creado": "2026-12-08T12:18:33.130623+00:00",
+  "items": [
+   [
+    "3096",
+    "VINO WIN BLANCO 750 ML",
+    180
+   ],
+   [
+    "3097",
+    "VINO WIN TINTO 750 ML",
+    180
+   ]
+  ]
  },
  {
   "id": "A5627-FFmhx9vq",
@@ -6234,7 +7039,114 @@
   "entrega": "",
   "lineas": 21,
   "botellas": 11586,
-  "creado": "2026-12-08T20:22:16.533949+00:00"
+  "creado": "2026-12-08T20:22:16.533949+00:00",
+  "items": [
+   [
+    "2969",
+    "VINO MACAN CLASICO 2022 750 ML",
+    54
+   ],
+   [
+    "3465",
+    "VINO MACAN CLASICO 2022 1500 ML ",
+    1
+   ],
+   [
+    "2965",
+    "VINO MACAN 2021 750 ML",
+    540
+   ],
+   [
+    "3538",
+    "VINO MACAN 2021 1500 ML",
+    12
+   ],
+   [
+    "2969",
+    "VINO MACAN CLASICO 2022 750 ML",
+    1800
+   ],
+   [
+    "3465",
+    "VINO MACAN CLASICO 2022 1500 ML ",
+    24
+   ],
+   [
+    "2552",
+    "VINO TOKAJI OREMUS MANDOLAS BLANCO 2023 750 ML",
+    54
+   ],
+   [
+    "3168",
+    "VINO TOKAJI OREMUS MANDOLAS BLANCO 2023 1500 ML",
+    1
+   ],
+   [
+    "2843",
+    "VINO PINTIA 2021 750 ML",
+    2370
+   ],
+   [
+    "2844",
+    "VINO PINTIA 2021 1500 ML",
+    116
+   ],
+   [
+    "2978",
+    "VINO PINTIA 2021 375 ML",
+    1092
+   ],
+   [
+    "2840",
+    "VINO ALION 2022 750 ML",
+    1800
+   ],
+   [
+    "2552",
+    "VINO TOKAJI OREMUS MANDOLAS BLANCO 2023 750 ML",
+    1800
+   ],
+   [
+    "3168",
+    "VINO TOKAJI OREMUS MANDOLAS BLANCO 2023 1500 ML",
+    18
+   ],
+   [
+    "3463",
+    "VINO VEGA SICILIA UNICO 2013 3000 ML ",
+    4
+   ],
+   [
+    "3171",
+    "VINO VEGA SICILIA UNICO 2014 1500 ML",
+    30
+   ],
+   [
+    "2833",
+    "VINO VEGA SICILIA UNICO 2016 750 ML",
+    600
+   ],
+   [
+    "2834",
+    "VINO VEGA SICILIA VALBUENA 2021 750 ML",
+    900
+   ],
+   [
+    "2835",
+    "VINO VEGA SICILIA VALBUENA 2021 1500 ML",
+    44
+   ],
+   [
+    "2836",
+    "VINO VEGA SICILIA VALBUENA 2021 3000 ML",
+    2
+   ],
+   [
+    "2838",
+    "VINO VEGA SICILIA UNICO RESERVA ESPECIAL \"VENTA 2026\" 750 ML",
+    324
+   ]
+  ]
  },
  {
   "id": "A5638-2ftBvv4H",
@@ -9470,7 +10382,174 @@
   "entrega": "",
   "lineas": 33,
   "botellas": 9685,
-  "creado": "2026-12-21T11:53:18.130302+00:00"
+  "creado": "2026-12-21T11:53:18.130302+00:00",
+  "items": [
+   [
+    "820",
+    "VERMUT YZAGUIRRE BLANCO 1 LITRO",
+    240
+   ],
+   [
+    "818",
+    "VERMUT YZAGUIRRE ROJO 1 LITRO",
+    1710
+   ],
+   [
+    "819",
+    "VERMUT YZAGUIRRE ROJO RESERVA 1 LITRO",
+    900
+   ],
+   [
+    "3580",
+    "VINO AALTO 2024 750 ML",
+    1080
+   ],
+   [
+    "3579",
+    "VINO AALTO PS 2024 750 ML",
+    300
+   ],
+   [
+    "3602",
+    "VINO COMANDO G CAMINO DEL PILAR 2023 500 ML",
+    3
+   ],
+   [
+    "3597",
+    "VINO COMANDO G EL TAMBORIL TINTO 2024 1500 ML",
+    1
+   ],
+   [
+    "3596",
+    "VINO COMANDO G EL TAMBORIL TINTO 2024 750 ML",
+    24
+   ],
+   [
+    "3593",
+    "VINO COMANDO G LA BREÑA 1ER 2024 750 ML",
+    24
+   ],
+   [
+    "3589",
+    "VINO COMANDO G LA BRUJA 2025 750 ML",
+    480
+   ],
+   [
+    "3599",
+    "VINO COMANDO G LAS IRUELAS 2024 1500 ML",
+    1
+   ],
+   [
+    "3598",
+    "VINO COMANDO G LAS IRUELAS 2024 750 ML",
+    24
+   ],
+   [
+    "3595",
+    "VINO COMANDO G LAS UMBRIAS 2024 750 ML",
+    36
+   ],
+   [
+    "3591",
+    "VINO COMANDO G NAVATALGORDO 2025 750 ML",
+    120
+   ],
+   [
+    "3594",
+    "VINO COMANDO G PEÑA LA MORA 1ER 2024 750 ML",
+    24
+   ],
+   [
+    "3592",
+    "VINO COMANDO G ROZAS 1ER 2024 750 ML",
+    36
+   ],
+   [
+    "3601",
+    "VINO COMANDO G RUMBO AL NORTE 2024 750 ML",
+    36
+   ],
+   [
+    "3600",
+    "VINO COMANDO G TUMBA DEL REY MORO 2024 750 ML",
+    36
+   ],
+   [
+    "3590",
+    "VINO COMANDO G VILLANUEVA 2025 750 ML",
+    162
+   ],
+   [
+    "3584",
+    "VINO EMILIO MORO 2023 750 ML",
+    210
+   ],
+   [
+    "3583",
+    "VINO EMILIO MORO FINCA RESALSO 2025 750 ML",
+    240
+   ],
+   [
+    "3588",
+    "VINO EMILIO MORO LA FELISA 2024 750 ML",
+    24
+   ],
+   [
+    "3586",
+    "VINO EMILIO MORO POLVORETE 2025 750 ML",
+    84
+   ],
+   [
+    "3587",
+    "VINO EMILIO MORO ZARZAL 2025 750 ML",
+    186
+   ],
+   [
+    "3585",
+    "VINO MALLEOLUS 2023 750 ML",
+    348
+   ],
+   [
+    "1693",
+    "VINO MARQUES DE MURRIETA CASTILLO YGAY TINTO 2012 3000 ML",
+    2
+   ],
+   [
+    "1478",
+    "VINO MARQUES DE MURRIETA CASTILLO YGAY TINTO 2012 750 ML",
+    1200
+   ],
+   [
+    "2972",
+    "VINO MARQUES DE MURRIETA GRAN RESERVA TINTO 2018 750 ML",
+    360
+   ],
+   [
+    "2306",
+    "VINO MARQUES DE MURRIETA PAZO BARRANTES ALBARIÑO 2022 750 ML",
+    120
+   ],
+   [
+    "3581",
+    "VINO MARQUES DE MURRIETA PAZO BARRANTES LA COMTESSE ALBARIÑO 2020 750 ML",
+    36
+   ],
+   [
+    "3582",
+    "VINO MARQUES DE MURRIETA TINTO 2021 6000 ML",
+    6
+   ],
+   [
+    "2973",
+    "VINO MARQUES DE MURRIETA TINTO 2022 3000 ML",
+    12
+   ],
+   [
+    "2974",
+    "VINO MARQUES DE MURRIETA TINTO 2022 750 ML",
+    1620
+   ]
+  ]
  },
  {
   "id": "ubicar-portugal-26-00932-gc2Lyrvr",
@@ -9480,7 +10559,154 @@
   "entrega": "",
   "lineas": 29,
   "botellas": 9465,
-  "creado": "2026-12-15T10:59:35.584482+00:00"
+  "creado": "2026-12-15T10:59:35.584482+00:00",
+  "items": [
+   [
+    "3576",
+    "VINO PINTAS DOURO RED 2023 750 ML",
+    240
+   ],
+   [
+    "3577",
+    "VINO PINTAS CHARACTER DOURO RED 2024 750 ML",
+    120
+   ],
+   [
+    "3578",
+    "VINO MANOELLA DOURO TINTO 2024 750 ML",
+    180
+   ],
+   [
+    "852",
+    "VINO OPORTO PINTAS MANOELLA 10 YEARS TAWNY 750 ML",
+    48
+   ],
+   [
+    "94",
+    "VINO OPORTO SANDEMAN FINE TAWNY 750 ML",
+    480
+   ],
+   [
+    "3165",
+    "VINO OPORTO SANDEMAN 20 AÑOS TAWNY 750 ML",
+    30
+   ],
+   [
+    "3572",
+    "VINO OPORTO FERREIRA VINTAGE 2024 750 ML",
+    24
+   ],
+   [
+    "645",
+    "VINO MATEUS ORIGINAL ROSE 750 ML",
+    2400
+   ],
+   [
+    "1432",
+    "VINO MATEUS BRANCO 750 ML",
+    300
+   ],
+   [
+    "3573",
+    "VINO SILK AND SPICE 2024 750 ML",
+    360
+   ],
+   [
+    "3161",
+    "VINO QUINTA DO AZEVEDO ALBARIÑO BLANCO 2024 750 ML",
+    60
+   ],
+   [
+    "3159",
+    "VINO CASA FERREIRINHA ANTONIA ADELAIDE  FERREIRA TINTO 2021 750 ML",
+    3
+   ],
+   [
+    "3157",
+    "VINO CASA FERREIRINHA CALLABRIGA 2023 750 ML",
+    240
+   ],
+   [
+    "3574",
+    "VINO CASA FERREIRINHA CASTAS ESCONDIDAS 2023 750 ML",
+    600
+   ],
+   [
+    "2575",
+    "VINO CASA FERREIRINHA QUINTA DA LEDA 2022 750 ML",
+    600
+   ],
+   [
+    "3158",
+    "VINO CASA FERREIRINHA VINHA GRANDE TINTO 2023 750 ML",
+    480
+   ],
+   [
+    "3575",
+    "VINO CASA FERREIRINHA RESERVA ESPECIAL 2017 750 ML",
+    360
+   ],
+   [
+    "3153",
+    "VINO CASA FERREIRINHA ESTEVA DOURO 2024 750 ML",
+    120
+   ],
+   [
+    "3156",
+    "VINO CASA FERREIRINHA PAPA FIGOS BLANCO 2025 750 ML",
+    120
+   ],
+   [
+    "3154",
+    "VINO CASA FERREIRINHA PAPA FIGOS TINTO 2024 750 ML",
+    480
+   ],
+   [
+    "3162",
+    "VINO GRAO VASCO 2024 750 ML",
+    120
+   ],
+   [
+    "93",
+    "VINO OPORTO SANDEMAN FINE RUBY 750 ML",
+    480
+   ],
+   [
+    "3166",
+    "VINO OPORTO SANDEMAN 10 AÑOS TAWNY 750 ML",
+    120
+   ],
+   [
+    "87",
+    "VINO OPORTO FERREIRA RUBY 750 ML",
+    420
+   ],
+   [
+    "88",
+    "VINO OPORTO FERREIRA TAWNY 750 ML",
+    420
+   ],
+   [
+    "3569",
+    "VINO PERA GRAVE RESERVA TINTO 2021 750 ML",
+    120
+   ],
+   [
+    "2007",
+    "VINO PERA VELHA GRAN RESERVA 2020 750 ML",
+    48
+   ],
+   [
+    "3570",
+    "VINO PERA GRAVE TINTO 2022 750 ML",
+    420
+   ],
+   [
+    "3571",
+    "VINO PERA GRAVE BLANCO 2025 750 ML",
+    72
+   ]
+  ]
  },
  {
   "id": "ubicar-desarmado-a2695-bah-4jIJIpvq",
@@ -9490,6 +10716,283 @@
   "entrega": "",
   "lineas": 55,
   "botellas": 4892,
-  "creado": "2026-12-21T11:26:45.007676+00:00"
+  "creado": "2026-12-21T11:26:45.007676+00:00",
+  "items": [
+   [
+    "2518",
+    "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO ALBAHACA MARASCA 250 ML",
+    144
+   ],
+   [
+    "2520",
+    "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO CHILE MARASCA 250 ML",
+    120
+   ],
+   [
+    "2522",
+    "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO LIMON MARASCA 250 ML",
+    138
+   ],
+   [
+    "2521",
+    "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO ROMERO MARASCA 250 ML",
+    120
+   ],
+   [
+    "2516",
+    "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO TRUFA BLANCA MARASCA 250 ML",
+    164
+   ],
+   [
+    "2525",
+    "ACEITE DE OLIVA EXTRA VIRGEN AIRES DE JAEN OLEO MARTOS 500 ML",
+    480
+   ],
+   [
+    "453",
+    "CHAMPAGNE MOET CHANDON BRUT IMPERIAL 1500 ML",
+    6
+   ],
+   [
+    "622",
+    "CHAMPAGNE VEUVE CLICQUOT BRUT CON ESTUCHE 750 ML",
+    60
+   ],
+   [
+    "49",
+    "LICOR BOTTEGA CANNELLA 500 ML",
+    12
+   ],
+   [
+    "1581",
+    "LICOR BOTTEGA LIMONCELLO DI SORRENTO 500 ML",
+    36
+   ],
+   [
+    "1022",
+    "LICOR BOTTEGA PISTACHO 500 ML",
+    96
+   ],
+   [
+    "133",
+    "LICOR BOTTEGA PESCA 500 ML",
+    36
+   ],
+   [
+    "90",
+    "LICOR BOTTEGA MELONCINO 500 ML",
+    24
+   ],
+   [
+    "1388",
+    "VINO OPORTO TAYLOR`S FINE RUBY 750 ML",
+    24
+   ],
+   [
+    "1434",
+    "VODKA BELVEDERE BLANCA 200 ML",
+    24
+   ],
+   [
+    "3237",
+    "VODKA EXCLUSIV 2 CITRON 40% 0.200",
+    240
+   ],
+   [
+    "3239",
+    "VODKA EXCLUSIV 3 RASPBERRY 37% 0.200",
+    120
+   ],
+   [
+    "3241",
+    "VODKA EXCLUSIV 4 PEACH 35% 0.200",
+    120
+   ],
+   [
+    "332",
+    "GIN PUERTO DE INDIAS CLASSIC 700 ML + COPA",
+    24
+   ],
+   [
+    "1",
+    "CHAMPAGNE VEUVE CLICQUOT BRUT SIN ESTUCHE 750 ML",
+    60
+   ],
+   [
+    "1722",
+    "CHAMPAGNE VEUVE CLICQUOT BRUT 1500 ML",
+    6
+   ],
+   [
+    "3235",
+    "VODKA EXCLUSIV 1 40% 0.200",
+    120
+   ],
+   [
+    "92",
+    "LICOR BOTTEGA GIANDUIA 500 ML",
+    36
+   ],
+   [
+    "580",
+    "LICOR BOTTEGA CAPPUCCINO 500 ML",
+    24
+   ],
+   [
+    "3234",
+    "VODKA EXCLUSIV 1 40% 0.75",
+    600
+   ],
+   [
+    "96",
+    "LICOR BOTTEGA CREMA DE LIMONCINO 500 ML",
+    24
+   ],
+   [
+    "1018",
+    "LICOR BOTTEGA NERO 500 ML",
+    48
+   ],
+   [
+    "394",
+    "LICOR BOTTEGA PANNA COTTA 500 ML",
+    12
+   ],
+   [
+    "327",
+    "ESPUMANTE BOTTEGA 0 WHITE  750 ML",
+    24
+   ],
+   [
+    "1811",
+    "BOTTEGA SPRITZ LEMON 750 ML",
+    24
+   ],
+   [
+    "219",
+    "ESPUMANTE BOTTEGA 0 ROSE  750 ML",
+    24
+   ],
+   [
+    "1389",
+    "VINO OPORTO TAYLOR`S FINE TAWNY 750ML",
+    24
+   ],
+   [
+    "577",
+    "LICOR BOTTEGA GIANDUIA FONDENTE 500 ML",
+    24
+   ],
+   [
+    "943",
+    "DULCE DE LECHE LOS NIETITOS CON AVELLANAS Y CHOCOLATE 400 GRAMOS",
+    120
+   ],
+   [
+    "944",
+    "DULCE DE LECHE LOS NIETITOS FLOR DE SAL 400 GRAMOS",
+    240
+   ],
+   [
+    "2901",
+    "VINO ANTINORI VILLA ANTINORI BLANCO 2025 750 ML",
+    36
+   ],
+   [
+    "2766",
+    "VINO VALDIVIESO CABALLO LOCO SAGRADA FAMILIA ETIQUETA VERDE 2023 750 ML",
+    24
+   ],
+   [
+    "2898",
+    "VINO ANTINORI PIAN DELLE VIGNE ROSSO DI MONTALCINO 2024 750 ML",
+    24
+   ],
+   [
+    "1104",
+    "DULCE DE LECHE LOS NIETITOS CHOCOLATE 400 GRAMOS",
+    36
+   ],
+   [
+    "2224",
+    "DULCE DE LECHE LOS NIETITOS CON AVELLANAS 400 GRAMOS",
+    84
+   ],
+   [
+    "942",
+    "DULCE DE LECHE LOS NIETITOS CON COCO 400 GRAMOS",
+    144
+   ],
+   [
+    "941",
+    "DULCE DE LECHE LOS NIETITOS TRADICIONAL 780 GRAMOS",
+    240
+   ],
+   [
+    "188",
+    "DULCE DE LECHE LOS NIETITOS TRADICIONAL 400 GRAMOS",
+    480
+   ],
+   [
+    "3131",
+    "VINO VALDIVIESO CABALLO LOCO PIRQUE 2024 750 ML",
+    24
+   ],
+   [
+    "2764",
+    "VINO VALDIVIESO CABALLO LOCO LIMARI AMARILLO 2023 750 ML",
+    24
+   ],
+   [
+    "2765",
+    "VINO VALDIVIESO CABALLO LOCO MAIPO ROJO 2023 750 ML",
+    24
+   ],
+   [
+    "3180",
+    "VINO ANTINORI CHIANTI CLASSICO VILLA ANTINORI RISERVA 2023 750 ML",
+    24
+   ],
+   [
+    "3067",
+    "VINO PIATTELLI RESERVA MALBEC SALTA 2024 750 ML",
+    60
+   ],
+   [
+    "1390",
+    "VINO OPORTO TAYLOR`S FINE WHITE 750 ML",
+    24
+   ],
+   [
+    "2052",
+    "VINO VALDIVIESO CABALLO LOCO EXPERIMENTAL GRANITICO 2018 750 ML",
+    24
+   ],
+   [
+    "3400",
+    "VINO VALDIVIESO CABALLO LOCO GRAND CRU NORTE VERDE 750 ML",
+    24
+   ],
+   [
+    "2902",
+    "VINO MARCHESE ANTINORI RESERVA 2023 750 ML",
+    12
+   ],
+   [
+    "202",
+    "VINO VALDIVIESO CABALLO LOCO APALTA ETIQUETA AZUL 2023 750 ML",
+    60
+   ],
+   [
+    "3173",
+    "CHAMPAGNE DOM PERIGNON BLANC 2017 CON ESTUCHE 750 ML",
+    6
+   ],
+   [
+    "945",
+    "DULCE DE LECHE LOS NIETITOS CON CAFE 400 GRAMOS",
+    120
+   ]
+  ]
  }
 ]
