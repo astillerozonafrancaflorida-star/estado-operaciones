@@ -10366,15 +10366,6 @@
   "nota": "120 YGAY"
  },
  {
-  "id": "A5691-IzPpfNYP",
-  "titulo": "Factura A5691",
-  "cliente": "BARIDER SA",
-  "entrega": "COLONIA EXPRESS",
-  "lineas": 12,
-  "botellas": 1404,
-  "creado": "2026-12-21T11:39:21.389972+00:00"
- },
- {
   "id": "ubicar-espana-26-00967-M7RMefUl",
   "tipo": "ubicar",
   "titulo": "📥 Ubicar · Ingreso contenedor España 26/00967",
@@ -10994,5 +10985,14 @@
     120
    ]
   ]
+ },
+ {
+  "id": "S00516-oYk9paFl",
+  "titulo": "Pedido S00516",
+  "cliente": "BARIDER SA, COLONIA EXPRESS",
+  "entrega": "COLONIA EXPRESS",
+  "lineas": 13,
+  "botellas": 1464,
+  "creado": "2026-12-21T15:49:57.837108+00:00"
  }
 ]
