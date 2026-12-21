@@ -1,11 +1,11 @@
 {
- "generado": "21/12 08:54",
+ "generado": "21/12 09:11",
  "sos": [
   {
    "so": "S00519",
    "cliente": "MARIO H VIDALES Y CIA SC",
    "entrega": "MARIO FREE SHOP",
-   "fecha": "2026-12-18",
+   "fecha": "2026-12-21",
    "lineas": 8,
    "botellas": 849,
    "parcial": false,
@@ -46,18 +46,6 @@
      "llega": "26/00945 · llega 28/12"
     }
    ],
-   "presupuesto": true,
-   "cerveza": false
-  },
-  {
-   "so": "S00515",
-   "cliente": "RAGAMAR SA",
-   "entrega": "MARIO FREE SHOP",
-   "fecha": "2026-12-18",
-   "lineas": 8,
-   "botellas": 1328,
-   "parcial": false,
-   "falta": [],
    "presupuesto": false,
    "cerveza": false
   },
@@ -65,7 +53,7 @@
    "so": "S00513",
    "cliente": "MARIO H VIDALES Y CIA SC",
    "entrega": "MARIO FREE SHOP",
-   "fecha": "2026-12-18",
+   "fecha": "2026-12-21",
    "lineas": 18,
    "botellas": 760,
    "parcial": false,
@@ -92,7 +80,7 @@
      "llega": "26/00980 · llega 23/12"
     }
    ],
-   "presupuesto": true,
+   "presupuesto": false,
    "cerveza": false
   },
   {
@@ -614,6 +602,13 @@
   ]
  },
  "facturas": [
+  {
+   "fac": "A5692",
+   "cliente": "RAGAMAR SA",
+   "entrega": "MARIO FREE SHOP",
+   "fecha": "2026-12-21",
+   "so": "S00515"
+  },
   {
    "fac": "A5690",
    "cliente": "MARIO H VIDALES Y CIA SC",
