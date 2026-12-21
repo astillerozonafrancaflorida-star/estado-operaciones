@@ -9282,7 +9282,7 @@
   "nota": "Automática al terminar el armado",
   "fecha": "15/12",
   "creado": "2026-12-15T10:38-03:00",
-  "estado": "abierta",
+  "estado": "cerrada",
   "grupos": [
    {
     "clave": "A5629-A5586-A5590-A5642-A5643",
@@ -9437,7 +9437,83 @@
     ],
     "sueltos": 0
    }
-  ]
+  ],
+  "cerrada": "2026-12-21T19:18:30.523Z",
+  "incluida_en": "SAL-DUA-840277",
+  "resultado": {
+   "matricula": "OTP4373",
+   "chofer": "De Maria",
+   "op": "Natalia",
+   "ok": 10,
+   "total": 10,
+   "faltan": [],
+   "motivo": "",
+   "fotos": [
+    "camion_1.jpg"
+   ],
+   "m": {
+    "A5678|P10": {
+     "on": true,
+     "at": 1797878875722,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5629-A5586-A5590-A5642-A5643|P1": {
+     "on": true,
+     "at": 1797878888792,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5629-A5586-A5590-A5642-A5643|P2": {
+     "on": true,
+     "at": 1797878900319,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5629-A5586-A5590-A5642-A5643|P3": {
+     "on": true,
+     "at": 1797879730468,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5629-A5586-A5590-A5642-A5643|P4": {
+     "on": true,
+     "at": 1797879421145,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5629-A5586-A5590-A5642-A5643|P5": {
+     "on": true,
+     "at": 1797879718900,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5629-A5586-A5590-A5642-A5643|P6": {
+     "on": true,
+     "at": 1797879435230,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5629-A5586-A5590-A5642-A5643|P7": {
+     "on": true,
+     "at": 1797879726384,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5629-A5586-A5590-A5642-A5643|P8": {
+     "on": true,
+     "at": 1797880319764,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5629-A5586-A5590-A5642-A5643|P9": {
+     "on": true,
+     "at": 1797880448412,
+     "op": "Natalia",
+     "via": "qr"
+    }
+   }
+  }
  },
  {
   "id": "SAL-AUTO-A5656-A5670-opECQZ6y",
@@ -11717,7 +11793,7 @@
   "nota": "Automática al terminar el armado",
   "fecha": "17/12",
   "creado": "2026-12-17T15:11-03:00",
-  "estado": "abierta",
+  "estado": "cerrada",
   "grupos": [
    {
     "clave": "A5678",
@@ -11744,7 +11820,83 @@
     ],
     "sueltos": 0
    }
-  ]
+  ],
+  "cerrada": "2026-12-21T19:18:30.523Z",
+  "incluida_en": "SAL-DUA-840277",
+  "resultado": {
+   "matricula": "OTP4373",
+   "chofer": "De Maria",
+   "op": "Natalia",
+   "ok": 10,
+   "total": 10,
+   "faltan": [],
+   "motivo": "",
+   "fotos": [
+    "camion_1.jpg"
+   ],
+   "m": {
+    "A5678|P10": {
+     "on": true,
+     "at": 1797878875722,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5629-A5586-A5590-A5642-A5643|P1": {
+     "on": true,
+     "at": 1797878888792,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5629-A5586-A5590-A5642-A5643|P2": {
+     "on": true,
+     "at": 1797878900319,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5629-A5586-A5590-A5642-A5643|P3": {
+     "on": true,
+     "at": 1797879730468,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5629-A5586-A5590-A5642-A5643|P4": {
+     "on": true,
+     "at": 1797879421145,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5629-A5586-A5590-A5642-A5643|P5": {
+     "on": true,
+     "at": 1797879718900,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5629-A5586-A5590-A5642-A5643|P6": {
+     "on": true,
+     "at": 1797879435230,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5629-A5586-A5590-A5642-A5643|P7": {
+     "on": true,
+     "at": 1797879726384,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5629-A5586-A5590-A5642-A5643|P8": {
+     "on": true,
+     "at": 1797880319764,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5629-A5586-A5590-A5642-A5643|P9": {
+     "on": true,
+     "at": 1797880448412,
+     "op": "Natalia",
+     "via": "qr"
+    }
+   }
+  }
  },
  {
   "id": "SAL-DUA-838777",
@@ -12758,7 +12910,7 @@
   "nota": "Automática al terminar el armado",
   "fecha": "18/12",
   "creado": "2026-12-18T13:11-03:00",
-  "estado": "abierta",
+  "estado": "cerrada",
   "grupos": [
    {
     "clave": "A5644-A5645-A5646",
@@ -12876,6 +13028,471 @@
     ],
     "sueltos": 0
    }
-  ]
+  ],
+  "cerrada": "2026-12-21T19:44:07.141Z",
+  "incluida_en": "SAL-DUA-840343",
+  "resultado": {
+   "matricula": "FTP2862",
+   "chofer": "V.Guia",
+   "op": "Natalia",
+   "ok": 4,
+   "total": 4,
+   "faltan": [],
+   "motivo": "",
+   "fotos": [
+    "camion_1.jpg"
+   ],
+   "m": {
+    "A5644-A5645-A5646|P1": {
+     "on": true,
+     "at": 1797882033718,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5644-A5645-A5646|P2": {
+     "on": true,
+     "at": 1797881727402,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5644-A5645-A5646|P3": {
+     "on": true,
+     "at": 1797881819823,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5644-A5645-A5646|P4": {
+     "on": true,
+     "at": 1797881677667,
+     "op": "Natalia",
+     "via": "qr"
+    }
+   }
+  }
+ },
+ {
+  "id": "SAL-DUA-840277",
+  "titulo": "DUA 840277 · MARIO H VIDALES Y CIA SC · A5678 · A5629 · A5586 · A5590 · A5642 · A5643 · 10 PLT",
+  "nota": "Salida hecha desde el tablero",
+  "fecha": "2026-12-21",
+  "creado": "2026-12-21T19:18:30.523Z",
+  "estado": "cerrada",
+  "grupos": [
+   {
+    "clave": "A5678",
+    "alias": [
+     "A5678"
+    ],
+    "nombre": "MARIO FREE SHOP · A5678",
+    "cliente": "MARIO H VIDALES Y CIA SC",
+    "entrega": "MARIO FREE SHOP",
+    "carpeta": "MARIO-A5678-17DIC26",
+    "armo": "Denis",
+    "pallets": [
+     {
+      "p": "P10",
+      "bot": 60,
+      "items": [
+       [
+        "2548",
+        "VINO ANTINORI SOLAIA 2022 750 ML",
+        60
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "clave": "A5629-A5586-A5590-A5642-A5643",
+    "alias": [
+     "A5629-A5586-A5590-A5642-A5643",
+     "A5629",
+     "A5586",
+     "A5590",
+     "A5642",
+     "A5643"
+    ],
+    "nombre": "MARIO FREE SHOP · A5629 · A5586 · A5590 · A5642 · A5643",
+    "cliente": "MARIO H VIDALES Y CIA SC",
+    "entrega": "MARIO FREE SHOP",
+    "carpeta": "MARIO-A5629-A5586-A5590-A5642-A5643-09DIC26",
+    "armo": "Sebastian y Denis Pecora",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 360,
+      "items": [
+       [
+        "2834",
+        "VINO VEGA SICILIA VALBUENA 2021 750 ML",
+        300
+       ],
+       [
+        "2844",
+        "VINO PINTIA 2021 1500 ML",
+        60
+       ]
+      ]
+     },
+     {
+      "p": "P2",
+      "bot": 600,
+      "items": [
+       [
+        "2153",
+        "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO 500 ML",
+        360
+       ],
+       [
+        "2965",
+        "VINO MACAN 2021 750 ML",
+        240
+       ]
+      ]
+     },
+     {
+      "p": "P3",
+      "bot": 540,
+      "items": [
+       [
+        "3532",
+        "VINO ALMA VIVA 2024 750 ML ",
+        540
+       ]
+      ]
+     },
+     {
+      "p": "P4",
+      "bot": 504,
+      "items": [
+       [
+        "3532",
+        "VINO ALMA VIVA 2024 750 ML ",
+        504
+       ]
+      ]
+     },
+     {
+      "p": "P5",
+      "bot": 504,
+      "items": [
+       [
+        "3532",
+        "VINO ALMA VIVA 2024 750 ML ",
+        504
+       ]
+      ]
+     },
+     {
+      "p": "P6",
+      "bot": 450,
+      "items": [
+       [
+        "2520",
+        "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO CHILE MARASCA 250 ML",
+        60
+       ],
+       [
+        "3532",
+        "VINO ALMA VIVA 2024 750 ML ",
+        252
+       ],
+       [
+        "3539",
+        "VINO ALMA VIVA 2024 1500 ML",
+        12
+       ],
+       [
+        "3540",
+        "VINO ALMA VIVA 2024 3000 ML",
+        3
+       ],
+       [
+        "3541",
+        "VINO ALMA VIVA 2024 6000 ML",
+        3
+       ],
+       [
+        "3549",
+        "VINO GANDOLINI LAS 3 MARIAS VINEYARD CABERNET SAUVIGNON 2020 750 ML",
+        120
+       ]
+      ]
+     },
+     {
+      "p": "P7",
+      "bot": 600,
+      "items": [
+       [
+        "3141",
+        "VINO MEMORIAS 2024 750 ML",
+        600
+       ]
+      ]
+     },
+     {
+      "p": "P8",
+      "bot": 630,
+      "items": [
+       [
+        "2152",
+        "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO 1000 ML",
+        630
+       ]
+      ]
+     },
+     {
+      "p": "P9",
+      "bot": 570,
+      "items": [
+       [
+        "2152",
+        "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO 1000 ML",
+        570
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "cerrada": "2026-12-21T19:18:30.523Z",
+  "resultado": {
+   "matricula": "OTP4373",
+   "chofer": "De Maria",
+   "op": "Natalia",
+   "ok": 10,
+   "total": 10,
+   "faltan": [],
+   "motivo": "",
+   "fotos": [
+    "camion_1.jpg"
+   ],
+   "m": {
+    "A5678|P10": {
+     "on": true,
+     "at": 1797878875722,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5629-A5586-A5590-A5642-A5643|P1": {
+     "on": true,
+     "at": 1797878888792,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5629-A5586-A5590-A5642-A5643|P2": {
+     "on": true,
+     "at": 1797878900319,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5629-A5586-A5590-A5642-A5643|P3": {
+     "on": true,
+     "at": 1797879730468,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5629-A5586-A5590-A5642-A5643|P4": {
+     "on": true,
+     "at": 1797879421145,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5629-A5586-A5590-A5642-A5643|P5": {
+     "on": true,
+     "at": 1797879718900,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5629-A5586-A5590-A5642-A5643|P6": {
+     "on": true,
+     "at": 1797879435230,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5629-A5586-A5590-A5642-A5643|P7": {
+     "on": true,
+     "at": 1797879726384,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5629-A5586-A5590-A5642-A5643|P8": {
+     "on": true,
+     "at": 1797880319764,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5629-A5586-A5590-A5642-A5643|P9": {
+     "on": true,
+     "at": 1797880448412,
+     "op": "Natalia",
+     "via": "qr"
+    }
+   }
+  }
+ },
+ {
+  "id": "SAL-DUA-840343",
+  "titulo": "DUA 840343 · LUMIEN LTDA · A5644 · A5645 · A5646 · 4 PLT",
+  "nota": "Salida hecha desde el tablero",
+  "fecha": "2026-12-21",
+  "creado": "2026-12-21T19:44:07.141Z",
+  "estado": "cerrada",
+  "grupos": [
+   {
+    "clave": "A5644-A5645-A5646",
+    "alias": [
+     "A5644-A5645-A5646",
+     "A5644",
+     "A5645",
+     "A5646"
+    ],
+    "nombre": "YURYS FREE SHOP · A5644 · A5645 · A5646",
+    "cliente": "LUMIEN LTDA",
+    "entrega": "YURYS FREE SHOP",
+    "carpeta": "LUMIEN-A5644-A5645-A5646-18DIC26",
+    "armo": "Denis",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 582,
+      "items": [
+       [
+        "202",
+        "VINO VALDIVIESO CABALLO LOCO APALTA ETIQUETA AZUL 2023 750 ML",
+        180
+       ],
+       [
+        "2764",
+        "VINO VALDIVIESO CABALLO LOCO LIMARI AMARILLO 2023 750 ML",
+        90
+       ],
+       [
+        "2765",
+        "VINO VALDIVIESO CABALLO LOCO MAIPO ROJO 2023 750 ML",
+        180
+       ],
+       [
+        "2766",
+        "VINO VALDIVIESO CABALLO LOCO SAGRADA FAMILIA ETIQUETA VERDE 2023 750 ML",
+        72
+       ],
+       [
+        "3131",
+        "VINO VALDIVIESO CABALLO LOCO PIRQUE 2024 750 ML",
+        60
+       ]
+      ]
+     },
+     {
+      "p": "P2",
+      "bot": 960,
+      "items": [
+       [
+        "2052",
+        "VINO VALDIVIESO CABALLO LOCO EXPERIMENTAL GRANITICO 2018 750 ML",
+        60
+       ],
+       [
+        "2152",
+        "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO 1000 ML",
+        36
+       ],
+       [
+        "2153",
+        "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO 500 ML",
+        36
+       ],
+       [
+        "2259",
+        "VINO ARGIANO BRUNELLO DI MONTALCINO DOCG 2020 750 ML",
+        24
+       ],
+       [
+        "3237",
+        "VODKA EXCLUSIV 2 CITRON 40% 0.200",
+        240
+       ],
+       [
+        "3239",
+        "VODKA EXCLUSIV 3 RASPBERRY 37% 0.200",
+        240
+       ],
+       [
+        "3241",
+        "VODKA EXCLUSIV 4 PEACH 35% 0.200",
+        240
+       ],
+       [
+        "3400",
+        "VINO VALDIVIESO CABALLO LOCO GRAND CRU NORTE VERDE 750 ML",
+        84
+       ]
+      ]
+     },
+     {
+      "p": "P3",
+      "bot": 372,
+      "items": [
+       [
+        "2978",
+        "VINO PINTIA 2021 375 ML",
+        372
+       ]
+      ]
+     },
+     {
+      "p": "P4",
+      "bot": 720,
+      "items": [
+       [
+        "2978",
+        "VINO PINTIA 2021 375 ML",
+        720
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "cerrada": "2026-12-21T19:44:07.141Z",
+  "resultado": {
+   "matricula": "FTP2862",
+   "chofer": "V.Guia",
+   "op": "Natalia",
+   "ok": 4,
+   "total": 4,
+   "faltan": [],
+   "motivo": "",
+   "fotos": [
+    "camion_1.jpg"
+   ],
+   "m": {
+    "A5644-A5645-A5646|P1": {
+     "on": true,
+     "at": 1797882033718,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5644-A5645-A5646|P2": {
+     "on": true,
+     "at": 1797881727402,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5644-A5645-A5646|P3": {
+     "on": true,
+     "at": 1797881819823,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5644-A5645-A5646|P4": {
+     "on": true,
+     "at": 1797881677667,
+     "op": "Natalia",
+     "via": "qr"
+    }
+   }
+  }
  }
 ]
