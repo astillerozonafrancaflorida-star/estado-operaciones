@@ -1,5 +1,5 @@
 {
- "generado": "21/12 08:27",
+ "generado": "21/12 08:54",
  "sos": [
   {
    "so": "S00519",
@@ -44,33 +44,6 @@
      "qty": 300,
      "hay": 0,
      "llega": "26/00945 · llega 28/12"
-    }
-   ],
-   "presupuesto": true,
-   "cerveza": false
-  },
-  {
-   "so": "S00516",
-   "cliente": "BARIDER SA",
-   "entrega": "COLONIA EXPRESS",
-   "fecha": "2026-12-18",
-   "lineas": 12,
-   "botellas": 1404,
-   "parcial": false,
-   "falta": [
-    {
-     "code": "967",
-     "name": "LICOR COINTREAU NOIR 700 ML",
-     "qty": 60,
-     "hay": 24,
-     "llega": "26/00980 · llega 23/12"
-    },
-    {
-     "code": "3614",
-     "name": "LICOR COINTREAU SPICY 700 ML",
-     "qty": 60,
-     "hay": 0,
-     "llega": "26/00980 · llega 23/12"
     }
    ],
    "presupuesto": true,
@@ -630,7 +603,16 @@
    "cerveza": false
   }
  ],
- "falta": {},
+ "falta": {
+  "A5691-IzPpfNYP": [
+   {
+    "code": "3614",
+    "name": "LICOR COINTREAU SPICY 700 ML",
+    "qty": 60,
+    "llega": "26/00980 · llega 23/12"
+   }
+  ]
+ },
  "facturas": [
   {
    "fac": "A5690",
