@@ -1,6 +1,29 @@
 {
- "generado": "22/12 11:12",
+ "generado": "22/12 12:11",
  "sos": [
+  {
+   "so": "S00526",
+   "cliente": "BRANDARG SAS",
+   "entrega": "",
+   "fecha": "2026-12-22",
+   "lineas": 1,
+   "botellas": 5040,
+   "parcial": false,
+   "falta": [
+    {
+     "code": "1014",
+     "name": "CERVEZA BUDWEISER LATA 473 ML",
+     "qty": 5040,
+     "hay": 0,
+     "llega": ""
+    }
+   ],
+   "presupuesto": false,
+   "cerveza": true,
+   "destino": "HUGO ROBERTO CASTILLO · MANTRA FREE SHOP",
+   "zona": "RIVERA",
+   "local": "MANTRA FREE SHOP"
+  },
   {
    "so": "S00525",
    "cliente": "BRANDARG SAS",
