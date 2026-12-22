@@ -1,6 +1,29 @@
 {
- "generado": "22/12 10:10",
+ "generado": "22/12 11:11",
  "sos": [
+  {
+   "so": "S00525",
+   "cliente": "BRANDARG SAS",
+   "entrega": "",
+   "fecha": "2026-12-22",
+   "lineas": 1,
+   "botellas": 10080,
+   "parcial": false,
+   "falta": [
+    {
+     "code": "1014",
+     "name": "CERVEZA BUDWEISER LATA 473 ML",
+     "qty": 10080,
+     "hay": 0,
+     "llega": ""
+    }
+   ],
+   "presupuesto": false,
+   "cerveza": true,
+   "destino": "HESS ARIEL CORDOBA DA SILVA · CORDOBA FREE SHOP",
+   "zona": "RIVERA",
+   "local": "CORDOBA FREE SHOP"
+  },
   {
    "so": "S00509",
    "cliente": "BRANDARG SAS",
