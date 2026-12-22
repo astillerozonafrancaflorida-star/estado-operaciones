@@ -11035,5 +11035,97 @@
   "lineas": 15,
   "botellas": 622,
   "creado": "2026-12-22T11:41:44.182477+00:00"
+ },
+ {
+  "id": "ubicar-unir-p21-2212-8tRgJnef",
+  "tipo": "ubicar",
+  "titulo": "🔀 Unir · Unir mercadería esparcida P21",
+  "cliente": "16 movimientos · sacar las pocas unidades y llevarlas a la ubicación principal del producto",
+  "entrega": "",
+  "lineas": 16,
+  "botellas": 256,
+  "items": [
+   [
+    "2897",
+    "VINO ANTINORI PIAN DELLE VIGNE BRUNELLO DI MONTALCINO 2021 750 ML",
+    24
+   ],
+   [
+    "1478",
+    "VINO MARQUES DE MURRIETA CASTILLO YGAY TINTO 2012 750 ML",
+    6
+   ],
+   [
+    "2547",
+    "VINO ANTINORI VILLA ANTINORI ROSSO 2023 750 ML",
+    6
+   ],
+   [
+    "2972",
+    "VINO MARQUES DE MURRIETA GRAN RESERVA TINTO 2018 750 ML",
+    14
+   ],
+   [
+    "2972",
+    "VINO MARQUES DE MURRIETA GRAN RESERVA TINTO 2018 750 ML",
+    24
+   ],
+   [
+    "3166",
+    "VINO OPORTO SANDEMAN 10 AÑOS TAWNY 750 ML",
+    30
+   ],
+   [
+    "2259",
+    "VINO ARGIANO BRUNELLO DI MONTALCINO DOCG 2020 750 ML",
+    6
+   ],
+   [
+    "3302",
+    "VINO DOMAINE FAIVELEY BOURGOGNE CHARDONNAY 2023 750 ML",
+    12
+   ],
+   [
+    "3393",
+    "VINO FRESCOBALDI CASTELGIOCONDO BRUNELLO DI MONTALCINO 2021 750 ML",
+    20
+   ],
+   [
+    "2236",
+    "VINO MARKUS MOLITOR HAUS KLOSTERBERG PINOT NOIR 2022 750 ML",
+    12
+   ],
+   [
+    "839",
+    "VINO OPORTO NIEPOORT RUBY 750 ML",
+    6
+   ],
+   [
+    "640",
+    "VINO SAN MARZANO COLLEZIONE 50 VINO ROSSO D'ITALIA 750 ML",
+    30
+   ],
+   [
+    "1815",
+    "VINO GARCES SILVA AMAYNA PINOT NOIR 2022 750 ML",
+    12
+   ],
+   [
+    "2355",
+    "VINO GARCES SILVA AMAYNA PINOT NOIR 2023 750 ML",
+    30
+   ],
+   [
+    "2833",
+    "VINO VEGA SICILIA UNICO 2016 750 ML",
+    6
+   ],
+   [
+    "3131",
+    "VINO VALDIVIESO CABALLO LOCO PIRQUE 2024 750 ML",
+    18
+   ]
+  ],
+  "creado": "2026-12-22T15:37:13.900081+00:00"
  }
 ]
