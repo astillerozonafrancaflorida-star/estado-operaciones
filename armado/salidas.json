@@ -14869,5 +14869,65 @@
     "sueltos": 0
    }
   ]
+ },
+ {
+  "id": "SAL-AUTO-A5683-A5569-e2lmazIn",
+  "titulo": "MARIO H VIDALES · A5683 · A5569 · A5688 · A5689 · 2 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "22/12",
+  "creado": "2026-12-22T18:11-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5683-A5569",
+    "alias": [
+     "A5569",
+     "A5683",
+     "A5683-A5569",
+     "A5688",
+     "A5689"
+    ],
+    "nombre": "MARIO FREE SHOP · A5683 · A5569 · A5688 · A5689",
+    "cliente": "MARIO H VIDALES Y CIA SC",
+    "entrega": "MARIO FREE SHOP",
+    "carpeta": "MARIO-A5683-A5569-A5688-A5689-22DIC26",
+    "armo": "Denis Pecora y Brian",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 290,
+      "items": [
+       [
+        "1478",
+        "VINO MARQUES DE MURRIETA CASTILLO YGAY TINTO 2012 750 ML",
+        120
+       ],
+       [
+        "3393",
+        "VINO FRESCOBALDI CASTELGIOCONDO BRUNELLO DI MONTALCINO 2021 750 ML",
+        120
+       ],
+       [
+        "379",
+        "COPA DE VINO ZALTO BORDEAUX X 1",
+        50
+       ]
+      ]
+     },
+     {
+      "p": "P2",
+      "bot": 600,
+      "items": [
+       [
+        "15",
+        "CHAMPAGNE MOET CHANDON BRUT IMPERIAL SIN ESTUCHE 750 ML",
+        600
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
  }
 ]

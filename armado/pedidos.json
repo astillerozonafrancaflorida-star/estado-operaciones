@@ -10106,7 +10106,52 @@
   "entrega": "MARIO FREE SHOP",
   "lineas": 4,
   "botellas": 890,
-  "creado": "2026-12-18T13:52:37.768565+00:00"
+  "creado": "2026-12-18T13:52:37.768565+00:00",
+  "listo": {
+   "carpeta": "MARIO-A5683-A5569-A5688-A5689-22DIC26",
+   "armo": "Denis Pecora y Brian",
+   "fecha": "2026-12-22T20:19:13.198Z",
+   "ok": 4,
+   "n": 4,
+   "bot": 890,
+   "lin": [
+    [
+     "15",
+     "CHAMPAGNE MOET CHANDON BRUT IMPERIAL SIN ESTUCHE 750 ML",
+     600,
+     600
+    ],
+    [
+     "1478",
+     "VINO MARQUES DE MURRIETA CASTILLO YGAY TINTO 2012 750 ML",
+     120,
+     120
+    ],
+    [
+     "3393",
+     "VINO FRESCOBALDI CASTELGIOCONDO BRUNELLO DI MONTALCINO 2021 750 ML",
+     120,
+     120
+    ],
+    [
+     "379",
+     "COPA DE VINO ZALTO BORDEAUX X 1",
+     50,
+     50
+    ]
+   ],
+   "pal": 2,
+   "inicio": 1797889587793,
+   "fin": 1797970439616,
+   "activo_min": 0.0,
+   "lab_min": 494.0,
+   "lineas": 4,
+   "min_linea": 0.0,
+   "seg_bot": 0.0,
+   "inicio_txt": "21/12 18:46",
+   "fin_txt": "22/12 17:13",
+   "activo_txt": "0 min"
+  }
  },
  {
   "id": "ubicar-codigos-2212-b-kPF46Jp4",
