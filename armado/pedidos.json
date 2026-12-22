@@ -11120,15 +11120,6 @@
   "creado": "2026-12-22T15:37:13.900081+00:00"
  },
  {
-  "id": "S00516-oYk9paFl",
-  "titulo": "Pedido S00516",
-  "cliente": "BARIDER SA, COLONIA EXPRESS",
-  "entrega": "COLONIA EXPRESS",
-  "lineas": 12,
-  "botellas": 1368,
-  "creado": "2026-12-21T15:49:57.837108+00:00"
- },
- {
   "id": "ubicar-desarmado-a2694-centillion-YVKbTZiR",
   "tipo": "ubicar",
   "titulo": "📥 Ubicar · Desarmado A2694 · CENTILLION",
@@ -11463,6 +11454,16 @@
     60
    ]
   ],
-  "creado": "2026-12-22T17:50:06.840720+00:00"
+  "creado": "2026-12-22T17:50:06.840720+00:00",
+  "desarmar": true
+ },
+ {
+  "id": "S00516-oYk9paFl",
+  "titulo": "Pedido S00516",
+  "cliente": "BARIDER SA, COLONIA EXPRESS",
+  "entrega": "COLONIA EXPRESS",
+  "lineas": 12,
+  "botellas": 1368,
+  "creado": "2026-12-21T15:49:57.837108+00:00"
  }
 ]
