@@ -11896,7 +11896,7 @@
   "nota": "Automática al terminar el armado",
   "fecha": "17/12",
   "creado": "2026-12-17T11:51-03:00",
-  "estado": "abierta",
+  "estado": "cerrada",
   "grupos": [
    {
     "clave": "A5674",
@@ -12030,7 +12030,41 @@
     ],
     "sueltos": 0
    }
-  ]
+  ],
+  "cerrada": "2026-12-22T13:11:16.469Z",
+  "incluida_en": "SAL-DUA-NEUTAX",
+  "resultado": {
+   "matricula": "MTP6017",
+   "chofer": "Fernández",
+   "op": "Natalia",
+   "ok": 3,
+   "total": 3,
+   "faltan": [],
+   "motivo": "",
+   "fotos": [
+    "camion_1.jpg"
+   ],
+   "m": {
+    "A5674|P1": {
+     "on": true,
+     "at": 1797944146556,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5674|P2": {
+     "on": true,
+     "at": 1797943424777,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5674|P3": {
+     "on": true,
+     "at": 1797944949926,
+     "op": "Natalia",
+     "via": "qr"
+    }
+   }
+  }
  },
  {
   "id": "SAL-AUTO-A5682-YH7Hypw2",
@@ -14559,6 +14593,180 @@
     "A5668|P1": {
      "on": true,
      "at": 1797882335330,
+     "op": "Natalia",
+     "via": "qr"
+    }
+   }
+  }
+ },
+ {
+  "id": "SAL-DUA-NEUTAX",
+  "titulo": "DUA NEUTAX · NEUTAX S.R.L. · A5674 · 3 PLT",
+  "nota": "Salida hecha desde el tablero",
+  "fecha": "2026-12-22",
+  "creado": "2026-12-22T13:11:16.469Z",
+  "estado": "cerrada",
+  "grupos": [
+   {
+    "clave": "A5674",
+    "alias": [
+     "A5674"
+    ],
+    "nombre": "NEUTRAL FREE SHOP · A5674",
+    "cliente": "NEUTAX S.R.L.",
+    "entrega": "NEUTRAL FREE SHOP",
+    "carpeta": "NEUTAX-A5674-16DIC26",
+    "armo": "Brian",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 708,
+      "items": [
+       [
+        "645",
+        "VINO MATEUS ORIGINAL ROSE 750 ML",
+        180
+       ],
+       [
+        "725",
+        "CHAMPAGNE POMMERY BLUE SKY CON ESTUCHE 750 ML",
+        24
+       ],
+       [
+        "1388",
+        "VINO OPORTO TAYLOR`S FINE RUBY 750 ML",
+        60
+       ],
+       [
+        "2520",
+        "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO CHILE MARASCA 250 ML",
+        120
+       ],
+       [
+        "2521",
+        "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO ROMERO MARASCA 250 ML",
+        120
+       ],
+       [
+        "2525",
+        "ACEITE DE OLIVA EXTRA VIRGEN AIRES DE JAEN OLEO MARTOS 500 ML",
+        120
+       ],
+       [
+        "2527",
+        "ACEITE DE OLIVA E.V. AIRES DE JAEN OLEO MARTOS LATA 5000 ML",
+        36
+       ],
+       [
+        "2591",
+        "CHAMPAGNE POMMERY APANAGE BLANC DE BLANC 1874 CON ESTUCHE 750 ML",
+        24
+       ],
+       [
+        "2593",
+        "CHAMPAGNE POMMERY GRAND CRU 2015 CON ESTUCHE 750 ML",
+        24
+       ]
+      ]
+     },
+     {
+      "p": "P2",
+      "bot": 744,
+      "items": [
+       [
+        "1113",
+        "VINO HAMPTON WATER 2024 750 ML",
+        60
+       ],
+       [
+        "1389",
+        "VINO OPORTO TAYLOR`S FINE TAWNY 750ML",
+        60
+       ],
+       [
+        "1390",
+        "VINO OPORTO TAYLOR`S FINE WHITE 750 ML",
+        60
+       ],
+       [
+        "2765",
+        "VINO VALDIVIESO CABALLO LOCO MAIPO ROJO 2023 750 ML",
+        72
+       ],
+       [
+        "2974",
+        "VINO MARQUES DE MURRIETA TINTO 2022 750 ML",
+        120
+       ],
+       [
+        "2979",
+        "VINO MAISON SAINT AIX ROSE 2025 750 ML",
+        60
+       ],
+       [
+        "3350",
+        "VINO LOUIS JADOT CHABLIS 2025 750 ML",
+        60
+       ],
+       [
+        "3399",
+        "VINO VALDIVIESO CABALLO LOCO APALTA ETIQUETA AZUL 2024 750 ML",
+        72
+       ],
+       [
+        "3445",
+        "VINO ALVARO PALACIOS LA VENDIMIA 2019 750 ML",
+        180
+       ]
+      ]
+     },
+     {
+      "p": "P3",
+      "bot": 720,
+      "items": [
+       [
+        "2152",
+        "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO 1000 ML",
+        360
+       ],
+       [
+        "2153",
+        "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO 500 ML",
+        360
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "cerrada": "2026-12-22T13:11:16.469Z",
+  "resultado": {
+   "matricula": "MTP6017",
+   "chofer": "Fernández",
+   "op": "Natalia",
+   "ok": 3,
+   "total": 3,
+   "faltan": [],
+   "motivo": "",
+   "fotos": [
+    "camion_1.jpg"
+   ],
+   "m": {
+    "A5674|P1": {
+     "on": true,
+     "at": 1797944146556,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5674|P2": {
+     "on": true,
+     "at": 1797943424777,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5674|P3": {
+     "on": true,
+     "at": 1797944949926,
      "op": "Natalia",
      "via": "qr"
     }
