@@ -47,6 +47,7 @@ function render(){const q=document.getElementById('q').value.trim().toLowerCase(
     ${TIP.filter(t=>(o[t[0]]||[]).length).map(t=>`<div class="mu" style="margin-top:6px">${t[1]}</div><div class="g">${o[t[0]].map(x=>`<a href="${B+encodeURIComponent(x)}" target="_blank"><img loading="lazy" src="${B+encodeURIComponent(x)}" alt="${esc(x)}"></a>`).join('')}</div>`).join('')}</div>`}).join('')}
 document.getElementById('q').oninput=render;
 document.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{FL=b.dataset.f;document.querySelectorAll('[data-f]').forEach(x=>x.setAttribute('aria-pressed',x===b));render()});
+try{const _q=new URLSearchParams(location.search).get('q');if(_q){document.getElementById('q').value=_q;FL='con';document.querySelectorAll('[data-f]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.f==='con'))}}catch(e){}  // 22/12: fotos.html?q=622
 render();
 
 // ===== Escanear código / leer etiqueta → qué producto es (pedido de Mario 26/11) =====
