@@ -11065,5 +11065,32 @@
   "lineas": 15,
   "botellas": 622,
   "creado": "2026-12-22T11:41:44.182477+00:00"
+ },
+ {
+  "id": "ubicar-codigos-2212-b-kPF46Jp4",
+  "tipo": "ubicar",
+  "titulo": "▥ Escanear códigos · Códigos pendientes (paso a paso)",
+  "cliente": "Moët · Veuve · Minuty · escanear código de botella y caja · no mueve stock",
+  "entrega": "",
+  "lineas": 3,
+  "botellas": 1734,
+  "items": [
+   [
+    "623",
+    "CHAMPAGNE MOET CHANDON BRUT IMPERIAL CON ESTUCHE 750 ML",
+    1260
+   ],
+   [
+    "622",
+    "CHAMPAGNE VEUVE CLICQUOT BRUT CON ESTUCHE 750 ML",
+    438
+   ],
+   [
+    "2431",
+    "VINO MINUTY PRESTIGE ROSE 2024 750 ML",
+    36
+   ]
+  ],
+  "creado": "2026-12-22T12:26:39.909951+00:00"
  }
 ]
