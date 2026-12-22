@@ -10935,15 +10935,6 @@
   "desarmar": true
  },
  {
-  "id": "S00516-oYk9paFl",
-  "titulo": "Pedido S00516",
-  "cliente": "BARIDER SA, COLONIA EXPRESS",
-  "entrega": "COLONIA EXPRESS",
-  "lineas": 12,
-  "botellas": 1368,
-  "creado": "2026-12-21T15:49:57.837108+00:00"
- },
- {
   "id": "ubicar-desarmado-a2708-bfs-livramento-IYssNLAm",
   "tipo": "ubicar",
   "desarmar": true,
@@ -11020,5 +11011,291 @@
    ]
   ],
   "creado": "2026-12-22T19:24:41.010311+00:00"
+ },
+ {
+  "id": "ubicar-desarmado-a2702-bfs-uruguaiana-hxSvq5mM",
+  "tipo": "ubicar",
+  "desarmar": true,
+  "titulo": "📥 Ubicar · Desarmado A2702 · BRASIL FREE SHOP URUGUAIANA",
+  "cliente": "GEMISTER · BRASIL FREE SHOP URUGUAIANA · devolver a ubicaciones (1 pallet. 708 bot.)",
+  "entrega": "",
+  "lineas": 11,
+  "botellas": 708,
+  "items": [
+   [
+    "2519",
+    "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO AJO MARASCA 250 ML",
+    48
+   ],
+   [
+    "2518",
+    "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO ALBAHACA MARASCA 250 ML",
+    48
+   ],
+   [
+    "2520",
+    "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO CHILE MARASCA 250 ML",
+    48
+   ],
+   [
+    "2522",
+    "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO LIMON MARASCA 250 ML",
+    48
+   ],
+   [
+    "2516",
+    "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO TRUFA BLANCA MARASCA 250 ML",
+    48
+   ],
+   [
+    "3174",
+    "CHAMPAGNE VEUVE CLICQUOT BRUT COFFRET ARROW SAO PAULO 750 ML",
+    12
+   ],
+   [
+    "1104",
+    "DULCE DE LECHE LOS NIETITOS CHOCOLATE 400 GRAMOS",
+    96
+   ],
+   [
+    "2224",
+    "DULCE DE LECHE LOS NIETITOS CON AVELLANAS 400 GRAMOS",
+    96
+   ],
+   [
+    "942",
+    "DULCE DE LECHE LOS NIETITOS CON COCO 400 GRAMOS",
+    96
+   ],
+   [
+    "941",
+    "DULCE DE LECHE LOS NIETITOS TRADICIONAL 780 GRAMOS",
+    48
+   ],
+   [
+    "188",
+    "DULCE DE LECHE LOS NIETITOS TRADICIONAL 400 GRAMOS",
+    120
+   ]
+  ],
+  "creado": "2026-12-22T19:26:09.387956+00:00"
+ },
+ {
+  "id": "ubicar-desarmado-a2703-bfs-sao-borja-4XW2iiuZ",
+  "tipo": "ubicar",
+  "desarmar": true,
+  "titulo": "📥 Ubicar · Desarmado A2703 · BRASIL FREE SHOP SÃO BORJA",
+  "cliente": "GEMISTER · BRASIL FREE SHOP SÃO BORJA · devolver a ubicaciones (1 pallet. 1.218 bot.)",
+  "entrega": "",
+  "lineas": 13,
+  "botellas": 1218,
+  "items": [
+   [
+    "2519",
+    "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO AJO MARASCA 250 ML",
+    60
+   ],
+   [
+    "2518",
+    "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO ALBAHACA MARASCA 250 ML",
+    60
+   ],
+   [
+    "2520",
+    "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO CHILE MARASCA 250 ML",
+    60
+   ],
+   [
+    "2522",
+    "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO LIMON MARASCA 250 ML",
+    60
+   ],
+   [
+    "2516",
+    "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO TRUFA BLANCA MARASCA 250 ML",
+    60
+   ],
+   [
+    "622",
+    "CHAMPAGNE VEUVE CLICQUOT BRUT CON ESTUCHE 750 ML",
+    18
+   ],
+   [
+    "75",
+    "LICOR BOTTEGA LIMONCELLO 500 ML",
+    216
+   ],
+   [
+    "3174",
+    "CHAMPAGNE VEUVE CLICQUOT BRUT COFFRET ARROW SAO PAULO 750 ML",
+    24
+   ],
+   [
+    "1104",
+    "DULCE DE LECHE LOS NIETITOS CHOCOLATE 400 GRAMOS",
+    120
+   ],
+   [
+    "2224",
+    "DULCE DE LECHE LOS NIETITOS CON AVELLANAS 400 GRAMOS",
+    120
+   ],
+   [
+    "942",
+    "DULCE DE LECHE LOS NIETITOS CON COCO 400 GRAMOS",
+    120
+   ],
+   [
+    "941",
+    "DULCE DE LECHE LOS NIETITOS TRADICIONAL 780 GRAMOS",
+    60
+   ],
+   [
+    "188",
+    "DULCE DE LECHE LOS NIETITOS TRADICIONAL 400 GRAMOS",
+    240
+   ]
+  ],
+  "creado": "2026-12-22T19:26:11.311581+00:00"
+ },
+ {
+  "id": "ubicar-desarmado-a2705-bfs-quarai-1Cu7QsNu",
+  "tipo": "ubicar",
+  "desarmar": true,
+  "titulo": "📥 Ubicar · Desarmado A2705 · BRASIL FREE SHOP QUARAÍ",
+  "cliente": "GEMISTER · BRASIL FREE SHOP QUARAÍ · devolver a ubicaciones (1 pallet. 456 bot.)",
+  "entrega": "",
+  "lineas": 10,
+  "botellas": 456,
+  "items": [
+   [
+    "2519",
+    "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO AJO MARASCA 250 ML",
+    24
+   ],
+   [
+    "2518",
+    "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO ALBAHACA MARASCA 250 ML",
+    24
+   ],
+   [
+    "2520",
+    "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO CHILE MARASCA 250 ML",
+    24
+   ],
+   [
+    "2522",
+    "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO LIMON MARASCA 250 ML",
+    24
+   ],
+   [
+    "2516",
+    "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO TRUFA BLANCA MARASCA 250 ML",
+    24
+   ],
+   [
+    "1104",
+    "DULCE DE LECHE LOS NIETITOS CHOCOLATE 400 GRAMOS",
+    60
+   ],
+   [
+    "2224",
+    "DULCE DE LECHE LOS NIETITOS CON AVELLANAS 400 GRAMOS",
+    60
+   ],
+   [
+    "942",
+    "DULCE DE LECHE LOS NIETITOS CON COCO 400 GRAMOS",
+    60
+   ],
+   [
+    "941",
+    "DULCE DE LECHE LOS NIETITOS TRADICIONAL 780 GRAMOS",
+    36
+   ],
+   [
+    "188",
+    "DULCE DE LECHE LOS NIETITOS TRADICIONAL 400 GRAMOS",
+    120
+   ]
+  ],
+  "creado": "2026-12-22T19:26:13.261876+00:00"
+ },
+ {
+  "id": "ubicar-desarmado-a2707-bfs-itaqui-DmnNKvB3",
+  "tipo": "ubicar",
+  "desarmar": true,
+  "titulo": "📥 Ubicar · Desarmado A2707 · BRASIL FREE SHOP ITAQUI",
+  "cliente": "GEMISTER · BRASIL FREE SHOP ITAQUI · devolver a ubicaciones (1 pallet. 480 bot.)",
+  "entrega": "",
+  "lineas": 11,
+  "botellas": 480,
+  "items": [
+   [
+    "2518",
+    "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO ALBAHACA MARASCA 250 ML",
+    24
+   ],
+   [
+    "2520",
+    "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO CHILE MARASCA 250 ML",
+    36
+   ],
+   [
+    "2522",
+    "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO LIMON MARASCA 250 ML",
+    36
+   ],
+   [
+    "2516",
+    "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO TRUFA BLANCA MARASCA 250 ML",
+    24
+   ],
+   [
+    "622",
+    "CHAMPAGNE VEUVE CLICQUOT BRUT CON ESTUCHE 750 ML",
+    6
+   ],
+   [
+    "3174",
+    "CHAMPAGNE VEUVE CLICQUOT BRUT COFFRET ARROW SAO PAULO 750 ML",
+    6
+   ],
+   [
+    "1104",
+    "DULCE DE LECHE LOS NIETITOS CHOCOLATE 400 GRAMOS",
+    60
+   ],
+   [
+    "2224",
+    "DULCE DE LECHE LOS NIETITOS CON AVELLANAS 400 GRAMOS",
+    60
+   ],
+   [
+    "942",
+    "DULCE DE LECHE LOS NIETITOS CON COCO 400 GRAMOS",
+    60
+   ],
+   [
+    "941",
+    "DULCE DE LECHE LOS NIETITOS TRADICIONAL 780 GRAMOS",
+    48
+   ],
+   [
+    "188",
+    "DULCE DE LECHE LOS NIETITOS TRADICIONAL 400 GRAMOS",
+    120
+   ]
+  ],
+  "creado": "2026-12-22T19:26:15.366863+00:00"
+ },
+ {
+  "id": "S00516-oYk9paFl",
+  "titulo": "Pedido S00516",
+  "cliente": "BARIDER SA, COLONIA EXPRESS",
+  "entrega": "COLONIA EXPRESS",
+  "lineas": 12,
+  "botellas": 1368,
+  "creado": "2026-12-21T15:49:57.837108+00:00"
  }
 ]
