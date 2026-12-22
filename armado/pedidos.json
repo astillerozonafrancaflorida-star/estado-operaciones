@@ -11127,5 +11127,342 @@
   "lineas": 12,
   "botellas": 1368,
   "creado": "2026-12-21T15:49:57.837108+00:00"
+ },
+ {
+  "id": "ubicar-desarmado-a2694-centillion-YVKbTZiR",
+  "tipo": "ubicar",
+  "titulo": "📥 Ubicar · Desarmado A2694 · CENTILLION",
+  "cliente": "CENTILLION LTDA · PARIS DUTY FREE · devolver a ubicaciones (4 pallets, 1.894 bot.)",
+  "entrega": "",
+  "lineas": 65,
+  "botellas": 1894,
+  "items": [
+   [
+    "2516",
+    "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO TRUFA BLANCA MARASCA 250 ML",
+    30
+   ],
+   [
+    "2517",
+    "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO TRUFA NEGRA MARASCA 250 ML",
+    30
+   ],
+   [
+    "1",
+    "CHAMPAGNE VEUVE CLICQUOT BRUT SIN ESTUCHE 750 ML",
+    24
+   ],
+   [
+    "327",
+    "ESPUMANTE BOTTEGA 0 WHITE  750 ML",
+    24
+   ],
+   [
+    "1028",
+    "ESPUMANTE MILLESIMATO BOTTEGA BRUT 750 ML",
+    24
+   ],
+   [
+    "16",
+    "PROSECCO BOTTEGA GOLD 750 ML",
+    24
+   ],
+   [
+    "968",
+    "BRANDY SAINT REMY VSOP 700 ML",
+    48
+   ],
+   [
+    "969",
+    "BRANDY SAINT REMY XO 700 ML",
+    48
+   ],
+   [
+    "1520",
+    "VINO QUITAPENAS MALAGA 2024 750 ML",
+    24
+   ],
+   [
+    "966",
+    "LICOR COINTREAU 700 ML",
+    60
+   ],
+   [
+    "967",
+    "LICOR COINTREAU NOIR 700 ML",
+    24
+   ],
+   [
+    "1442",
+    "PONCHE KUBA 700 ML",
+    120
+   ],
+   [
+    "2375",
+    "LICOR AMARGUINHA BITTER ALMOND CON ESTUCHE 700 ML",
+    24
+   ],
+   [
+    "2374",
+    "LICOR BEIRAO CON ESTUCHE 700 ML",
+    24
+   ],
+   [
+    "49",
+    "LICOR BOTTEGA CANNELLA 500 ML",
+    24
+   ],
+   [
+    "96",
+    "LICOR BOTTEGA CREMA DE LIMONCINO 500 ML",
+    24
+   ],
+   [
+    "1029",
+    "LICOR BOTTEGA LATTE MACCHIATO 500 ML",
+    24
+   ],
+   [
+    "2696",
+    "LICOR BOTTEGA LIMONCELLO 1000 ML",
+    60
+   ],
+   [
+    "75",
+    "LICOR BOTTEGA LIMONCELLO 500 ML",
+    60
+   ],
+   [
+    "1533",
+    "LICOR BOTTEGA LIMONCINO 0.0 500 ML",
+    30
+   ],
+   [
+    "90",
+    "LICOR BOTTEGA MELONCINO 500 ML",
+    60
+   ],
+   [
+    "595",
+    "LICOR BOTTEGA NEGRONI  700 ML",
+    60
+   ],
+   [
+    "579",
+    "LICOR BOTTEGA POMEGRANATE 500 ML",
+    12
+   ],
+   [
+    "2157",
+    "CREMA DE WHISKY ANDALUSI 700 ML",
+    24
+   ],
+   [
+    "1388",
+    "VINO OPORTO TAYLOR`S FINE RUBY 750 ML",
+    24
+   ],
+   [
+    "1389",
+    "VINO OPORTO TAYLOR`S FINE TAWNY 750ML",
+    24
+   ],
+   [
+    "820",
+    "VERMUT YZAGUIRRE BLANCO 1 LITRO",
+    12
+   ],
+   [
+    "818",
+    "VERMUT YZAGUIRRE ROJO 1 LITRO",
+    24
+   ],
+   [
+    "1615",
+    "VINO LEITZ EINS ZWEI ZERO CHARDONNAY 750 ML",
+    24
+   ],
+   [
+    "1614",
+    "VINO LEITZ EINS ZWEI ZERO RIESLING 750 ML",
+    24
+   ],
+   [
+    "1616",
+    "VINO LEITZ ZERO POINT FIVE CABERNET SAUVIGNON 750 ML",
+    24
+   ],
+   [
+    "1617",
+    "VINO LEITZ ZERO POINT FIVE PINOT NOIR 750 ML",
+    24
+   ],
+   [
+    "2412",
+    "VINO CHATEAU LOS BOLDOS GRAN RESERVA CABERNET 2023 750 ML",
+    48
+   ],
+   [
+    "995",
+    "VINO TELMO RODRIGUEZ GABA MENCIA 2020 750 ML",
+    16
+   ],
+   [
+    "1765",
+    "VINO TELMO RODRIGUEZ PEGASO ZETA 2022 750 ML",
+    24
+   ],
+   [
+    "2028",
+    "VINO CUNE GRAN RESERVA 2018 750 ML",
+    24
+   ],
+   [
+    "2840",
+    "VINO ALION 2022 750 ML",
+    12
+   ],
+   [
+    "2843",
+    "VINO PINTIA 2021 750 ML",
+    12
+   ],
+   [
+    "2965",
+    "VINO MACAN 2021 750 ML",
+    6
+   ],
+   [
+    "2969",
+    "VINO MACAN CLASICO 2022 750 ML",
+    6
+   ],
+   [
+    "1960",
+    "VINO HUGEL GEWURZTRAMINER 2023 750 ML",
+    24
+   ],
+   [
+    "1118",
+    "VINO HUGEL RIESLING CLASSIC 2023 750 ML",
+    24
+   ],
+   [
+    "2130",
+    "VINO M. CHAPOUTIER BELLERUCHE ROUGE 2024 750 ML",
+    12
+   ],
+   [
+    "2129",
+    "VINO M. CHAPOUTIER BILA HAUT ROUGE 2021 750 ML",
+    12
+   ],
+   [
+    "3109",
+    "VINO LE PUY EMILIEN 2022 750 ML",
+    6
+   ],
+   [
+    "2552",
+    "VINO TOKAJI OREMUS MANDOLAS BLANCO 2023 750 ML",
+    6
+   ],
+   [
+    "2341",
+    "VINO GAJA IDDA BLANCO 2024 750 ML",
+    12
+   ],
+   [
+    "3180",
+    "VINO ANTINORI CHIANTI CLASSICO VILLA ANTINORI RISERVA 2023 750 ML",
+    12
+   ],
+   [
+    "2898",
+    "VINO ANTINORI PIAN DELLE VIGNE ROSSO DI MONTALCINO 2024 750 ML",
+    12
+   ],
+   [
+    "2547",
+    "VINO ANTINORI VILLA ANTINORI ROSSO 2023 750 ML",
+    24
+   ],
+   [
+    "640",
+    "VINO SAN MARZANO COLLEZIONE 50 VINO ROSSO D'ITALIA 750 ML",
+    12
+   ],
+   [
+    "1432",
+    "VINO MATEUS BRANCO 750 ML",
+    24
+   ],
+   [
+    "3164",
+    "VINO MATEUS DRY ROSE 750 ML",
+    24
+   ],
+   [
+    "645",
+    "VINO MATEUS ORIGINAL ROSE 750 ML",
+    24
+   ],
+   [
+    "2580",
+    "VINO SILK AND SPICE 2023 750 ML",
+    24
+   ],
+   [
+    "2627",
+    "VINO MONTE DE PINHEIROS BLANCO 750 ML",
+    48
+   ],
+   [
+    "2628",
+    "VINO MONTE DE PINHEIROS TINTO 750 ML",
+    48
+   ],
+   [
+    "2313",
+    "VINO ESPORAO ALANDRA BLANCO 2024 750 ML",
+    24
+   ],
+   [
+    "2671",
+    "VINO LOBO DE VASCONCELLOS TINTO 2022 750 ML",
+    24
+   ],
+   [
+    "2004",
+    "VINO PERA GRAVE RESERVA TINTO 2020 750 ML",
+    24
+   ],
+   [
+    "3050",
+    "VINO ZUCCARDI SERIE A CABERNET SAUVIGNON 2025 750 ML",
+    60
+   ],
+   [
+    "3052",
+    "VINO ZUCCARDI SERIE A MALBEC 2025 750 ML",
+    36
+   ],
+   [
+    "3072",
+    "VINO DOMAINE NICO GRAND MERE 2024 750 ML",
+    24
+   ],
+   [
+    "3074",
+    "VINO LUCA OLD VINE MALBEC 2023 750 ML",
+    60
+   ],
+   [
+    "3068",
+    "VINO PIATTELLI RESERVA MALBEC MENDOZA 2024 750 ML",
+    60
+   ]
+  ],
+  "creado": "2026-12-22T17:50:06.840720+00:00"
  }
 ]
