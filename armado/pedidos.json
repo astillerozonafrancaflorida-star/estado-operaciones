@@ -10983,15 +10983,6 @@
   "creado": "2026-12-07T17:10:20.045530+00:00"
  },
  {
-  "id": "S00516-oYk9paFl",
-  "titulo": "Pedido S00516",
-  "cliente": "BARIDER SA, COLONIA EXPRESS",
-  "entrega": "COLONIA EXPRESS",
-  "lineas": 13,
-  "botellas": 1464,
-  "creado": "2026-12-21T15:49:57.837108+00:00"
- },
- {
   "id": "A5683-A5569-e2lmazIn",
   "titulo": "Facturas A5683 · A5569 · A5688 · A5689",
   "cliente": "MARIO H VIDALES Y CIA SC",
@@ -11127,5 +11118,14 @@
    ]
   ],
   "creado": "2026-12-22T15:37:13.900081+00:00"
+ },
+ {
+  "id": "S00516-oYk9paFl",
+  "titulo": "Pedido S00516",
+  "cliente": "BARIDER SA, COLONIA EXPRESS",
+  "entrega": "COLONIA EXPRESS",
+  "lineas": 12,
+  "botellas": 1368,
+  "creado": "2026-12-21T15:49:57.837108+00:00"
  }
 ]
