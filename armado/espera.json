@@ -1,5 +1,5 @@
 {
- "generado": "22/12 16:10",
+ "generado": "22/12 17:10",
  "sos": [
   {
    "so": "S00528",
@@ -416,18 +416,6 @@
    "cerveza": false
   },
   {
-   "so": "S00372",
-   "cliente": "PANTANAL FREESHOP",
-   "entrega": "PANTANAL FREE SHOP",
-   "fecha": "2026-11-17",
-   "lineas": 3,
-   "botellas": 180,
-   "parcial": false,
-   "falta": [],
-   "presupuesto": false,
-   "cerveza": false
-  },
-  {
    "so": "S00361",
    "cliente": "GEMISTER S.A",
    "entrega": "BRASIL FREE SHOP",
@@ -483,13 +471,6 @@
    "destino": "BONDEL · NATURAL FREE SHOP",
    "zona": "CHUY",
    "local": "NATURAL FREE SHOP"
-  },
-  {
-   "fac": "A5702",
-   "cliente": "BARIDER SA",
-   "entrega": "COLONIA EXPRESS",
-   "fecha": "2026-12-22",
-   "so": "S00516"
   },
   {
    "fac": "A5701",
