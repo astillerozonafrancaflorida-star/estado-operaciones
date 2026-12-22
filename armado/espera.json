@@ -1,5 +1,5 @@
 {
- "generado": "22/12 08:25",
+ "generado": "22/12 09:11",
  "sos": [
   {
    "so": "S00509",
@@ -480,13 +480,6 @@
    "so": "S00440"
   },
   {
-   "fac": "A5698",
-   "cliente": "MARIO H VIDALES Y CIA SC",
-   "entrega": "MARIO FREE SHOP",
-   "fecha": "2026-12-21",
-   "so": "S00513"
-  },
-  {
    "fac": "A5697",
    "cliente": "MARIO H VIDALES Y CIA SC",
    "entrega": "MARIO FREE SHOP",
@@ -523,13 +516,6 @@
    "entrega": "MARIO FREE SHOP",
    "fecha": "2026-12-21",
    "so": "S00515"
-  },
-  {
-   "fac": "A5690",
-   "cliente": "MARIO H VIDALES Y CIA SC",
-   "entrega": "MARIO FREE SHOP",
-   "fecha": "2026-12-19",
-   "so": "S00521"
   },
   {
    "fac": "A5686",
