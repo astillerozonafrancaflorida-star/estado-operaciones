@@ -10992,15 +10992,6 @@
   "creado": "2026-12-21T15:49:57.837108+00:00"
  },
  {
-  "id": "A5683-A5569-e2lmazIn",
-  "titulo": "Facturas A5683 · A5569 · A5688 · A5689",
-  "cliente": "MARIO H VIDALES Y CIA SC",
-  "entrega": "MARIO FREE SHOP",
-  "lineas": 4,
-  "botellas": 890,
-  "creado": "2026-12-18T13:52:37.768565+00:00"
- },
- {
   "id": "ubicar-codigos-2212-UimFqDQ7",
   "tipo": "ubicar",
   "titulo": "▥ Escanear códigos · Champagnes y vinos sin código",
@@ -11056,5 +11047,14 @@
    ]
   ],
   "creado": "2026-12-22T11:08:21.201318+00:00"
+ },
+ {
+  "id": "A5683-A5569-e2lmazIn",
+  "titulo": "Facturas A5683 · A5569 · A5688 · A5689 · A5690 · A5698",
+  "cliente": "MARIO H VIDALES Y CIA SC",
+  "entrega": "MARIO FREE SHOP",
+  "lineas": 18,
+  "botellas": 1512,
+  "creado": "2026-12-18T13:52:37.768565+00:00"
  }
 ]
