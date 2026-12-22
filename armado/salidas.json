@@ -14772,5 +14772,102 @@
     }
    }
   }
+ },
+ {
+  "id": "SAL-AUTO-S00516-oYk9paFl",
+  "titulo": "BARIDER / COLONIA EXPRESS · A5702 · S00516 · 2 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "22/12",
+  "creado": "2026-12-22T17:06-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "S00516",
+    "alias": [
+     "A5702",
+     "S00516"
+    ],
+    "nombre": "COLONIA EXPRESS · S00516",
+    "cliente": "BARIDER SA, COLONIA EXPRESS",
+    "entrega": "COLONIA EXPRESS",
+    "carpeta": "BARIDER-S00516-22DIC26",
+    "armo": "Denis Pecora",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 912,
+      "items": [
+       [
+        "2525",
+        "ACEITE DE OLIVA EXTRA VIRGEN AIRES DE JAEN OLEO MARTOS 500 ML",
+        240
+       ],
+       [
+        "2521",
+        "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO ROMERO MARASCA 250 ML",
+        240
+       ],
+       [
+        "2520",
+        "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO CHILE MARASCA 250 ML",
+        240
+       ],
+       [
+        "966",
+        "LICOR COINTREAU 700 ML",
+        72
+       ],
+       [
+        "1442",
+        "PONCHE KUBA 700 ML",
+        60
+       ],
+       [
+        "622",
+        "CHAMPAGNE VEUVE CLICQUOT BRUT CON ESTUCHE 750 ML",
+        60
+       ]
+      ]
+     },
+     {
+      "p": "P2",
+      "bot": 450,
+      "items": [
+       [
+        "2153",
+        "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO 500 ML",
+        240
+       ],
+       [
+        "394",
+        "LICOR BOTTEGA PANNA COTTA 500 ML",
+        60
+       ],
+       [
+        "1533",
+        "LICOR BOTTEGA LIMONCINO 0.0 500 ML",
+        60
+       ],
+       [
+        "923",
+        "VERMOUTH ROSSO BOTTEGA 750 ML",
+        48
+       ],
+       [
+        "2294",
+        "WHISKY GLENMORANGIE THE ORIGINAL 12 AÑOS 1000 ML",
+        24
+       ],
+       [
+        "967",
+        "LICOR COINTREAU NOIR 700 ML",
+        18
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
  }
 ]
