@@ -1,6 +1,41 @@
 {
- "generado": "22/12 14:10",
+ "generado": "22/12 16:10",
  "sos": [
+  {
+   "so": "S00528",
+   "cliente": "BRANDARG SAS",
+   "entrega": "",
+   "fecha": "2026-12-22",
+   "lineas": 1,
+   "botellas": 2688,
+   "parcial": false,
+   "falta": [
+    {
+     "code": "134",
+     "name": "CERVEZA BUDWEISER BOTELLA 355 ML",
+     "qty": 2688,
+     "hay": 0,
+     "llega": ""
+    }
+   ],
+   "presupuesto": false,
+   "cerveza": true,
+   "destino": "YANNUZZI SRL. IALY FREE SHOP",
+   "zona": "CHUY",
+   "local": "YANNUZZI SRL. IALY FREE SHOP"
+  },
+  {
+   "so": "S00527",
+   "cliente": "CENTILLION LTDA",
+   "entrega": "PARIS DUTY FREE",
+   "fecha": "2026-12-22",
+   "lineas": 1,
+   "botellas": 21759,
+   "parcial": false,
+   "falta": [],
+   "presupuesto": true,
+   "cerveza": true
+  },
   {
    "so": "S00526",
    "cliente": "BRANDARG SAS",
@@ -120,29 +155,6 @@
    "local": "CORDOBA FREE SHOP"
   },
   {
-   "so": "S00505",
-   "cliente": "BRANDARG SAS",
-   "entrega": "",
-   "fecha": "2026-12-17",
-   "lineas": 1,
-   "botellas": 1344,
-   "parcial": false,
-   "falta": [
-    {
-     "code": "161",
-     "name": "CERVEZA BUDWEISER LIGHT BOTELLA 355 ML",
-     "qty": 1344,
-     "hay": 0,
-     "llega": ""
-    }
-   ],
-   "presupuesto": false,
-   "cerveza": true,
-   "destino": "DANIEL CHIRICO · ZEBRA FREE SHOP",
-   "zona": "RIVERA",
-   "local": "ZEBRA FREE SHOP"
-  },
-  {
    "so": "S00503",
    "cliente": "BRANDARG SAS",
    "entrega": "",
@@ -257,36 +269,6 @@
    "cerveza": true
   },
   {
-   "so": "S00467",
-   "cliente": "BRANDARG SAS",
-   "entrega": "",
-   "fecha": "2026-12-08",
-   "lineas": 2,
-   "botellas": 4032,
-   "parcial": true,
-   "falta": [
-    {
-     "code": "161",
-     "name": "CERVEZA BUDWEISER LIGHT BOTELLA 355 ML",
-     "qty": 1344,
-     "hay": 0,
-     "llega": ""
-    },
-    {
-     "code": "134",
-     "name": "CERVEZA BUDWEISER BOTELLA 355 ML",
-     "qty": 2688,
-     "hay": 0,
-     "llega": ""
-    }
-   ],
-   "presupuesto": false,
-   "cerveza": true,
-   "destino": "SILVIO FOSSATI · SHOPPING CHINA CHUY",
-   "zona": "CHUY",
-   "local": "SHOPPING CHINA CHUY"
-  },
-  {
    "so": "S00464",
    "cliente": "BRANDARG SAS",
    "entrega": "",
@@ -315,29 +297,6 @@
    "destino": "TIAME · NEPAL FREE SHOP",
    "zona": "RIVERA",
    "local": "NEPAL FREE SHOP"
-  },
-  {
-   "so": "S00410",
-   "cliente": "BRANDARG SAS",
-   "entrega": "",
-   "fecha": "2026-11-25",
-   "lineas": 1,
-   "botellas": 4032,
-   "parcial": true,
-   "falta": [
-    {
-     "code": "134",
-     "name": "CERVEZA BUDWEISER BOTELLA 355 ML",
-     "qty": 4032,
-     "hay": 0,
-     "llega": ""
-    }
-   ],
-   "presupuesto": false,
-   "cerveza": true,
-   "destino": "BONDEL · NATURAL FREE SHOP",
-   "zona": "CHUY",
-   "local": "NATURAL FREE SHOP"
   },
   {
    "so": "S00366",
@@ -493,17 +452,45 @@
    "cerveza": false
   }
  ],
- "falta": {
-  "S00516-oYk9paFl": [
-   {
-    "code": "3614",
-    "name": "LICOR COINTREAU SPICY 700 ML",
-    "qty": 60,
-    "llega": "26/00980 · llega 23/12"
-   }
-  ]
- },
+ "falta": {},
  "facturas": [
+  {
+   "fac": "A5705",
+   "cliente": "BRANDARG SAS",
+   "entrega": "",
+   "fecha": "2026-12-22",
+   "so": "S00505",
+   "destino": "DANIEL CHIRICO · ZEBRA FREE SHOP",
+   "zona": "RIVERA",
+   "local": "ZEBRA FREE SHOP"
+  },
+  {
+   "fac": "A5704",
+   "cliente": "BRANDARG SAS",
+   "entrega": "",
+   "fecha": "2026-12-22",
+   "so": "S00467",
+   "destino": "SILVIO FOSSATI · SHOPPING CHINA CHUY",
+   "zona": "CHUY",
+   "local": "SHOPPING CHINA CHUY"
+  },
+  {
+   "fac": "A5703",
+   "cliente": "BRANDARG SAS",
+   "entrega": "",
+   "fecha": "2026-12-22",
+   "so": "S00410",
+   "destino": "BONDEL · NATURAL FREE SHOP",
+   "zona": "CHUY",
+   "local": "NATURAL FREE SHOP"
+  },
+  {
+   "fac": "A5702",
+   "cliente": "BARIDER SA",
+   "entrega": "COLONIA EXPRESS",
+   "fecha": "2026-12-22",
+   "so": "S00516"
+  },
   {
    "fac": "A5701",
    "cliente": "PROMEDICO S.A.",
