@@ -1,6 +1,18 @@
 {
- "generado": "22/12 14:10",
+ "generado": "22/12 15:11",
  "sos": [
+  {
+   "so": "S00527",
+   "cliente": "CENTILLION LTDA",
+   "entrega": "PARIS DUTY FREE",
+   "fecha": "2026-12-22",
+   "lineas": 1,
+   "botellas": 21759,
+   "parcial": false,
+   "falta": [],
+   "presupuesto": true,
+   "cerveza": true
+  },
   {
    "so": "S00526",
    "cliente": "BRANDARG SAS",
@@ -491,19 +503,29 @@
    "falta": [],
    "presupuesto": false,
    "cerveza": false
+  },
+  {
+   "so": "S00104",
+   "cliente": "CENTILLION LTDA",
+   "entrega": "",
+   "fecha": "2026-08-24",
+   "lineas": 65,
+   "botellas": 1894,
+   "parcial": true,
+   "falta": [],
+   "presupuesto": false,
+   "cerveza": false
   }
  ],
- "falta": {
-  "S00516-oYk9paFl": [
-   {
-    "code": "3614",
-    "name": "LICOR COINTREAU SPICY 700 ML",
-    "qty": 60,
-    "llega": "26/00980 · llega 23/12"
-   }
-  ]
- },
+ "falta": {},
  "facturas": [
+  {
+   "fac": "A5702",
+   "cliente": "BARIDER SA",
+   "entrega": "COLONIA EXPRESS",
+   "fecha": "2026-12-22",
+   "so": "S00516"
+  },
   {
    "fac": "A5701",
    "cliente": "PROMEDICO S.A.",
