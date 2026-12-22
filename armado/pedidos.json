@@ -9024,15 +9024,6 @@
   }
  },
  {
-  "id": "A5621-kmw63lI7",
-  "titulo": "Factura A5621",
-  "cliente": "IBERPARK SA",
-  "entrega": "IBERPARK SA",
-  "lineas": 1,
-  "botellas": 360,
-  "creado": "2026-12-07T17:10:20.045530+00:00"
- },
- {
   "id": "A5611-pxBxmSO7",
   "titulo": "Facturas A5611 · A5626",
   "cliente": "IBERPARK SA",
@@ -10362,16 +10353,6 @@
   }
  },
  {
-  "id": "A5683-A5569-e2lmazIn",
-  "titulo": "Facturas A5683 · A5569",
-  "cliente": "MARIO H VIDALES Y CIA SC",
-  "entrega": "MARIO FREE SHOP",
-  "lineas": 3,
-  "botellas": 840,
-  "creado": "2026-12-18T13:52:37.768565+00:00",
-  "nota": "120 YGAY"
- },
- {
   "id": "ubicar-espana-26-00967-M7RMefUl",
   "tipo": "ubicar",
   "titulo": "📥 Ubicar · Ingreso contenedor España 26/00967",
@@ -10993,6 +10974,15 @@
   ]
  },
  {
+  "id": "A5621-kmw63lI7",
+  "titulo": "Factura A5621",
+  "cliente": "IBERPARK SA",
+  "entrega": "IBERPARK SA",
+  "lineas": 1,
+  "botellas": 360,
+  "creado": "2026-12-07T17:10:20.045530+00:00"
+ },
+ {
   "id": "S00516-oYk9paFl",
   "titulo": "Pedido S00516",
   "cliente": "BARIDER SA, COLONIA EXPRESS",
@@ -11000,5 +10990,71 @@
   "lineas": 13,
   "botellas": 1464,
   "creado": "2026-12-21T15:49:57.837108+00:00"
+ },
+ {
+  "id": "ubicar-codigos-2212-UimFqDQ7",
+  "tipo": "ubicar",
+  "titulo": "▥ Escanear códigos · Champagnes y vinos sin código",
+  "cliente": "Escanear código de botella (y caja) · no mueve stock",
+  "entrega": "",
+  "lineas": 9,
+  "botellas": 1802,
+  "items": [
+   [
+    "2784",
+    "CHAMPAGNE KRUG GRANDE CUVEE 173 EDITION CON ESTUCHE 750 ML",
+    18
+   ],
+   [
+    "2785",
+    "CHAMPAGNE LA GRANDE DAME BLANC 2018 750 ML",
+    6
+   ],
+   [
+    "623",
+    "CHAMPAGNE MOET CHANDON BRUT IMPERIAL CON ESTUCHE 750 ML",
+    1260
+   ],
+   [
+    "622",
+    "CHAMPAGNE VEUVE CLICQUOT BRUT CON ESTUCHE 750 ML",
+    438
+   ],
+   [
+    "3404",
+    "VINO CLOUDY BAY SAUVIGNON BLANC 2025 750ML",
+    24
+   ],
+   [
+    "2431",
+    "VINO MINUTY PRESTIGE ROSE 2024 750 ML",
+    36
+   ],
+   [
+    "3425",
+    "VINO ROCK ANGEL 2024 1500 ML",
+    2
+   ],
+   [
+    "2786",
+    "VINO WHISPERING ANGEL 2024 1500 ML",
+    12
+   ],
+   [
+    "2787",
+    "VINO WHISPERING ANGEL 2024 3000 ML",
+    6
+   ]
+  ],
+  "creado": "2026-12-22T11:08:21.201318+00:00"
+ },
+ {
+  "id": "A5683-A5569-e2lmazIn",
+  "titulo": "Facturas A5683 · A5569",
+  "cliente": "MARIO H VIDALES Y CIA SC",
+  "entrega": "MARIO FREE SHOP",
+  "lineas": 4,
+  "botellas": 890,
+  "creado": "2026-12-18T13:52:37.768565+00:00"
  }
 ]
