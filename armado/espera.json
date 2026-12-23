@@ -1,5 +1,5 @@
 {
- "generado": "23/12 13:11",
+ "generado": "23/12 14:10",
  "sos": [
   {
    "so": "S00531",
@@ -309,6 +309,13 @@
  ],
  "falta": {},
  "facturas": [
+  {
+   "fac": "A5717",
+   "cliente": "GEMISTER S.A",
+   "entrega": "BRASIL FREE SHOP",
+   "fecha": "2026-12-23",
+   "so": "S00489"
+  },
   {
    "fac": "A5715",
    "cliente": "BRANDARG SAS",
