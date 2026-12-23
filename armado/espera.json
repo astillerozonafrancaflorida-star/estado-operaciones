@@ -1,20 +1,28 @@
 {
- "generado": "23/12 09:10",
+ "generado": "23/12 10:11",
  "sos": [
   {
-   "so": "S00529",
+   "so": "S00531",
    "cliente": "BRANDARG SAS",
    "entrega": "",
    "fecha": "2026-12-23",
    "lineas": 1,
-   "botellas": 168,
+   "botellas": 2688,
    "parcial": false,
-   "falta": [],
+   "falta": [
+    {
+     "code": "134",
+     "name": "CERVEZA BUDWEISER BOTELLA 355 ML",
+     "qty": 2688,
+     "hay": 0,
+     "llega": ""
+    }
+   ],
    "presupuesto": false,
    "cerveza": true,
-   "destino": "DANIEL CHIRICO · ZEBRA FREE SHOP",
-   "zona": "RIVERA",
-   "local": "ZEBRA FREE SHOP"
+   "destino": "YANNUZZI SRL",
+   "zona": "OTROS",
+   "local": "YANNUZZI SRL"
   },
   {
    "so": "S00528",
@@ -36,7 +44,7 @@
    "presupuesto": false,
    "cerveza": true,
    "destino": "YANNUZZI SRL. IALY FREE SHOP",
-   "zona": "CHUY",
+   "zona": "OTROS",
    "local": "YANNUZZI SRL. IALY FREE SHOP"
   },
   {
@@ -147,29 +155,6 @@
    "cerveza": false
   },
   {
-   "so": "S00506",
-   "cliente": "BRANDARG SAS",
-   "entrega": "",
-   "fecha": "2026-12-17",
-   "lineas": 1,
-   "botellas": 1344,
-   "parcial": false,
-   "falta": [
-    {
-     "code": "161",
-     "name": "CERVEZA BUDWEISER LIGHT BOTELLA 355 ML",
-     "qty": 1344,
-     "hay": 0,
-     "llega": ""
-    }
-   ],
-   "presupuesto": false,
-   "cerveza": true,
-   "destino": "HESS ARIEL CORDOBA DA SILVA · CORDOBA FREE SHOP",
-   "zona": "RIVERA",
-   "local": "CORDOBA FREE SHOP"
-  },
-  {
    "so": "S00503",
    "cliente": "BRANDARG SAS",
    "entrega": "",
@@ -257,36 +242,6 @@
    "local": "VALENTINA FREE SHOP"
   },
   {
-   "so": "S00464",
-   "cliente": "BRANDARG SAS",
-   "entrega": "",
-   "fecha": "2026-12-08",
-   "lineas": 3,
-   "botellas": 8400,
-   "parcial": false,
-   "falta": [
-    {
-     "code": "134",
-     "name": "CERVEZA BUDWEISER BOTELLA 355 ML",
-     "qty": 2688,
-     "hay": 0,
-     "llega": ""
-    },
-    {
-     "code": "161",
-     "name": "CERVEZA BUDWEISER LIGHT BOTELLA 355 ML",
-     "qty": 2688,
-     "hay": 0,
-     "llega": ""
-    }
-   ],
-   "presupuesto": false,
-   "cerveza": true,
-   "destino": "TIAME · NEPAL FREE SHOP",
-   "zona": "RIVERA",
-   "local": "NEPAL FREE SHOP"
-  },
-  {
    "so": "S00366",
    "cliente": "VESPA BERTONE Y AGUINSKY FERNANDEZ",
    "entrega": "LE CARROUSSEL FREE SHOP",
@@ -315,29 +270,6 @@
    "botellas": 480,
    "parcial": true,
    "falta": [],
-   "presupuesto": false,
-   "cerveza": true,
-   "destino": "ABRIL · ALFA FREE SHOP",
-   "zona": "RIVERA",
-   "local": "ALFA FREE SHOP"
-  },
-  {
-   "so": "S00394",
-   "cliente": "BRANDARG SAS",
-   "entrega": "",
-   "fecha": "2026-11-19",
-   "lineas": 1,
-   "botellas": 2688,
-   "parcial": false,
-   "falta": [
-    {
-     "code": "134",
-     "name": "CERVEZA BUDWEISER BOTELLA 355 ML",
-     "qty": 2688,
-     "hay": 0,
-     "llega": ""
-    }
-   ],
    "presupuesto": false,
    "cerveza": true,
    "destino": "ABRIL · ALFA FREE SHOP",
@@ -407,6 +339,46 @@
  ],
  "falta": {},
  "facturas": [
+  {
+   "fac": "A5712",
+   "cliente": "BRANDARG SAS",
+   "entrega": "",
+   "fecha": "2026-12-23",
+   "so": "S00506",
+   "destino": "HESS ARIEL CORDOBA DA SILVA · CORDOBA FREE SHOP",
+   "zona": "RIVERA",
+   "local": "CORDOBA FREE SHOP"
+  },
+  {
+   "fac": "A5711",
+   "cliente": "BRANDARG SAS",
+   "entrega": "",
+   "fecha": "2026-12-23",
+   "so": "S00464",
+   "destino": "TIAME · NEPAL FREE SHOP",
+   "zona": "RIVERA",
+   "local": "NEPAL FREE SHOP"
+  },
+  {
+   "fac": "A5710",
+   "cliente": "BRANDARG SAS",
+   "entrega": "",
+   "fecha": "2026-12-23",
+   "so": "S00530",
+   "destino": "ABRIL · ALFA FREE SHOP",
+   "zona": "RIVERA",
+   "local": "ALFA FREE SHOP"
+  },
+  {
+   "fac": "A5709",
+   "cliente": "BRANDARG SAS",
+   "entrega": "",
+   "fecha": "2026-12-23",
+   "so": "S00529",
+   "destino": "DANIEL CHIRICO · ZEBRA FREE SHOP",
+   "zona": "RIVERA",
+   "local": "ZEBRA FREE SHOP"
+  },
   {
    "fac": "A5708",
    "cliente": "BRANDARG SAS",
