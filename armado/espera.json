@@ -1,30 +1,6 @@
 {
- "generado": "23/12 15:34",
+ "generado": "23/12 16:13",
  "sos": [
-  {
-   "so": "S00290",
-   "cliente": "RECAHO SAS",
-   "entrega": "",
-   "fecha": "2026-10-20",
-   "lineas": 1,
-   "botellas": 480,
-   "parcial": false,
-   "falta": [],
-   "presupuesto": false,
-   "cerveza": false
-  },
-  {
-   "so": "S00361",
-   "cliente": "GEMISTER S.A",
-   "entrega": "BRASIL FREE SHOP",
-   "fecha": "2026-11-11",
-   "lineas": 1,
-   "botellas": 7560,
-   "parcial": true,
-   "falta": [],
-   "presupuesto": false,
-   "cerveza": true
-  },
   {
    "so": "S00373",
    "cliente": "IBERPARK SA",
@@ -528,13 +504,6 @@
    "local": "NATURAL FREE SHOP"
   },
   {
-   "fac": "A5701",
-   "cliente": "PROMEDICO S.A.",
-   "entrega": "BARAO FREE SHOP",
-   "fecha": "2026-12-21",
-   "so": "S00524"
-  },
-  {
    "fac": "A5700",
    "cliente": "LUMIEN LTDA",
    "entrega": "YURYS FREE SHOP",
@@ -798,13 +767,6 @@
    ]
   },
   {
-   "fac": "A5685",
-   "cliente": "PROMEDICO S.A.",
-   "entrega": "BARAO FREE SHOP",
-   "fecha": "2026-12-18",
-   "so": "S00414"
-  },
-  {
    "fac": "A5677",
    "cliente": "BRANDARG SAS",
    "entrega": "BRANDARG",
@@ -837,20 +799,6 @@
      "transito": false
     }
    ]
-  },
-  {
-   "fac": "A5660",
-   "cliente": "PROMEDICO S.A.",
-   "entrega": "BARAO FREE SHOP",
-   "fecha": "2026-12-11",
-   "so": "S00462"
-  },
-  {
-   "fac": "A5595",
-   "cliente": "PROMEDICO S.A.",
-   "entrega": "BARAO FREE SHOP",
-   "fecha": "2026-11-26",
-   "so": "S00424"
   },
   {
    "fac": "A2665",
