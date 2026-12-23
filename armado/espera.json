@@ -1,6 +1,18 @@
 {
- "generado": "23/12 10:11",
+ "generado": "23/12 11:11",
  "sos": [
+  {
+   "so": "S00533",
+   "cliente": "MARIO H VIDALES Y CIA SC",
+   "entrega": "MARIO FREE SHOP",
+   "fecha": "2026-12-23",
+   "lineas": 6,
+   "botellas": 342,
+   "parcial": false,
+   "falta": [],
+   "presupuesto": true,
+   "cerveza": false
+  },
   {
    "so": "S00531",
    "cliente": "BRANDARG SAS",
@@ -212,36 +224,6 @@
    "cerveza": false
   },
   {
-   "so": "S00494",
-   "cliente": "BRANDARG SAS",
-   "entrega": "",
-   "fecha": "2026-12-15",
-   "lineas": 3,
-   "botellas": 6888,
-   "parcial": false,
-   "falta": [
-    {
-     "code": "161",
-     "name": "CERVEZA BUDWEISER LIGHT BOTELLA 355 ML",
-     "qty": 2688,
-     "hay": 0,
-     "llega": ""
-    },
-    {
-     "code": "134",
-     "name": "CERVEZA BUDWEISER BOTELLA 355 ML",
-     "qty": 2688,
-     "hay": 0,
-     "llega": ""
-    }
-   ],
-   "presupuesto": false,
-   "cerveza": true,
-   "destino": "DUGOMMIER · VALENTINA FREE SHOP",
-   "zona": "RIVERA",
-   "local": "VALENTINA FREE SHOP"
-  },
-  {
    "so": "S00366",
    "cliente": "VESPA BERTONE Y AGUINSKY FERNANDEZ",
    "entrega": "LE CARROUSSEL FREE SHOP",
@@ -339,6 +321,26 @@
  ],
  "falta": {},
  "facturas": [
+  {
+   "fac": "A5714",
+   "cliente": "BRANDARG SAS",
+   "entrega": "",
+   "fecha": "2026-12-23",
+   "so": "S00507",
+   "destino": "HUGO ROBERTO CASTILLO · MANTRA FREE SHOP",
+   "zona": "RIVERA",
+   "local": "MANTRA FREE SHOP"
+  },
+  {
+   "fac": "A5713",
+   "cliente": "BRANDARG SAS",
+   "entrega": "",
+   "fecha": "2026-12-23",
+   "so": "S00494",
+   "destino": "DUGOMMIER · VALENTINA FREE SHOP",
+   "zona": "RIVERA",
+   "local": "VALENTINA FREE SHOP"
+  },
   {
    "fac": "A5712",
    "cliente": "BRANDARG SAS",
