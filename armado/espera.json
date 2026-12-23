@@ -1,5 +1,5 @@
 {
- "generado": "23/12 11:11",
+ "generado": "23/12 12:11",
  "sos": [
   {
    "so": "S00533",
@@ -321,6 +321,16 @@
  ],
  "falta": {},
  "facturas": [
+  {
+   "fac": "A5715",
+   "cliente": "BRANDARG SAS",
+   "entrega": "",
+   "fecha": "2026-12-23",
+   "so": "S00396",
+   "destino": "GRUPO FREE · CONTINENTAL FREE SHOP",
+   "zona": "RIVERA",
+   "local": "CONTINENTAL FREE SHOP"
+  },
   {
    "fac": "A5714",
    "cliente": "BRANDARG SAS",
