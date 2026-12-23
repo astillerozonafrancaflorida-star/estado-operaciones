@@ -14876,7 +14876,7 @@
   "nota": "Automática al terminar el armado",
   "fecha": "23/12",
   "creado": "2026-12-23T08:11-03:00",
-  "estado": "abierta",
+  "estado": "cerrada",
   "grupos": [
    {
     "clave": "A5683-A5569",
@@ -14928,6 +14928,120 @@
     ],
     "sueltos": 0
    }
-  ]
+  ],
+  "cerrada": "2026-12-23T18:30:15.232Z",
+  "incluida_en": "SAL-DUA-841105",
+  "resultado": {
+   "matricula": "OTP3659",
+   "chofer": "De Maria",
+   "op": "Natalia",
+   "ok": 2,
+   "total": 2,
+   "faltan": [],
+   "motivo": "",
+   "fotos": [
+    "camion_1.jpg"
+   ],
+   "m": {
+    "A5683-A5569|P1": {
+     "on": true,
+     "at": 1798049911184,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5683-A5569|P2": {
+     "on": true,
+     "at": 1798049902611,
+     "op": "Natalia",
+     "via": "qr"
+    }
+   }
+  }
+ },
+ {
+  "id": "SAL-DUA-841105",
+  "titulo": "DUA 841105 · MARIO H VIDALES Y CIA SC · A5683 · A5569 · A5688 · A5689 · 2 PLT",
+  "nota": "Salida hecha desde el tablero",
+  "fecha": "2026-12-23",
+  "creado": "2026-12-23T18:30:15.232Z",
+  "estado": "cerrada",
+  "grupos": [
+   {
+    "clave": "A5683-A5569",
+    "alias": [
+     "A5683-A5569",
+     "A5683",
+     "A5569",
+     "A5688",
+     "A5689"
+    ],
+    "nombre": "MARIO FREE SHOP · A5683 · A5569 · A5688 · A5689",
+    "cliente": "MARIO H VIDALES Y CIA SC",
+    "entrega": "MARIO FREE SHOP",
+    "carpeta": "MARIO-A5683-A5569-A5688-A5689-22DIC26",
+    "armo": "Denis Pecora y Brian",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 290,
+      "items": [
+       [
+        "379",
+        "COPA DE VINO ZALTO BORDEAUX X 1",
+        50
+       ],
+       [
+        "1478",
+        "VINO MARQUES DE MURRIETA CASTILLO YGAY TINTO 2012 750 ML",
+        120
+       ],
+       [
+        "3393",
+        "VINO FRESCOBALDI CASTELGIOCONDO BRUNELLO DI MONTALCINO 2021 750 ML",
+        120
+       ]
+      ]
+     },
+     {
+      "p": "P2",
+      "bot": 600,
+      "items": [
+       [
+        "15",
+        "CHAMPAGNE MOET CHANDON BRUT IMPERIAL SIN ESTUCHE 750 ML",
+        600
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "cerrada": "2026-12-23T18:30:15.232Z",
+  "resultado": {
+   "matricula": "OTP3659",
+   "chofer": "De Maria",
+   "op": "Natalia",
+   "ok": 2,
+   "total": 2,
+   "faltan": [],
+   "motivo": "",
+   "fotos": [
+    "camion_1.jpg"
+   ],
+   "m": {
+    "A5683-A5569|P1": {
+     "on": true,
+     "at": 1798049911184,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5683-A5569|P2": {
+     "on": true,
+     "at": 1798049902611,
+     "op": "Natalia",
+     "via": "qr"
+    }
+   }
+  }
  }
 ]
