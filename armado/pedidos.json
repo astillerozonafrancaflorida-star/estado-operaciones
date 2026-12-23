@@ -11075,5 +11075,14 @@
    "fin_txt": "22/12 02:24",
    "activo_txt": "0 min"
   }
+ },
+ {
+  "id": "A2712-KyFTlBrC",
+  "titulo": "Factura A2712",
+  "cliente": "CENTILLION LTDA",
+  "entrega": "PARIS DUTY FREE",
+  "lineas": 1,
+  "botellas": 21759,
+  "creado": "2026-12-23T17:48:24.232212+00:00"
  }
 ]
