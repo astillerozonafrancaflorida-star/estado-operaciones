@@ -1,124 +1,123 @@
 {
- "generado": "23/12 14:10",
+ "generado": "23/12 15:13",
  "sos": [
   {
-   "so": "S00531",
-   "cliente": "BRANDARG SAS",
+   "so": "S00290",
+   "cliente": "RECAHO SAS",
    "entrega": "",
-   "fecha": "2026-12-23",
+   "fecha": "2026-10-20",
    "lineas": 1,
-   "botellas": 2688,
-   "parcial": false,
-   "falta": [
-    {
-     "code": "134",
-     "name": "CERVEZA BUDWEISER BOTELLA 355 ML",
-     "qty": 2688,
-     "hay": 0,
-     "llega": ""
-    }
-   ],
-   "presupuesto": false,
-   "cerveza": true,
-   "destino": "YANNUZZI SRL",
-   "zona": "OTROS",
-   "local": "YANNUZZI SRL"
-  },
-  {
-   "so": "S00528",
-   "cliente": "BRANDARG SAS",
-   "entrega": "",
-   "fecha": "2026-12-22",
-   "lineas": 1,
-   "botellas": 2688,
-   "parcial": false,
-   "falta": [
-    {
-     "code": "134",
-     "name": "CERVEZA BUDWEISER BOTELLA 355 ML",
-     "qty": 2688,
-     "hay": 0,
-     "llega": ""
-    }
-   ],
-   "presupuesto": false,
-   "cerveza": true,
-   "destino": "YANNUZZI SRL. IALY FREE SHOP",
-   "zona": "OTROS",
-   "local": "YANNUZZI SRL. IALY FREE SHOP"
-  },
-  {
-   "so": "S00527",
-   "cliente": "CENTILLION LTDA",
-   "entrega": "PARIS DUTY FREE",
-   "fecha": "2026-12-22",
-   "lineas": 1,
-   "botellas": 21759,
+   "botellas": 480,
    "parcial": false,
    "falta": [],
-   "presupuesto": true,
+   "presupuesto": false,
+   "cerveza": false
+  },
+  {
+   "so": "S00361",
+   "cliente": "GEMISTER S.A",
+   "entrega": "BRASIL FREE SHOP",
+   "fecha": "2026-11-11",
+   "lineas": 1,
+   "botellas": 7560,
+   "parcial": true,
+   "falta": [],
+   "presupuesto": false,
    "cerveza": true
   },
   {
-   "so": "S00526",
-   "cliente": "BRANDARG SAS",
+   "so": "S00373",
+   "cliente": "IBERPARK SA",
    "entrega": "",
-   "fecha": "2026-12-22",
-   "lineas": 1,
-   "botellas": 5040,
-   "parcial": false,
-   "falta": [
-    {
-     "code": "1014",
-     "name": "CERVEZA BUDWEISER LATA 473 ML",
-     "qty": 5040,
-     "hay": 0,
-     "llega": ""
-    }
-   ],
-   "presupuesto": false,
-   "cerveza": true,
-   "destino": "HUGO ROBERTO CASTILLO · MANTRA FREE SHOP",
-   "zona": "RIVERA",
-   "local": "MANTRA FREE SHOP"
-  },
-  {
-   "so": "S00525",
-   "cliente": "BRANDARG SAS",
-   "entrega": "",
-   "fecha": "2026-12-22",
-   "lineas": 1,
-   "botellas": 10080,
-   "parcial": false,
-   "falta": [
-    {
-     "code": "1014",
-     "name": "CERVEZA BUDWEISER LATA 473 ML",
-     "qty": 10080,
-     "hay": 0,
-     "llega": ""
-    }
-   ],
-   "presupuesto": false,
-   "cerveza": true,
-   "destino": "HESS ARIEL CORDOBA DA SILVA · CORDOBA FREE SHOP",
-   "zona": "RIVERA",
-   "local": "CORDOBA FREE SHOP"
-  },
-  {
-   "so": "S00509",
-   "cliente": "BRANDARG SAS",
-   "entrega": "",
-   "fecha": "2026-12-17",
-   "lineas": 1,
-   "botellas": 60,
+   "fecha": "2026-11-17",
+   "lineas": 4,
+   "botellas": 192,
    "parcial": false,
    "falta": [],
    "presupuesto": false,
-   "cerveza": false,
-   "destino": "DANIEL CHIRICO · ZEBRA FREE SHOP",
+   "cerveza": false
+  },
+  {
+   "so": "S00374",
+   "cliente": "IBERPARK SA",
+   "entrega": "",
+   "fecha": "2026-11-17",
+   "lineas": 4,
+   "botellas": 720,
+   "parcial": false,
+   "falta": [],
+   "presupuesto": false,
+   "cerveza": false
+  },
+  {
+   "so": "S00376",
+   "cliente": "IBERPARK SA",
+   "entrega": "",
+   "fecha": "2026-11-17",
+   "lineas": 5,
+   "botellas": 252,
+   "parcial": false,
+   "falta": [],
+   "presupuesto": false,
+   "cerveza": false
+  },
+  {
+   "so": "S00395",
+   "cliente": "BRANDARG SAS",
+   "entrega": "",
+   "fecha": "2026-11-19",
+   "lineas": 1,
+   "botellas": 480,
+   "parcial": true,
+   "falta": [],
+   "presupuesto": false,
+   "cerveza": true,
+   "destino": "ABRIL · ALFA FREE SHOP",
    "zona": "RIVERA",
-   "local": "ZEBRA FREE SHOP"
+   "local": "ALFA FREE SHOP"
+  },
+  {
+   "so": "S00366",
+   "cliente": "VESPA BERTONE Y AGUINSKY FERNANDEZ",
+   "entrega": "LE CARROUSSEL FREE SHOP",
+   "fecha": "2026-11-24",
+   "lineas": 1,
+   "botellas": 2,
+   "parcial": false,
+   "falta": [
+    {
+     "code": "965",
+     "name": "COGNAC REMY MARTIN LOUIS XIII 700 ML",
+     "qty": 2,
+     "hay": 0,
+     "llega": "26/00980 · llega 23/12"
+    }
+   ],
+   "presupuesto": false,
+   "cerveza": false
+  },
+  {
+   "so": "S00503",
+   "cliente": "BRANDARG SAS",
+   "entrega": "",
+   "fecha": "2026-12-16",
+   "lineas": 26,
+   "botellas": 1662,
+   "parcial": false,
+   "falta": [
+    {
+     "code": "1581",
+     "name": "LICOR BOTTEGA LIMONCELLO DI SORRENTO 500 ML",
+     "qty": 12,
+     "hay": 6,
+     "llega": ""
+    }
+   ],
+   "presupuesto": false,
+   "cerveza": false,
+   "destino": "DUGOMMIER · VALENTINA FREE SHOP",
+   "zona": "RIVERA",
+   "local": "VALENTINA FREE SHOP"
   },
   {
    "so": "S00508",
@@ -153,168 +152,129 @@
    ],
    "presupuesto": false,
    "cerveza": false
-  },
+  }
+ ],
+ "falta": {},
+ "facturas": [
   {
-   "so": "S00503",
+   "fac": "A5722",
    "cliente": "BRANDARG SAS",
    "entrega": "",
-   "fecha": "2026-12-16",
-   "lineas": 26,
-   "botellas": 1662,
-   "parcial": false,
-   "falta": [
-    {
-     "code": "1581",
-     "name": "LICOR BOTTEGA LIMONCELLO DI SORRENTO 500 ML",
-     "qty": 12,
-     "hay": 6,
-     "llega": ""
-    }
-   ],
-   "presupuesto": false,
-   "cerveza": false,
-   "destino": "DUGOMMIER · VALENTINA FREE SHOP",
+   "fecha": "2026-12-23",
+   "so": "S00509",
+   "destino": "DANIEL CHIRICO · ZEBRA FREE SHOP",
    "zona": "RIVERA",
-   "local": "VALENTINA FREE SHOP"
+   "local": "ZEBRA FREE SHOP"
   },
   {
-   "so": "S00489",
+   "fac": "A5721",
+   "cliente": "BRANDARG SAS",
+   "entrega": "",
+   "fecha": "2026-12-23",
+   "so": "S00526",
+   "falta": [
+    {
+     "code": "1014",
+     "name": "CERVEZA BUDWEISER LATA 473 ML",
+     "qty": 5040,
+     "hay": 0,
+     "llega": "contenedor FNC · fecha a confirmar",
+     "transito": false
+    }
+   ],
+   "destino": "HUGO ROBERTO CASTILLO · MANTRA FREE SHOP",
+   "zona": "RIVERA",
+   "local": "MANTRA FREE SHOP"
+  },
+  {
+   "fac": "A5720",
+   "cliente": "PROMEDICO S.A.",
+   "entrega": "BARAO FREE SHOP",
+   "fecha": "2026-12-23",
+   "so": "S00524",
+   "falta": [
+    {
+     "code": "161",
+     "name": "CERVEZA BUDWEISER LIGHT BOTELLA 355 ML",
+     "qty": 2688,
+     "hay": 0,
+     "llega": "contenedor FNC · fecha a confirmar",
+     "transito": false
+    }
+   ]
+  },
+  {
+   "fac": "A5719",
+   "cliente": "BRANDARG SAS",
+   "entrega": "",
+   "fecha": "2026-12-23",
+   "so": "S00525",
+   "falta": [
+    {
+     "code": "1014",
+     "name": "CERVEZA BUDWEISER LATA 473 ML",
+     "qty": 10080,
+     "hay": 0,
+     "llega": "contenedor FNC · fecha a confirmar",
+     "transito": false
+    }
+   ],
+   "destino": "HESS ARIEL CORDOBA DA SILVA · CORDOBA FREE SHOP",
+   "zona": "RIVERA",
+   "local": "CORDOBA FREE SHOP"
+  },
+  {
+   "fac": "A5718",
+   "cliente": "BRANDARG SAS",
+   "entrega": "",
+   "fecha": "2026-12-23",
+   "so": "S00534",
+   "falta": [
+    {
+     "code": "134",
+     "name": "CERVEZA BUDWEISER BOTELLA 355 ML",
+     "qty": 2688,
+     "hay": 0,
+     "llega": "contenedor FNC · fecha a confirmar",
+     "transito": false
+    }
+   ],
+   "destino": "ITALY",
+   "zona": "OTROS",
+   "local": "ITALY"
+  },
+  {
+   "fac": "A5717",
    "cliente": "GEMISTER S.A",
    "entrega": "BRASIL FREE SHOP",
-   "fecha": "2026-12-16",
-   "lineas": 10,
-   "botellas": 414,
-   "parcial": false,
+   "fecha": "2026-12-23",
+   "so": "S00489",
    "falta": [
     {
      "code": "1976",
      "name": "WHISKY BRUICHLADDICH BLACK ART EDICIÓN 11 24 AÑOS 700 ML",
      "qty": 24,
      "hay": 0,
-     "llega": "26/00980 · llega 23/12"
+     "llega": "26/00980 · llega 23/12",
+     "transito": false
     },
     {
      "code": "3613",
      "name": "WHISKY BRUICHLADDICH GREENER STILL 700 ML",
      "qty": 90,
      "hay": 0,
-     "llega": "26/00980 · llega 23/12"
+     "llega": "26/00980 · llega 23/12",
+     "transito": false
     },
     {
      "code": "3612",
      "name": "WHISKY BRUICHLADDICH YELLOW SUB 700 ML",
      "qty": 180,
      "hay": 0,
-     "llega": "26/00980 · llega 23/12"
+     "llega": "26/00980 · llega 23/12",
+     "transito": false
     }
-   ],
-   "presupuesto": false,
-   "cerveza": false
-  },
-  {
-   "so": "S00366",
-   "cliente": "VESPA BERTONE Y AGUINSKY FERNANDEZ",
-   "entrega": "LE CARROUSSEL FREE SHOP",
-   "fecha": "2026-11-24",
-   "lineas": 1,
-   "botellas": 2,
-   "parcial": false,
-   "falta": [
-    {
-     "code": "965",
-     "name": "COGNAC REMY MARTIN LOUIS XIII 700 ML",
-     "qty": 2,
-     "hay": 0,
-     "llega": "26/00980 · llega 23/12"
-    }
-   ],
-   "presupuesto": false,
-   "cerveza": false
-  },
-  {
-   "so": "S00395",
-   "cliente": "BRANDARG SAS",
-   "entrega": "",
-   "fecha": "2026-11-19",
-   "lineas": 1,
-   "botellas": 480,
-   "parcial": true,
-   "falta": [],
-   "presupuesto": false,
-   "cerveza": true,
-   "destino": "ABRIL · ALFA FREE SHOP",
-   "zona": "RIVERA",
-   "local": "ALFA FREE SHOP"
-  },
-  {
-   "so": "S00376",
-   "cliente": "IBERPARK SA",
-   "entrega": "",
-   "fecha": "2026-11-17",
-   "lineas": 5,
-   "botellas": 252,
-   "parcial": false,
-   "falta": [],
-   "presupuesto": false,
-   "cerveza": false
-  },
-  {
-   "so": "S00374",
-   "cliente": "IBERPARK SA",
-   "entrega": "",
-   "fecha": "2026-11-17",
-   "lineas": 4,
-   "botellas": 720,
-   "parcial": false,
-   "falta": [],
-   "presupuesto": false,
-   "cerveza": false
-  },
-  {
-   "so": "S00373",
-   "cliente": "IBERPARK SA",
-   "entrega": "",
-   "fecha": "2026-11-17",
-   "lineas": 4,
-   "botellas": 192,
-   "parcial": false,
-   "falta": [],
-   "presupuesto": false,
-   "cerveza": false
-  },
-  {
-   "so": "S00361",
-   "cliente": "GEMISTER S.A",
-   "entrega": "BRASIL FREE SHOP",
-   "fecha": "2026-11-11",
-   "lineas": 1,
-   "botellas": 7560,
-   "parcial": true,
-   "falta": [],
-   "presupuesto": false,
-   "cerveza": true
-  },
-  {
-   "so": "S00290",
-   "cliente": "RECAHO SAS",
-   "entrega": "",
-   "fecha": "2026-10-20",
-   "lineas": 1,
-   "botellas": 480,
-   "parcial": false,
-   "falta": [],
-   "presupuesto": false,
-   "cerveza": false
-  }
- ],
- "falta": {},
- "facturas": [
-  {
-   "fac": "A5717",
-   "cliente": "GEMISTER S.A",
-   "entrega": "BRASIL FREE SHOP",
-   "fecha": "2026-12-23",
-   "so": "S00489"
+   ]
   },
   {
    "fac": "A5715",
@@ -332,6 +292,16 @@
    "entrega": "",
    "fecha": "2026-12-23",
    "so": "S00507",
+   "falta": [
+    {
+     "code": "161",
+     "name": "CERVEZA BUDWEISER LIGHT BOTELLA 355 ML",
+     "qty": 2688,
+     "hay": 0,
+     "llega": "contenedor FNC · fecha a confirmar",
+     "transito": false
+    }
+   ],
    "destino": "HUGO ROBERTO CASTILLO · MANTRA FREE SHOP",
    "zona": "RIVERA",
    "local": "MANTRA FREE SHOP"
@@ -342,6 +312,16 @@
    "entrega": "",
    "fecha": "2026-12-23",
    "so": "S00494",
+   "falta": [
+    {
+     "code": "134",
+     "name": "CERVEZA BUDWEISER BOTELLA 355 ML",
+     "qty": 2688,
+     "hay": 0,
+     "llega": "contenedor FNC · fecha a confirmar",
+     "transito": false
+    }
+   ],
    "destino": "DUGOMMIER · VALENTINA FREE SHOP",
    "zona": "RIVERA",
    "local": "VALENTINA FREE SHOP"
@@ -352,6 +332,16 @@
    "entrega": "",
    "fecha": "2026-12-23",
    "so": "S00506",
+   "falta": [
+    {
+     "code": "161",
+     "name": "CERVEZA BUDWEISER LIGHT BOTELLA 355 ML",
+     "qty": 1344,
+     "hay": 0,
+     "llega": "contenedor FNC · fecha a confirmar",
+     "transito": false
+    }
+   ],
    "destino": "HESS ARIEL CORDOBA DA SILVA · CORDOBA FREE SHOP",
    "zona": "RIVERA",
    "local": "CORDOBA FREE SHOP"
@@ -372,6 +362,16 @@
    "entrega": "",
    "fecha": "2026-12-23",
    "so": "S00530",
+   "falta": [
+    {
+     "code": "134",
+     "name": "CERVEZA BUDWEISER BOTELLA 355 ML",
+     "qty": 2688,
+     "hay": 0,
+     "llega": "contenedor FNC · fecha a confirmar",
+     "transito": false
+    }
+   ],
    "destino": "ABRIL · ALFA FREE SHOP",
    "zona": "RIVERA",
    "local": "ALFA FREE SHOP"
@@ -392,6 +392,16 @@
    "entrega": "",
    "fecha": "2026-12-23",
    "so": "S00467",
+   "falta": [
+    {
+     "code": "134",
+     "name": "CERVEZA BUDWEISER BOTELLA 355 ML",
+     "qty": 1344,
+     "hay": 0,
+     "llega": "contenedor FNC · fecha a confirmar",
+     "transito": false
+    }
+   ],
    "destino": "SILVIO FOSSATI · SHOPPING CHINA CHUY",
    "zona": "CHUY",
    "local": "SHOPPING CHINA CHUY"
@@ -402,6 +412,16 @@
    "entrega": "",
    "fecha": "2026-12-23",
    "so": "S00386",
+   "falta": [
+    {
+     "code": "134",
+     "name": "CERVEZA BUDWEISER BOTELLA 355 ML",
+     "qty": 1344,
+     "hay": 0,
+     "llega": "contenedor FNC · fecha a confirmar",
+     "transito": false
+    }
+   ],
    "destino": "DANIEL CHIRICO · ZEBRA FREE SHOP",
    "zona": "RIVERA",
    "local": "ZEBRA FREE SHOP"
@@ -411,7 +431,25 @@
    "cliente": "LUMIEN LTDA",
    "entrega": "YURYS FREE SHOP",
    "fecha": "2026-12-23",
-   "so": "S00478"
+   "so": "S00478",
+   "falta": [
+    {
+     "code": "161",
+     "name": "CERVEZA BUDWEISER LIGHT BOTELLA 355 ML",
+     "qty": 16128,
+     "hay": 0,
+     "llega": "contenedor FNC · fecha a confirmar",
+     "transito": false
+    },
+    {
+     "code": "134",
+     "name": "CERVEZA BUDWEISER BOTELLA 355 ML",
+     "qty": 9408,
+     "hay": 0,
+     "llega": "contenedor FNC · fecha a confirmar",
+     "transito": false
+    }
+   ]
   },
   {
    "fac": "A5705",
@@ -419,6 +457,16 @@
    "entrega": "",
    "fecha": "2026-12-22",
    "so": "S00505",
+   "falta": [
+    {
+     "code": "161",
+     "name": "CERVEZA BUDWEISER LIGHT BOTELLA 355 ML",
+     "qty": 1344,
+     "hay": 0,
+     "llega": "contenedor FNC · fecha a confirmar",
+     "transito": false
+    }
+   ],
    "destino": "DANIEL CHIRICO · ZEBRA FREE SHOP",
    "zona": "RIVERA",
    "local": "ZEBRA FREE SHOP"
@@ -429,6 +477,24 @@
    "entrega": "",
    "fecha": "2026-12-22",
    "so": "S00467",
+   "falta": [
+    {
+     "code": "161",
+     "name": "CERVEZA BUDWEISER LIGHT BOTELLA 355 ML",
+     "qty": 1344,
+     "hay": 0,
+     "llega": "contenedor FNC · fecha a confirmar",
+     "transito": false
+    },
+    {
+     "code": "134",
+     "name": "CERVEZA BUDWEISER BOTELLA 355 ML",
+     "qty": 1344,
+     "hay": 0,
+     "llega": "contenedor FNC · fecha a confirmar",
+     "transito": false
+    }
+   ],
    "destino": "SILVIO FOSSATI · SHOPPING CHINA CHUY",
    "zona": "CHUY",
    "local": "SHOPPING CHINA CHUY"
@@ -462,28 +528,116 @@
    "cliente": "MARIO H VIDALES Y CIA SC",
    "entrega": "MARIO FREE SHOP",
    "fecha": "2026-12-21",
-   "so": "S00440"
+   "so": "S00440",
+   "falta": [
+    {
+     "code": "2911",
+     "name": "VINO JACOPO BIONDI SANTI SASSOALLORO 2024 750 ML",
+     "qty": 1716,
+     "hay": 96,
+     "llega": "26/00945 · llega 28/12",
+     "transito": true
+    },
+    {
+     "code": "3023",
+     "name": "VINO JACOPO BIONDI SANTI SASSOALLORO ORO 2022 750 ML",
+     "qty": 894,
+     "hay": 24,
+     "llega": "26/00945 · llega 28/12",
+     "transito": true
+    }
+   ]
   },
   {
    "fac": "A5697",
    "cliente": "MARIO H VIDALES Y CIA SC",
    "entrega": "MARIO FREE SHOP",
    "fecha": "2026-12-21",
-   "so": "S00513"
+   "so": "S00513",
+   "falta": [
+    {
+     "code": "2964",
+     "name": "WHISKY BRUICHLADDICH OLD SKOOL 10 AÑOS 700 ML",
+     "qty": 18,
+     "hay": 0,
+     "llega": "26/00980 · llega 23/12",
+     "transito": false
+    }
+   ]
   },
   {
    "fac": "A5696",
    "cliente": "MARIO H VIDALES Y CIA SC",
    "entrega": "MARIO FREE SHOP",
    "fecha": "2026-12-21",
-   "so": "S00513"
+   "so": "S00513",
+   "falta": [
+    {
+     "code": "616",
+     "name": "VINO CHATEAU DE FERRAND GRAND CRU 2014 750 ML",
+     "qty": 300,
+     "hay": 0,
+     "llega": "26/00980 · llega 23/12",
+     "transito": false
+    },
+    {
+     "code": "3614",
+     "name": "LICOR COINTREAU SPICY 700 ML",
+     "qty": 12,
+     "hay": 0,
+     "llega": "26/00980 · llega 23/12",
+     "transito": false
+    }
+   ]
   },
   {
    "fac": "A5694",
    "cliente": "MARIO H VIDALES Y CIA SC",
    "entrega": "MARIO FREE SHOP",
    "fecha": "2026-12-21",
-   "so": "S00519"
+   "so": "S00519",
+   "falta": [
+    {
+     "code": "3175",
+     "name": "VINO MASI COSTASERA AMARONE DELLA VALPOLICELLA CLASICO 2021 ",
+     "qty": 240,
+     "hay": 0,
+     "llega": "26/00945 · llega 28/12",
+     "transito": false
+    },
+    {
+     "code": "1036",
+     "name": "VINO MASI COSTASERA AMARONE 1500 ML",
+     "qty": 3,
+     "hay": 0,
+     "llega": "26/00945 · llega 28/12",
+     "transito": false
+    },
+    {
+     "code": "3636",
+     "name": "VINO GIANNI GAGLIARDO BAROLO GG 2021 750 ML",
+     "qty": 240,
+     "hay": 0,
+     "llega": "26/00945 · llega 28/12",
+     "transito": false
+    },
+    {
+     "code": "3638",
+     "name": "VINO GIANNI GAGLIARDO DABATIE LANGHE NEBBIOLO 2023 750 ML",
+     "qty": 30,
+     "hay": 0,
+     "llega": "26/00945 · llega 28/12",
+     "transito": false
+    },
+    {
+     "code": "3017",
+     "name": "VINO BARBI BRUNELLO DI MONTALCINO DOCG 2020 750 ML",
+     "qty": 300,
+     "hay": 0,
+     "llega": "26/00945 · llega 28/12",
+     "transito": false
+    }
+   ]
   },
   {
    "fac": "A5693",
@@ -500,14 +654,130 @@
    "cliente": "RAGAMAR SA",
    "entrega": "MARIO FREE SHOP",
    "fecha": "2026-12-21",
-   "so": "S00515"
+   "so": "S00515",
+   "falta": [
+    {
+     "code": "2563",
+     "name": "CHAMPAGNE BILLECART SALMON LE BLANC DE BLANCS 750 ML",
+     "qty": 30,
+     "hay": 123,
+     "llega": "26/00980 · llega 23/12",
+     "transito": true
+    },
+    {
+     "code": "2560",
+     "name": "CHAMPAGNE BILLECART SALMON LE ROSE 750 ML",
+     "qty": 12,
+     "hay": 69,
+     "llega": "26/00980 · llega 23/12",
+     "transito": true
+    },
+    {
+     "code": "2564",
+     "name": "CHAMPAGNE BILLECART SALMON LOUIS SALMON 2013 750 ML",
+     "qty": 12,
+     "hay": 2,
+     "llega": "26/00980 · llega 23/12",
+     "transito": true
+    },
+    {
+     "code": "2556",
+     "name": "CHAMPAGNE BILLECART SALMON LE RESERVE 750 ML",
+     "qty": 120,
+     "hay": 0,
+     "llega": "26/00980 · llega 23/12",
+     "transito": true
+    },
+    {
+     "code": "2557",
+     "name": "CHAMPAGNE BILLECART SALMON LE RESERVE 1500 ML",
+     "qty": 2,
+     "hay": 0,
+     "llega": "26/00980 · llega 23/12",
+     "transito": true
+    },
+    {
+     "code": "3606",
+     "name": "CHAMPAGNE BILLECART SALMON BRUT INSPIRATION 1818 750 ML",
+     "qty": 12,
+     "hay": 0,
+     "llega": "26/00980 · llega 23/12",
+     "transito": true
+    },
+    {
+     "code": "3580",
+     "name": "VINO AALTO 2024 750 ML",
+     "qty": 900,
+     "hay": 180,
+     "llega": "",
+     "transito": true
+    },
+    {
+     "code": "3579",
+     "name": "VINO AALTO PS 2024 750 ML",
+     "qty": 240,
+     "hay": 60,
+     "llega": "",
+     "transito": true
+    }
+   ]
   },
   {
    "fac": "A5686",
    "cliente": "PROMEDICO S.A.",
    "entrega": "BARAO FREE SHOP",
    "fecha": "2026-12-18",
-   "so": "S00511"
+   "so": "S00511",
+   "falta": [
+    {
+     "code": "3563",
+     "name": "VINO JACOPO BIONDI SANTI SASSOALLORO 2024 12000 ML",
+     "qty": 1,
+     "hay": 0,
+     "llega": "26/00945 · llega 28/12",
+     "transito": true
+    },
+    {
+     "code": "3560",
+     "name": "VINO JACOPO BIONDI SANTI SASSOALLORO 2024 1500 ML",
+     "qty": 120,
+     "hay": 0,
+     "llega": "26/00945 · llega 28/12",
+     "transito": true
+    },
+    {
+     "code": "3561",
+     "name": "VINO JACOPO BIONDI SANTI SASSOALLORO 2024 3000 ML",
+     "qty": 12,
+     "hay": 0,
+     "llega": "26/00945 · llega 28/12",
+     "transito": true
+    },
+    {
+     "code": "3562",
+     "name": "VINO JACOPO BIONDI SANTI SASSOALLORO 2024 5000 ML",
+     "qty": 2,
+     "hay": 0,
+     "llega": "26/00945 · llega 28/12",
+     "transito": true
+    },
+    {
+     "code": "2911",
+     "name": "VINO JACOPO BIONDI SANTI SASSOALLORO 2024 750 ML",
+     "qty": 4200,
+     "hay": 96,
+     "llega": "26/00945 · llega 28/12",
+     "transito": true
+    },
+    {
+     "code": "3023",
+     "name": "VINO JACOPO BIONDI SANTI SASSOALLORO ORO 2022 750 ML",
+     "qty": 300,
+     "hay": 24,
+     "llega": "26/00945 · llega 28/12",
+     "transito": true
+    }
+   ]
   },
   {
    "fac": "A5685",
@@ -530,7 +800,25 @@
    "cliente": "PROMEDICO S.A.",
    "entrega": "BARAO FREE SHOP",
    "fecha": "2026-12-11",
-   "so": "S00482"
+   "so": "S00482",
+   "falta": [
+    {
+     "code": "134",
+     "name": "CERVEZA BUDWEISER BOTELLA 355 ML",
+     "qty": 9408,
+     "hay": 0,
+     "llega": "contenedor FNC · fecha a confirmar",
+     "transito": false
+    },
+    {
+     "code": "161",
+     "name": "CERVEZA BUDWEISER LIGHT BOTELLA 355 ML",
+     "qty": 6720,
+     "hay": 0,
+     "llega": "contenedor FNC · fecha a confirmar",
+     "transito": false
+    }
+   ]
   },
   {
    "fac": "A5660",
