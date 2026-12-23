@@ -1,18 +1,6 @@
 {
- "generado": "23/12 12:11",
+ "generado": "23/12 13:11",
  "sos": [
-  {
-   "so": "S00533",
-   "cliente": "MARIO H VIDALES Y CIA SC",
-   "entrega": "MARIO FREE SHOP",
-   "fecha": "2026-12-23",
-   "lineas": 6,
-   "botellas": 342,
-   "parcial": false,
-   "falta": [],
-   "presupuesto": true,
-   "cerveza": false
-  },
   {
    "so": "S00531",
    "cliente": "BRANDARG SAS",
