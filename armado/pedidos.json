@@ -11093,5 +11093,16 @@
   "lineas": 14,
   "botellas": 535,
   "creado": "2026-12-23T18:38:30.886262+00:00"
+ },
+ {
+  "id": "A5709-Ee1M1Kpx",
+  "titulo": "Factura A5709",
+  "cliente": "BRANDARG SAS",
+  "entrega": "BRANDARG SAS",
+  "lineas": 1,
+  "botellas": 168,
+  "creado": "2026-12-23T18:38:49.468845+00:00",
+  "local": "ZEBRA FREE SHOP",
+  "final": "DANIEL CHIRICO"
  }
 ]
