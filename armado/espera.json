@@ -1,6 +1,21 @@
 {
- "generado": "23/12 08:11",
+ "generado": "23/12 09:10",
  "sos": [
+  {
+   "so": "S00529",
+   "cliente": "BRANDARG SAS",
+   "entrega": "",
+   "fecha": "2026-12-23",
+   "lineas": 1,
+   "botellas": 168,
+   "parcial": false,
+   "falta": [],
+   "presupuesto": false,
+   "cerveza": true,
+   "destino": "DANIEL CHIRICO · ZEBRA FREE SHOP",
+   "zona": "RIVERA",
+   "local": "ZEBRA FREE SHOP"
+  },
   {
    "so": "S00528",
    "cliente": "BRANDARG SAS",
@@ -242,33 +257,6 @@
    "local": "VALENTINA FREE SHOP"
   },
   {
-   "so": "S00478",
-   "cliente": "LUMIEN LTDA",
-   "entrega": "YURYS FREE SHOP",
-   "fecha": "2026-12-09",
-   "lineas": 2,
-   "botellas": 25536,
-   "parcial": true,
-   "falta": [
-    {
-     "code": "161",
-     "name": "CERVEZA BUDWEISER LIGHT BOTELLA 355 ML",
-     "qty": 16128,
-     "hay": 0,
-     "llega": ""
-    },
-    {
-     "code": "134",
-     "name": "CERVEZA BUDWEISER BOTELLA 355 ML",
-     "qty": 9408,
-     "hay": 0,
-     "llega": ""
-    }
-   ],
-   "presupuesto": false,
-   "cerveza": true
-  },
-  {
    "so": "S00464",
    "cliente": "BRANDARG SAS",
    "entrega": "",
@@ -357,29 +345,6 @@
    "local": "ALFA FREE SHOP"
   },
   {
-   "so": "S00386",
-   "cliente": "BRANDARG SAS",
-   "entrega": "",
-   "fecha": "2026-11-19",
-   "lineas": 2,
-   "botellas": 2856,
-   "parcial": false,
-   "falta": [
-    {
-     "code": "134",
-     "name": "CERVEZA BUDWEISER BOTELLA 355 ML",
-     "qty": 1344,
-     "hay": 0,
-     "llega": ""
-    }
-   ],
-   "presupuesto": false,
-   "cerveza": true,
-   "destino": "DANIEL CHIRICO · ZEBRA FREE SHOP",
-   "zona": "RIVERA",
-   "local": "ZEBRA FREE SHOP"
-  },
-  {
    "so": "S00376",
    "cliente": "IBERPARK SA",
    "entrega": "",
@@ -442,6 +407,33 @@
  ],
  "falta": {},
  "facturas": [
+  {
+   "fac": "A5708",
+   "cliente": "BRANDARG SAS",
+   "entrega": "",
+   "fecha": "2026-12-23",
+   "so": "S00467",
+   "destino": "SILVIO FOSSATI · SHOPPING CHINA CHUY",
+   "zona": "CHUY",
+   "local": "SHOPPING CHINA CHUY"
+  },
+  {
+   "fac": "A5707",
+   "cliente": "BRANDARG SAS",
+   "entrega": "",
+   "fecha": "2026-12-23",
+   "so": "S00386",
+   "destino": "DANIEL CHIRICO · ZEBRA FREE SHOP",
+   "zona": "RIVERA",
+   "local": "ZEBRA FREE SHOP"
+  },
+  {
+   "fac": "A5706",
+   "cliente": "LUMIEN LTDA",
+   "entrega": "YURYS FREE SHOP",
+   "fecha": "2026-12-23",
+   "so": "S00478"
+  },
   {
    "fac": "A5705",
    "cliente": "BRANDARG SAS",
