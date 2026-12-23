@@ -1,5 +1,5 @@
 {
- "generado": "23/12 15:13",
+ "generado": "23/12 15:34",
  "sos": [
   {
    "so": "S00290",
@@ -62,21 +62,6 @@
    "cerveza": false
   },
   {
-   "so": "S00395",
-   "cliente": "BRANDARG SAS",
-   "entrega": "",
-   "fecha": "2026-11-19",
-   "lineas": 1,
-   "botellas": 480,
-   "parcial": true,
-   "falta": [],
-   "presupuesto": false,
-   "cerveza": true,
-   "destino": "ABRIL · ALFA FREE SHOP",
-   "zona": "RIVERA",
-   "local": "ALFA FREE SHOP"
-  },
-  {
    "so": "S00366",
    "cliente": "VESPA BERTONE Y AGUINSKY FERNANDEZ",
    "entrega": "LE CARROUSSEL FREE SHOP",
@@ -95,29 +80,6 @@
    ],
    "presupuesto": false,
    "cerveza": false
-  },
-  {
-   "so": "S00503",
-   "cliente": "BRANDARG SAS",
-   "entrega": "",
-   "fecha": "2026-12-16",
-   "lineas": 26,
-   "botellas": 1662,
-   "parcial": false,
-   "falta": [
-    {
-     "code": "1581",
-     "name": "LICOR BOTTEGA LIMONCELLO DI SORRENTO 500 ML",
-     "qty": 12,
-     "hay": 6,
-     "llega": ""
-    }
-   ],
-   "presupuesto": false,
-   "cerveza": false,
-   "destino": "DUGOMMIER · VALENTINA FREE SHOP",
-   "zona": "RIVERA",
-   "local": "VALENTINA FREE SHOP"
   },
   {
    "so": "S00508",
@@ -156,6 +118,26 @@
  ],
  "falta": {},
  "facturas": [
+  {
+   "fac": "A5723",
+   "cliente": "BRANDARG SAS",
+   "entrega": "",
+   "fecha": "2026-12-23",
+   "so": "S00535",
+   "falta": [
+    {
+     "code": "1014",
+     "name": "CERVEZA BUDWEISER LATA 473 ML",
+     "qty": 1680,
+     "hay": 0,
+     "llega": "contenedor FNC · fecha a confirmar",
+     "transito": false
+    }
+   ],
+   "destino": "HESS ARIEL CORDOBA DA SILVA · CORDOBA FREE SHOP",
+   "zona": "RIVERA",
+   "local": "CORDOBA FREE SHOP"
+  },
   {
    "fac": "A5722",
    "cliente": "BRANDARG SAS",
@@ -314,6 +296,14 @@
    "so": "S00494",
    "falta": [
     {
+     "code": "161",
+     "name": "CERVEZA BUDWEISER LIGHT BOTELLA 355 ML",
+     "qty": 2688,
+     "hay": 0,
+     "llega": "contenedor FNC · fecha a confirmar",
+     "transito": false
+    },
+    {
      "code": "134",
      "name": "CERVEZA BUDWEISER BOTELLA 355 ML",
      "qty": 2688,
@@ -352,6 +342,24 @@
    "entrega": "",
    "fecha": "2026-12-23",
    "so": "S00464",
+   "falta": [
+    {
+     "code": "134",
+     "name": "CERVEZA BUDWEISER BOTELLA 355 ML",
+     "qty": 2688,
+     "hay": 0,
+     "llega": "contenedor FNC · fecha a confirmar",
+     "transito": false
+    },
+    {
+     "code": "161",
+     "name": "CERVEZA BUDWEISER LIGHT BOTELLA 355 ML",
+     "qty": 2688,
+     "hay": 0,
+     "llega": "contenedor FNC · fecha a confirmar",
+     "transito": false
+    }
+   ],
    "destino": "TIAME · NEPAL FREE SHOP",
    "zona": "RIVERA",
    "local": "NEPAL FREE SHOP"
@@ -505,6 +513,16 @@
    "entrega": "",
    "fecha": "2026-12-22",
    "so": "S00410",
+   "falta": [
+    {
+     "code": "134",
+     "name": "CERVEZA BUDWEISER BOTELLA 355 ML",
+     "qty": 4032,
+     "hay": 0,
+     "llega": "contenedor FNC · fecha a confirmar",
+     "transito": false
+    }
+   ],
    "destino": "BONDEL · NATURAL FREE SHOP",
    "zona": "CHUY",
    "local": "NATURAL FREE SHOP"
