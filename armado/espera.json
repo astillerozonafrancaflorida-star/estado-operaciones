@@ -1,5 +1,5 @@
 {
- "generado": "24/12 09:12",
+ "generado": "24/12 10:13",
  "sos": [
   {
    "so": "S00373",
@@ -90,6 +90,59 @@
    ],
    "presupuesto": false,
    "cerveza": false
+  },
+  {
+   "so": "S00539",
+   "cliente": "BRANDARG SAS",
+   "entrega": "",
+   "fecha": "2026-12-24",
+   "lineas": 1,
+   "botellas": 3024,
+   "parcial": false,
+   "falta": [
+    {
+     "code": "367",
+     "name": "CERVEZA BUDWEISER LIGHT BOTELLA 473 ML",
+     "qty": 3024,
+     "hay": 2265,
+     "llega": ""
+    }
+   ],
+   "presupuesto": false,
+   "cerveza": true,
+   "destino": "GRUPO FREE · CONTINENTAL FREE SHOP",
+   "zona": "RIVERA",
+   "local": "CONTINENTAL FREE SHOP"
+  },
+  {
+   "so": "S00540",
+   "cliente": "BRANDARG SAS",
+   "entrega": "",
+   "fecha": "2026-12-24",
+   "lineas": 2,
+   "botellas": 2688,
+   "parcial": false,
+   "falta": [
+    {
+     "code": "367",
+     "name": "CERVEZA BUDWEISER LIGHT BOTELLA 473 ML",
+     "qty": 1344,
+     "hay": 0,
+     "llega": ""
+    },
+    {
+     "code": "134",
+     "name": "CERVEZA BUDWEISER BOTELLA 355 ML",
+     "qty": 1344,
+     "hay": 0,
+     "llega": ""
+    }
+   ],
+   "presupuesto": false,
+   "cerveza": true,
+   "destino": "DANIEL CHIRICO · ZEBRA FREE SHOP",
+   "zona": "RIVERA",
+   "local": "ZEBRA FREE SHOP"
   },
   {
    "so": "S00538",
