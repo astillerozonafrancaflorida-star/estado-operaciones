@@ -1,5 +1,5 @@
 {
- "generado": "24/12 08:12",
+ "generado": "24/12 09:12",
  "sos": [
   {
    "so": "S00373",
@@ -51,7 +51,7 @@
      "name": "COGNAC REMY MARTIN LOUIS XIII 700 ML",
      "qty": 2,
      "hay": 0,
-     "llega": "26/00980 · llega 23/12"
+     "llega": "26/00980 · llega 27/12"
     }
    ],
    "presupuesto": false,
@@ -71,21 +71,21 @@
      "name": "VINO ANTINORI PIAN DELLE VIGNE BRUNELLO DI MONTALCINO 2005 3",
      "qty": 1,
      "hay": 0,
-     "llega": "26/00989 · llega 24/12"
+     "llega": "26/00989 · llega 26/12"
     },
     {
      "code": "3629",
      "name": "VINO ANTINORI PIAN DELLE VIGNE BRUNELLO DI MONTALCINO 2008 3",
      "qty": 1,
      "hay": 0,
-     "llega": "26/00989 · llega 24/12"
+     "llega": "26/00989 · llega 26/12"
     },
     {
      "code": "3632",
      "name": "VINO ANTINORI PINOT NERO DELLA SALA 2000 1500 ML",
      "qty": 1,
      "hay": 0,
-     "llega": "26/00989 · llega 24/12"
+     "llega": "26/00989 · llega 26/12"
     }
    ],
    "presupuesto": false,
@@ -104,7 +104,28 @@
    "cerveza": false
   }
  ],
- "falta": {},
+ "falta": {
+  "A5717-NcicBkVv": [
+   {
+    "code": "1976",
+    "name": "WHISKY BRUICHLADDICH BLACK ART EDICIÓN 11 24 AÑOS 700 ML",
+    "qty": 24,
+    "llega": "26/00980 · llega 27/12"
+   },
+   {
+    "code": "3613",
+    "name": "WHISKY BRUICHLADDICH GREENER STILL 700 ML",
+    "qty": 90,
+    "llega": "26/00980 · llega 27/12"
+   },
+   {
+    "code": "3612",
+    "name": "WHISKY BRUICHLADDICH YELLOW SUB 700 ML",
+    "qty": 180,
+    "llega": "26/00980 · llega 27/12"
+   }
+  ]
+ },
  "facturas": [
   {
    "fac": "A5723",
@@ -212,49 +233,6 @@
    "destino": "ITALY",
    "zona": "OTROS",
    "local": "ITALY"
-  },
-  {
-   "fac": "A5717",
-   "cliente": "GEMISTER S.A",
-   "entrega": "BRASIL FREE SHOP",
-   "fecha": "2026-12-23",
-   "so": "S00489",
-   "falta": [
-    {
-     "code": "1976",
-     "name": "WHISKY BRUICHLADDICH BLACK ART EDICIÓN 11 24 AÑOS 700 ML",
-     "qty": 24,
-     "hay": 0,
-     "llega": "26/00980 · llega 23/12",
-     "transito": false
-    },
-    {
-     "code": "3613",
-     "name": "WHISKY BRUICHLADDICH GREENER STILL 700 ML",
-     "qty": 90,
-     "hay": 0,
-     "llega": "26/00980 · llega 23/12",
-     "transito": false
-    },
-    {
-     "code": "3612",
-     "name": "WHISKY BRUICHLADDICH YELLOW SUB 700 ML",
-     "qty": 180,
-     "hay": 0,
-     "llega": "26/00980 · llega 23/12",
-     "transito": false
-    }
-   ]
-  },
-  {
-   "fac": "A5715",
-   "cliente": "BRANDARG SAS",
-   "entrega": "",
-   "fecha": "2026-12-23",
-   "so": "S00396",
-   "destino": "GRUPO FREE · CONTINENTAL FREE SHOP",
-   "zona": "RIVERA",
-   "local": "CONTINENTAL FREE SHOP"
   },
   {
    "fac": "A5714",
@@ -403,26 +381,6 @@
    "local": "SHOPPING CHINA CHUY"
   },
   {
-   "fac": "A5707",
-   "cliente": "BRANDARG SAS",
-   "entrega": "",
-   "fecha": "2026-12-23",
-   "so": "S00386",
-   "falta": [
-    {
-     "code": "134",
-     "name": "CERVEZA BUDWEISER BOTELLA 355 ML",
-     "qty": 1344,
-     "hay": 0,
-     "llega": "contenedor FNC · fecha a confirmar",
-     "transito": false
-    }
-   ],
-   "destino": "DANIEL CHIRICO · ZEBRA FREE SHOP",
-   "zona": "RIVERA",
-   "local": "ZEBRA FREE SHOP"
-  },
-  {
    "fac": "A5706",
    "cliente": "LUMIEN LTDA",
    "entrega": "YURYS FREE SHOP",
@@ -559,7 +517,7 @@
      "name": "WHISKY BRUICHLADDICH OLD SKOOL 10 AÑOS 700 ML",
      "qty": 18,
      "hay": 0,
-     "llega": "26/00980 · llega 23/12",
+     "llega": "26/00980 · llega 27/12",
      "transito": false
     }
    ]
@@ -576,7 +534,7 @@
      "name": "VINO CHATEAU DE FERRAND GRAND CRU 2014 750 ML",
      "qty": 300,
      "hay": 0,
-     "llega": "26/00980 · llega 23/12",
+     "llega": "26/00980 · llega 27/12",
      "transito": false
     },
     {
@@ -584,7 +542,7 @@
      "name": "LICOR COINTREAU SPICY 700 ML",
      "qty": 12,
      "hay": 0,
-     "llega": "26/00980 · llega 23/12",
+     "llega": "26/00980 · llega 27/12",
      "transito": false
     }
    ]
@@ -660,7 +618,7 @@
      "name": "CHAMPAGNE BILLECART SALMON LE BLANC DE BLANCS 750 ML",
      "qty": 30,
      "hay": 123,
-     "llega": "26/00980 · llega 23/12",
+     "llega": "26/00980 · llega 27/12",
      "transito": true
     },
     {
@@ -668,7 +626,7 @@
      "name": "CHAMPAGNE BILLECART SALMON LE ROSE 750 ML",
      "qty": 12,
      "hay": 69,
-     "llega": "26/00980 · llega 23/12",
+     "llega": "26/00980 · llega 27/12",
      "transito": true
     },
     {
@@ -676,7 +634,7 @@
      "name": "CHAMPAGNE BILLECART SALMON LOUIS SALMON 2013 750 ML",
      "qty": 12,
      "hay": 2,
-     "llega": "26/00980 · llega 23/12",
+     "llega": "26/00980 · llega 27/12",
      "transito": true
     },
     {
@@ -684,7 +642,7 @@
      "name": "CHAMPAGNE BILLECART SALMON LE RESERVE 750 ML",
      "qty": 120,
      "hay": 0,
-     "llega": "26/00980 · llega 23/12",
+     "llega": "26/00980 · llega 27/12",
      "transito": true
     },
     {
@@ -692,7 +650,7 @@
      "name": "CHAMPAGNE BILLECART SALMON LE RESERVE 1500 ML",
      "qty": 2,
      "hay": 0,
-     "llega": "26/00980 · llega 23/12",
+     "llega": "26/00980 · llega 27/12",
      "transito": true
     },
     {
@@ -700,7 +658,7 @@
      "name": "CHAMPAGNE BILLECART SALMON BRUT INSPIRATION 1818 750 ML",
      "qty": 12,
      "hay": 0,
-     "llega": "26/00980 · llega 23/12",
+     "llega": "26/00980 · llega 27/12",
      "transito": true
     },
     {

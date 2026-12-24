@@ -15043,5 +15043,118 @@
     }
    }
   }
+ },
+ {
+  "id": "SAL-AUTO-A5690-A5698-8Bpxf6Iu",
+  "titulo": "MARIO H VIDALES · A5690 · A5698 · 2 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "24/12",
+  "creado": "2026-12-24T09:13-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5690-A5698",
+    "alias": [
+     "A5690",
+     "A5690-A5698",
+     "A5698"
+    ],
+    "nombre": "MARIO FREE SHOP · A5690 · A5698",
+    "cliente": "MARIO H VIDALES Y CIA SC",
+    "entrega": "MARIO FREE SHOP",
+    "carpeta": "MARIO-A5690-A5698-23DIC26",
+    "armo": "Denis",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 412,
+      "items": [
+       [
+        "1478",
+        "VINO MARQUES DE MURRIETA CASTILLO YGAY TINTO 2012 750 ML",
+        180
+       ],
+       [
+        "2972",
+        "VINO MARQUES DE MURRIETA GRAN RESERVA TINTO 2018 750 ML",
+        60
+       ],
+       [
+        "911",
+        "VINO BRANCAIA ILTRAIA 2020 750 ML",
+        36
+       ],
+       [
+        "3181",
+        "VINO BRANCAIA CHIANTI CLASSICO 2024 750 ML",
+        30
+       ],
+       [
+        "3183",
+        "VINO BRANCAIA CHIANTI CLASSICO RISERVA 2022 750 ML",
+        30
+       ],
+       [
+        "1994",
+        "VINO CIACCI PICCOLOMINI BRUNELLO DI MONTALCINO PIANROSSO 2018 750 ML",
+        18
+       ],
+       [
+        "910",
+        "VINO BRANCAIA IL BLUE 2019 750 ML",
+        12
+       ],
+       [
+        "3476",
+        "VINO VALDICAVA BRUNELLO DI MONTALCINO 2021 750 ML",
+        12
+       ],
+       [
+        "3585",
+        "VINO MALLEOLUS 2023 750 ML",
+        12
+       ],
+       [
+        "2200",
+        "VINO EMILIO MORO 2022 750 ML",
+        12
+       ],
+       [
+        "1164",
+        "VINO MALLEOLUS VALDERRAMIRO 2020 750 ML",
+        7
+       ],
+       [
+        "3582",
+        "VINO MARQUES DE MURRIETA TINTO 2021 6000 ML",
+        2
+       ],
+       [
+        "1693",
+        "VINO MARQUES DE MURRIETA CASTILLO YGAY TINTO 2012 3000 ML",
+        1
+       ]
+      ]
+     },
+     {
+      "p": "P2",
+      "bot": 210,
+      "items": [
+       [
+        "332",
+        "GIN PUERTO DE INDIAS CLASSIC 700 ML + COPA",
+        180
+       ],
+       [
+        "2374",
+        "LICOR BEIRAO CON ESTUCHE 700 ML",
+        30
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
  }
 ]

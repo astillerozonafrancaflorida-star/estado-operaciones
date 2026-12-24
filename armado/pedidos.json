@@ -10187,7 +10187,118 @@
   "entrega": "MARIO FREE SHOP",
   "lineas": 15,
   "botellas": 622,
-  "creado": "2026-12-22T11:41:44.182477+00:00"
+  "creado": "2026-12-22T11:41:44.182477+00:00",
+  "listo": {
+   "carpeta": "MARIO-A5690-A5698-23DIC26",
+   "armo": "Denis",
+   "fecha": "2026-12-24T11:57:39.117Z",
+   "ok": 15,
+   "n": 15,
+   "bot": 622,
+   "lin": [
+    [
+     "332",
+     "GIN PUERTO DE INDIAS CLASSIC 700 ML + COPA",
+     180,
+     180
+    ],
+    [
+     "2374",
+     "LICOR BEIRAO CON ESTUCHE 700 ML",
+     30,
+     30
+    ],
+    [
+     "910",
+     "VINO BRANCAIA IL BLUE 2019 750 ML",
+     12,
+     12
+    ],
+    [
+     "1164",
+     "VINO MALLEOLUS VALDERRAMIRO 2020 750 ML",
+     7,
+     7
+    ],
+    [
+     "1478",
+     "VINO MARQUES DE MURRIETA CASTILLO YGAY TINTO 2012 750 ML",
+     180,
+     180
+    ],
+    [
+     "1693",
+     "VINO MARQUES DE MURRIETA CASTILLO YGAY TINTO 2012 3000 ML",
+     1,
+     1
+    ],
+    [
+     "2972",
+     "VINO MARQUES DE MURRIETA GRAN RESERVA TINTO 2018 750 ML",
+     60,
+     60
+    ],
+    [
+     "3181",
+     "VINO BRANCAIA CHIANTI CLASSICO 2024 750 ML",
+     30,
+     30
+    ],
+    [
+     "911",
+     "VINO BRANCAIA ILTRAIA 2020 750 ML",
+     36,
+     36
+    ],
+    [
+     "3476",
+     "VINO VALDICAVA BRUNELLO DI MONTALCINO 2021 750 ML",
+     12,
+     12
+    ],
+    [
+     "1994",
+     "VINO CIACCI PICCOLOMINI BRUNELLO DI MONTALCINO PIANROSSO 2018 750 ML",
+     18,
+     18
+    ],
+    [
+     "3183",
+     "VINO BRANCAIA CHIANTI CLASSICO RISERVA 2022 750 ML",
+     30,
+     30
+    ],
+    [
+     "2200",
+     "VINO EMILIO MORO 2022 750 ML",
+     12,
+     12
+    ],
+    [
+     "3582",
+     "VINO MARQUES DE MURRIETA TINTO 2021 6000 ML",
+     2,
+     2
+    ],
+    [
+     "3585",
+     "VINO MALLEOLUS 2023 750 ML",
+     12,
+     12
+    ]
+   ],
+   "pal": 2,
+   "inicio": 1798051293903,
+   "fin": 1798112340803,
+   "activo_min": 49.4,
+   "lab_min": 177.4,
+   "lineas": 15,
+   "min_linea": 3.3,
+   "seg_bot": 4.8,
+   "inicio_txt": "23/12 15:41",
+   "fin_txt": "24/12 08:39",
+   "activo_txt": "49 min"
+  }
  },
  {
   "id": "ubicar-unir-p21-2212-8tRgJnef",
