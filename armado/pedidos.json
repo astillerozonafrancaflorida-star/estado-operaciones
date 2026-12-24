@@ -11112,5 +11112,14 @@
   "botellas": 535,
   "creado": "2026-12-23T18:38:30.886262+00:00",
   "nota": "SALE LUNES 04ENE"
+ },
+ {
+  "id": "A5717-NcicBkVv",
+  "titulo": "Factura A5717",
+  "cliente": "GEMISTER S.A",
+  "entrega": "BRASIL FREE SHOP",
+  "lineas": 10,
+  "botellas": 414,
+  "creado": "2026-12-24T11:45:11.625745+00:00"
  }
 ]
