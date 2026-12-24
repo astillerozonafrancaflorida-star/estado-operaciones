@@ -11222,7 +11222,112 @@
   "lineas": 14,
   "botellas": 535,
   "creado": "2026-12-23T18:38:30.886262+00:00",
-  "nota": "SALE LUNES 04ENE"
+  "nota": "SALE LUNES 04ENE",
+  "listo": {
+   "carpeta": "PROMEDICO-A5701-A5685-A5660-A5595-24DIC26",
+   "armo": "Denis",
+   "fecha": "2026-12-24T14:05:34.508Z",
+   "ok": 14,
+   "n": 14,
+   "bot": 535,
+   "lin": [
+    [
+     "3557",
+     "VINO UNDURRAGA FOUNDER´S COLLECTION CABERNET SAUVIGNON 2023 750 ML",
+     12,
+     12
+    ],
+    [
+     "3558",
+     "VINO UNDURRAGA FOUNDER´S COLLECTION CARMENERE 2023 750 ML",
+     12,
+     12
+    ],
+    [
+     "3559",
+     "VINO UNDURRAGA T.H. CABERNET SAUVIGNON MAIPO 2023 750 ML",
+     12,
+     12
+    ],
+    [
+     "3555",
+     "VINO UNDURRAGA ALTAZOR 2024 750 ML",
+     90,
+     90
+    ],
+    [
+     "3543",
+     "VINO CHATEAU LOS BOLDOS TRADICION RESERVA CABERNET 2024 750 ML",
+     60,
+     60
+    ],
+    [
+     "3542",
+     "VINO CHATEAU LOS BOLDOS TRADICION RESERVA CARMENERE 2025 750 ML",
+     60,
+     60
+    ],
+    [
+     "3547",
+     "VINO CHATEAU LOS BOLDOS GRAN RESERVA CABERNET 2024 750 ML",
+     36,
+     36
+    ],
+    [
+     "3546",
+     "VINO CHATEAU LOS BOLDOS GRAN RESERVA CARMENERE 2024 750 ML",
+     24,
+     24
+    ],
+    [
+     "3556",
+     "VINO UNDURRAGA EXTINTO CARMENERE 2024 750 ML",
+     12,
+     12
+    ],
+    [
+     "3544",
+     "VINO CHATEAU LOS BOLDOS TRADICION RESERVA CHARDONNAY 2026 750 ML",
+     36,
+     36
+    ],
+    [
+     "3545",
+     "VINO CHATEAU LOS BOLDOS TRADICION RESERVA SAUVIGNON BLANC 2026 750 ML",
+     36,
+     36
+    ],
+    [
+     "2416",
+     "VINO CHATEAU LOS BOLDOS TRADICION RESERVA MERLOT 2024 750 ML",
+     24,
+     24
+    ],
+    [
+     "1879",
+     "CHAMPAGNE NICOLAS FEUILLATTE RESERVE EXCLUSIVE BRUT 6000 ML",
+     1,
+     1
+    ],
+    [
+     "1432",
+     "VINO MATEUS BRANCO 750 ML",
+     120,
+     120
+    ]
+   ],
+   "pal": 1,
+   "inicio": 1798112842100,
+   "fin": 1798119651200,
+   "activo_min": 39.9,
+   "lab_min": 113.5,
+   "lineas": 14,
+   "min_linea": 2.8,
+   "seg_bot": 4.5,
+   "inicio_txt": "24/12 08:47",
+   "fin_txt": "24/12 10:40",
+   "activo_txt": "40 min"
+  }
  },
  {
   "id": "A5717-NcicBkVv",
@@ -11240,6 +11345,39 @@
   "entrega": "MARIO FREE SHOP",
   "lineas": 2,
   "botellas": 426,
-  "creado": "2026-12-24T12:58:11.748440+00:00"
+  "creado": "2026-12-24T12:58:11.748440+00:00",
+  "listo": {
+   "carpeta": "MARIO-A5724-24DIC26",
+   "armo": "Brian",
+   "fecha": "2026-12-24T13:34:40.707Z",
+   "ok": 2,
+   "n": 2,
+   "bot": 426,
+   "lin": [
+    [
+     "622",
+     "CHAMPAGNE VEUVE CLICQUOT BRUT CON ESTUCHE 750 ML",
+     300,
+     300
+    ],
+    [
+     "1",
+     "CHAMPAGNE VEUVE CLICQUOT BRUT SIN ESTUCHE 750 ML",
+     126,
+     126
+    ]
+   ],
+   "pal": 1,
+   "inicio": 1798118091650,
+   "fin": 1798118806080,
+   "activo_min": 11.9,
+   "lab_min": 11.9,
+   "lineas": 2,
+   "min_linea": 6.0,
+   "seg_bot": 1.7,
+   "inicio_txt": "24/12 10:14",
+   "fin_txt": "24/12 10:26",
+   "activo_txt": "12 min"
+  }
  }
 ]

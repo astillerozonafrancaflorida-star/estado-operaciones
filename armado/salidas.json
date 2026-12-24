@@ -15156,5 +15156,149 @@
     "sueltos": 0
    }
   ]
+ },
+ {
+  "id": "SAL-AUTO-A5701-A5685-A5660-A5595-7uIMgb2p",
+  "titulo": "PROMEDICO / BARAO · A5701 · A5685 · A5660 · A5595 · 1 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "24/12",
+  "creado": "2026-12-24T11:13-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5701-A5685-A5660-A5595",
+    "alias": [
+     "A5595",
+     "A5660",
+     "A5685",
+     "A5701",
+     "A5701-A5685-A5660-A5595"
+    ],
+    "nombre": "BARAO FREE SHOP · A5701 · A5685 · A5660 · A5595",
+    "cliente": "PROMEDICO S.A.",
+    "entrega": "BARAO FREE SHOP",
+    "carpeta": "PROMEDICO-A5701-A5685-A5660-A5595-24DIC26",
+    "armo": "Denis",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 535,
+      "items": [
+       [
+        "1432",
+        "VINO MATEUS BRANCO 750 ML",
+        120
+       ],
+       [
+        "3555",
+        "VINO UNDURRAGA ALTAZOR 2024 750 ML",
+        90
+       ],
+       [
+        "3543",
+        "VINO CHATEAU LOS BOLDOS TRADICION RESERVA CABERNET 2024 750 ML",
+        60
+       ],
+       [
+        "3542",
+        "VINO CHATEAU LOS BOLDOS TRADICION RESERVA CARMENERE 2025 750 ML",
+        60
+       ],
+       [
+        "3545",
+        "VINO CHATEAU LOS BOLDOS TRADICION RESERVA SAUVIGNON BLANC 2026 750 ML",
+        36
+       ],
+       [
+        "3544",
+        "VINO CHATEAU LOS BOLDOS TRADICION RESERVA CHARDONNAY 2026 750 ML",
+        36
+       ],
+       [
+        "3547",
+        "VINO CHATEAU LOS BOLDOS GRAN RESERVA CABERNET 2024 750 ML",
+        36
+       ],
+       [
+        "2416",
+        "VINO CHATEAU LOS BOLDOS TRADICION RESERVA MERLOT 2024 750 ML",
+        24
+       ],
+       [
+        "3546",
+        "VINO CHATEAU LOS BOLDOS GRAN RESERVA CARMENERE 2024 750 ML",
+        24
+       ],
+       [
+        "3556",
+        "VINO UNDURRAGA EXTINTO CARMENERE 2024 750 ML",
+        12
+       ],
+       [
+        "3559",
+        "VINO UNDURRAGA T.H. CABERNET SAUVIGNON MAIPO 2023 750 ML",
+        12
+       ],
+       [
+        "3558",
+        "VINO UNDURRAGA FOUNDER´S COLLECTION CARMENERE 2023 750 ML",
+        12
+       ],
+       [
+        "3557",
+        "VINO UNDURRAGA FOUNDER´S COLLECTION CABERNET SAUVIGNON 2023 750 ML",
+        12
+       ],
+       [
+        "1879",
+        "CHAMPAGNE NICOLAS FEUILLATTE RESERVE EXCLUSIVE BRUT 6000 ML",
+        1
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
+ },
+ {
+  "id": "SAL-AUTO-A5724-IeCc5xGn",
+  "titulo": "MARIO H VIDALES · A5724 · 1 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "24/12",
+  "creado": "2026-12-24T11:13-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5724",
+    "alias": [
+     "A5724"
+    ],
+    "nombre": "MARIO FREE SHOP · A5724",
+    "cliente": "MARIO H VIDALES Y CIA SC",
+    "entrega": "MARIO FREE SHOP",
+    "carpeta": "MARIO-A5724-24DIC26",
+    "armo": "Brian",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 426,
+      "items": [
+       [
+        "622",
+        "CHAMPAGNE VEUVE CLICQUOT BRUT CON ESTUCHE 750 ML",
+        300
+       ],
+       [
+        "1",
+        "CHAMPAGNE VEUVE CLICQUOT BRUT SIN ESTUCHE 750 ML",
+        126
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
  }
 ]
