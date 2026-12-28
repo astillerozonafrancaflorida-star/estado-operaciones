@@ -11438,15 +11438,6 @@
   "clave": "A5727"
  },
  {
-  "id": "S00542-cL7JMgy7",
-  "titulo": "Complemento Iber · S00542",
-  "cliente": "IBERPARK SA",
-  "entrega": "IBERPARK SA",
-  "lineas": 10,
-  "botellas": 182,
-  "creado": "2026-12-28T14:50:00.387286+00:00"
- },
- {
   "id": "ubicar-bouza-p00169-0aX73wnN",
   "tipo": "ubicar",
   "titulo": "📥 Ubicar · Ingreso camión Uruguay Bouza (P00169)",
@@ -11743,5 +11734,14 @@
   "lineas": 8,
   "botellas": 444,
   "creado": "2026-12-28T17:17:22.716955+00:00"
+ },
+ {
+  "id": "S00542-cL7JMgy7",
+  "titulo": "Complemento Iber · S00542 + S00508",
+  "cliente": "IBERPARK SA",
+  "entrega": "IBERPARK SA",
+  "lineas": 19,
+  "botellas": 205,
+  "creado": "2026-12-28T14:50:00.387286+00:00"
  }
 ]
