@@ -15244,7 +15244,7 @@
   "nota": "Automática al terminar el armado",
   "fecha": "24/12",
   "creado": "2026-12-24T11:13-03:00",
-  "estado": "abierta",
+  "estado": "cerrada",
   "grupos": [
    {
     "clave": "A5724",
@@ -15276,7 +15276,29 @@
     ],
     "sueltos": 0
    }
-  ]
+  ],
+  "cerrada": "2026-12-28T19:04:12.307Z",
+  "incluida_en": "SAL-DUA-841588",
+  "resultado": {
+   "matricula": "OTP4011",
+   "chofer": "De Maria",
+   "op": "Natalia",
+   "ok": 1,
+   "total": 1,
+   "faltan": [],
+   "motivo": "",
+   "fotos": [
+    "camion_1.jpg"
+   ],
+   "m": {
+    "A5724|P1": {
+     "on": true,
+     "at": 1798483820867,
+     "op": "Natalia",
+     "via": "qr"
+    }
+   }
+  }
  },
  {
   "id": "SAL-AUTO-A5728-bQdXBEdy",
@@ -15317,5 +15339,65 @@
     "sueltos": 0
    }
   ]
+ },
+ {
+  "id": "SAL-DUA-841588",
+  "titulo": "DUA 841588 · MARIO H VIDALES Y CIA SC · A5724 · 1 PLT",
+  "nota": "Salida hecha desde el tablero",
+  "fecha": "2026-12-28",
+  "creado": "2026-12-28T19:04:12.307Z",
+  "estado": "cerrada",
+  "grupos": [
+   {
+    "clave": "A5724",
+    "alias": [
+     "A5724"
+    ],
+    "nombre": "MARIO FREE SHOP · A5724",
+    "cliente": "MARIO H VIDALES Y CIA SC",
+    "entrega": "MARIO FREE SHOP",
+    "carpeta": "MARIO-A5724-24DIC26",
+    "armo": "Brian",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 426,
+      "items": [
+       [
+        "1",
+        "CHAMPAGNE VEUVE CLICQUOT BRUT SIN ESTUCHE 750 ML",
+        126
+       ],
+       [
+        "622",
+        "CHAMPAGNE VEUVE CLICQUOT BRUT CON ESTUCHE 750 ML",
+        300
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "cerrada": "2026-12-28T19:04:12.307Z",
+  "resultado": {
+   "matricula": "OTP4011",
+   "chofer": "De Maria",
+   "op": "Natalia",
+   "ok": 1,
+   "total": 1,
+   "faltan": [],
+   "motivo": "",
+   "fotos": [
+    "camion_1.jpg"
+   ],
+   "m": {
+    "A5724|P1": {
+     "on": true,
+     "at": 1798483820867,
+     "op": "Natalia",
+     "via": "qr"
+    }
+   }
+  }
  }
 ]
