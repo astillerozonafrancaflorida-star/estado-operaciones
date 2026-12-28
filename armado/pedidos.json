@@ -11213,15 +11213,6 @@
   "creado": "2026-12-23T18:39:06.555656+00:00"
  },
  {
-  "id": "S00290-XopbNKeU",
-  "titulo": "Pedido S00290",
-  "cliente": "RECAHO SAS",
-  "entrega": "RECAHO SAS",
-  "lineas": 1,
-  "botellas": 480,
-  "creado": "2026-12-23T18:39:16.911091+00:00"
- },
- {
   "id": "A5701-A5685-A5660-A5595-7uIMgb2p",
   "titulo": "Facturas A5701 · A5685 · A5660 · A5595",
   "cliente": "PROMEDICO S.A.",
@@ -11394,7 +11385,40 @@
   "entrega": "COLONIA EXPRESS",
   "lineas": 2,
   "botellas": 120,
-  "creado": "2026-12-28T14:26:01.392045+00:00"
+  "creado": "2026-12-28T14:26:01.392045+00:00",
+  "listo": {
+   "carpeta": "BARIDER-A5728-28DIC26",
+   "armo": "Brian",
+   "fecha": "2026-12-28T14:52:01.778Z",
+   "ok": 2,
+   "n": 2,
+   "bot": 120,
+   "lin": [
+    [
+     "622",
+     "CHAMPAGNE VEUVE CLICQUOT BRUT CON ESTUCHE 750 ML",
+     60,
+     60
+    ],
+    [
+     "6",
+     "CHAMPAGNE VEUVE CLICQUOT BRUT ROSE CON ESTUCHE 750 ML",
+     60,
+     60
+    ]
+   ],
+   "pal": 1,
+   "inicio": 1798469023865,
+   "fin": 1798469103943,
+   "activo_min": 1.3,
+   "lab_min": 1.3,
+   "lineas": 2,
+   "min_linea": 0.7,
+   "seg_bot": 0.7,
+   "inicio_txt": "28/12 11:43",
+   "fin_txt": "28/12 11:45",
+   "activo_txt": "1 min"
+  }
  },
  {
   "id": "S00542-cL7JMgy7",
@@ -11404,5 +11428,15 @@
   "lineas": 9,
   "botellas": 180,
   "creado": "2026-12-28T14:50:00.387286+00:00"
+ },
+ {
+  "id": "S00290-XopbNKeU",
+  "titulo": "Factura A5727 · S00290",
+  "cliente": "RECAHO SAS",
+  "entrega": "RECAHO SAS",
+  "lineas": 1,
+  "botellas": 576,
+  "creado": "2026-12-23T18:39:16.911091+00:00",
+  "clave": "A5727"
  }
 ]

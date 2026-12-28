@@ -15300,5 +15300,45 @@
     "sueltos": 0
    }
   ]
+ },
+ {
+  "id": "SAL-AUTO-A5728-bQdXBEdy",
+  "titulo": "BARIDER / COLONIA EXPRESS · A5728 · 1 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "28/12",
+  "creado": "2026-12-28T11:53-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5728",
+    "alias": [
+     "A5728"
+    ],
+    "nombre": "COLONIA EXPRESS · A5728",
+    "cliente": "BARIDER SA",
+    "entrega": "COLONIA EXPRESS",
+    "carpeta": "BARIDER-A5728-28DIC26",
+    "armo": "Brian",
+    "pallets": [
+     {
+      "p": "P3",
+      "bot": 120,
+      "items": [
+       [
+        "622",
+        "CHAMPAGNE VEUVE CLICQUOT BRUT CON ESTUCHE 750 ML",
+        60
+       ],
+       [
+        "6",
+        "CHAMPAGNE VEUVE CLICQUOT BRUT ROSE CON ESTUCHE 750 ML",
+        60
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
  }
 ]
