@@ -1,5 +1,5 @@
 {
- "generado": "28/12 16:15",
+ "generado": "28/12 17:12",
  "sos": [
   {
    "so": "S00373",
@@ -45,15 +45,7 @@
    "lineas": 1,
    "botellas": 2,
    "parcial": false,
-   "falta": [
-    {
-     "code": "965",
-     "name": "COGNAC REMY MARTIN LOUIS XIII 700 ML",
-     "qty": 2,
-     "hay": 0,
-     "llega": "26/00980 · llega 27/12"
-    }
-   ],
+   "falta": [],
    "presupuesto": false,
    "cerveza": false
   },
@@ -70,28 +62,7 @@
    "cerveza": false
   }
  ],
- "falta": {
-  "A5717-NcicBkVv": [
-   {
-    "code": "1976",
-    "name": "WHISKY BRUICHLADDICH BLACK ART EDICIÓN 11 24 AÑOS 700 ML",
-    "qty": 24,
-    "llega": "26/00980 · llega 27/12"
-   },
-   {
-    "code": "3613",
-    "name": "WHISKY BRUICHLADDICH GREENER STILL 700 ML",
-    "qty": 90,
-    "llega": "26/00980 · llega 27/12"
-   },
-   {
-    "code": "3612",
-    "name": "WHISKY BRUICHLADDICH YELLOW SUB 700 ML",
-    "qty": 180,
-    "llega": "26/00980 · llega 27/12"
-   }
-  ]
- },
+ "falta": {},
  "facturas": [
   {
    "fac": "A5729",
@@ -509,48 +480,6 @@
    ]
   },
   {
-   "fac": "A5697",
-   "cliente": "MARIO H VIDALES Y CIA SC",
-   "entrega": "MARIO FREE SHOP",
-   "fecha": "2026-12-21",
-   "so": "S00513",
-   "falta": [
-    {
-     "code": "2964",
-     "name": "WHISKY BRUICHLADDICH OLD SKOOL 10 AÑOS 700 ML",
-     "qty": 18,
-     "hay": 0,
-     "llega": "26/00980 · llega 27/12",
-     "transito": false
-    }
-   ]
-  },
-  {
-   "fac": "A5696",
-   "cliente": "MARIO H VIDALES Y CIA SC",
-   "entrega": "MARIO FREE SHOP",
-   "fecha": "2026-12-21",
-   "so": "S00513",
-   "falta": [
-    {
-     "code": "616",
-     "name": "VINO CHATEAU DE FERRAND GRAND CRU 2014 750 ML",
-     "qty": 300,
-     "hay": 0,
-     "llega": "26/00980 · llega 27/12",
-     "transito": false
-    },
-    {
-     "code": "3614",
-     "name": "LICOR COINTREAU SPICY 700 ML",
-     "qty": 12,
-     "hay": 0,
-     "llega": "26/00980 · llega 27/12",
-     "transito": false
-    }
-   ]
-  },
-  {
    "fac": "A5694",
    "cliente": "MARIO H VIDALES Y CIA SC",
    "entrega": "MARIO FREE SHOP",
@@ -620,16 +549,16 @@
      "code": "2563",
      "name": "CHAMPAGNE BILLECART SALMON LE BLANC DE BLANCS 750 ML",
      "qty": 30,
-     "hay": 123,
-     "llega": "26/00980 · llega 27/12",
+     "hay": 225,
+     "llega": "",
      "transito": true
     },
     {
      "code": "2560",
      "name": "CHAMPAGNE BILLECART SALMON LE ROSE 750 ML",
      "qty": 12,
-     "hay": 69,
-     "llega": "26/00980 · llega 27/12",
+     "hay": 297,
+     "llega": "",
      "transito": true
     },
     {
@@ -637,31 +566,31 @@
      "name": "CHAMPAGNE BILLECART SALMON LOUIS SALMON 2013 750 ML",
      "qty": 12,
      "hay": 2,
-     "llega": "26/00980 · llega 27/12",
+     "llega": "",
      "transito": true
     },
     {
      "code": "2556",
      "name": "CHAMPAGNE BILLECART SALMON LE RESERVE 750 ML",
      "qty": 120,
-     "hay": 0,
-     "llega": "26/00980 · llega 27/12",
+     "hay": 1260,
+     "llega": "",
      "transito": true
     },
     {
      "code": "2557",
      "name": "CHAMPAGNE BILLECART SALMON LE RESERVE 1500 ML",
      "qty": 2,
-     "hay": 0,
-     "llega": "26/00980 · llega 27/12",
+     "hay": 34,
+     "llega": "",
      "transito": true
     },
     {
      "code": "3606",
      "name": "CHAMPAGNE BILLECART SALMON BRUT INSPIRATION 1818 750 ML",
      "qty": 12,
-     "hay": 0,
-     "llega": "26/00980 · llega 27/12",
+     "hay": 36,
+     "llega": "",
      "transito": true
     },
     {
@@ -772,20 +701,6 @@
      "transito": false
     }
    ]
-  },
-  {
-   "fac": "A5626",
-   "cliente": "IBERPARK SA",
-   "entrega": "",
-   "fecha": "2026-12-07",
-   "so": "S00446"
-  },
-  {
-   "fac": "A5611",
-   "cliente": "IBERPARK SA",
-   "entrega": "",
-   "fecha": "2026-12-04",
-   "so": "S00446"
   },
   {
    "fac": "A2665",
