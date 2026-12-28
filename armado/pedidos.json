@@ -11521,5 +11521,207 @@
   "lineas": 20,
   "botellas": 229,
   "creado": "2026-12-28T14:50:00.387286+00:00"
+ },
+ {
+  "id": "ubicar-francia-26-00980-5z4Xwmft",
+  "tipo": "ubicar",
+  "titulo": "📥 Ubicar · Ingreso contenedor Francia 26/00980",
+  "cliente": "BILLECART · CHAPOUTIER · FERRAND · REMY COINTREAU",
+  "entrega": "",
+  "lineas": 38,
+  "botellas": 9243,
+  "items": [
+   [
+    "616",
+    "VINO CHATEAU DE FERRAND GRAND CRU 2014 750 ML",
+    504
+   ],
+   [
+    "617",
+    "VINO CHATEAU DE FERRAND GRAND CRU 2016 750 ML",
+    168
+   ],
+   [
+    "713",
+    "VINO M. CHAPOUTIER MATHILDA SYRAZ 2020 750 ML",
+    108
+   ],
+   [
+    "965",
+    "COGNAC REMY MARTIN LOUIS XIII 700 ML",
+    3
+   ],
+   [
+    "966",
+    "LICOR COINTREAU 700 ML",
+    2400
+   ],
+   [
+    "967",
+    "LICOR COINTREAU NOIR 700 ML",
+    180
+   ],
+   [
+    "971",
+    "WHISKY BRUICHLADDICH CLASSIC LADDIE 5 AÑOS 700 ML",
+    60
+   ],
+   [
+    "1427",
+    "WHISKY PORT CHARLOTTE 10 YO 700 ML",
+    120
+   ],
+   [
+    "1509",
+    "WHISKEY WESTLAND AMERICAN SINGLE MALT 5 AÑOS 700 ML",
+    6
+   ],
+   [
+    "1976",
+    "WHISKY BRUICHLADDICH BLACK ART EDICIÓN 11 24 AÑOS 700 ML",
+    24
+   ],
+   [
+    "2127",
+    "VINO M. CHAPOUTIER SCHIEFERKOPF GEWURZTRAMINER BLANC 2023 750 ML",
+    72
+   ],
+   [
+    "2556",
+    "CHAMPAGNE BILLECART SALMON LE RESERVE 750 ML",
+    1380
+   ],
+   [
+    "2557",
+    "CHAMPAGNE BILLECART SALMON LE RESERVE 1500 ML",
+    36
+   ],
+   [
+    "2558",
+    "CHAMPAGNE BILLECART SALMON LE RESERVE 3000 ML",
+    6
+   ],
+   [
+    "2560",
+    "CHAMPAGNE BILLECART SALMON LE ROSE 750 ML",
+    240
+   ],
+   [
+    "2562",
+    "CHAMPAGNE BILLECART SALMON ROSE ELISABETH SALMON 2013 750 ML",
+    12
+   ],
+   [
+    "2563",
+    "CHAMPAGNE BILLECART SALMON LE BLANC DE BLANCS 750 ML",
+    132
+   ],
+   [
+    "2564",
+    "CHAMPAGNE BILLECART SALMON LOUIS SALMON 2013 750 ML",
+    12
+   ],
+   [
+    "2565",
+    "CHAMPAGNE BILLECART SALMON LE SOUS BOIS 750 ML",
+    84
+   ],
+   [
+    "2566",
+    "CHAMPAGNE BILLECART SALMON CLOS ST HILAIRE 2009 750 ML",
+    12
+   ],
+   [
+    "2567",
+    "CHAMPAGNE BILLECART SALMON LE ROSE 2015 750 ML",
+    48
+   ],
+   [
+    "2739",
+    "VINO M. CHAPOUTIER PIE VI CHATEANEUF DU PAPE 2023 750 ML",
+    240
+   ],
+   [
+    "2740",
+    "VINO M. CHAPOUTIER LA BERNARDINE CHATEAUNEUF DU PAPE 2023 750 ML",
+    180
+   ],
+   [
+    "2741",
+    "VINO M CHAPOUTIER LES MEYSONNIERS CROZES HERMITAGE BLANCO 2024 750 ML",
+    120
+   ],
+   [
+    "2964",
+    "WHISKY BRUICHLADDICH OLD SKOOL 10 AÑOS 700 ML",
+    360
+   ],
+   [
+    "3274",
+    "CHAMPAGNE BILLECART SALMON DEMI SEC 750 ML",
+    24
+   ],
+   [
+    "3603",
+    "CHAMPAGNE BILLECART SALMON CUVEE NICOLAS FRANCOIS 2015 750 ML",
+    24
+   ],
+   [
+    "3604",
+    "CHAMPAGNE BILLECART SALMON LE RESERVE 375 ML",
+    120
+   ],
+   [
+    "3605",
+    "CHAMPAGNE BILLECART SALMON LE ROSE 375 ML",
+    120
+   ],
+   [
+    "3606",
+    "CHAMPAGNE BILLECART SALMON BRUT INSPIRATION 1818 750 ML",
+    48
+   ],
+   [
+    "3607",
+    "VINO M CHAPOUTIER CHANTE ALOUETTE BLANC 2023 750 ML",
+    60
+   ],
+   [
+    "3608",
+    "VINO M. CHAPOUTIER BELLERUCHE ROUGE 2025 750 ML",
+    180
+   ],
+   [
+    "3609",
+    "VINO M. CHAPOUTIER BILA HAUT ROUGE 2025 750 ML",
+    180
+   ],
+   [
+    "3610",
+    "VINO M. CHAPOUTIER LES MEYSONNIERS CROZES HERMITAGE TINTO 2024 750 ML",
+    180
+   ],
+   [
+    "3611",
+    "VINO M. CHAPOUTIER SCHIEFERKOPF RIESLING BADEN BLANC 2024 750 ML",
+    120
+   ],
+   [
+    "3612",
+    "WHISKY BRUICHLADDICH YELLOW SUB 700 ML",
+    300
+   ],
+   [
+    "3613",
+    "WHISKY BRUICHLADDICH GREENER STILL 700 ML",
+    180
+   ],
+   [
+    "3614",
+    "LICOR COINTREAU SPICY 700 ML",
+    1200
+   ]
+  ],
+  "creado": "2026-12-28T19:40:51.633083+00:00"
  }
 ]
