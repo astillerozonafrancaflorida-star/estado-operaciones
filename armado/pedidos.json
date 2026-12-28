@@ -11734,5 +11734,14 @@
    ]
   ],
   "creado": "2026-12-28T17:09:00.303981+00:00"
+ },
+ {
+  "id": "A5730-fLQ6e8Mb",
+  "titulo": "Factura A5730",
+  "cliente": "PROMEDICO S.A.",
+  "entrega": "BARAO FREE SHOP",
+  "lineas": 8,
+  "botellas": 444,
+  "creado": "2026-12-28T17:17:22.716955+00:00"
  }
 ]

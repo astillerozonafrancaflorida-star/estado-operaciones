@@ -1,5 +1,5 @@
 {
- "generado": "28/12 14:11",
+ "generado": "28/12 14:12",
  "sos": [
   {
    "so": "S00373",
@@ -78,6 +78,26 @@
    "botellas": 38,
    "parcial": false,
    "falta": [],
+   "presupuesto": true,
+   "cerveza": false
+  },
+  {
+   "so": "S00543",
+   "cliente": "PROMEDICO S.A.",
+   "entrega": "BARAO FREE SHOP",
+   "fecha": "2026-12-28",
+   "lineas": 8,
+   "botellas": 504,
+   "parcial": false,
+   "falta": [
+    {
+     "code": "2696",
+     "name": "LICOR BOTTEGA LIMONCELLO 1000 ML",
+     "qty": 120,
+     "hay": 60,
+     "llega": ""
+    }
+   ],
    "presupuesto": true,
    "cerveza": false
   }
