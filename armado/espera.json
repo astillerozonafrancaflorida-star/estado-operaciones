@@ -1,5 +1,5 @@
 {
- "generado": "28/12 17:12",
+ "generado": "28/12 18:12",
  "sos": [
   {
    "so": "S00373",
@@ -62,7 +62,16 @@
    "cerveza": false
   }
  ],
- "falta": {},
+ "falta": {
+  "A5696-A5697-Gpv6UATN": [
+   {
+    "code": "616",
+    "name": "VINO CHATEAU DE FERRAND GRAND CRU 2014 750 ML",
+    "qty": 300,
+    "llega": "26/00980 · llega 29/12"
+   }
+  ]
+ },
  "facturas": [
   {
    "fac": "A5729",
@@ -550,7 +559,7 @@
      "name": "CHAMPAGNE BILLECART SALMON LE BLANC DE BLANCS 750 ML",
      "qty": 30,
      "hay": 225,
-     "llega": "",
+     "llega": "26/00980 · llega 29/12",
      "transito": true
     },
     {
@@ -558,7 +567,7 @@
      "name": "CHAMPAGNE BILLECART SALMON LE ROSE 750 ML",
      "qty": 12,
      "hay": 297,
-     "llega": "",
+     "llega": "26/00980 · llega 29/12",
      "transito": true
     },
     {
@@ -566,7 +575,7 @@
      "name": "CHAMPAGNE BILLECART SALMON LOUIS SALMON 2013 750 ML",
      "qty": 12,
      "hay": 2,
-     "llega": "",
+     "llega": "26/00980 · llega 29/12",
      "transito": true
     },
     {
@@ -574,7 +583,7 @@
      "name": "CHAMPAGNE BILLECART SALMON LE RESERVE 750 ML",
      "qty": 120,
      "hay": 1260,
-     "llega": "",
+     "llega": "26/00980 · llega 29/12",
      "transito": true
     },
     {
@@ -582,7 +591,7 @@
      "name": "CHAMPAGNE BILLECART SALMON LE RESERVE 1500 ML",
      "qty": 2,
      "hay": 34,
-     "llega": "",
+     "llega": "26/00980 · llega 29/12",
      "transito": true
     },
     {
@@ -590,7 +599,7 @@
      "name": "CHAMPAGNE BILLECART SALMON BRUT INSPIRATION 1818 750 ML",
      "qty": 12,
      "hay": 36,
-     "llega": "",
+     "llega": "26/00980 · llega 29/12",
      "transito": true
     },
     {
