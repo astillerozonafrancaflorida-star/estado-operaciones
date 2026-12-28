@@ -170,7 +170,9 @@ async function cargar(){
   const PV=P.filter(p=>!p.listo||p.reabierto);  // 03/12: ahorrar lecturas del servidor (cupo diario): los terminados no se consultan
   if(P.length){try{E=PV.length?await (await fetch(API+'/tablero?ids='+PV.map(p=>encodeURIComponent(p.id)).join(','),{cache:'no-store'})).json():{};$('upd').textContent='Se actualiza solo cada 30 segundos · '+new Date().toTimeString().slice(0,5)}catch(e){$('upd').textContent='Sin conexión con el intermediario. Reintentando…'}}
   else $('upd').textContent='No hay pedidos cargados.';
-  try{SL=await (await fetch('salidas.json?t='+Date.now(),{cache:'no-store'})).json()}catch(e){SL=SL||[]}
+  /* 28/12 Mario: si salidas.json no carga (GitHub mientras publica), no mostrar como TERMINADO lo que ya salió: reintento + última copia buena */
+  {let ok=false;for(let i=0;i<3&&!ok;i++){try{const r=await fetch('salidas.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw 0;const j=await r.json();if(!Array.isArray(j)||!j.length)throw 0;SL=j;ok=true;try{localStorage.setItem('SLcache',JSON.stringify(j))}catch(e){}}catch(e){await new Promise(z=>setTimeout(z,1500))}}
+   if(!ok&&!(SL&&SL.length)){try{SL=JSON.parse(localStorage.getItem('SLcache')||'[]')}catch(e){SL=[]}}}
   if(Date.now()-(cargar.du||0)>120000){cargar.du=Date.now();try{let r=await (await fetch(API+'/progreso/DUA-INDEX',{cache:'no-store'})).json();if(!r)r=await (await fetch(FB+'DUA/index.json?t='+Date.now(),{cache:'no-store'})).json();DU=((r&&r.lista)||[]).filter(d=>!d.anulada)}catch(e){}}  // cada 2 min (cupo de lecturas)
   try{const ids=[...new Set(P.filter(p=>estado(p)===2&&!(salDe(p)||{}).cerrada&&(duaDe(p)||Date.now()-Date.parse((p.listo||{}).fecha||0)<7*86400000)).map(sidDe))].slice(0,30);if(ids.length&&Date.now()-(cargar.es||0)>60000){cargar.es=Date.now();ES=await (await fetch(API+'/tablero?ids='+ids.map(encodeURIComponent).join(','),{cache:'no-store'})).json()}}catch(e){}
   try{AU=await (await fetch('espera.json?t='+Date.now(),{cache:'no-store'})).json()}catch(e){}
