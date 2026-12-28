@@ -1,5 +1,5 @@
 {
- "generado": "28/12 11:12",
+ "generado": "28/12 12:12",
  "sos": [
   {
    "so": "S00373",
@@ -127,13 +127,6 @@
   ]
  },
  "facturas": [
-  {
-   "fac": "A5727",
-   "cliente": "RECAHO SAS",
-   "entrega": "",
-   "fecha": "2026-12-28",
-   "so": "S00290"
-  },
   {
    "fac": "A5726",
    "cliente": "BRANDARG SAS",
