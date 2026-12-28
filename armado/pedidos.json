@@ -11421,15 +11421,6 @@
   }
  },
  {
-  "id": "S00542-cL7JMgy7",
-  "titulo": "Complemento Iber · S00542",
-  "cliente": "IBERPARK SA",
-  "entrega": "IBERPARK SA",
-  "lineas": 9,
-  "botellas": 180,
-  "creado": "2026-12-28T14:50:00.387286+00:00"
- },
- {
   "id": "S00290-XopbNKeU",
   "titulo": "Factura A5727 · S00290",
   "cliente": "RECAHO SAS",
@@ -11438,5 +11429,14 @@
   "botellas": 576,
   "creado": "2026-12-23T18:39:16.911091+00:00",
   "clave": "A5727"
+ },
+ {
+  "id": "S00542-cL7JMgy7",
+  "titulo": "Complemento Iber · S00542",
+  "cliente": "IBERPARK SA",
+  "entrega": "IBERPARK SA",
+  "lineas": 9,
+  "botellas": 180,
+  "creado": "2026-12-28T14:50:00.387286+00:00"
  }
 ]
