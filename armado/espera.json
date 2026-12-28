@@ -1,5 +1,5 @@
 {
- "generado": "28/12 13:12",
+ "generado": "28/12 14:11",
  "sos": [
   {
    "so": "S00373",
@@ -65,29 +65,7 @@
    "lineas": 9,
    "botellas": 23,
    "parcial": false,
-   "falta": [
-    {
-     "code": "3628",
-     "name": "VINO ANTINORI PIAN DELLE VIGNE BRUNELLO DI MONTALCINO 2005 3",
-     "qty": 1,
-     "hay": 0,
-     "llega": "26/00989 · llega 26/12"
-    },
-    {
-     "code": "3629",
-     "name": "VINO ANTINORI PIAN DELLE VIGNE BRUNELLO DI MONTALCINO 2008 3",
-     "qty": 1,
-     "hay": 0,
-     "llega": "26/00989 · llega 26/12"
-    },
-    {
-     "code": "3632",
-     "name": "VINO ANTINORI PINOT NERO DELLA SALA 2000 1500 ML",
-     "qty": 1,
-     "hay": 0,
-     "llega": "26/00989 · llega 26/12"
-    }
-   ],
+   "falta": [],
    "presupuesto": false,
    "cerveza": false
   },
