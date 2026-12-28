@@ -13316,29 +13316,6 @@
   ]
  },
  {
-  "id": "SAL-AUTO-S00508-jyKgccoA",
-  "titulo": "IBERPARK · S00508",
-  "nota": "Automática al terminar el armado",
-  "fecha": "18/12",
-  "creado": "2026-12-18T11:54-03:00",
-  "estado": "abierta",
-  "grupos": [
-   {
-    "clave": "S00508",
-    "alias": [
-     "S00508"
-    ],
-    "nombre": "IBERPARK SA · S00508",
-    "cliente": "IBERPARK SA",
-    "entrega": "IBERPARK SA",
-    "carpeta": "IBERPARK-S00508-18DIC26",
-    "armo": "Denis",
-    "pallets": [],
-    "sueltos": 20
-   }
-  ]
- },
- {
   "id": "SAL-AUTO-A5669-DYKA7myU",
   "titulo": "BRANDARG · A5669 · 1 PLT",
   "nota": "Automática al terminar el armado",
