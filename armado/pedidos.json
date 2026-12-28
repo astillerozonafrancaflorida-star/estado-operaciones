@@ -11386,5 +11386,14 @@
    "fin_txt": "24/12 10:26",
    "activo_txt": "12 min"
   }
+ },
+ {
+  "id": "A5728-bQdXBEdy",
+  "titulo": "Factura A5728",
+  "cliente": "BARIDER SA",
+  "entrega": "COLONIA EXPRESS",
+  "lineas": 2,
+  "botellas": 120,
+  "creado": "2026-12-28T14:26:01.392045+00:00"
  }
 ]
