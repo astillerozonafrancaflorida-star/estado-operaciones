@@ -10390,7 +10390,14 @@
     18
    ]
   ],
-  "creado": "2026-12-22T15:37:13.900081+00:00"
+  "creado": "2026-12-22T15:37:13.900081+00:00",
+  "listo": {
+   "ok": 16,
+   "n": 16,
+   "fecha": "2026-12-28T15:26:19.646156Z",
+   "bot": 256,
+   "manual": "Mario 28/12: dado OK (2355 quedó 18/30)"
+  }
  },
  {
   "id": "ubicar-desarmado-a2694-centillion-YVKbTZiR",
