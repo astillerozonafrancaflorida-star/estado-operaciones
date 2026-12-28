@@ -1,5 +1,5 @@
 {
- "generado": "28/12 14:12",
+ "generado": "28/12 15:15",
  "sos": [
   {
    "so": "S00373",
@@ -58,18 +58,6 @@
    "cerveza": false
   },
   {
-   "so": "S00508",
-   "cliente": "IBERPARK SA",
-   "entrega": "",
-   "fecha": "2026-12-17",
-   "lineas": 9,
-   "botellas": 23,
-   "parcial": false,
-   "falta": [],
-   "presupuesto": false,
-   "cerveza": false
-  },
-  {
    "so": "S00538",
    "cliente": "HIPER T Y N SRL",
    "entrega": "HIPER FREE SHOP",
@@ -78,26 +66,6 @@
    "botellas": 38,
    "parcial": false,
    "falta": [],
-   "presupuesto": true,
-   "cerveza": false
-  },
-  {
-   "so": "S00543",
-   "cliente": "PROMEDICO S.A.",
-   "entrega": "BARAO FREE SHOP",
-   "fecha": "2026-12-28",
-   "lineas": 8,
-   "botellas": 504,
-   "parcial": false,
-   "falta": [
-    {
-     "code": "2696",
-     "name": "LICOR BOTTEGA LIMONCELLO 1000 ML",
-     "qty": 120,
-     "hay": 60,
-     "llega": ""
-    }
-   ],
    "presupuesto": true,
    "cerveza": false
   }
@@ -804,6 +772,20 @@
      "transito": false
     }
    ]
+  },
+  {
+   "fac": "A5626",
+   "cliente": "IBERPARK SA",
+   "entrega": "",
+   "fecha": "2026-12-07",
+   "so": "S00446"
+  },
+  {
+   "fac": "A5611",
+   "cliente": "IBERPARK SA",
+   "entrega": "",
+   "fecha": "2026-12-04",
+   "so": "S00446"
   },
   {
    "fac": "A2665",
