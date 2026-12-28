@@ -64,7 +64,7 @@ async function ordenes(){const box=document.getElementById('ordIng');if(!box)ret
   if(!P.length){box.innerHTML='';return}
   let E={};try{E=await (await fetch(API+'/tablero?ids='+P.map(p=>encodeURIComponent(p.id)).join(','),{cache:'no-store'})).json()}catch(e){}
   const fm=n=>Number(n||0).toLocaleString('es-UY'),es=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-  const L=P.map(p=>{const g=(E[p.id]||{}).prog,fin=g&&g.n&&g.ok===g.n;return {p,g,fin}}).filter(x=>!(x.fin&&x.g.recibido&&Date.now()-x.g.recibido>3*86400000));
+  const L=P.map(p=>{const g=(E[p.id]||{}).prog,fin=g&&g.n&&g.ok===g.n;return {p,g,fin}}).filter(x=>!x.p.listo&&!(x.fin&&x.g.recibido&&Date.now()-x.g.recibido>3*86400000));/* 28/12 Mario: orden dada como OK a mano (p.listo) sale de pendientes */
   L.sort((a,b)=>(a.fin-b.fin)||(b.p.creado||'').localeCompare(a.p.creado||''));
   const pend=L.filter(x=>!x.fin).length,sb=document.querySelector('#mL .mu');if(sb)sb.innerHTML='contenedor / sin ubicación'+(pend?` · <b style="color:var(--ac)">${pend} ${pend>1?'órdenes':'orden'}</b>`:'');
   box.innerHTML=L.length?'<div class="eb">📥 Órdenes de ingreso para ubicar</div><div class="mu">Abrí la orden del contenedor o devolución. Para algo suelto sin orden, usá ▥ Código o Buscar producto abajo.</div>'+L.map(({p,g,fin})=>{const pct=g&&g.q?Math.round(g.s/g.q*100):0;
