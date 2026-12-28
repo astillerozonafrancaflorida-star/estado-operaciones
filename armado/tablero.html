@@ -43,6 +43,7 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const fmt=n=>Number(n||0).toLocaleString('es-UY');
 const ls=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}};
 function toast(t,ms){const e=$('toast');e.textContent=t;e.hidden=false;clearTimeout(toast.t);toast.t=setTimeout(()=>e.hidden=true,ms||3000)}
+/* 28/12 Mario: ninguna consulta puede colgar el tablero: corte a los 12 s */ {const _f=window.fetch.bind(window);window.fetch=(u,o={})=>{if(o&&o.signal)return _f(u,o);const c=new AbortController(),t=setTimeout(()=>c.abort(),12000);return _f(u,{...(o||{}),signal:c.signal}).finally(()=>clearTimeout(t))}}
 let P=[],E={},SL=[],ES={},DU=[];
 const FB='https://raw.githubusercontent.com/astillerozonafrancaflorida-star/armados-fotos/main/';
 // Órdenes de salida con DUA (Mario 04/12): solo se carga al camión lo que está en una orden con DUA creada por la oficina.
