@@ -11854,5 +11854,14 @@
   "lineas": 2,
   "botellas": 312,
   "creado": "2026-12-29T18:52:45.475630+00:00"
+ },
+ {
+  "id": "A5697-LHWJEupi",
+  "titulo": "Factura A5697",
+  "cliente": "MARIO H VIDALES Y CIA SC",
+  "entrega": "MARIO FREE SHOP",
+  "lineas": 3,
+  "botellas": 36,
+  "creado": "2026-12-29T18:52:58.228128+00:00"
  }
 ]
