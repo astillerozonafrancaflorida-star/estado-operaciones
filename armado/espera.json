@@ -1,5 +1,5 @@
 {
- "generado": "29/12 12:12",
+ "generado": "29/12 13:13",
  "sos": [
   {
    "so": "S00373",
@@ -50,16 +50,73 @@
    "cerveza": false
   },
   {
-   "so": "S00547",
-   "cliente": "MARIO H VIDALES Y CIA SC",
-   "entrega": "MARIO FREE SHOP",
+   "so": "S00548",
+   "cliente": "BRANDARG SAS",
+   "entrega": "",
    "fecha": "2026-12-29",
-   "lineas": 12,
-   "botellas": 654,
+   "lineas": 1,
+   "botellas": 2688,
    "parcial": false,
-   "falta": [],
+   "falta": [
+    {
+     "code": "161",
+     "name": "CERVEZA BUDWEISER LIGHT BOTELLA 355 ML",
+     "qty": 2688,
+     "hay": 0,
+     "llega": ""
+    }
+   ],
    "presupuesto": false,
-   "cerveza": false
+   "cerveza": true,
+   "destino": "MONALISA FREESHOP",
+   "zona": "OTROS",
+   "local": "MONALISA FREESHOP"
+  },
+  {
+   "so": "S00549",
+   "cliente": "BRANDARG SAS",
+   "entrega": "",
+   "fecha": "2026-12-29",
+   "lineas": 1,
+   "botellas": 3360,
+   "parcial": false,
+   "falta": [
+    {
+     "code": "1014",
+     "name": "CERVEZA BUDWEISER LATA 473 ML",
+     "qty": 3360,
+     "hay": 0,
+     "llega": ""
+    }
+   ],
+   "presupuesto": false,
+   "cerveza": true,
+   "destino": "MONALISA FREESHOP",
+   "zona": "OTROS",
+   "local": "MONALISA FREESHOP"
+  },
+  {
+   "so": "S00550",
+   "cliente": "BRANDARG SAS",
+   "entrega": "",
+   "fecha": "2026-12-29",
+   "lineas": 1,
+   "botellas": 12096,
+   "parcial": false,
+   "falta": [
+    {
+     "code": "134",
+     "name": "CERVEZA BUDWEISER BOTELLA 355 ML",
+     "qty": 12096,
+     "hay": 0,
+     "llega": ""
+    }
+   ],
+   "presupuesto": false,
+   "cerveza": true,
+   "destino": "BIAZUL FERNANDEZ · SIX FREE SHOP",
+   "zona": "CHUY",
+   "local": "SIX FREE SHOP"
   },
   {
    "so": "S00538",
