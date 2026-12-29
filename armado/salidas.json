@@ -15465,5 +15465,75 @@
     }
    }
   }
+ },
+ {
+  "id": "SAL-AUTO-A5730-fLQ6e8Mb",
+  "titulo": "PROMEDICO / BARAO · A5730 · 1 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "29/12",
+  "creado": "2026-12-29T11:13-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5730",
+    "alias": [
+     "A5730"
+    ],
+    "nombre": "BARAO FREE SHOP · A5730",
+    "cliente": "PROMEDICO S.A.",
+    "entrega": "BARAO FREE SHOP",
+    "carpeta": "PROMEDICO-A5730-28DIC26",
+    "armo": "Brian",
+    "pallets": [
+     {
+      "p": "P2",
+      "bot": 444,
+      "items": [
+       [
+        "327",
+        "ESPUMANTE BOTTEGA 0 WHITE  750 ML",
+        120
+       ],
+       [
+        "219",
+        "ESPUMANTE BOTTEGA 0 ROSE  750 ML",
+        120
+       ],
+       [
+        "2696",
+        "LICOR BOTTEGA LIMONCELLO 1000 ML",
+        60
+       ],
+       [
+        "90",
+        "LICOR BOTTEGA MELONCINO 500 ML",
+        30
+       ],
+       [
+        "92",
+        "LICOR BOTTEGA GIANDUIA 500 ML",
+        30
+       ],
+       [
+        "394",
+        "LICOR BOTTEGA PANNA COTTA 500 ML",
+        30
+       ],
+       [
+        "1018",
+        "LICOR BOTTEGA NERO 500 ML",
+        30
+       ],
+       [
+        "16",
+        "PROSECCO BOTTEGA GOLD 750 ML",
+        24
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
  }
 ]

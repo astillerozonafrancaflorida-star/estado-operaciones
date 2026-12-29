@@ -11519,7 +11519,76 @@
   "entrega": "BARAO FREE SHOP",
   "lineas": 8,
   "botellas": 444,
-  "creado": "2026-12-28T17:17:22.716955+00:00"
+  "creado": "2026-12-28T17:17:22.716955+00:00",
+  "listo": {
+   "carpeta": "PROMEDICO-A5730-28DIC26",
+   "armo": "Brian",
+   "fecha": "2026-12-29T13:54:58.115Z",
+   "ok": 8,
+   "n": 8,
+   "bot": 444,
+   "lin": [
+    [
+     "16",
+     "PROSECCO BOTTEGA GOLD 750 ML",
+     24,
+     24
+    ],
+    [
+     "1018",
+     "LICOR BOTTEGA NERO 500 ML",
+     30,
+     30
+    ],
+    [
+     "327",
+     "ESPUMANTE BOTTEGA 0 WHITE  750 ML",
+     120,
+     120
+    ],
+    [
+     "2696",
+     "LICOR BOTTEGA LIMONCELLO 1000 ML",
+     60,
+     60
+    ],
+    [
+     "90",
+     "LICOR BOTTEGA MELONCINO 500 ML",
+     30,
+     30
+    ],
+    [
+     "92",
+     "LICOR BOTTEGA GIANDUIA 500 ML",
+     30,
+     30
+    ],
+    [
+     "219",
+     "ESPUMANTE BOTTEGA 0 ROSE  750 ML",
+     120,
+     120
+    ],
+    [
+     "394",
+     "LICOR BOTTEGA PANNA COTTA 500 ML",
+     30,
+     30
+    ]
+   ],
+   "pal": 1,
+   "inicio": 1798487434137,
+   "fin": 1798551946789,
+   "activo_min": 13.4,
+   "lab_min": 235.2,
+   "lineas": 8,
+   "min_linea": 1.7,
+   "seg_bot": 1.8,
+   "inicio_txt": "28/12 16:50",
+   "fin_txt": "29/12 10:45",
+   "activo_txt": "13 min"
+  }
  },
  {
   "id": "ubicar-francia-26-00980-5z4Xwmft",
