@@ -11845,5 +11845,14 @@
   "lineas": 8,
   "botellas": 1328,
   "creado": "2026-12-29T18:08:17.950111+00:00"
+ },
+ {
+  "id": "A5736-ySKbmx09",
+  "titulo": "Factura A5736",
+  "cliente": "MARIO H VIDALES Y CIA SC",
+  "entrega": "MARIO FREE SHOP",
+  "lineas": 11,
+  "botellas": 999,
+  "creado": "2026-12-29T18:33:57.404808+00:00"
  }
 ]
