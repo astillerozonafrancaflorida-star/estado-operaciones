@@ -1,5 +1,5 @@
 {
- "generado": "29/12 15:06",
+ "generado": "29/12 16:12",
  "sos": [
   {
    "so": "S00373",
@@ -32,18 +32,6 @@
    "fecha": "2026-11-17",
    "lineas": 5,
    "botellas": 252,
-   "parcial": false,
-   "falta": [],
-   "presupuesto": false,
-   "cerveza": false
-  },
-  {
-   "so": "S00366",
-   "cliente": "VESPA BERTONE Y AGUINSKY FERNANDEZ",
-   "entrega": "LE CARROUSSEL FREE SHOP",
-   "fecha": "2026-11-24",
-   "lineas": 1,
-   "botellas": 2,
    "parcial": false,
    "falta": [],
    "presupuesto": false,
@@ -683,79 +671,6 @@
    "destino": "IBAÑEZ TELESCA SERGIO · MADRID FREE SHOP",
    "zona": "RIVERA",
    "local": "MADRID FREE SHOP"
-  },
-  {
-   "fac": "A5692",
-   "cliente": "RAGAMAR SA",
-   "entrega": "MARIO FREE SHOP",
-   "fecha": "2026-12-21",
-   "so": "S00515",
-   "falta": [
-    {
-     "code": "2563",
-     "name": "CHAMPAGNE BILLECART SALMON LE BLANC DE BLANCS 750 ML",
-     "qty": 30,
-     "hay": 225,
-     "llega": "",
-     "transito": true
-    },
-    {
-     "code": "2560",
-     "name": "CHAMPAGNE BILLECART SALMON LE ROSE 750 ML",
-     "qty": 12,
-     "hay": 297,
-     "llega": "",
-     "transito": true
-    },
-    {
-     "code": "2564",
-     "name": "CHAMPAGNE BILLECART SALMON LOUIS SALMON 2013 750 ML",
-     "qty": 12,
-     "hay": 2,
-     "llega": "",
-     "transito": true
-    },
-    {
-     "code": "2556",
-     "name": "CHAMPAGNE BILLECART SALMON LE RESERVE 750 ML",
-     "qty": 120,
-     "hay": 1260,
-     "llega": "",
-     "transito": true
-    },
-    {
-     "code": "2557",
-     "name": "CHAMPAGNE BILLECART SALMON LE RESERVE 1500 ML",
-     "qty": 2,
-     "hay": 34,
-     "llega": "",
-     "transito": true
-    },
-    {
-     "code": "3606",
-     "name": "CHAMPAGNE BILLECART SALMON BRUT INSPIRATION 1818 750 ML",
-     "qty": 12,
-     "hay": 36,
-     "llega": "",
-     "transito": true
-    },
-    {
-     "code": "3580",
-     "name": "VINO AALTO 2024 750 ML",
-     "qty": 900,
-     "hay": 180,
-     "llega": "",
-     "transito": true
-    },
-    {
-     "code": "3579",
-     "name": "VINO AALTO PS 2024 750 ML",
-     "qty": 240,
-     "hay": 60,
-     "llega": "",
-     "transito": true
-    }
-   ]
   },
   {
    "fac": "A5686",
