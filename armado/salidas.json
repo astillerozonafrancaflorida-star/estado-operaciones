@@ -14756,7 +14756,7 @@
   "nota": "Automática al terminar el armado",
   "fecha": "22/12",
   "creado": "2026-12-22T17:06-03:00",
-  "estado": "abierta",
+  "estado": "cerrada",
   "grupos": [
    {
     "clave": "S00516",
@@ -14845,7 +14845,41 @@
     ],
     "sueltos": 0
    }
-  ]
+  ],
+  "cerrada": "2026-12-29T13:31:07.348Z",
+  "incluida_en": "SAL-DUA-841796",
+  "resultado": {
+   "matricula": "LTP2793",
+   "chofer": "Diex",
+   "op": "Natalia",
+   "ok": 3,
+   "total": 3,
+   "faltan": [],
+   "motivo": "",
+   "fotos": [
+    "camion_1.jpg"
+   ],
+   "m": {
+    "S00516|P1": {
+     "on": true,
+     "at": 1798550726557,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "S00516|P2": {
+     "on": true,
+     "at": 1798550738829,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5728|P3": {
+     "on": true,
+     "at": 1798550754497,
+     "op": "Natalia",
+     "via": "qr"
+    }
+   }
+  }
  },
  {
   "id": "SAL-AUTO-A5683-A5569-e2lmazIn",
@@ -15306,7 +15340,7 @@
   "nota": "Automática al terminar el armado",
   "fecha": "28/12",
   "creado": "2026-12-28T11:53-03:00",
-  "estado": "abierta",
+  "estado": "cerrada",
   "grupos": [
    {
     "clave": "A5728",
@@ -15338,7 +15372,41 @@
     ],
     "sueltos": 0
    }
-  ]
+  ],
+  "cerrada": "2026-12-29T13:31:07.348Z",
+  "incluida_en": "SAL-DUA-841796",
+  "resultado": {
+   "matricula": "LTP2793",
+   "chofer": "Diex",
+   "op": "Natalia",
+   "ok": 3,
+   "total": 3,
+   "faltan": [],
+   "motivo": "",
+   "fotos": [
+    "camion_1.jpg"
+   ],
+   "m": {
+    "S00516|P1": {
+     "on": true,
+     "at": 1798550726557,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "S00516|P2": {
+     "on": true,
+     "at": 1798550738829,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5728|P3": {
+     "on": true,
+     "at": 1798550754497,
+     "op": "Natalia",
+     "via": "qr"
+    }
+   }
+  }
  },
  {
   "id": "SAL-DUA-841588",
@@ -15535,5 +15603,163 @@
     "sueltos": 0
    }
   ]
+ },
+ {
+  "id": "SAL-DUA-841796",
+  "titulo": "DUA 841796 · BARIDER SA · A5702 · S00516 · A5728 · 3 PLT",
+  "nota": "Salida hecha desde el tablero",
+  "fecha": "2026-12-29",
+  "creado": "2026-12-29T13:31:07.348Z",
+  "estado": "cerrada",
+  "grupos": [
+   {
+    "clave": "S00516",
+    "alias": [
+     "S00516",
+     "A5702"
+    ],
+    "nombre": "COLONIA EXPRESS · A5702 · S00516",
+    "cliente": "BARIDER SA, COLONIA EXPRESS",
+    "entrega": "COLONIA EXPRESS",
+    "carpeta": "BARIDER-S00516-22DIC26",
+    "armo": "Denis Pecora",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 912,
+      "items": [
+       [
+        "622",
+        "CHAMPAGNE VEUVE CLICQUOT BRUT CON ESTUCHE 750 ML",
+        60
+       ],
+       [
+        "966",
+        "LICOR COINTREAU 700 ML",
+        72
+       ],
+       [
+        "1442",
+        "PONCHE KUBA 700 ML",
+        60
+       ],
+       [
+        "2520",
+        "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO CHILE MARASCA 250 ML",
+        240
+       ],
+       [
+        "2521",
+        "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO ROMERO MARASCA 250 ML",
+        240
+       ],
+       [
+        "2525",
+        "ACEITE DE OLIVA EXTRA VIRGEN AIRES DE JAEN OLEO MARTOS 500 ML",
+        240
+       ]
+      ]
+     },
+     {
+      "p": "P2",
+      "bot": 450,
+      "items": [
+       [
+        "394",
+        "LICOR BOTTEGA PANNA COTTA 500 ML",
+        60
+       ],
+       [
+        "923",
+        "VERMOUTH ROSSO BOTTEGA 750 ML",
+        48
+       ],
+       [
+        "967",
+        "LICOR COINTREAU NOIR 700 ML",
+        18
+       ],
+       [
+        "1533",
+        "LICOR BOTTEGA LIMONCINO 0.0 500 ML",
+        60
+       ],
+       [
+        "2153",
+        "ACEITE DE OLIVA EXTRA VIRGEN OLEOCAMPO 500 ML",
+        240
+       ],
+       [
+        "2294",
+        "WHISKY GLENMORANGIE THE ORIGINAL 12 AÑOS 1000 ML",
+        24
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "clave": "A5728",
+    "alias": [
+     "A5728"
+    ],
+    "nombre": "COLONIA EXPRESS · A5728",
+    "cliente": "BARIDER SA",
+    "entrega": "COLONIA EXPRESS",
+    "carpeta": "BARIDER-A5728-28DIC26",
+    "armo": "Brian",
+    "pallets": [
+     {
+      "p": "P3",
+      "bot": 120,
+      "items": [
+       [
+        "6",
+        "CHAMPAGNE VEUVE CLICQUOT BRUT ROSE CON ESTUCHE 750 ML",
+        60
+       ],
+       [
+        "622",
+        "CHAMPAGNE VEUVE CLICQUOT BRUT CON ESTUCHE 750 ML",
+        60
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "cerrada": "2026-12-29T13:31:07.348Z",
+  "resultado": {
+   "matricula": "LTP2793",
+   "chofer": "Diex",
+   "op": "Natalia",
+   "ok": 3,
+   "total": 3,
+   "faltan": [],
+   "motivo": "",
+   "fotos": [
+    "camion_1.jpg"
+   ],
+   "m": {
+    "S00516|P1": {
+     "on": true,
+     "at": 1798550726557,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "S00516|P2": {
+     "on": true,
+     "at": 1798550738829,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5728|P3": {
+     "on": true,
+     "at": 1798550754497,
+     "op": "Natalia",
+     "via": "qr"
+    }
+   }
+  }
  }
 ]
