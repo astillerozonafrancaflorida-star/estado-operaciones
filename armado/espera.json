@@ -1,5 +1,5 @@
 {
- "generado": "29/12 11:16",
+ "generado": "29/12 11:26",
  "sos": [
   {
    "so": "S00373",
@@ -114,13 +114,6 @@
    "entrega": "BARAO FREE SHOP",
    "fecha": "2026-12-28",
    "so": "S00524"
-  },
-  {
-   "fac": "A5727",
-   "cliente": "RECAHO SAS",
-   "entrega": "",
-   "fecha": "2026-12-28",
-   "so": "S00290"
   },
   {
    "fac": "A5726",
@@ -752,14 +745,6 @@
      "transito": false
     }
    ]
-  },
-  {
-   "fac": "A2665",
-   "cliente": "CENTILLION LTDA",
-   "entrega": "PARIS DUTY FREE",
-   "fecha": "2026-08-27",
-   "so": "S00104",
-   "nota": "15 PLT Bud Light 473 · cerveza todavía sin entregar (RESER/OUT/00009)"
   }
  ]
 }
