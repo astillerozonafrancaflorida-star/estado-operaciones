@@ -1,5 +1,5 @@
 {
- "generado": "29/12 13:13",
+ "generado": "29/12 14:12",
  "sos": [
   {
    "so": "S00373",
@@ -108,6 +108,29 @@
      "code": "134",
      "name": "CERVEZA BUDWEISER BOTELLA 355 ML",
      "qty": 12096,
+     "hay": 0,
+     "llega": ""
+    }
+   ],
+   "presupuesto": false,
+   "cerveza": true,
+   "destino": "BIAZUL FERNANDEZ · SIX FREE SHOP",
+   "zona": "CHUY",
+   "local": "SIX FREE SHOP"
+  },
+  {
+   "so": "S00551",
+   "cliente": "BRANDARG SAS",
+   "entrega": "",
+   "fecha": "2026-12-29",
+   "lineas": 1,
+   "botellas": 15120,
+   "parcial": false,
+   "falta": [
+    {
+     "code": "1014",
+     "name": "CERVEZA BUDWEISER LATA 473 ML",
+     "qty": 15120,
      "hay": 0,
      "llega": ""
     }
