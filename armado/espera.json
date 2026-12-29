@@ -1,5 +1,5 @@
 {
- "generado": "29/12 16:12",
+ "generado": "29/12 17:14",
  "sos": [
   {
    "so": "S00373",
@@ -136,18 +136,6 @@
    "fecha": "2026-12-24",
    "lineas": 1,
    "botellas": 38,
-   "parcial": false,
-   "falta": [],
-   "presupuesto": true,
-   "cerveza": false
-  },
-  {
-   "so": "S00552",
-   "cliente": "DUFRY URUGUAY PUNTA DEL ESTE",
-   "entrega": "",
-   "fecha": "2026-12-29",
-   "lineas": 5,
-   "botellas": 143,
    "parcial": false,
    "falta": [],
    "presupuesto": true,

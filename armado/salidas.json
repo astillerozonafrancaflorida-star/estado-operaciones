@@ -15761,5 +15761,235 @@
     }
    }
   }
+ },
+ {
+  "id": "SAL-AUTO-A5717-NcicBkVv",
+  "titulo": "GEMISTER / BRASIL · A5717 · 1 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "29/12",
+  "creado": "2026-12-29T17:14-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5717",
+    "alias": [
+     "A5717"
+    ],
+    "nombre": "BRASIL FREE SHOP · A5717",
+    "cliente": "GEMISTER S.A",
+    "entrega": "BRASIL FREE SHOP",
+    "carpeta": "GEMISTER-A5717-24DIC26",
+    "armo": "Brian",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 414,
+      "items": [
+       [
+        "3612",
+        "WHISKY BRUICHLADDICH YELLOW SUB 700 ML",
+        180
+       ],
+       [
+        "3613",
+        "WHISKY BRUICHLADDICH GREENER STILL 700 ML",
+        90
+       ],
+       [
+        "1977",
+        "WHISKY PORT CHARLOTTE ISLAY BARLEY 7 AÑOS 700 ML 2014",
+        30
+       ],
+       [
+        "1978",
+        "WHISKY PORT CHARLOTTE SYRAH CASK 10 AÑOS 700 ML",
+        24
+       ],
+       [
+        "1976",
+        "WHISKY BRUICHLADDICH BLACK ART EDICIÓN 11 24 AÑOS 700 ML",
+        24
+       ],
+       [
+        "1973",
+        "WHISKY BRUICHLADDICH ISLAY BARLEY 8 AÑOS 700 ML",
+        18
+       ],
+       [
+        "40",
+        "WHISKY GLENMORANGIE QUINTA RUBAN 14 AÑOS 700 ML",
+        18
+       ],
+       [
+        "1453",
+        "WHISKY GLENMORANGIE THE ACCORD 12 ANOS 1000 ML",
+        12
+       ],
+       [
+        "1974",
+        "WHISKY BRUICHLADDICH ORGANIC BARLEY 10 AÑOS 700 ML",
+        12
+       ],
+       [
+        "1913",
+        "WHISKY ARDBEG ANTHOLOGY 14 AÑOS 700 ML",
+        6
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
+ },
+ {
+  "id": "SAL-AUTO-A5731-Sf3lfCle",
+  "titulo": "MARIO H VIDALES · A5731 · 1 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "29/12",
+  "creado": "2026-12-29T17:14-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5731",
+    "alias": [
+     "A5731"
+    ],
+    "nombre": "MARIO FREE SHOP · A5731",
+    "cliente": "MARIO H VIDALES Y CIA SC",
+    "entrega": "MARIO FREE SHOP",
+    "carpeta": "MARIO-A5731-29DIC26",
+    "armo": "Denis😄",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 416,
+      "items": [
+       [
+        "2906",
+        "VINO PRUNOTTO BAROLO 2022 750 ML",
+        120
+       ],
+       [
+        "3180",
+        "VINO ANTINORI CHIANTI CLASSICO VILLA ANTINORI RISERVA 2023 750 ML",
+        108
+       ],
+       [
+        "2894",
+        "VINO ANTINORI CERVARO DELLA SALA 2024 750 ML",
+        96
+       ],
+       [
+        "3381",
+        "VINO TORMARESCA NEPRICA PRIMITIVO 2025 750 ML",
+        60
+       ],
+       [
+        "2900",
+        "VINO ANTINORI VERMENTINO GUADO AL TASO 2025 750 ML",
+        18
+       ],
+       [
+        "3630",
+        "VINO ANTINORI PINOT NERO DELLA SALA 2001 750 ML",
+        12
+       ],
+       [
+        "3264",
+        "VINO ANTINORI TIGNANELLO 2023 1500 ML",
+        2
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
+ },
+ {
+  "id": "SAL-AUTO-A5696-EA5zxqUL",
+  "titulo": "MARIO H VIDALES · A5696 · 1 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "29/12",
+  "creado": "2026-12-29T17:14-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5696",
+    "alias": [
+     "A5696"
+    ],
+    "nombre": "MARIO FREE SHOP · A5696",
+    "cliente": "MARIO H VIDALES Y CIA SC",
+    "entrega": "MARIO FREE SHOP",
+    "carpeta": "MARIO-A5696-29DIC26",
+    "armo": "Marcos",
+    "pallets": [
+     {
+      "p": "P2",
+      "bot": 312,
+      "items": [
+       [
+        "616",
+        "VINO CHATEAU DE FERRAND GRAND CRU 2014 750 ML",
+        300
+       ],
+       [
+        "3614",
+        "LICOR COINTREAU SPICY 700 ML",
+        12
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
+ },
+ {
+  "id": "SAL-AUTO-A5697-LHWJEupi",
+  "titulo": "MARIO H VIDALES · A5697 · 1 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "29/12",
+  "creado": "2026-12-29T17:14-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5697",
+    "alias": [
+     "A5697"
+    ],
+    "nombre": "MARIO FREE SHOP · A5697",
+    "cliente": "MARIO H VIDALES Y CIA SC",
+    "entrega": "MARIO FREE SHOP",
+    "carpeta": "MARIO-A5697-29DIC26",
+    "armo": "Marcos",
+    "pallets": [
+     {
+      "p": "P3",
+      "bot": 36,
+      "items": [
+       [
+        "2964",
+        "WHISKY BRUICHLADDICH OLD SKOOL 10 AÑOS 700 ML",
+        18
+       ],
+       [
+        "971",
+        "WHISKY BRUICHLADDICH CLASSIC LADDIE 5 AÑOS 700 ML",
+        12
+       ],
+       [
+        "1975",
+        "WHISKY BRUICHLADDICH BERE BARLEY 10 AÑOS 700 ML",
+        6
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
  }
 ]

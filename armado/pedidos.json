@@ -11119,7 +11119,88 @@
   "entrega": "BRASIL FREE SHOP",
   "lineas": 10,
   "botellas": 414,
-  "creado": "2026-12-24T11:45:11.625745+00:00"
+  "creado": "2026-12-24T11:45:11.625745+00:00",
+  "listo": {
+   "carpeta": "GEMISTER-A5717-24DIC26",
+   "armo": "Brian",
+   "fecha": "2026-12-29T19:21:10.193Z",
+   "ok": 10,
+   "n": 10,
+   "bot": 414,
+   "lin": [
+    [
+     "1977",
+     "WHISKY PORT CHARLOTTE ISLAY BARLEY 7 AÑOS 700 ML 2014",
+     30,
+     30
+    ],
+    [
+     "1978",
+     "WHISKY PORT CHARLOTTE SYRAH CASK 10 AÑOS 700 ML",
+     24,
+     24
+    ],
+    [
+     "1913",
+     "WHISKY ARDBEG ANTHOLOGY 14 AÑOS 700 ML",
+     6,
+     6
+    ],
+    [
+     "40",
+     "WHISKY GLENMORANGIE QUINTA RUBAN 14 AÑOS 700 ML",
+     18,
+     18
+    ],
+    [
+     "1974",
+     "WHISKY BRUICHLADDICH ORGANIC BARLEY 10 AÑOS 700 ML",
+     12,
+     12
+    ],
+    [
+     "1973",
+     "WHISKY BRUICHLADDICH ISLAY BARLEY 8 AÑOS 700 ML",
+     18,
+     18
+    ],
+    [
+     "1453",
+     "WHISKY GLENMORANGIE THE ACCORD 12 ANOS 1000 ML",
+     12,
+     12
+    ],
+    [
+     "1976",
+     "WHISKY BRUICHLADDICH BLACK ART EDICIÓN 11 24 AÑOS 700 ML",
+     24,
+     24
+    ],
+    [
+     "3613",
+     "WHISKY BRUICHLADDICH GREENER STILL 700 ML",
+     90,
+     90
+    ],
+    [
+     "3612",
+     "WHISKY BRUICHLADDICH YELLOW SUB 700 ML",
+     180,
+     180
+    ]
+   ],
+   "pal": 1,
+   "inicio": 1798115380575,
+   "fin": 1798571571716,
+   "activo_min": 35.9,
+   "lab_min": 1963.2,
+   "lineas": 10,
+   "min_linea": 3.6,
+   "seg_bot": 5.2,
+   "inicio_txt": "24/12 09:29",
+   "fin_txt": "29/12 16:12",
+   "activo_txt": "36 min"
+  }
  },
  {
   "id": "A5724-IeCc5xGn",
@@ -11308,7 +11389,70 @@
   "entrega": "MARIO FREE SHOP",
   "lineas": 7,
   "botellas": 416,
-  "creado": "2026-12-29T11:36:56.087026+00:00"
+  "creado": "2026-12-29T11:36:56.087026+00:00",
+  "listo": {
+   "carpeta": "MARIO-A5731-29DIC26",
+   "armo": "Denis😄",
+   "fecha": "2026-12-29T19:31:50.463Z",
+   "ok": 7,
+   "n": 7,
+   "bot": 416,
+   "lin": [
+    [
+     "3264",
+     "VINO ANTINORI TIGNANELLO 2023 1500 ML",
+     2,
+     2
+    ],
+    [
+     "3180",
+     "VINO ANTINORI CHIANTI CLASSICO VILLA ANTINORI RISERVA 2023 750 ML",
+     108,
+     108
+    ],
+    [
+     "2900",
+     "VINO ANTINORI VERMENTINO GUADO AL TASO 2025 750 ML",
+     18,
+     18
+    ],
+    [
+     "3381",
+     "VINO TORMARESCA NEPRICA PRIMITIVO 2025 750 ML",
+     60,
+     60
+    ],
+    [
+     "2894",
+     "VINO ANTINORI CERVARO DELLA SALA 2024 750 ML",
+     96,
+     96
+    ],
+    [
+     "3630",
+     "VINO ANTINORI PINOT NERO DELLA SALA 2001 750 ML",
+     12,
+     12
+    ],
+    [
+     "2906",
+     "VINO PRUNOTTO BAROLO 2022 750 ML",
+     120,
+     120
+    ]
+   ],
+   "pal": 1,
+   "inicio": 1798570201542,
+   "fin": 1798572107425,
+   "activo_min": 10.9,
+   "lab_min": 31.8,
+   "lineas": 7,
+   "min_linea": 1.6,
+   "seg_bot": 1.6,
+   "inicio_txt": "29/12 15:50",
+   "fin_txt": "29/12 16:21",
+   "activo_txt": "11 min"
+  }
  },
  {
   "id": "S00542-cL7JMgy7",
@@ -11853,7 +11997,40 @@
   "entrega": "MARIO FREE SHOP",
   "lineas": 2,
   "botellas": 312,
-  "creado": "2026-12-29T18:52:45.475630+00:00"
+  "creado": "2026-12-29T18:52:45.475630+00:00",
+  "listo": {
+   "carpeta": "MARIO-A5696-29DIC26",
+   "armo": "Marcos",
+   "fecha": "2026-12-29T19:56:19.888Z",
+   "ok": 2,
+   "n": 2,
+   "bot": 312,
+   "lin": [
+    [
+     "616",
+     "VINO CHATEAU DE FERRAND GRAND CRU 2014 750 ML",
+     300,
+     300
+    ],
+    [
+     "3614",
+     "LICOR COINTREAU SPICY 700 ML",
+     12,
+     12
+    ]
+   ],
+   "pal": 1,
+   "inicio": 1798571535341,
+   "fin": 1798573691649,
+   "activo_min": 0.7,
+   "lab_min": 35.9,
+   "lineas": 2,
+   "min_linea": 0.3,
+   "seg_bot": 0.1,
+   "inicio_txt": "29/12 16:12",
+   "fin_txt": "29/12 16:48",
+   "activo_txt": "1 min"
+  }
  },
  {
   "id": "A5697-LHWJEupi",
@@ -11862,7 +12039,46 @@
   "entrega": "MARIO FREE SHOP",
   "lineas": 3,
   "botellas": 36,
-  "creado": "2026-12-29T18:52:58.228128+00:00"
+  "creado": "2026-12-29T18:52:58.228128+00:00",
+  "listo": {
+   "carpeta": "MARIO-A5697-29DIC26",
+   "armo": "Marcos",
+   "fecha": "2026-12-29T20:10:24.783Z",
+   "ok": 3,
+   "n": 3,
+   "bot": 36,
+   "lin": [
+    [
+     "971",
+     "WHISKY BRUICHLADDICH CLASSIC LADDIE 5 AÑOS 700 ML",
+     12,
+     12
+    ],
+    [
+     "1975",
+     "WHISKY BRUICHLADDICH BERE BARLEY 10 AÑOS 700 ML",
+     6,
+     6
+    ],
+    [
+     "2964",
+     "WHISKY BRUICHLADDICH OLD SKOOL 10 AÑOS 700 ML",
+     18,
+     18
+    ]
+   ],
+   "pal": 1,
+   "inicio": 1798574596636,
+   "fin": 1798574844098,
+   "activo_min": 4.1,
+   "lab_min": 4.1,
+   "lineas": 3,
+   "min_linea": 1.4,
+   "seg_bot": 6.9,
+   "inicio_txt": "29/12 17:03",
+   "fin_txt": "29/12 17:07",
+   "activo_txt": "4 min"
+  }
  },
  {
   "id": "A5737-6gZFZc4h",
