@@ -11514,15 +11514,6 @@
   "creado": "2026-12-28T17:17:22.716955+00:00"
  },
  {
-  "id": "S00542-cL7JMgy7",
-  "titulo": "Complemento Iber · S00542 + S00508",
-  "cliente": "IBERPARK SA",
-  "entrega": "IBERPARK SA",
-  "lineas": 20,
-  "botellas": 229,
-  "creado": "2026-12-28T14:50:00.387286+00:00"
- },
- {
   "id": "ubicar-francia-26-00980-5z4Xwmft",
   "tipo": "ubicar",
   "titulo": "📥 Ubicar · Ingreso contenedor Francia 26/00980",
@@ -11741,5 +11732,14 @@
   "lineas": 7,
   "botellas": 416,
   "creado": "2026-12-29T11:36:56.087026+00:00"
+ },
+ {
+  "id": "S00542-cL7JMgy7",
+  "titulo": "Complemento Iber · S00542 + S00508",
+  "cliente": "IBERPARK SA",
+  "entrega": "IBERPARK SA",
+  "lineas": 21,
+  "botellas": 253,
+  "creado": "2026-12-28T14:50:00.387286+00:00"
  }
 ]
