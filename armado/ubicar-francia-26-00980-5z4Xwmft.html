@@ -160,7 +160,7 @@ function dibujar(){if(D.mover){const l=F.l,p=pend(l),h=MV.filter(m=>m.k===l.k&&!
    <div class="stp"><b>${u>1?'Sueltas':'Unidades'}</b><div class="ctl"><button data-q="s-">−</button><input id="qs" inputmode="numeric" value="${F.sueltas}"><button data-q="s+">+</button></div></div>
    <div class="tot"><span id="qt">${fmt(tot)}</span> <span class="mu">unid.</span></div>
    ${datosProd(l)}
-   ${F.hacia?(!faltanF(l).length?`<button class="btn ok" data-a="guardar" style="padding:16px;font-size:18px">✔ Ubicado en ${esc(F.hacia)}</button>`:`<div class="alert wa">📸 Faltan fotos del producto (abajo, en "Datos del producto"): son obligatorias. Sacalas y después ubicalo.</div>`):''}
+   ${F.hacia?(!faltanF(l).length&&!needScan(l)?`<button class="btn ok" data-a="guardar" style="padding:16px;font-size:18px">✔ Ubicado en ${esc(F.hacia)}</button>`:(needScan(l)?`<div class="alert wa">▥ <b>Falta escanear el código de la BOTELLA</b> (este producto no lo tiene en Odoo). Tocá "Escanear botella" abajo, en "Datos del producto", y después ubicalo.</div>`:'')+(faltanF(l).length?`<div class="alert wa">📸 Faltan fotos del producto (abajo, en "Datos del producto"): son obligatorias. Sacalas y después ubicalo.</div>`:'')):''}
    ${F.otra?`<div><div class="eb" style="margin-bottom:6px">${F.hacia?'Lo dejé en otra ubicación':'¿Dónde lo dejás?'}</div><input id="hacia" class="inp" placeholder="Ej: 2A, 28-1, 117-3, CAM 4" autocomplete="off"><div class="chips" id="sug" style="margin-top:6px"></div>${(D.libres||[]).length&&!F.hacia?`<div class="mu" style="margin-top:8px">Ubicaciones libres o con lugar:</div><div class="chips" style="margin-top:4px">${D.libres.map(u=>`<button class="chip" data-hacia="${esc(u)}">${esc(u)}</button>`).join('')}</div>`:''}<div class="mu" id="hn"></div></div>`
      :`<button class="btn" data-a="otra">No entra / lo dejé en otro lugar</button>`}`);
   const bind=(id,k)=>{const i=$(id);if(i)i.oninput=()=>{F[k]=Math.max(0,parseInt(i.value)||0);$('qt').textContent=fmt(F.cajas*u+F.sueltas)}};bind('qc','cajas');bind('qs','sueltas');
@@ -175,7 +175,7 @@ const saveFN=()=>ls('ubi_fotos',JSON.stringify(FN));
 // 3 fotos por producto: botella, código de barras, caja (Mario 25/11). FN['code|tipo'] = cantidad
 const TIPF=[['botella','🍾 Botella','de frente, que se lea la etiqueta'],['codigo','▥ Código de barras','de cerca, el código de la botella'],['caja','📦 Caja','con su etiqueta y código']];
 let SINC=new Set();try{SINC=new Set(JSON.parse(localStorage.getItem('ubi_sinc')||'[]'))}catch(e){}((D&&D.sinCodigo)||[]).forEach(c=>SINC.add(c));
-const sinCod=l=>SINC.has(l.c)&&!l.e.length;
+const sinCod=l=>SINC.has(l.c)&&!l.e.length; /* 29/12 Mario: si el producto NO tiene código de botella en Odoo, escanearlo es obligatorio para ubicar (salvo marcado sin código) */ const needScan=l=>!D.soloCodigos&&!D.mover&&!l.e.length&&!sinCod(l)&&!(typeof CB!=='undefined'&&CB.some(k=>k.code===l.c&&k.tipo==='bot'));
 let CONC=new Set();try{CONC=new Set(JSON.parse(localStorage.getItem('ubi_conc')||'[]'))}catch(e){}((D&&D.conCaja)||[]).forEach(c=>CONC.add(c));
 const conCaja=l=>(l.u||1)>1||CONC.has(l.c);
 const tiposP=l=>TIPF.filter(t=>(t[0]!=='caja'||conCaja(l))&&!(t[0]==='codigo'&&sinCod(l)));const faltanF=l=>tiposP(l).filter(t=>!FN[l.c+'|'+t[0]]);
