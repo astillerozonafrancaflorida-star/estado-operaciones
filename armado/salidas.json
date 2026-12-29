@@ -15399,5 +15399,71 @@
     }
    }
   }
+ },
+ {
+  "id": "SAL-DUA-264326",
+  "titulo": "DUA 264326 · IBERPARK SA / RECAHO SAS · S00542 · S00290 · 2 PLT",
+  "nota": "Cerrada a mano (Mario 29/12): 2 pallets; Recaho 1 va dentro de los pallets de Recaho 2",
+  "fecha": "2026-12-29",
+  "creado": "2026-12-29T13:19:24.896Z",
+  "estado": "cerrada",
+  "cerrada": "2026-12-29T13:19:24.896Z",
+  "grupos": [
+   {
+    "clave": "S00542",
+    "alias": [
+     "S00542",
+     "S00508"
+    ],
+    "nombre": "IBERPARK SA · Recaho 1 · S00542 + S00508",
+    "cliente": "IBERPARK SA",
+    "entrega": "IBERPARK SA",
+    "carpeta": "IBERPARK-S00542-28DIC26",
+    "armo": "Brian",
+    "pallets": []
+   },
+   {
+    "clave": "S00290",
+    "alias": [
+     "S00290",
+     "A5727"
+    ],
+    "nombre": "RECAHO SAS · Recaho 2 · A5727 · S00290",
+    "cliente": "RECAHO SAS",
+    "entrega": "RECAHO SAS",
+    "carpeta": "",
+    "armo": "",
+    "pallets": [
+     {
+      "p": "P1"
+     },
+     {
+      "p": "P2"
+     }
+    ]
+   }
+  ],
+  "resultado": {
+   "matricula": null,
+   "chofer": null,
+   "op": "Natalia",
+   "ok": 2,
+   "total": 2,
+   "faltan": [],
+   "motivo": "",
+   "fotos": [],
+   "m": {
+    "A5727|P1": {
+     "on": true,
+     "op": "Natalia",
+     "via": "qr"
+    },
+    "A5727|P2": {
+     "on": true,
+     "op": "Natalia",
+     "via": "qr"
+    }
+   }
+  }
  }
 ]
