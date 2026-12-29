@@ -11302,15 +11302,6 @@
   }
  },
  {
-  "id": "A5696-A5697-Gpv6UATN",
-  "titulo": "Facturas A5696 · A5697",
-  "cliente": "MARIO H VIDALES Y CIA SC",
-  "entrega": "MARIO FREE SHOP",
-  "lineas": 5,
-  "botellas": 348,
-  "creado": "2026-12-28T19:48:06.736183+00:00"
- },
- {
   "id": "A5731-Sf3lfCle",
   "titulo": "Factura A5731",
   "cliente": "MARIO H VIDALES Y CIA SC",
@@ -11854,5 +11845,14 @@
   "lineas": 11,
   "botellas": 999,
   "creado": "2026-12-29T18:33:57.404808+00:00"
+ },
+ {
+  "id": "A5696-EA5zxqUL",
+  "titulo": "Factura A5696",
+  "cliente": "MARIO H VIDALES Y CIA SC",
+  "entrega": "MARIO FREE SHOP",
+  "lineas": 2,
+  "botellas": 312,
+  "creado": "2026-12-29T18:52:45.475630+00:00"
  }
 ]
