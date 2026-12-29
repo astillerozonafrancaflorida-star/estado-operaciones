@@ -1,5 +1,5 @@
 {
- "generado": "29/12 11:26",
+ "generado": "29/12 12:12",
  "sos": [
   {
    "so": "S00373",
@@ -50,6 +50,18 @@
    "cerveza": false
   },
   {
+   "so": "S00547",
+   "cliente": "MARIO H VIDALES Y CIA SC",
+   "entrega": "MARIO FREE SHOP",
+   "fecha": "2026-12-29",
+   "lineas": 12,
+   "botellas": 654,
+   "parcial": false,
+   "falta": [],
+   "presupuesto": false,
+   "cerveza": false
+  },
+  {
    "so": "S00538",
    "cliente": "HIPER T Y N SRL",
    "entrega": "HIPER FREE SHOP",
@@ -73,6 +85,13 @@
   ]
  },
  "facturas": [
+  {
+   "fac": "A5734",
+   "cliente": "RAGAMAR SA",
+   "entrega": "MARIO FREE SHOP",
+   "fecha": "2026-12-29",
+   "so": "S00545"
+  },
   {
    "fac": "A5733",
    "cliente": "BRANDARG SAS",
