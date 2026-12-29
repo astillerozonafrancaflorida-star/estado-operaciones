@@ -11224,73 +11224,6 @@
   }
  },
  {
-  "id": "ubicar-bouza-p00169-0aX73wnN",
-  "tipo": "ubicar",
-  "titulo": "📥 Ubicar · Ingreso camión Uruguay Bouza (P00169)",
-  "cliente": "BOUZA · CHACRAS DEL SUR",
-  "entrega": "",
-  "lineas": 11,
-  "botellas": 1116,
-  "items": [
-   [
-    "3653",
-    "VINO BOUZA ALBARIÑO 2026 750 ML",
-    240
-   ],
-   [
-    "3654",
-    "VINO BOUZA LAS ESPINAS CHARDONNAY 2024 750 ML",
-    36
-   ],
-   [
-    "3655",
-    "VINO BOUZA MERLOT PAN DE AZUCAR 2025 750 ML",
-    60
-   ],
-   [
-    "3656",
-    "VINO BOUZA PINOT NOIR PAN DE AZUCAR 2025 750 ML",
-    90
-   ],
-   [
-    "3657",
-    "VINO BOUZA RIESLING PAN DE AZUCAR 2025 750 ML",
-    60
-   ],
-   [
-    "3658",
-    "VINO BOUZA TANNAT A6 PARCELA 2024 750 ML",
-    120
-   ],
-   [
-    "3659",
-    "VINO BOUZA TANNAT B6 PARCELA 2024 750 ML",
-    60
-   ],
-   [
-    "3660",
-    "VINO BOUZA TANNAT C9 PARCELA 2024 750 ML",
-    60
-   ],
-   [
-    "3661",
-    "VINO BOUZA TANNAT PAN DE AZUCAR 2024 750 ML",
-    60
-   ],
-   [
-    "2988",
-    "VINO BOUZA CHARDONNAY 2025 750 ML",
-    90
-   ],
-   [
-    "2983",
-    "VINO BOUZA MONTE VIDE EU 2024 750 ML",
-    240
-   ]
-  ],
-  "creado": "2026-12-28T15:22:27.722877+00:00"
- },
- {
   "id": "A5730-fLQ6e8Mb",
   "titulo": "Factura A5730",
   "cliente": "PROMEDICO S.A.",
@@ -11818,5 +11751,72 @@
    ]
   ],
   "creado": "2026-12-28T19:40:51.633083+00:00"
+ },
+ {
+  "id": "ubicar-bouza-p00169-0aX73wnN",
+  "tipo": "ubicar",
+  "titulo": "📥 Ubicar · Ingreso camión Uruguay Bouza (P00169)",
+  "cliente": "BOUZA · CHACRAS DEL SUR",
+  "entrega": "",
+  "lineas": 11,
+  "botellas": 1116,
+  "items": [
+   [
+    "3653",
+    "VINO BOUZA ALBARIÑO 2026 750 ML",
+    240
+   ],
+   [
+    "3654",
+    "VINO BOUZA LAS ESPINAS CHARDONNAY 2024 750 ML",
+    36
+   ],
+   [
+    "3655",
+    "VINO BOUZA MERLOT PAN DE AZUCAR 2025 750 ML",
+    60
+   ],
+   [
+    "3656",
+    "VINO BOUZA PINOT NOIR PAN DE AZUCAR 2025 750 ML",
+    90
+   ],
+   [
+    "3657",
+    "VINO BOUZA RIESLING PAN DE AZUCAR 2025 750 ML",
+    60
+   ],
+   [
+    "3658",
+    "VINO BOUZA TANNAT A6 PARCELA 2024 750 ML",
+    120
+   ],
+   [
+    "3659",
+    "VINO BOUZA TANNAT B6 PARCELA 2024 750 ML",
+    60
+   ],
+   [
+    "3660",
+    "VINO BOUZA TANNAT C9 PARCELA 2024 750 ML",
+    60
+   ],
+   [
+    "3661",
+    "VINO BOUZA TANNAT PAN DE AZUCAR 2024 750 ML",
+    60
+   ],
+   [
+    "2988",
+    "VINO BOUZA CHARDONNAY 2025 750 ML",
+    90
+   ],
+   [
+    "2983",
+    "VINO BOUZA MONTE VIDE EU 2024 750 ML",
+    240
+   ]
+  ],
+  "creado": "2026-12-28T15:22:27.722877+00:00"
  }
 ]
