@@ -12427,5 +12427,14 @@
   "lineas": 3,
   "botellas": 690,
   "creado": "2026-12-30T15:07:04.705604+00:00"
+ },
+ {
+  "id": "A5729-cLt45dCo",
+  "titulo": "Factura A5729",
+  "cliente": "PROMEDICO S.A.",
+  "entrega": "BARAO FREE SHOP",
+  "lineas": 1,
+  "botellas": 1536,
+  "creado": "2026-12-30T15:27:38.993865+00:00"
  }
 ]
