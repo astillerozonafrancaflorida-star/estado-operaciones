@@ -12411,15 +12411,6 @@
   }
  },
  {
-  "id": "S00555-2cFNKpzp",
-  "titulo": "Complemento Letra (S00555)",
-  "cliente": "LETRA L SRL, LETRA L SRL",
-  "entrega": "LETRA L SRL",
-  "lineas": 6,
-  "botellas": 20,
-  "creado": "2026-12-30T13:20:18.982147+00:00"
- },
- {
   "id": "A5732-A5734-LiBw4ToT",
   "titulo": "Facturas A5732 · A5734",
   "cliente": "RAGAMAR SA",
@@ -12445,5 +12436,14 @@
   "lineas": 19,
   "botellas": 1304,
   "creado": "2026-12-30T16:42:50.385225+00:00"
+ },
+ {
+  "id": "S00555-2cFNKpzp",
+  "titulo": "Complemento Letra (S00555)",
+  "cliente": "LETRA L SRL, LETRA L SRL",
+  "entrega": "LETRA L SRL",
+  "lineas": 6,
+  "botellas": 20,
+  "creado": "2026-12-30T13:20:18.982147+00:00"
  }
 ]
