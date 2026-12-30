@@ -12209,5 +12209,14 @@
    "fin_txt": "30/12 09:11",
    "activo_txt": "6 min"
   }
+ },
+ {
+  "id": "S00555-2cFNKpzp",
+  "titulo": "Pedido S00555",
+  "cliente": "LETRA L SRL, LETRA L SRL",
+  "entrega": "LETRA L SRL",
+  "lineas": 6,
+  "botellas": 20,
+  "creado": "2026-12-30T13:20:18.982147+00:00"
  }
 ]
