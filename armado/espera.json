@@ -1,5 +1,5 @@
 {
- "generado": "30/12 12:13",
+ "generado": "30/12 12:17",
  "sos": [
   {
    "so": "S00373",
@@ -752,5 +752,27 @@
     }
    ]
   }
- ]
+ ],
+ "manual": {
+  "S00366-nddw7fWy": {
+   "motivo": "En espera",
+   "por": "Mario (oficina)",
+   "at": 1798643703687
+  },
+  "S00361-pH5j5vPr": {
+   "motivo": "En espera",
+   "por": "Mario (oficina)",
+   "at": 1798643703687
+  },
+  "A2712-KyFTlBrC": {
+   "motivo": "En espera",
+   "por": "Mario (oficina)",
+   "at": 1798643703687
+  },
+  "A5621-kmw63lI7": {
+   "motivo": "En espera",
+   "por": "Mario (oficina)",
+   "at": 1798643703687
+  }
+ }
 }
