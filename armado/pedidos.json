@@ -12417,7 +12417,46 @@
   "entrega": "MARIO FREE SHOP",
   "lineas": 3,
   "botellas": 690,
-  "creado": "2026-12-30T15:07:04.705604+00:00"
+  "creado": "2026-12-30T15:07:04.705604+00:00",
+  "listo": {
+   "carpeta": "RAGAMAR-A5732-A5734-30DIC26",
+   "armo": "Brian",
+   "fecha": "2026-12-30T17:43:18.268Z",
+   "ok": 3,
+   "n": 3,
+   "bot": 690,
+   "lin": [
+    [
+     "3355",
+     "VINO DROIN CHABLIS 1ER CRU MONTMAINS 2025 750 ML",
+     180,
+     180
+    ],
+    [
+     "3353",
+     "VINO DROIN CHABLIS 2025 750 ML",
+     480,
+     480
+    ],
+    [
+     "1654",
+     "LICOR DEEP HUEVO 700 ML",
+     30,
+     30
+    ]
+   ],
+   "pal": 2,
+   "inicio": 1798651456316,
+   "fin": 1798651786648,
+   "activo_min": 5.5,
+   "lab_min": 5.5,
+   "lineas": 3,
+   "min_linea": 1.8,
+   "seg_bot": 0.5,
+   "inicio_txt": "30/12 14:24",
+   "fin_txt": "30/12 14:29",
+   "activo_txt": "6 min"
+  }
  },
  {
   "id": "A5729-cLt45dCo",

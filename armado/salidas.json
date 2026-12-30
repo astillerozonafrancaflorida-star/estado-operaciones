@@ -16320,5 +16320,63 @@
     "sueltos": 0
    }
   ]
+ },
+ {
+  "id": "SAL-AUTO-A5732-A5734-LiBw4ToT",
+  "titulo": "RAGAMAR / MARIO · A5732 · A5734 · 2 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "30/12",
+  "creado": "2026-12-30T15:13-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5732-A5734",
+    "alias": [
+     "A5732",
+     "A5732-A5734",
+     "A5734"
+    ],
+    "nombre": "MARIO FREE SHOP · A5732 · A5734",
+    "cliente": "RAGAMAR SA",
+    "entrega": "MARIO FREE SHOP",
+    "carpeta": "RAGAMAR-A5732-A5734-30DIC26",
+    "armo": "Brian",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 336,
+      "items": [
+       [
+        "3353",
+        "VINO DROIN CHABLIS 2025 750 ML",
+        336
+       ]
+      ]
+     },
+     {
+      "p": "P2",
+      "bot": 354,
+      "items": [
+       [
+        "3355",
+        "VINO DROIN CHABLIS 1ER CRU MONTMAINS 2025 750 ML",
+        180
+       ],
+       [
+        "3353",
+        "VINO DROIN CHABLIS 2025 750 ML",
+        144
+       ],
+       [
+        "1654",
+        "LICOR DEEP HUEVO 700 ML",
+        30
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
  }
 ]
