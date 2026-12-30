@@ -12234,21 +12234,12 @@
   "creado": "2026-12-30T13:20:18.982147+00:00"
  },
  {
-  "id": "A5732-KCZWLL0S",
-  "titulo": "Factura A5732",
+  "id": "A5732-A5734-LiBw4ToT",
+  "titulo": "Facturas A5732 · A5734",
   "cliente": "RAGAMAR SA",
   "entrega": "MARIO FREE SHOP",
-  "lineas": 2,
-  "botellas": 660,
-  "creado": "2026-12-30T15:03:40.730992+00:00"
- },
- {
-  "id": "A5734-9EzBtPDN",
-  "titulo": "Factura A5734",
-  "cliente": "RAGAMAR SA",
-  "entrega": "MARIO FREE SHOP",
-  "lineas": 1,
-  "botellas": 30,
-  "creado": "2026-12-30T15:03:55.202048+00:00"
+  "lineas": 3,
+  "botellas": 690,
+  "creado": "2026-12-30T15:07:04.705604+00:00"
  }
 ]
