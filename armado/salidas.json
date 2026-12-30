@@ -15991,5 +15991,148 @@
     "sueltos": 0
    }
   ]
+ },
+ {
+  "id": "SAL-AUTO-A5692-jyQyV3Gb",
+  "titulo": "RAGAMAR / MARIO · A5692 · 3 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "30/12",
+  "creado": "2026-12-30T10:13-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5692",
+    "alias": [
+     "A5692"
+    ],
+    "nombre": "MARIO FREE SHOP · A5692",
+    "cliente": "RAGAMAR SA",
+    "entrega": "MARIO FREE SHOP",
+    "carpeta": "RAGAMAR-A5692-29DIC26",
+    "armo": "Marcos",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 188,
+      "items": [
+       [
+        "2556",
+        "CHAMPAGNE BILLECART SALMON LE RESERVE 750 ML",
+        120
+       ],
+       [
+        "2563",
+        "CHAMPAGNE BILLECART SALMON LE BLANC DE BLANCS 750 ML",
+        30
+       ],
+       [
+        "2560",
+        "CHAMPAGNE BILLECART SALMON LE ROSE 750 ML",
+        12
+       ],
+       [
+        "3606",
+        "CHAMPAGNE BILLECART SALMON BRUT INSPIRATION 1818 750 ML",
+        12
+       ],
+       [
+        "2564",
+        "CHAMPAGNE BILLECART SALMON LOUIS SALMON 2013 750 ML",
+        12
+       ],
+       [
+        "2557",
+        "CHAMPAGNE BILLECART SALMON LE RESERVE 1500 ML",
+        2
+       ]
+      ]
+     },
+     {
+      "p": "P2",
+      "bot": 600,
+      "items": [
+       [
+        "3580",
+        "VINO AALTO 2024 750 ML",
+        600
+       ]
+      ]
+     },
+     {
+      "p": "P3",
+      "bot": 540,
+      "items": [
+       [
+        "3580",
+        "VINO AALTO 2024 750 ML",
+        300
+       ],
+       [
+        "3579",
+        "VINO AALTO PS 2024 750 ML",
+        240
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
+ },
+ {
+  "id": "SAL-AUTO-S00552-8TiU4mub",
+  "titulo": "DUFRY URUGUAY PUNTA DEL ESTE · A5740 · S00552 · 1 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "30/12",
+  "creado": "2026-12-30T10:13-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5740",
+    "alias": [
+     "A5740",
+     "S00552"
+    ],
+    "nombre": "DUFRY URUGUAY PUNTA DEL ESTE · S00552",
+    "cliente": "DUFRY URUGUAY PUNTA DEL ESTE",
+    "entrega": "DUFRY URUGUAY PUNTA DEL ESTE",
+    "carpeta": "DUFRY-S00552-30DIC26",
+    "armo": "Denis😄",
+    "pallets": [
+     {
+      "p": "P2",
+      "bot": 162,
+      "items": [
+       [
+        "2548",
+        "VINO ANTINORI SOLAIA 2022 750 ML",
+        36
+       ],
+       [
+        "2834",
+        "VINO VEGA SICILIA VALBUENA 2021 750 ML",
+        36
+       ],
+       [
+        "2306",
+        "VINO MARQUES DE MURRIETA PAZO BARRANTES ALBARIÑO 2022 750 ML",
+        36
+       ],
+       [
+        "3189",
+        "VINO ANTINORI TIGNANELLO 2023 750 ML",
+        30
+       ],
+       [
+        "2833",
+        "VINO VEGA SICILIA UNICO 2016 750 ML",
+        24
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
  }
 ]
