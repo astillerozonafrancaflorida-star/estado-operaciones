@@ -1,5 +1,5 @@
 {
- "generado": "30/12 13:12",
+ "generado": "30/12 14:12",
  "sos": [
   {
    "so": "S00373",
@@ -53,12 +53,12 @@
    "local": "ANGRA FREE SHOP"
   },
   {
-   "so": "S00558",
-   "cliente": "LUMIEN LTDA",
-   "entrega": "YURYS FREE SHOP",
+   "so": "S00560",
+   "cliente": "HIPER T Y N SRL",
+   "entrega": "HIPER FREE SHOP",
    "fecha": "2026-12-30",
-   "lineas": 19,
-   "botellas": 1304,
+   "lineas": 25,
+   "botellas": 1497,
    "parcial": false,
    "falta": [],
    "presupuesto": false,
