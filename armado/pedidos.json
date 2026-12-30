@@ -12514,5 +12514,14 @@
   "lineas": 25,
   "botellas": 1497,
   "creado": "2026-12-30T17:53:56.432960+00:00"
+ },
+ {
+  "id": "S00562-xxhL1yy0",
+  "titulo": "Pedido S00562",
+  "cliente": "PROMEDICO S.A., BARAO FREE SHOP",
+  "entrega": "BARAO FREE SHOP",
+  "lineas": 15,
+  "botellas": 1041,
+  "creado": "2026-12-30T20:45:16.607852+00:00"
  }
 ]
