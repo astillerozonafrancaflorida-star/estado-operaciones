@@ -1,5 +1,5 @@
 {
- "generado": "30/12 16:13",
+ "generado": "30/12 17:12",
  "sos": [
   {
    "so": "S00373",
@@ -51,6 +51,18 @@
    "destino": "ANGRA MALL · ANGRA FREE SHOP",
    "zona": "CHUY",
    "local": "ANGRA FREE SHOP"
+  },
+  {
+   "so": "S00562",
+   "cliente": "PROMEDICO S.A.",
+   "entrega": "BARAO FREE SHOP",
+   "fecha": "2026-12-30",
+   "lineas": 15,
+   "botellas": 1041,
+   "parcial": false,
+   "falta": [],
+   "presupuesto": false,
+   "cerveza": false
   },
   {
    "so": "S00538",
