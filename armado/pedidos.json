@@ -10598,7 +10598,14 @@
     240
    ]
   ],
-  "creado": "2026-12-22T19:24:41.010311+00:00"
+  "creado": "2026-12-22T19:24:41.010311+00:00",
+  "listo": {
+   "ok": 13,
+   "n": 13,
+   "fecha": "2026-12-30T18:14:18Z",
+   "bot": 1175,
+   "manual": "Mario 30/12: desarmado hecho"
+  }
  },
  {
   "id": "ubicar-desarmado-a2702-bfs-uruguaiana-hxSvq5mM",
@@ -10821,7 +10828,14 @@
     120
    ]
   ],
-  "creado": "2026-12-22T19:26:13.261876+00:00"
+  "creado": "2026-12-22T19:26:13.261876+00:00",
+  "listo": {
+   "ok": 10,
+   "n": 10,
+   "fecha": "2026-12-30T18:14:18Z",
+   "bot": 456,
+   "manual": "Mario 30/12: desarmado hecho"
+  }
  },
  {
   "id": "ubicar-desarmado-a2707-bfs-itaqui-DmnNKvB3",
@@ -10889,7 +10903,14 @@
     120
    ]
   ],
-  "creado": "2026-12-22T19:26:15.366863+00:00"
+  "creado": "2026-12-22T19:26:15.366863+00:00",
+  "listo": {
+   "ok": 11,
+   "n": 11,
+   "fecha": "2026-12-30T18:14:18Z",
+   "bot": 480,
+   "manual": "Mario 30/12: desarmado hecho"
+  }
  },
  {
   "id": "S00516-oYk9paFl",
