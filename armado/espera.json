@@ -1,5 +1,5 @@
 {
- "generado": "29/12 18:12",
+ "generado": "30/12 08:12",
  "sos": [
   {
    "so": "S00373",
@@ -128,6 +128,26 @@
    "destino": "BIAZUL FERNANDEZ · SIX FREE SHOP",
    "zona": "CHUY",
    "local": "SIX FREE SHOP"
+  },
+  {
+   "so": "S00552",
+   "cliente": "DUFRY URUGUAY PUNTA DEL ESTE",
+   "entrega": "",
+   "fecha": "2026-12-29",
+   "lineas": 4,
+   "botellas": 132,
+   "parcial": true,
+   "falta": [
+    {
+     "code": "2306",
+     "name": "VINO MARQUES DE MURRIETA PAZO BARRANTES ALBARIÑO 2022 750 ML",
+     "qty": 36,
+     "hay": 0,
+     "llega": ""
+    }
+   ],
+   "presupuesto": false,
+   "cerveza": false
   },
   {
    "so": "S00538",
