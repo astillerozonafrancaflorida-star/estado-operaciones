@@ -12241,5 +12241,14 @@
   "lineas": 2,
   "botellas": 660,
   "creado": "2026-12-30T15:03:40.730992+00:00"
+ },
+ {
+  "id": "A5734-9EzBtPDN",
+  "titulo": "Factura A5734",
+  "cliente": "RAGAMAR SA",
+  "entrega": "MARIO FREE SHOP",
+  "lineas": 1,
+  "botellas": 30,
+  "creado": "2026-12-30T15:03:55.202048+00:00"
  }
 ]
