@@ -12232,5 +12232,14 @@
   "lineas": 6,
   "botellas": 20,
   "creado": "2026-12-30T13:20:18.982147+00:00"
+ },
+ {
+  "id": "A5732-KCZWLL0S",
+  "titulo": "Factura A5732",
+  "cliente": "RAGAMAR SA",
+  "entrega": "MARIO FREE SHOP",
+  "lineas": 2,
+  "botellas": 660,
+  "creado": "2026-12-30T15:03:40.730992+00:00"
  }
 ]
