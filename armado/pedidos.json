@@ -11975,7 +11975,106 @@
   "entrega": "MARIO FREE SHOP",
   "lineas": 13,
   "botellas": 714,
-  "creado": "2026-12-29T15:41:51.242191+00:00"
+  "creado": "2026-12-29T15:41:51.242191+00:00",
+  "listo": {
+   "carpeta": "MARIO-A5735-30DIC26",
+   "armo": "Marcos y Brian",
+   "fecha": "2026-12-30T15:02:47.895Z",
+   "ok": 13,
+   "n": 13,
+   "bot": 714,
+   "lin": [
+    [
+     "595",
+     "LICOR BOTTEGA NEGRONI  700 ML",
+     30,
+     30
+    ],
+    [
+     "1029",
+     "LICOR BOTTEGA LATTE MACCHIATO 500 ML",
+     30,
+     30
+    ],
+    [
+     "96",
+     "LICOR BOTTEGA CREMA DE LIMONCINO 500 ML",
+     30,
+     30
+    ],
+    [
+     "49",
+     "LICOR BOTTEGA CANNELLA 500 ML",
+     30,
+     30
+    ],
+    [
+     "1581",
+     "LICOR BOTTEGA LIMONCELLO DI SORRENTO 500 ML",
+     6,
+     6
+    ],
+    [
+     "393",
+     "LICOR BOTTEGA SAMBUCA 700 ML",
+     18,
+     18
+    ],
+    [
+     "32",
+     "LICOR BOTTEGA RASPBERRY 500 ML",
+     60,
+     60
+    ],
+    [
+     "75",
+     "LICOR BOTTEGA LIMONCELLO 500 ML",
+     240,
+     240
+    ],
+    [
+     "394",
+     "LICOR BOTTEGA PANNA COTTA 500 ML",
+     60,
+     60
+    ],
+    [
+     "1533",
+     "LICOR BOTTEGA LIMONCINO 0.0 500 ML",
+     30,
+     30
+    ],
+    [
+     "578",
+     "LICOR BOTTEGA TIRAMISU 500 ML",
+     60,
+     60
+    ],
+    [
+     "1022",
+     "LICOR BOTTEGA PISTACHO 500 ML",
+     60,
+     60
+    ],
+    [
+     "3614",
+     "LICOR COINTREAU SPICY 700 ML",
+     60,
+     60
+    ]
+   ],
+   "pal": 1,
+   "inicio": 1798641833399,
+   "fin": 1798642619922,
+   "activo_min": 13.1,
+   "lab_min": 13.1,
+   "lineas": 13,
+   "min_linea": 1.0,
+   "seg_bot": 1.1,
+   "inicio_txt": "30/12 11:43",
+   "fin_txt": "30/12 11:56",
+   "activo_txt": "13 min"
+  }
  },
  {
   "id": "S00366-nddw7fWy",
@@ -12071,7 +12170,94 @@
   "entrega": "MARIO FREE SHOP",
   "lineas": 11,
   "botellas": 999,
-  "creado": "2026-12-29T18:33:57.404808+00:00"
+  "creado": "2026-12-29T18:33:57.404808+00:00",
+  "listo": {
+   "carpeta": "MARIO-A5736-30DIC26",
+   "armo": "Denis😄",
+   "fecha": "2026-12-30T14:14:26.585Z",
+   "ok": 11,
+   "n": 11,
+   "bot": 999,
+   "lin": [
+    [
+     "645",
+     "VINO MATEUS ORIGINAL ROSE 750 ML",
+     240,
+     240
+    ],
+    [
+     "175",
+     "VINO GAZELA VERDE BLANCO 750 ML",
+     78,
+     78
+    ],
+    [
+     "3575",
+     "VINO CASA FERREIRINHA RESERVA ESPECIAL 2017 750 ML",
+     18,
+     18
+    ],
+    [
+     "3159",
+     "VINO CASA FERREIRINHA ANTONIA ADELAIDE  FERREIRA TINTO 2021 750 ML",
+     3,
+     3
+    ],
+    [
+     "3574",
+     "VINO CASA FERREIRINHA CASTAS ESCONDIDAS 2023 750 ML",
+     120,
+     120
+    ],
+    [
+     "3154",
+     "VINO CASA FERREIRINHA PAPA FIGOS TINTO 2024 750 ML",
+     120,
+     120
+    ],
+    [
+     "3162",
+     "VINO GRAO VASCO 2024 750 ML",
+     30,
+     30
+    ],
+    [
+     "3573",
+     "VINO SILK AND SPICE 2024 750 ML",
+     120,
+     120
+    ],
+    [
+     "2575",
+     "VINO CASA FERREIRINHA QUINTA DA LEDA 2022 750 ML",
+     60,
+     60
+    ],
+    [
+     "3163",
+     "VINO FIO A FIO 2024 750 ML",
+     30,
+     30
+    ],
+    [
+     "1432",
+     "VINO MATEUS BRANCO 750 ML",
+     180,
+     180
+    ]
+   ],
+   "pal": 2,
+   "inicio": 1798631435743,
+   "fin": 1798639492896,
+   "activo_min": 30.4,
+   "lab_min": 134.3,
+   "lineas": 11,
+   "min_linea": 2.8,
+   "seg_bot": 1.8,
+   "inicio_txt": "30/12 08:50",
+   "fin_txt": "30/12 11:04",
+   "activo_txt": "30 min"
+  }
  },
  {
   "id": "A5696-EA5zxqUL",

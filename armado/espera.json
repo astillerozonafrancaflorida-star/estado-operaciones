@@ -1,5 +1,5 @@
 {
- "generado": "30/12 11:12",
+ "generado": "30/12 12:13",
  "sos": [
   {
    "so": "S00373",
@@ -51,6 +51,18 @@
    "destino": "ANGRA MALL · ANGRA FREE SHOP",
    "zona": "CHUY",
    "local": "ANGRA FREE SHOP"
+  },
+  {
+   "so": "S00558",
+   "cliente": "LUMIEN LTDA",
+   "entrega": "YURYS FREE SHOP",
+   "fecha": "2026-12-30",
+   "lineas": 14,
+   "botellas": 884,
+   "parcial": false,
+   "falta": [],
+   "presupuesto": false,
+   "cerveza": false
   },
   {
    "so": "S00538",
@@ -148,13 +160,6 @@
    "local": "SIX FREE SHOP"
   },
   {
-   "fac": "A5734",
-   "cliente": "RAGAMAR SA",
-   "entrega": "MARIO FREE SHOP",
-   "fecha": "2026-12-29",
-   "so": "S00545"
-  },
-  {
    "fac": "A5733",
    "cliente": "BRANDARG SAS",
    "entrega": "",
@@ -181,13 +186,6 @@
    "destino": "SILVIO FOSSATI · SHOPPING CHINA CHUY",
    "zona": "CHUY",
    "local": "SHOPPING CHINA CHUY"
-  },
-  {
-   "fac": "A5732",
-   "cliente": "RAGAMAR SA",
-   "entrega": "MARIO FREE SHOP",
-   "fecha": "2026-12-29",
-   "so": "S00545"
   },
   {
    "fac": "A5729",

@@ -16134,5 +16134,191 @@
     "sueltos": 0
    }
   ]
+ },
+ {
+  "id": "SAL-AUTO-A5735-AXXhJz5L",
+  "titulo": "MARIO H VIDALES · A5735 · 1 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "30/12",
+  "creado": "2026-12-30T12:13-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5735",
+    "alias": [
+     "A5735"
+    ],
+    "nombre": "MARIO FREE SHOP · A5735",
+    "cliente": "MARIO H VIDALES Y CIA SC",
+    "entrega": "MARIO FREE SHOP",
+    "carpeta": "MARIO-A5735-30DIC26",
+    "armo": "Marcos y Brian",
+    "pallets": [
+     {
+      "p": "P6",
+      "bot": 714,
+      "items": [
+       [
+        "75",
+        "LICOR BOTTEGA LIMONCELLO 500 ML",
+        240
+       ],
+       [
+        "32",
+        "LICOR BOTTEGA RASPBERRY 500 ML",
+        60
+       ],
+       [
+        "1022",
+        "LICOR BOTTEGA PISTACHO 500 ML",
+        60
+       ],
+       [
+        "578",
+        "LICOR BOTTEGA TIRAMISU 500 ML",
+        60
+       ],
+       [
+        "394",
+        "LICOR BOTTEGA PANNA COTTA 500 ML",
+        60
+       ],
+       [
+        "3614",
+        "LICOR COINTREAU SPICY 700 ML",
+        60
+       ],
+       [
+        "96",
+        "LICOR BOTTEGA CREMA DE LIMONCINO 500 ML",
+        30
+       ],
+       [
+        "1533",
+        "LICOR BOTTEGA LIMONCINO 0.0 500 ML",
+        30
+       ],
+       [
+        "1029",
+        "LICOR BOTTEGA LATTE MACCHIATO 500 ML",
+        30
+       ],
+       [
+        "49",
+        "LICOR BOTTEGA CANNELLA 500 ML",
+        30
+       ],
+       [
+        "595",
+        "LICOR BOTTEGA NEGRONI  700 ML",
+        30
+       ],
+       [
+        "393",
+        "LICOR BOTTEGA SAMBUCA 700 ML",
+        18
+       ],
+       [
+        "1581",
+        "LICOR BOTTEGA LIMONCELLO DI SORRENTO 500 ML",
+        6
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
+ },
+ {
+  "id": "SAL-AUTO-A5736-ySKbmx09",
+  "titulo": "MARIO H VIDALES · A5736 · 2 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "30/12",
+  "creado": "2026-12-30T12:13-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "A5736",
+    "alias": [
+     "A5736"
+    ],
+    "nombre": "MARIO FREE SHOP · A5736",
+    "cliente": "MARIO H VIDALES Y CIA SC",
+    "entrega": "MARIO FREE SHOP",
+    "carpeta": "MARIO-A5736-30DIC26",
+    "armo": "Denis😄",
+    "pallets": [
+     {
+      "p": "P4",
+      "bot": 561,
+      "items": [
+       [
+        "645",
+        "VINO MATEUS ORIGINAL ROSE 750 ML",
+        240
+       ],
+       [
+        "3154",
+        "VINO CASA FERREIRINHA PAPA FIGOS TINTO 2024 750 ML",
+        120
+       ],
+       [
+        "3574",
+        "VINO CASA FERREIRINHA CASTAS ESCONDIDAS 2023 750 ML",
+        120
+       ],
+       [
+        "3162",
+        "VINO GRAO VASCO 2024 750 ML",
+        30
+       ],
+       [
+        "3163",
+        "VINO FIO A FIO 2024 750 ML",
+        30
+       ],
+       [
+        "3575",
+        "VINO CASA FERREIRINHA RESERVA ESPECIAL 2017 750 ML",
+        18
+       ],
+       [
+        "3159",
+        "VINO CASA FERREIRINHA ANTONIA ADELAIDE  FERREIRA TINTO 2021 750 ML",
+        3
+       ]
+      ]
+     },
+     {
+      "p": "P5",
+      "bot": 438,
+      "items": [
+       [
+        "1432",
+        "VINO MATEUS BRANCO 750 ML",
+        180
+       ],
+       [
+        "3573",
+        "VINO SILK AND SPICE 2024 750 ML",
+        120
+       ],
+       [
+        "175",
+        "VINO GAZELA VERDE BLANCO 750 ML",
+        78
+       ],
+       [
+        "2575",
+        "VINO CASA FERREIRINHA QUINTA DA LEDA 2022 750 ML",
+        60
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
  }
 ]
