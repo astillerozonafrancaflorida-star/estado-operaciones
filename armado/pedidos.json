@@ -12495,7 +12495,142 @@
   "entrega": "YURYS FREE SHOP",
   "lineas": 19,
   "botellas": 1304,
-  "creado": "2026-12-30T16:42:50.385225+00:00"
+  "creado": "2026-12-30T16:42:50.385225+00:00",
+  "listo": {
+   "carpeta": "LUMIEN-S00558-30DIC26",
+   "armo": "Denis😄",
+   "fecha": "2026-12-31T12:11:11.293Z",
+   "ok": 19,
+   "n": 19,
+   "bot": 1304,
+   "lin": [
+    [
+     "2578",
+     "VINO CASA FERREIRINHA PAPA FIGOS ROSE 2022 750 ML",
+     60,
+     60
+    ],
+    [
+     "3264",
+     "VINO ANTINORI TIGNANELLO 2023 1500 ML",
+     10,
+     10
+    ],
+    [
+     "1866",
+     "VINO ANTINORI TIGNANELLO 2022 3000 ML",
+     6,
+     6
+    ],
+    [
+     "3620",
+     "VINO ANTINORI BADIA PASSIGNANO RISERVA 2003 1500 ML",
+     2,
+     2
+    ],
+    [
+     "2487",
+     "VINO ANTINORI TIGNANELLO 2022 1500 ML",
+     20,
+     20
+    ],
+    [
+     "3265",
+     "VINO ANTINORI TIGNANELLO 2023 3000 ML",
+     2,
+     2
+    ],
+    [
+     "3621",
+     "VINO MARCHESE ANTINORI RESERVA 2004 1500 ML",
+     1,
+     1
+    ],
+    [
+     "3622",
+     "VINO MARCHESE ANTINORI RESERVA 2020 1500 ML",
+     1,
+     1
+    ],
+    [
+     "3624",
+     "VINO MARCHESE ANTINORI RESERVA 2021 3000 ML",
+     1,
+     1
+    ],
+    [
+     "2903",
+     "VINO PRUNOTTO BARBARESCO 2023 750 ML",
+     120,
+     120
+    ],
+    [
+     "2898",
+     "VINO ANTINORI PIAN DELLE VIGNE ROSSO DI MONTALCINO 2024 750 ML",
+     180,
+     180
+    ],
+    [
+     "3154",
+     "VINO CASA FERREIRINHA PAPA FIGOS TINTO 2024 750 ML",
+     120,
+     120
+    ],
+    [
+     "2575",
+     "VINO CASA FERREIRINHA QUINTA DA LEDA 2022 750 ML",
+     120,
+     120
+    ],
+    [
+     "3158",
+     "VINO CASA FERREIRINHA VINHA GRANDE TINTO 2023 750 ML",
+     60,
+     60
+    ],
+    [
+     "2900",
+     "VINO ANTINORI VERMENTINO GUADO AL TASO 2025 750 ML",
+     120,
+     120
+    ],
+    [
+     "3180",
+     "VINO ANTINORI CHIANTI CLASSICO VILLA ANTINORI RISERVA 2023 750 ML",
+     240,
+     240
+    ],
+    [
+     "3157",
+     "VINO CASA FERREIRINHA CALLABRIGA 2023 750 ML",
+     60,
+     60
+    ],
+    [
+     "3208",
+     "VINO ANTINORI IL BRUCIATO GUADO AL TASSO 2024 750 ML",
+     180,
+     180
+    ],
+    [
+     "3623",
+     "VINO MARCHESE ANTINORI RESERVA 2001 3000 ML",
+     1,
+     1
+    ]
+   ],
+   "pal": 2,
+   "inicio": 1798653454970,
+   "fin": 1798718449923,
+   "activo_min": 62.9,
+   "lab_min": 243.2,
+   "lineas": 19,
+   "min_linea": 3.3,
+   "seg_bot": 2.9,
+   "inicio_txt": "30/12 14:57",
+   "fin_txt": "31/12 09:00",
+   "activo_txt": "1 h 03 min"
+  }
  },
  {
   "id": "S00555-2cFNKpzp",

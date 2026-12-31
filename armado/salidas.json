@@ -16401,5 +16401,136 @@
     "sueltos": 20
    }
   ]
+ },
+ {
+  "id": "SAL-AUTO-S00558-nBEIxTRC",
+  "titulo": "LUMIEN / YURYS · S00558 · 2 PLT",
+  "nota": "Automática al terminar el armado",
+  "fecha": "31/12",
+  "creado": "2026-12-31T10:13-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "S00558",
+    "alias": [
+     "S00558"
+    ],
+    "nombre": "YURYS FREE SHOP · S00558",
+    "cliente": "LUMIEN LTDA, YURYS FREE SHOP",
+    "entrega": "YURYS FREE SHOP",
+    "carpeta": "LUMIEN-S00558-30DIC26",
+    "armo": "Denis😄",
+    "pallets": [
+     {
+      "p": "P1",
+      "bot": 685,
+      "items": [
+       [
+        "3208",
+        "VINO ANTINORI IL BRUCIATO GUADO AL TASSO 2024 750 ML",
+        180
+       ],
+       [
+        "3154",
+        "VINO CASA FERREIRINHA PAPA FIGOS TINTO 2024 750 ML",
+        120
+       ],
+       [
+        "2575",
+        "VINO CASA FERREIRINHA QUINTA DA LEDA 2022 750 ML",
+        120
+       ],
+       [
+        "2903",
+        "VINO PRUNOTTO BARBARESCO 2023 750 ML",
+        120
+       ],
+       [
+        "3158",
+        "VINO CASA FERREIRINHA VINHA GRANDE TINTO 2023 750 ML",
+        60
+       ],
+       [
+        "3157",
+        "VINO CASA FERREIRINHA CALLABRIGA 2023 750 ML",
+        60
+       ],
+       [
+        "2487",
+        "VINO ANTINORI TIGNANELLO 2022 1500 ML",
+        20
+       ],
+       [
+        "3265",
+        "VINO ANTINORI TIGNANELLO 2023 3000 ML",
+        2
+       ],
+       [
+        "3624",
+        "VINO MARCHESE ANTINORI RESERVA 2021 3000 ML",
+        1
+       ],
+       [
+        "3621",
+        "VINO MARCHESE ANTINORI RESERVA 2004 1500 ML",
+        1
+       ],
+       [
+        "3622",
+        "VINO MARCHESE ANTINORI RESERVA 2020 1500 ML",
+        1
+       ]
+      ]
+     },
+     {
+      "p": "P2",
+      "bot": 619,
+      "items": [
+       [
+        "3180",
+        "VINO ANTINORI CHIANTI CLASSICO VILLA ANTINORI RISERVA 2023 750 ML",
+        240
+       ],
+       [
+        "2898",
+        "VINO ANTINORI PIAN DELLE VIGNE ROSSO DI MONTALCINO 2024 750 ML",
+        180
+       ],
+       [
+        "2900",
+        "VINO ANTINORI VERMENTINO GUADO AL TASO 2025 750 ML",
+        120
+       ],
+       [
+        "2578",
+        "VINO CASA FERREIRINHA PAPA FIGOS ROSE 2022 750 ML",
+        60
+       ],
+       [
+        "3264",
+        "VINO ANTINORI TIGNANELLO 2023 1500 ML",
+        10
+       ],
+       [
+        "1866",
+        "VINO ANTINORI TIGNANELLO 2022 3000 ML",
+        6
+       ],
+       [
+        "3620",
+        "VINO ANTINORI BADIA PASSIGNANO RISERVA 2003 1500 ML",
+        2
+       ],
+       [
+        "3623",
+        "VINO MARCHESE ANTINORI RESERVA 2001 3000 ML",
+        1
+       ]
+      ]
+     }
+    ],
+    "sueltos": 0
+   }
+  ]
  }
 ]
