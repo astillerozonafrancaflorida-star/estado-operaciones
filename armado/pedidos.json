@@ -12504,7 +12504,64 @@
   "entrega": "LETRA L SRL",
   "lineas": 6,
   "botellas": 20,
-  "creado": "2026-12-30T13:20:18.982147+00:00"
+  "creado": "2026-12-30T13:20:18.982147+00:00",
+  "listo": {
+   "carpeta": "LETRA-S00555-30DIC26",
+   "armo": "Denis😄",
+   "fecha": "2026-12-31T11:18:21.062Z",
+   "ok": 6,
+   "n": 6,
+   "bot": 20,
+   "lin": [
+    [
+     "2093",
+     "VINO HARLAN ESTATE BOND VECINA 2021 750 ML",
+     4,
+     4
+    ],
+    [
+     "2092",
+     "VINO HARLAN ESTATE 2021 750 ML",
+     4,
+     4
+    ],
+    [
+     "714",
+     "VINO M. CHAPOUTIER LE PAVILLON ERMITAGE 2011 750 ML",
+     6,
+     6
+    ],
+    [
+     "1719",
+     "CHAMPAGNE DOM PERIGNON ROSE 2009 CON ESTUCHE 750 ML",
+     2,
+     2
+    ],
+    [
+     "2784",
+     "CHAMPAGNE KRUG GRANDE CUVEE 173 EDITION CON ESTUCHE 750 ML",
+     2,
+     2
+    ],
+    [
+     "3567",
+     "CHAMPAGNE KRUG ROSE 29 EDITION 750 ML",
+     2,
+     2
+    ]
+   ],
+   "pal": 0,
+   "inicio": 1798650313486,
+   "fin": 1798654553613,
+   "activo_min": 7.8,
+   "lab_min": 70.7,
+   "lineas": 6,
+   "min_linea": 1.3,
+   "seg_bot": 23.3,
+   "inicio_txt": "30/12 14:05",
+   "fin_txt": "30/12 15:15",
+   "activo_txt": "8 min"
+  }
  },
  {
   "id": "S00560-S4vGkKiG",

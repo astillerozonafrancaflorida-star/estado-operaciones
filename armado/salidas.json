@@ -16378,5 +16378,28 @@
     "sueltos": 0
    }
   ]
+ },
+ {
+  "id": "SAL-AUTO-S00555-2cFNKpzp",
+  "titulo": "LETRA L · S00555",
+  "nota": "Automática al terminar el armado",
+  "fecha": "31/12",
+  "creado": "2026-12-31T09:13-03:00",
+  "estado": "abierta",
+  "grupos": [
+   {
+    "clave": "S00555",
+    "alias": [
+     "S00555"
+    ],
+    "nombre": "LETRA L SRL · S00555",
+    "cliente": "LETRA L SRL, LETRA L SRL",
+    "entrega": "LETRA L SRL",
+    "carpeta": "LETRA-S00555-30DIC26",
+    "armo": "Denis😄",
+    "pallets": [],
+    "sueltos": 20
+   }
+  ]
  }
 ]
