@@ -34,16 +34,16 @@ h1{font-size:23px;margin:0}.mu{color:var(--mu);font-size:13px}a{color:var(--ac)}
 <script>
 const FP=window.FP||{},M=window.MOV||{productos:[]};const B='https://raw.githubusercontent.com/astillerozonafrancaflorida-star/armados-fotos/main/PRODUCTOS-FOTOS/';
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const P={};(M.productos||[]).forEach(p=>P[p.c]=p);Object.keys(FP).forEach(c=>{if(!P[c])P[c]={c,n:''}});
+const P={};(M.productos||[]).forEach(p=>P[p.c]=p);Object.keys(FP).forEach(c=>{if(!P[c])P[c]={c,n:''}});(window.ARCH||[]).forEach(a=>{if(!P[a.c]||!P[a.c].n)P[a.c]={...a}});
 let FL='con';
 const TIP=[['botella','🍾 Botella'],['codigo','▥ Código'],['caja','📦 Caja'],['otra','Otras']];
 const fo=c=>{let o=FP[c]||{};if(Array.isArray(o))o={otra:o};return o};const nf=c=>Object.values(fo(c)).reduce((a,x)=>a+x.length,0);
 const faltan=p=>['botella','codigo'].concat((p.u||1)>1?['caja']:[]).filter(t=>!(fo(p.c)[t]||[]).length);
 function render(){const q=document.getElementById('q').value.trim().toLowerCase();
   let L=Object.values(P).filter(p=>!q||p.c.includes(q)||(p.n||'').toLowerCase().includes(q));
-  L=L.filter(p=>FL==='con'?nf(p.c):faltan(p).length).sort((a,b)=>(a.n||'').localeCompare(b.n||''));
+  L=L.filter(p=>q?true:(FL==='con'?nf(p.c):(!p.a&&faltan(p).length))).sort((a,b)=>q?((nf(b.c)?1:0)-(nf(a.c)?1:0))||(a.a?1:0)-(b.a?1:0)||(a.n||'').localeCompare(b.n||''):(a.n||'').localeCompare(b.n||''));
   document.getElementById('res').innerHTML=(L.length?`<div class="mu">${L.length} producto${L.length===1?'':'s'}</div>`:'<div class="mu">Sin resultados.</div>')+L.slice(0,150).map(p=>{const o=fo(p.c),fl=faltan(p);
-    return `<div class="p"><b>${esc(p.c)}</b> ${esc(p.n)}${fl.length?`<div class="sin">Faltan: ${fl.map(t=>TIP.find(x=>x[0]===t)[1]).join(' · ')} (se piden al armar o ubicar)</div>`:''}
+    return `<div class="p"><b>${esc(p.c)}</b> ${esc(p.n)}${p.a?' <span style="background:#9A918A;color:#fff;border-radius:6px;padding:1px 6px;font-size:12px;font-weight:700">ARCHIVADO</span>':''}${fl.length?`<div class="sin">Faltan: ${fl.map(t=>TIP.find(x=>x[0]===t)[1]).join(' · ')} (se piden al armar o ubicar)</div>`:''}
     ${TIP.filter(t=>(o[t[0]]||[]).length).map(t=>`<div class="mu" style="margin-top:6px">${t[1]}</div><div class="g">${o[t[0]].map(x=>`<a href="${B+encodeURIComponent(x)}" target="_blank"><img loading="lazy" src="${B+encodeURIComponent(x)}" alt="${esc(x)}"></a>`).join('')}</div>`).join('')}</div>`}).join('')}
 document.getElementById('q').oninput=render;
 document.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{FL=b.dataset.f;document.querySelectorAll('[data-f]').forEach(x=>x.setAttribute('aria-pressed',x===b));render()});
@@ -78,8 +78,8 @@ $('bScan').onclick=startScan;
 // Etiqueta: foto → lectura del texto (OCR en el celular) → productos con más palabras en común
 const STOP=new Set('VINO ML LT CON SIN DE DEL DELLA DI DA LA LE LES EL LOS THE AND ET Y E CAJA BOTELLA EST ESTUCHE'.split(' '));
 const tok=s=>String(s||'').toUpperCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/(\d)([A-Z])/g,'$1 $2').replace(/[^A-Z0-9]+/g,' ').split(' ').filter(w=>w.length>=3&&!STOP.has(w));
-let IDF=null;function idf(){if(IDF)return IDF;IDF={};const L=Object.values(P).concat(window.ARCH||[]);L.forEach(p=>new Set(tok(p.n)).forEach(w=>IDF[w]=(IDF[w]||0)+1));for(const w in IDF)IDF[w]=Math.log(1+L.length/IDF[w]);return IDF}
-function porTexto(txt){const I=idf(),T=new Set(tok(txt));const R=Object.values(P).filter(p=>p.n).concat((window.ARCH||[]).filter(a=>!P[a.c])).map(p=>{const W=[...new Set(tok(p.n))];let s=0,m=[];W.forEach(w=>{if(T.has(w)){s+=I[w]||1;m.push(w)}});return {p,s:s/Math.sqrt(W.length||1),m}}).filter(r=>r.m.length).sort((a,b)=>b.s-a.s).slice(0,5);
+let IDF=null;function idf(){if(IDF)return IDF;IDF={};const L=Object.values(P);L.forEach(p=>new Set(tok(p.n)).forEach(w=>IDF[w]=(IDF[w]||0)+1));for(const w in IDF)IDF[w]=Math.log(1+L.length/IDF[w]);return IDF}
+function porTexto(txt){const I=idf(),T=new Set(tok(txt));const R=Object.values(P).filter(p=>p.n).map(p=>{const W=[...new Set(tok(p.n))];let s=0,m=[];W.forEach(w=>{if(T.has(w)){s+=I[w]||1;m.push(w)}});return {p,s:s/Math.sqrt(W.length||1),m}}).filter(r=>r.m.length).sort((a,b)=>b.s-a.s).slice(0,5);
   $('hit').innerHTML=R.length?`<div class="mu">Leí en la etiqueta: <i>${esc([...T].slice(0,25).join(' '))}</i></div><div class="mu" style="margin-top:6px"><b>¿Es alguno de estos?</b> (el primero es el más parecido)</div>`+R.map((r,i)=>i===0?tarjeta(r.p,`<div class="mu">Coincide: ${esc(r.m.join(', '))}</div>`):`<button class="btn cand" data-ver="${esc(r.p.c)}"><b>${esc(r.p.c)}</b> ${esc(r.p.n)}${r.p.a?' · <b>ARCHIVADO</b>':''}<div class="mu">Coincide: ${esc(r.m.join(', '))}</div></button>`).join(''):`<div class="p"><b>No pude reconocer el producto.</b><div class="mu">Sacá la foto más cerca, de frente y con buena luz, enfocando el nombre del vino.</div></div>`;window.scrollTo(0,0)}
 $('bEtq').onclick=()=>{$('camE').value='';$('camE').click()};
 $('camE').onchange=async e=>{const f=e.target.files[0];if(!f)return;$('hit').innerHTML='<div class="p"><b>Leyendo la etiqueta…</b><div class="mu">La primera vez tarda un poco más (descarga el lector).</div></div>';
