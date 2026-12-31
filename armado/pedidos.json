@@ -12713,7 +12713,178 @@
   "entrega": "HIPER FREE SHOP",
   "lineas": 25,
   "botellas": 1497,
-  "creado": "2026-12-30T17:53:56.432960+00:00"
+  "creado": "2026-12-30T17:53:56.432960+00:00",
+  "listo": {
+   "carpeta": "HIPER-S00560-30DIC26",
+   "armo": "Brian",
+   "fecha": "2026-12-31T14:37:01.244Z",
+   "ok": 25,
+   "n": 25,
+   "bot": 1497,
+   "lin": [
+    [
+     "645",
+     "VINO MATEUS ORIGINAL ROSE 750 ML",
+     180,
+     180
+    ],
+    [
+     "3266",
+     "VINO ANTINORI MATAROCCHIO 2022 750 ML",
+     12,
+     12
+    ],
+    [
+     "1831",
+     "VINO OPORTO SANDEMAN 10 AÑOS TAWNY 4500 ML",
+     1,
+     1
+    ],
+    [
+     "3165",
+     "VINO OPORTO SANDEMAN 20 AÑOS TAWNY 750 ML",
+     30,
+     30
+    ],
+    [
+     "3575",
+     "VINO CASA FERREIRINHA RESERVA ESPECIAL 2017 750 ML",
+     60,
+     60
+    ],
+    [
+     "3160",
+     "VINO LEGADO FERNANDO GUEDES DOURO 2021 750 ML",
+     18,
+     18
+    ],
+    [
+     "3626",
+     "VINO ANTINORI PIAN DELLE VIGNE BRUNELLO DI MONTALCINO 2009 1500 ML",
+     1,
+     1
+    ],
+    [
+     "3627",
+     "VINO ANTINORI PIAN DELLE VIGNE BRUNELLO DI MONTALCINO 2018 1500 ML",
+     1,
+     1
+    ],
+    [
+     "2901",
+     "VINO ANTINORI VILLA ANTINORI BLANCO 2025 750 ML",
+     240,
+     240
+    ],
+    [
+     "3619",
+     "VINO ANTINORI BADIA PASSIGNANO GRAN SELEZIONE 2020 750 ML",
+     6,
+     6
+    ],
+    [
+     "3617",
+     "VINO ANTINORI BADIA PASSIGNANO RISERVA 2003 750 ML",
+     12,
+     12
+    ],
+    [
+     "3618",
+     "VINO ANTINORI BADIA PASSIGNANO RISERVA 2004 750 ML",
+     6,
+     6
+    ],
+    [
+     "3625",
+     "VINO ANTINORI PIAN DELLE VIGNE BRUNELLO DI MONTALCINO 2003 750 ML",
+     12,
+     12
+    ],
+    [
+     "2898",
+     "VINO ANTINORI PIAN DELLE VIGNE ROSSO DI MONTALCINO 2024 750 ML",
+     120,
+     120
+    ],
+    [
+     "3166",
+     "VINO OPORTO SANDEMAN 10 AÑOS TAWNY 750 ML",
+     60,
+     60
+    ],
+    [
+     "1088",
+     "VINO ANTINORI TIGNANELLO 2019 750 ML",
+     6,
+     6
+    ],
+    [
+     "2547",
+     "VINO ANTINORI VILLA ANTINORI ROSSO 2023 750 ML",
+     90,
+     90
+    ],
+    [
+     "2019",
+     "VINO GRAO VASCO 2023 750 ML",
+     72,
+     72
+    ],
+    [
+     "3573",
+     "VINO SILK AND SPICE 2024 750 ML",
+     60,
+     60
+    ],
+    [
+     "471",
+     "VINO ANTINORI PIAN DELLE VIGNE BRUNELLO DI MONTALCINO 2019 750 ML",
+     6,
+     6
+    ],
+    [
+     "1729",
+     "VINO ANTINORI TIGNANELLO 2012 750 ML",
+     12,
+     12
+    ],
+    [
+     "3616",
+     "VINO ANTINORI TIGNANELLO 2020 750 ML",
+     6,
+     6
+    ],
+    [
+     "2897",
+     "VINO ANTINORI PIAN DELLE VIGNE BRUNELLO DI MONTALCINO 2021 750 ML",
+     300,
+     300
+    ],
+    [
+     "191",
+     "VINO ANTINORI TIGNANELLO 2021 750 ML",
+     6,
+     6
+    ],
+    [
+     "3208",
+     "VINO ANTINORI IL BRUCIATO GUADO AL TASSO 2024 750 ML",
+     180,
+     180
+    ]
+   ],
+   "pal": 3,
+   "inicio": 1798659017557,
+   "fin": 1798727276343,
+   "activo_min": 107.0,
+   "lab_min": 297.6,
+   "lineas": 25,
+   "min_linea": 4.3,
+   "seg_bot": 4.3,
+   "inicio_txt": "30/12 16:30",
+   "fin_txt": "31/12 11:27",
+   "activo_txt": "1 h 47 min"
+  }
  },
  {
   "id": "S00562-xxhL1yy0",
@@ -12722,6 +12893,117 @@
   "entrega": "BARAO FREE SHOP",
   "lineas": 15,
   "botellas": 1041,
-  "creado": "2026-12-30T20:45:16.607852+00:00"
+  "creado": "2026-12-30T20:45:16.607852+00:00",
+  "listo": {
+   "carpeta": "PROMEDICO-S00562-31DIC26",
+   "armo": "Sebastian",
+   "fecha": "2026-12-31T14:46:15.590Z",
+   "ok": 15,
+   "n": 15,
+   "bot": 1041,
+   "lin": [
+    [
+     "3574",
+     "VINO CASA FERREIRINHA CASTAS ESCONDIDAS 2023 750 ML",
+     60,
+     60
+    ],
+    [
+     "3131",
+     "VINO VALDIVIESO CABALLO LOCO PIRQUE 2024 750 ML",
+     60,
+     60
+    ],
+    [
+     "2764",
+     "VINO VALDIVIESO CABALLO LOCO LIMARI AMARILLO 2023 750 ML",
+     120,
+     120
+    ],
+    [
+     "2757",
+     "VINO RATTI LANGHE DOC NEBBIOLO OCHETTI 2023 750 ML",
+     180,
+     180
+    ],
+    [
+     "2575",
+     "VINO CASA FERREIRINHA QUINTA DA LEDA 2022 750 ML",
+     60,
+     60
+    ],
+    [
+     "1080",
+     "VINO CASANOVA DI NERI IRROSSO 2021 750 ML",
+     27,
+     27
+    ],
+    [
+     "3180",
+     "VINO ANTINORI CHIANTI CLASSICO VILLA ANTINORI RISERVA 2023 750 ML",
+     120,
+     120
+    ],
+    [
+     "2755",
+     "VINO LA VITE LUCENTE 2023 750 ML",
+     60,
+     60
+    ],
+    [
+     "1432",
+     "VINO MATEUS BRANCO 750 ML",
+     24,
+     24
+    ],
+    [
+     "1394",
+     "VINO OPORTO TAYLOR`S 10 YEAR OLD TAWNY 750 ML",
+     12,
+     12
+    ],
+    [
+     "2897",
+     "VINO ANTINORI PIAN DELLE VIGNE BRUNELLO DI MONTALCINO 2021 750 ML",
+     60,
+     60
+    ],
+    [
+     "3246",
+     "VINO CUNE IMPERIAL RESERVA 2020 750 ML",
+     60,
+     60
+    ],
+    [
+     "2726",
+     "VINO PAPALE ORO PRIMITIVO MANDURIA DOP 2021 750 ML",
+     60,
+     60
+    ],
+    [
+     "2274",
+     "VINO OPORTO CRASTO TAWNY 10 AÑOS 750 ML",
+     18,
+     18
+    ],
+    [
+     "3208",
+     "VINO ANTINORI IL BRUCIATO GUADO AL TASSO 2024 750 ML",
+     120,
+     120
+    ]
+   ],
+   "pal": 2,
+   "inicio": 1798716009421,
+   "fin": 1798726792076,
+   "activo_min": 87.2,
+   "lab_min": 179.7,
+   "lineas": 15,
+   "min_linea": 5.8,
+   "seg_bot": 5.0,
+   "inicio_txt": "31/12 08:20",
+   "fin_txt": "31/12 11:19",
+   "activo_txt": "1 h 27 min"
+  }
  }
 ]
